@@ -58,9 +58,8 @@ All notable changes to Insignia. Format:
 
 - The rank board fills the card. The foot line (full name, service and code)
   is gone: the border colour carries the service, and the full name and code
-  stay in each card's accessible label and in the rank guide. A covered card
-  in a column shrinks its board to fit the part that still shows, so the
-  whole badge stays readable (Air Force stripes sit at the foot of the board).
+  stay in each card's accessible label and in the rank guide. (Covered cards
+  first shrank their board upright; they now lie it sideways, above.)
 
 ### Fixed
 
