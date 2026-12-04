@@ -59,20 +59,14 @@ All notable changes to Insignia. Format:
 - **Every ff to `main`:** fast-forward (`git push origin origin/dev:main`),
   run the deploy-time gate (`git fetch origin dev && git merge-base
   --is-ancestor origin/dev HEAD`, with HEAD at `origin/main` and a clean
-  tree), then `npm run deploy:production` as a bare command. Check
+  tree), then `npm run deploy:production` as a bare command. Before the ff,
+  `npx wrangler d1 migrations list insignia --remote --env production` and
+  apply anything unapplied. Check
   `https://insignia.amhazing.com/api/health` answers `"env":"production"` and
   the bundle carries the `main` sha, then run `npm run shots` against it.
 - Uptime monitor entry added to dash's `shared/monitors.ts` (dash `dev`
   1801543); it reaches dash production on dash's next ff.
-- **Accounts, before the next ff** (each step once, in this order):
-  1. `npx wrangler d1 migrations apply insignia --remote --env production`
-     (0001 auth, 0002 Insignia), then `migrations list` to confirm.
-  2. `BETTER_AUTH_SECRET` for production: generate into a file, check it is
-     non-empty, `npx wrangler secret put BETTER_AUTH_SECRET --env production`
-     from that file, delete the file. Never pipe straight into `secret put`.
-  3. Google: the client ID is already in both `vars` blocks of
-     `wrangler.jsonc`. Set `GOOGLE_CLIENT_SECRET` as a secret in both
-     environments (`npx wrangler secret put GOOGLE_CLIENT_SECRET`, then again
-     with `--env production`). Until then health says `"google":false`
-     and the app says sign-in is not switched on.
-  4. After the deploy, `/api/health` should say `"accounts":true`.
+- Accounts went to production on the 20261204 ff (c31befc): migrations
+  0001 and 0002 applied, `BETTER_AUTH_SECRET` set from a file,
+  `GOOGLE_CLIENT_SECRET` set by Harry in both environments. Health answers
+  `"accounts":true,"google":true`.

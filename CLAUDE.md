@@ -28,22 +28,20 @@ Address the user as "mate" at least once in every reply (the context canary).
 - **Both environments are live**, deployed by hand from the session (bare
   commands with the environment's Cloudflare token): dev at
   `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
-  `insignia.amhazing.com` (`npm run deploy:production`, first ff 20261204,
-  sha e4a2972). Workers Builds is **not** connected, so a push deploys
+  `insignia.amhazing.com` (`npm run deploy:production`; first ff 20261204
+  at e4a2972, second ff 20261204 at c31befc with accounts). Workers Builds is **not** connected, so a push deploys
   nothing: redeploy dev by hand after landing, and production by hand after
   each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.
-- GitHub's default branch is `dev`. A stray `d-v` branch (the old `main`,
-  2405f39, renamed in Settings) is left for Harry to delete; it holds nothing
-  that `main` lacks.
+- GitHub's default branch is `dev`. The remote holds only `dev` and `main`
+  (Harry deleted `d-v` and the session branch, 20261204).
 - Uptime: dash's `shared/monitors.ts` carries the production entry (dash
   `dev` 1801543); it watches once dash is ff'd.
-- **Accounts, ranked play, leaderboard and rank tests** are on `dev`. Dev has
-  its D1 migrated and `BETTER_AUTH_SECRET` set; the Google client ID is
-  in `wrangler.jsonc` vars for both environments; **Google sign-in waits on
-  `GOOGLE_CLIENT_SECRET`**, which Harry sets himself (health says
-  `"google":false` until it exists). Production needs the
-  changelog's "Accounts, before the next ff" steps first.
+- **Accounts, ranked play, leaderboard and rank tests are live in both
+  environments** with Google sign-in (health says `"accounts":true,
+  "google":true`). Both D1s are migrated to 0002; `BETTER_AUTH_SECRET` and
+  `GOOGLE_CLIENT_SECRET` are set in both. The Google client ID is public and
+  sits in `wrangler.jsonc` vars.
 - D1: `insignia-dev` (01e89263…) and `insignia` (6bc193c6…), both region OC.
   Migrations live in `worker/migrations`; `wrangler d1 migrations list
   <db> --remote [--env production]` is the only authority on what is applied.
