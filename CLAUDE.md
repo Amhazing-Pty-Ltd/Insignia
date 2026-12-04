@@ -39,9 +39,10 @@ Address the user as "mate" at least once in every reply (the context canary).
 - Uptime: dash's `shared/monitors.ts` carries the production entry (dash
   `dev` 1801543); it watches once dash is ff'd.
 - **Accounts, ranked play, leaderboard and rank tests** are on `dev`. Dev has
-  its D1 migrated and `BETTER_AUTH_SECRET` set; **Google sign-in waits on
-  Harry's OAuth client** (health says `"google":false` until
-  `GOOGLE_CLIENT_ID`/`GOOGLE_CLIENT_SECRET` exist). Production needs the
+  its D1 migrated and `BETTER_AUTH_SECRET` set; the Google client ID is
+  in `wrangler.jsonc` vars for both environments; **Google sign-in waits on
+  `GOOGLE_CLIENT_SECRET`**, which Harry sets himself (health says
+  `"google":false` until it exists). Production needs the
   changelog's "Accounts, before the next ff" steps first.
 - D1: `insignia-dev` (01e89263…) and `insignia` (6bc193c6…), both region OC.
   Migrations live in `worker/migrations`; `wrangler d1 migrations list

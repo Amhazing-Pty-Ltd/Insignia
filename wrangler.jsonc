@@ -43,10 +43,14 @@
     }
   ],
   // Secrets, set with `wrangler secret put` (never in git): BETTER_AUTH_SECRET,
-  // GOOGLE_CLIENT_SECRET. GOOGLE_CLIENT_ID is public and goes in vars once
-  // Harry creates the OAuth client; until then the app hides the Google button
-  // and says sign-in is not switched on yet.
-  "vars": { "APP_ENV": "dev", "APP_URL": "https://insignia-dev.amhazing.com" },
+  // GOOGLE_CLIENT_SECRET. GOOGLE_CLIENT_ID is public, so it lives in vars. Until
+  // the secret is also set the app hides the Google button and says sign-in is
+  // not switched on yet.
+  "vars": {
+    "APP_ENV": "dev",
+    "APP_URL": "https://insignia-dev.amhazing.com",
+    "GOOGLE_CLIENT_ID": "785970720696-r2hs2s3op32r1vv12p0qnsif17n8ugvi.apps.googleusercontent.com"
+  },
   "routes": [{ "pattern": "insignia-dev.amhazing.com", "custom_domain": true }],
   "env": {
     "production": {
@@ -60,7 +64,11 @@
           "migrations_dir": "worker/migrations"
         }
       ],
-      "vars": { "APP_ENV": "production", "APP_URL": "https://insignia.amhazing.com" },
+      "vars": {
+        "APP_ENV": "production",
+        "APP_URL": "https://insignia.amhazing.com",
+        "GOOGLE_CLIENT_ID": "785970720696-r2hs2s3op32r1vv12p0qnsif17n8ugvi.apps.googleusercontent.com"
+      },
       "routes": [{ "pattern": "insignia.amhazing.com", "custom_domain": true }]
     }
   }

@@ -70,8 +70,9 @@ All notable changes to Insignia. Format:
   2. `BETTER_AUTH_SECRET` for production: generate into a file, check it is
      non-empty, `npx wrangler secret put BETTER_AUTH_SECRET --env production`
      from that file, delete the file. Never pipe straight into `secret put`.
-  3. Google: put the client ID in both `vars` blocks of `wrangler.jsonc`
-     (`GOOGLE_CLIENT_ID`; it is public) and set `GOOGLE_CLIENT_SECRET` as a
-     secret in both environments. Until then health says `"google":false`
+  3. Google: the client ID is already in both `vars` blocks of
+     `wrangler.jsonc`. Set `GOOGLE_CLIENT_SECRET` as a secret in both
+     environments (`npx wrangler secret put GOOGLE_CLIENT_SECRET`, then again
+     with `--env production`). Until then health says `"google":false`
      and the app says sign-in is not switched on.
   4. After the deploy, `/api/health` should say `"accounts":true`.
