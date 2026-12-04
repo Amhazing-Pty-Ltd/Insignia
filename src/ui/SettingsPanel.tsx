@@ -1,0 +1,74 @@
+import { Button, Group, SegmentedControl, Stack, Text, Title } from '@mantine/core'
+import type { ReactElement } from 'react'
+import { COLUMN_OPTIONS, LABEL_MODES, type Columns, type LabelMode } from '../../shared/schema'
+import { BUILD_DATE, BUILD_SHA, BUILD_SHORT } from '../lib/env'
+import { setColumns, setLabelMode, useSettings, useStats } from '../lib/progress'
+
+function clock(seconds: number): string {
+  return `${Math.floor(seconds / 60)}:${(seconds % 60).toString().padStart(2, '0')}`
+}
+
+export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => void }): ReactElement {
+  const { labelMode, columns } = useSettings()
+  const stats = useStats()
+  const modeHelp = LABEL_MODES.find((m) => m.value === labelMode)?.help
+  const colHelp = COLUMN_OPTIONS.find((c) => c.value === columns)?.help
+  return (
+    <Stack gap="lg">
+      <div>
+        <Title order={4} mb={6}>
+          Cards show
+        </Title>
+        <SegmentedControl
+          fullWidth
+          aria-label="Cards show"
+          value={labelMode}
+          onChange={(v) => setLabelMode(v as LabelMode)}
+          data={LABEL_MODES.map((m) => ({ value: m.value, label: m.label }))}
+        />
+        <Text size="sm" c="dimmed" mt={6}>
+          {modeHelp}
+        </Text>
+      </div>
+      <div>
+        <Title order={4} mb={6}>
+          Deal
+        </Title>
+        <SegmentedControl
+          fullWidth
+          aria-label="Deal"
+          value={String(columns)}
+          onChange={(v) => setColumns(Number(v) as Columns)}
+          data={COLUMN_OPTIONS.map((c) => ({ value: String(c.value), label: c.label }))}
+        />
+        <Group justify="space-between" mt={6} wrap="nowrap" align="flex-start">
+          <Text size="sm" c="dimmed">
+            {colHelp} Applies to the next game.
+          </Text>
+          <Button size="compact-sm" variant="light" style={{ flex: 'none' }} onClick={() => onNewGame(columns)}>
+            Deal now
+          </Button>
+        </Group>
+      </div>
+      <div>
+        <Title order={4} mb={6}>
+          Your record
+        </Title>
+        <Text size="sm">
+          {stats.played === 0
+            ? 'No games finished yet.'
+            : `Won ${stats.won} of ${stats.played}${stats.bestSeconds !== null ? `. Fastest win ${clock(stats.bestSeconds)}, fewest moves ${stats.bestMoves}.` : '.'}`}
+        </Text>
+        <Text size="xs" c="dimmed" mt={4}>
+          Saved on this device only.
+        </Text>
+      </div>
+      <Text size="xs" c="dimmed">
+        Insignia is an independent training aid by Amhazing Pty Ltd. It is not produced or endorsed by the Department of Defence.{' '}
+        <span title={BUILD_SHA}>
+          build {BUILD_SHORT} · {BUILD_DATE}
+        </span>
+      </Text>
+    </Stack>
+  )
+}

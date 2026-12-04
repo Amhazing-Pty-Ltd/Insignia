@@ -1,0 +1,35 @@
+// Insignia: one Cloudflare Worker per environment, serving the built PWA from
+// static assets plus a small Hono API under /api/* (SpellRR pattern).
+//
+// TWO environments (games and apps get a hosted dev site: ruling Harry 20260820):
+//   DEV  → top-level config. Worker "insignia-dev" → insignia-dev.amhazing.com.
+//          A bare `wrangler deploy` can only ever reach dev.
+//   PROD → [env.production]. Worker "insignia" → insignia.amhazing.com.
+//          `wrangler deploy --env production`.
+// amhazing.com is a shared zone, so dev is `<app>-dev.<zone>`, not
+// `dev.<app>.<zone>`: Universal SSL covers one subdomain level only.
+// Worker names follow the house rule (bare = prod, -dev = dev); SpellRR's
+// "spellrr = dev, spellrr-prod = prod" naming is the known outlier.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "insignia-dev",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  // Build the SPA before every deploy: dist/ is gitignored, so CI must make it.
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": { "APP_ENV": "dev" },
+  "routes": [{ "pattern": "insignia-dev.amhazing.com", "custom_domain": true }],
+  "env": {
+    "production": {
+      "name": "insignia",
+      "vars": { "APP_ENV": "production" },
+      "routes": [{ "pattern": "insignia.amhazing.com", "custom_domain": true }]
+    }
+  }
+}

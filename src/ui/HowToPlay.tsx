@@ -1,0 +1,47 @@
+import { List, Text, Title } from '@mantine/core'
+import type { ReactElement } from 'react'
+
+export function HowToPlay(): ReactElement {
+  return (
+    <div className="howto">
+      <Text mb="sm">
+        Insignia is patience (solitaire) played with Australian Defence Force rank boards. There are three suits, one for each service:
+        Navy, Army and Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star.
+      </Text>
+      <Title order={4} mt="md" mb="xs">
+        The aim
+      </Title>
+      <Text mb="sm">Build each service&rsquo;s pile at the top, in rank order, from its Ace up to its King.</Text>
+      <Title order={4} mt="md" mb="xs">
+        Moving cards
+      </Title>
+      <List spacing={6} mb="sm">
+        <List.Item>Tap a card to pick it up, then tap where it goes. Tap a card twice to send it to its best spot.</List.Item>
+        <List.Item>
+          In the columns, a card goes on the next rank <em>up</em>, from a <em>different</em> service. A Navy Lieutenant can sit on an
+          Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander.
+        </List.Item>
+        <List.Item>You can move a run of face-up cards together, as long as its top card fits where it goes.</List.Item>
+        <List.Item>Only a four-star officer (Admiral, General, Air Chief Marshal) can go into an empty column.</List.Item>
+        <List.Item>Tap the stock to turn a card over. When it runs out, tap again to turn the waste back over.</List.Item>
+      </List>
+      <Title order={4} mt="md" mb="xs">
+        Learning the ranks
+      </Title>
+      <List spacing={6} mb="sm">
+        <List.Item>
+          <strong>Training</strong> shows every rank&rsquo;s name and lights up the legal moves.
+        </List.Item>
+        <List.Item>
+          <strong>Standard</strong> shows abbreviations only.
+        </List.Item>
+        <List.Item>
+          <strong>Insignia only</strong> shows just the badge. This is the real test.
+        </List.Item>
+      </List>
+      <Text size="sm" c="dimmed">
+        Change these in Settings. The Rank guide shows every rank side by side, including the ones not in the deck.
+      </Text>
+    </div>
+  )
+}
