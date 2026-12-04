@@ -1,11 +1,14 @@
-// Game controller: state, undo, selection, messages, timer, saving.
+// Game controller: state, undo, selection, messages, timer, saving, and ranked
+// play (a deal from the server, and the move log it replays to check a win).
 
 import { useCallback, useEffect, useRef, useState } from 'react'
+import type { RunResult } from '../../shared/api'
 import type { Columns, LabelMode } from '../../shared/schema'
 import { cardDef } from '../data/deck'
-import { loadSavedGame, recordGame, saveGame } from '../lib/progress'
+import { api, ApiError, clock } from '../lib/api'
+import { loadPendingWin, loadSavedGame, recordGame, saveGame, savePendingWin, type PendingWin } from '../lib/progress'
 import {
-  autoFinishStep,
+  autoFinishMove,
   autoTarget,
   canAutoFinish,
   canMove,
@@ -22,6 +25,7 @@ import {
   type Source,
   type Target,
 } from './engine'
+import type { Action } from './replay'
 import { randomSeed } from './rng'
 
 export type Tone = 'info' | 'good' | 'warn'
@@ -35,8 +39,22 @@ export interface Highlight {
   to?: Target[]
 }
 
+/** Where a ranked win stands with the server. */
+export type Submission =
+  | { status: 'none' }
+  | { status: 'checking' }
+  | { status: 'done'; result: RunResult }
+  /** Saved on the device; sent again when online and signed in. */
+  | { status: 'waiting'; error: string }
+  | { status: 'failed'; error: string }
+
 const WELCOME: Message = {
   text: 'Tap a card to pick it up, then tap where it goes. Tap it twice to send it to its best spot.',
+  tone: 'info',
+}
+
+const RANKED_WELCOME: Message = {
+  text: 'Ranked game: the server times it from the deal. Tap a card to pick it up, then tap where it goes.',
   tone: 'info',
 }
 
@@ -45,6 +63,10 @@ const MODE_MESSAGE: Record<LabelMode, string> = {
   abbr: 'Standard: cards show abbreviations only.',
   insignia: 'Insignia only: read each rank from its badge.',
 }
+
+/** Most assisted first. A ranked game is shown on the boards under the most assisted mode it used. */
+const ASSIST_ORDER: LabelMode[] = ['full', 'abbr', 'insignia']
+const moreAssisted = (a: LabelMode, b: LabelMode): LabelMode => (ASSIST_ORDER.indexOf(a) <= ASSIST_ORDER.indexOf(b) ? a : b)
 
 function sameSource(a: Source, b: Source): boolean {
   if (a.pile !== b.pile) return false
@@ -59,15 +81,33 @@ function targetFor(src: Source): Target | null {
   return null
 }
 
-export function useGame(columns: Columns, labelMode: LabelMode) {
+interface Past {
+  state: GameState
+  logLength: number
+}
+
+/**
+ * @param ranked signed in and online on a server with accounts: new deals come
+ *   from the server and wins are sent to it.
+ */
+export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean) {
   const saved = useRef(loadSavedGame())
   const [state, setState] = useState<GameState>(() => saved.current?.state ?? newGame(randomSeed(), columns))
   const [seconds, setSeconds] = useState(saved.current?.seconds ?? 0)
-  const [history, setHistory] = useState<GameState[]>([])
+  const [log, setLog] = useState<Action[]>(saved.current?.log ?? [])
+  const [runId, setRunId] = useState<string | null>(saved.current?.runId ?? null)
+  const [hints, setHints] = useState(saved.current?.hints ?? 0)
+  const [assist, setAssist] = useState<LabelMode>(saved.current?.assist ?? labelMode)
+  const [history, setHistory] = useState<Past[]>([])
   const [selected, setSelected] = useState<Source | null>(null)
   const [highlight, setHighlight] = useState<Highlight>({})
   const [message, setMessage] = useState<Message>(saved.current ? { text: 'Welcome back. Your game is where you left it.', tone: 'info' } : WELCOME)
   const [wonAt, setWonAt] = useState<{ moves: number; seconds: number } | null>(null)
+  const [submission, setSubmission] = useState<Submission>({ status: 'none' })
+  const [dealing, setDealing] = useState(false)
+  const dealingRef = useRef(false)
+  const rankedRef = useRef(ranked)
+  rankedRef.current = ranked
   const won = isWon(state)
 
   // A message written under one label mode can name a card the new mode hides.
@@ -75,12 +115,14 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
   useEffect(() => {
     if (labelMode === firstMode.current) return
     firstMode.current = labelMode
+    setAssist((a) => moreAssisted(a, labelMode))
     setSelected(null)
     setHighlight({})
     setMessage({ text: MODE_MESSAGE[labelMode], tone: 'info' })
   }, [labelMode])
 
   // Timer: runs once the first move is made, pauses when the tab is hidden.
+  // (A ranked game's official time is the server's, from the deal.)
   useEffect(() => {
     if (won || state.moves === 0) return
     const id = window.setInterval(() => {
@@ -91,13 +133,45 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
 
   // Save the game in progress.
   useEffect(() => {
-    saveGame(won ? null : { state, seconds })
-  }, [state, seconds, won])
+    saveGame(won ? null : { state, seconds, log, runId, hints, assist })
+  }, [state, seconds, won, log, runId, hints, assist])
+
+  const sendWin = useCallback((pending: PendingWin, later: boolean) => {
+    savePendingWin(pending)
+    setSubmission({ status: 'checking' })
+    api
+      .submitRun(pending.runId, pending.submit)
+      .then((result) => {
+        savePendingWin(null)
+        setSubmission({ status: 'done', result })
+        if (later) setMessage({ text: `Your ranked win from earlier is recorded: ${clock(result.ms)}.`, tone: 'good' })
+      })
+      .catch((e: unknown) => {
+        const err = e instanceof ApiError ? e : new ApiError(0, 'Something went wrong.')
+        if (err.status === 0 || err.status >= 500) {
+          setSubmission({ status: 'waiting', error: 'Could not reach the server. The win is saved on this device and goes in when you are back online; the server keeps timing until then.' })
+        } else if (err.status === 401) {
+          setSubmission({ status: 'waiting', error: 'Sign in again to record this win. It is saved on this device.' })
+        } else {
+          savePendingWin(null)
+          setSubmission({ status: 'failed', error: err.message })
+        }
+      })
+  }, [])
+
+  // A win that could not be sent before goes in once we are signed in and online.
+  useEffect(() => {
+    if (!ranked) return
+    const pending = loadPendingWin()
+    if (pending) sendWin(pending, true)
+  }, [ranked, sendWin])
 
   const apply = useCallback(
-    (next: GameState, msg?: Message) => {
-      setHistory((h) => [...h.slice(-300), state])
+    (next: GameState, actions: Action[], msg?: Message) => {
+      const nextLog = [...log, ...actions]
+      setHistory((h) => [...h.slice(-300), { state, logLength: log.length }])
       setState(next)
+      setLog(nextLog)
       setSelected(null)
       setHighlight({})
       if (msg) setMessage(msg)
@@ -105,9 +179,10 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
         setWonAt({ moves: next.moves, seconds })
         recordGame({ seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, endedAt: new Date().toISOString() })
         setMessage({ text: 'Every rank is home. Well done.', tone: 'good' })
+        if (runId) sendWin({ runId, submit: { log: nextLog, labelMode: assist, hints } }, false)
       }
     },
-    [state, seconds, labelMode],
+    [state, log, seconds, labelMode, runId, assist, hints, sendWin],
   )
 
   const select = useCallback(
@@ -139,7 +214,7 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
         return
       }
       const next = move(state, from, to)
-      if (next) apply(next, { text: ' ', tone: 'info' })
+      if (next) apply(next, [{ t: 'm', from, to }], { text: ' ', tone: 'info' })
     },
     [state, apply],
   )
@@ -160,7 +235,7 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
 
   const tapCard = useCallback(
     (src: Source) => {
-      if (won) return
+      if (won || dealing) return
       if (selected) {
         if (sameSource(selected, src)) return autoMove(src)
         const to = targetFor(src)
@@ -172,12 +247,12 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
       }
       select(src)
     },
-    [won, selected, state, autoMove, tryMove, select],
+    [won, dealing, selected, state, autoMove, tryMove, select],
   )
 
   const tapTarget = useCallback(
     (to: Target) => {
-      if (won) return
+      if (won || dealing) return
       if (!selected) {
         setMessage({
           text:
@@ -190,22 +265,24 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
       }
       tryMove(selected, to)
     },
-    [won, selected, tryMove],
+    [won, dealing, selected, tryMove],
   )
 
   const tapStock = useCallback(() => {
-    if (won) return
+    if (won || dealing) return
     const next = draw(state)
     if (!next) {
       setMessage({ text: 'The stock and waste are both empty.', tone: 'info' })
       return
     }
-    apply(next, state.stock.length === 0 ? { text: 'Turned the waste over. Back through the stock.', tone: 'info' } : undefined)
-  }, [won, state, apply])
+    apply(next, [{ t: 'd' }], state.stock.length === 0 ? { text: 'Turned the waste over. Back through the stock.', tone: 'info' } : undefined)
+  }, [won, dealing, state, apply])
 
   const undo = useCallback(() => {
     if (!history.length || won) return
-    setState(history[history.length - 1])
+    const past = history[history.length - 1]
+    setState(past.state)
+    setLog((l) => l.slice(0, past.logLength))
     setHistory((h) => h.slice(0, -1))
     setSelected(null)
     setHighlight({})
@@ -214,38 +291,72 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
 
   const showHint = useCallback(() => {
     const h = findHint(state)
+    setHints((n) => n + 1)
     setSelected(null)
     if (h.kind === 'move') setHighlight({ from: h.from, to: [h.to] })
     else setHighlight({})
     setMessage({ text: h.why, tone: h.kind === 'none' ? 'warn' : 'info' })
   }, [state])
 
-  const startNew = useCallback(
-    (cols: Columns = columns) => {
-      if (!won && state.moves > 0) {
-        recordGame({ seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, endedAt: new Date().toISOString() })
-      }
-      setState(newGame(randomSeed(), cols))
+  const deal = useCallback(
+    (seed: number, cols: number, id: string | null, msg: Message) => {
+      setState(newGame(seed, cols))
       setSeconds(0)
+      setLog([])
+      setRunId(id)
+      setHints(0)
+      setAssist(labelMode)
       setHistory([])
       setSelected(null)
       setHighlight({})
       setWonAt(null)
-      setMessage(WELCOME)
+      setSubmission({ status: 'none' })
+      setMessage(msg)
     },
-    [columns, won, state, labelMode, seconds],
+    [labelMode],
+  )
+
+  const startNew = useCallback(
+    (cols: Columns = columns) => {
+      if (dealingRef.current) return
+      if (!won && state.moves > 0) {
+        recordGame({ seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, endedAt: new Date().toISOString() })
+      }
+      if (!rankedRef.current) {
+        deal(randomSeed(), cols, null, WELCOME)
+        return
+      }
+      dealingRef.current = true
+      setDealing(true)
+      setMessage({ text: 'Dealing a ranked game…', tone: 'info' })
+      api
+        .issueRun(cols)
+        .then((run) => deal(run.seed, run.columns, run.id, RANKED_WELCOME))
+        .catch((e: unknown) => {
+          const why = e instanceof ApiError ? e.message : 'The server did not answer.'
+          deal(randomSeed(), cols, null, { text: `${why} This game is practice and will not go on the leaderboard.`, tone: 'warn' })
+        })
+        .finally(() => {
+          dealingRef.current = false
+          setDealing(false)
+        })
+    },
+    [columns, won, state, labelMode, seconds, deal],
   )
 
   const finishable = canAutoFinish(state)
   const finish = useCallback(() => {
     let s = state
-    let guard = 0
-    while (!isWon(s) && guard++ < 60) {
-      const next = autoFinishStep(s)
+    const actions: Action[] = []
+    for (let guard = 0; !isWon(s) && guard < 60; guard++) {
+      const m = autoFinishMove(s)
+      if (!m) break
+      const next = move(s, m.from, m.to)
       if (!next) break
+      actions.push({ t: 'm', from: m.from, to: m.to })
       s = next
     }
-    if (s !== state) apply(s)
+    if (actions.length) apply(s, actions)
   }, [state, apply])
 
   return {
@@ -256,6 +367,9 @@ export function useGame(columns: Columns, labelMode: LabelMode) {
     message,
     won,
     wonAt,
+    runId,
+    dealing,
+    submission,
     canUndo: history.length > 0 && !won,
     finishable,
     tapCard,

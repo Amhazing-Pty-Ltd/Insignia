@@ -44,8 +44,9 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
         navigateFallback: '/index.html',
-        // Never serve the API from the service worker cache.
-        navigateFallbackDenylist: [/^\/api/],
+        // Never answer the API, or a certificate page (rendered by the Worker),
+        // with the cached app shell.
+        navigateFallbackDenylist: [/^\/api/, /^\/certificate\//],
       },
     }),
   ],

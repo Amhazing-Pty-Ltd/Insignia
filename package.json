@@ -14,12 +14,16 @@
     "worker:dev": "wrangler dev",
     "shots": "node tools/test/shots.mjs",
     "deploy:dev": "wrangler deploy --env=\"\"",
-    "deploy:production": "wrangler deploy --env production"
+    "deploy:production": "wrangler deploy --env production",
+    "e2e": "node tools/test/e2e.mjs",
+    "auth:schema": "node tools/gen-auth-schema.mjs",
+    "db:migrate:local": "wrangler d1 migrations apply insignia-dev --local"
   },
   "dependencies": {
     "@mantine/core": "9.8.3",
     "@mantine/hooks": "9.8.3",
     "@tabler/icons-react": "3.55.0",
+    "better-auth": "1.7.12",
     "hono": "4.13.23",
     "react": "19.3.1",
     "react-dom": "19.3.1",

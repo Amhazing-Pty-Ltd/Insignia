@@ -1,0 +1,86 @@
+import { describe, expect, it } from 'vitest'
+import { DECK_CODES } from '../data/deck'
+import { RANKS } from '../data/ranks'
+import { LEVELS, NONE, explain, makeTest, rankById, viewOf, type Level } from './quiz'
+
+const SEEDS = Array.from({ length: 200 }, (_, i) => i * 7919 + 1)
+const badge = (id: string) => {
+  const r = rankById(id)!
+  return `${r.service}:${JSON.stringify(r.insignia)}`
+}
+
+describe('rank test generator', () => {
+  for (const level of ['deck', 'all'] as Level[]) {
+    it(`${level}: always a full set of answerable questions`, () => {
+      for (const seed of SEEDS) {
+        const keys = makeTest(level, seed)
+        expect(keys).toHaveLength(LEVELS[level].questions)
+        expect(new Set(keys.map((k) => k.rankId)).size).toBe(keys.length) // no rank asked twice
+        for (const k of keys) {
+          expect(k.options).toContain(k.answer)
+          expect(new Set(k.options).size).toBe(k.options.length)
+          const subject = rankById(k.rankId)!
+          if (k.kind === 'identify') {
+            expect(k.answer).toBe(k.rankId)
+            // No other option wears the same badge, or the question would have two answers.
+            for (const o of k.options) if (o !== k.answer) expect(badge(o)).not.toBe(badge(k.answer))
+          } else {
+            expect(k.target).not.toBe(subject.service)
+            const truth = RANKS.filter((r) => r.service === k.target && r.code === subject.code)
+            expect(k.answer).toBe(truth.length ? truth[0].id : NONE)
+            for (const o of k.options) if (o !== NONE) expect(rankById(o)!.service).toBe(k.target)
+          }
+        }
+      }
+    })
+  }
+
+  it('deck: asks only about deck ranks, always four options, never "none"', () => {
+    for (const seed of SEEDS) {
+      for (const k of makeTest('deck', seed)) {
+        expect(DECK_CODES).toContain(rankById(k.rankId)!.code)
+        expect(k.kind).toBe('equivalent')
+        expect(k.options).toHaveLength(4)
+        expect(k.options).not.toContain(NONE)
+      }
+    }
+  })
+
+  it('all: half identify, half equivalent, and the option count never gives the answer away', () => {
+    let noneAnswers = 0
+    for (const seed of SEEDS) {
+      const keys = makeTest('all', seed)
+      expect(keys.filter((k) => k.kind === 'identify')).toHaveLength(10)
+      for (const k of keys) {
+        if (k.kind === 'identify') expect(k.options).toHaveLength(4)
+        else {
+          expect(k.options).toHaveLength(5)
+          expect(k.options[4]).toBe(NONE)
+          if (k.answer === NONE) noneAnswers++
+        }
+      }
+    }
+    expect(noneAnswers).toBeGreaterThan(0) // the "no equivalent" lesson does come up
+  })
+
+  it('is repeatable from its seed and varies between seeds', () => {
+    expect(makeTest('all', 42)).toEqual(makeTest('all', 42))
+    expect(makeTest('all', 42)).not.toEqual(makeTest('all', 43))
+  })
+
+  it('shows the browser the badge but never the answer key', () => {
+    const keys = makeTest('all', 7)
+    for (let i = 0; i < keys.length; i++) {
+      const view = viewOf('all', keys, i) as unknown as Record<string, unknown>
+      expect(view.answer).toBeUndefined()
+      expect(view.rankId).toBeUndefined()
+      expect(view.name).toBeUndefined() // badge only at this level
+      expect(view.spec).toEqual(rankById(keys[i].rankId)!.insignia)
+    }
+    expect(viewOf('deck', makeTest('deck', 7), 0).name).toMatch(/\(.+\)$/)
+  })
+
+  it('explains every answer in words', () => {
+    for (const seed of SEEDS.slice(0, 20)) for (const k of makeTest('all', seed)) expect(explain(k)).toMatch(/[EO]-\d/)
+  })
+})

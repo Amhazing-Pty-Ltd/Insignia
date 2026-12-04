@@ -4,6 +4,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Provider } from 'tinybase/ui-react'
 import App from './App'
+import { AccountProvider } from './lib/account'
 import './index.css'
 import { isDevSite } from './lib/env'
 import { startPersistence, store } from './store/store'
@@ -27,7 +28,9 @@ async function boot(): Promise<void> {
       <Provider store={store}>
         <MantineProvider theme={theme} defaultColorScheme="auto">
           <DevRibbon />
-          <App />
+          <AccountProvider>
+            <App />
+          </AccountProvider>
         </MantineProvider>
       </Provider>
     </StrictMode>,

@@ -15,20 +15,52 @@
   "name": "insignia-dev",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
+  // Better Auth needs Node's crypto and AsyncLocalStorage.
+  "compatibility_flags": ["nodejs_compat"],
+  // Bundle shim: kysely (via better-auth) dropped two constants that
+  // @better-auth/kysely-adapter still imports. See worker/shims/kysely.mjs.
+  "alias": { "kysely": "./worker/shims/kysely.mjs" },
   // Build the SPA before every deploy: dist/ is gitignored, so CI must make it.
   "build": { "command": "npm run build" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    // Certificate pages are rendered by the Worker, not the SPA.
+    "run_worker_first": ["/api/*", "/certificate/*"]
   },
-  "vars": { "APP_ENV": "dev" },
+  // Accounts, ranked games, rank tests and certificates. Created in Oceania
+  // (--location oc) on 20261204. Migrations are applied by hand, before the
+  // code that needs them: `wrangler d1 migrations apply insignia-dev --remote`.
+  // `wrangler d1 create` offers to edit this file with a binding named after
+  // the database: decline, and write the block by hand (binding DB).
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "insignia-dev",
+      "database_id": "01e89263-a7e6-460d-b8b8-eb3f55374604",
+      "migrations_dir": "worker/migrations"
+    }
+  ],
+  // Secrets, set with `wrangler secret put` (never in git): BETTER_AUTH_SECRET,
+  // GOOGLE_CLIENT_SECRET. GOOGLE_CLIENT_ID is public and goes in vars once
+  // Harry creates the OAuth client; until then the app hides the Google button
+  // and says sign-in is not switched on yet.
+  "vars": { "APP_ENV": "dev", "APP_URL": "https://insignia-dev.amhazing.com" },
   "routes": [{ "pattern": "insignia-dev.amhazing.com", "custom_domain": true }],
   "env": {
     "production": {
       "name": "insignia",
-      "vars": { "APP_ENV": "production" },
+      // Bindings and vars are not inherited: everything is redeclared here.
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "insignia",
+          "database_id": "6bc193c6-32fc-4bb0-95fa-459a9231ffd7",
+          "migrations_dir": "worker/migrations"
+        }
+      ],
+      "vars": { "APP_ENV": "production", "APP_URL": "https://insignia.amhazing.com" },
       "routes": [{ "pattern": "insignia.amhazing.com", "custom_domain": true }]
     }
   }

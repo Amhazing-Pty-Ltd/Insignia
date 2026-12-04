@@ -1,0 +1,123 @@
+// The Worker's API, as the app and the Worker both see it.
+
+import type { Action } from '../src/game/replay'
+import type { Level, LevelInfo, QuestionView } from '../src/quiz/quiz'
+import type { LabelMode } from './schema'
+
+export type { Action, Level, LevelInfo, QuestionView }
+
+/** GET /api/health: what this server can do. */
+export interface Health {
+  ok: boolean
+  app: 'insignia'
+  env: string
+  /** Accounts work here: a database and an auth secret are configured. */
+  accounts: boolean
+  /** Google sign-in is configured. */
+  google: boolean
+  /** Email and password sign-in, for local development and browser tests only. */
+  passwordLogin: boolean
+}
+
+export interface Profile {
+  displayName: string
+  /** ISO 3166-1 alpha-2, or null for "not saying". */
+  country: string | null
+  onLeaderboard: boolean
+}
+
+export interface BestTime {
+  columns: number
+  ms: number
+  moves: number
+}
+
+export interface CertificateSummary {
+  token: string
+  level: Level
+  title: string
+  name: string
+  score: number
+  total: number
+  issuedAt: number
+}
+
+/** GET /api/me (401 when signed out). */
+export interface Me {
+  user: { name: string; email: string; image: string | null }
+  profile: Profile | null
+  /** The country Cloudflare places the request in, offered as the default. Never saved unless chosen. */
+  suggestedCountry: string | null
+  /** Verified ranked wins. Games left unfinished stay in the on-device record only. */
+  record: { won: number; best: BestTime[] }
+  certificates: CertificateSummary[]
+}
+
+/** POST /api/runs → a ranked deal. */
+export interface RunIssued {
+  id: string
+  seed: number
+  columns: number
+}
+
+/** POST /api/runs/:id → submit a win. */
+export interface RunSubmit {
+  log: Action[]
+  labelMode: LabelMode
+  hints: number
+}
+
+export interface RunResult {
+  ms: number
+  moves: number
+  /** Place on this deal size's all-country board, or null when not shown on boards. */
+  position: number | null
+  personalBest: boolean
+  /** Faster than hands can move (a script): recorded, but kept off the leaderboards. */
+  tooFast: boolean
+}
+
+export interface LeaderRow {
+  position: number
+  name: string
+  country: string | null
+  ms: number
+  moves: number
+  labelMode: LabelMode
+  at: number
+  me: boolean
+}
+
+/** GET /api/leaderboard?columns=6&country=AU&insignia=1 */
+export interface Leaderboard {
+  columns: number
+  country: string | null
+  insigniaOnly: boolean
+  rows: LeaderRow[]
+  /** The signed-in player's own row when it is not in `rows`. */
+  mine: LeaderRow | null
+}
+
+/** POST /api/tests { level } */
+export interface TestStarted {
+  id: string
+  info: LevelInfo
+  question: QuestionView
+}
+
+/** POST /api/tests/:id/answer { index, choice } */
+export interface AnswerResult {
+  correct: boolean
+  /** The answer arrived after the time allowed, so it counts as wrong. */
+  late: boolean
+  answer: string
+  explanation: string
+  done: boolean
+  result: { score: number; total: number; pass: number; passed: boolean } | null
+}
+
+/** POST /api/tests/:id/certificate { name } */
+export interface CertificateIssued {
+  token: string
+  url: string
+}

@@ -1,4 +1,4 @@
-import { Button, Group, SegmentedControl, Stack, Text, Title } from '@mantine/core'
+import { Anchor, Button, Group, SegmentedControl, Stack, Text, Title } from '@mantine/core'
 import type { ReactElement } from 'react'
 import { COLUMN_OPTIONS, LABEL_MODES, ORIENTATIONS, type Columns, type LabelMode, type Orientation } from '../../shared/schema'
 import { BUILD_DATE, BUILD_SHA, BUILD_SHORT } from '../lib/env'
@@ -76,11 +76,15 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
             : `Won ${stats.won} of ${stats.played}${stats.bestSeconds !== null ? `. Fastest win ${clock(stats.bestSeconds)}, fewest moves ${stats.bestMoves}.` : '.'}`}
         </Text>
         <Text size="xs" c="dimmed" mt={4}>
-          Saved on this device only.
+          Every game on this device, ranked or not. Verified ranked wins are in Ranked play, under Account.
         </Text>
       </div>
       <Text size="xs" c="dimmed">
         Insignia is an independent training aid by Amhazing Pty Ltd. It is not produced or endorsed by the Department of Defence.{' '}
+        <Anchor href="/privacy.html" target="_blank" size="xs">
+          Privacy
+        </Anchor>
+        .{' '}
         <span title={BUILD_SHA}>
           build {BUILD_SHORT} · {BUILD_DATE}
         </span>

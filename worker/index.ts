@@ -1,16 +1,353 @@
-// Insignia Worker: static assets serve the PWA; this handles /api/* only
-// (run_worker_first in wrangler.jsonc). Nothing here yet needs a database:
-// game progress lives on the device (TinyBase in IndexedDB). Auth, sync and
-// D1 arrive when there is something to sync.
-import { Hono } from 'hono'
+// Insignia Worker: static assets serve the PWA; this handles /api/* and the
+// public certificate pages (run_worker_first in wrangler.jsonc).
+//
+//   /api/health                 what this server can do (uptime target)
+//   /api/auth/*                 Better Auth (Google; email+password only in local dev)
+//   /api/me, /api/profile       the signed-in player and what they show the world
+//   /api/runs                   ranked deals, and wins checked by replaying the moves
+//   /api/leaderboard            public best times by deal size, country and card mode
+//   /api/tests                  the rank equivalency test, one timed question at a time
+//   /certificate/<token>        a certificate's public page
+//
+// The game itself never needs the server: it plays offline on the device.
+// Everything here is for players who sign in.
 
-type Env = { ASSETS: Fetcher; APP_ENV: string }
+import { Hono, type Context } from 'hono'
+import { createMiddleware } from 'hono/factory'
+import type { AnswerResult, BestTime, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
+import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
+import type { LabelMode } from '../shared/schema'
+import { replay } from '../src/game/replay'
+import { LEVELS, explain, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
+import { accountsReady, createAuth, googleReady } from './auth'
+import { CERTIFICATE_HEADERS, renderCertificate, renderNotFound, type CertificateRow } from './certificate'
+import type { Env } from './env'
 
-const app = new Hono<{ Bindings: Env }>()
+type User = { id: string; name: string; email: string; image?: string | null }
+type Ctx = Context<{ Bindings: Env; Variables: { user: User } }>
 
-// Uptime target for the dash.amhazing.com monitor.
-app.get('/api/health', (c) => c.json({ ok: true, app: 'insignia', env: c.env.APP_ENV }))
+const app = new Hono<{ Bindings: Env; Variables: { user: User } }>()
+
+const COLUMNS = [5, 6, 7]
+const LABEL_MODES: LabelMode[] = ['full', 'abbr', 'insignia']
+const BOARD_SIZE = 50
+/** Seconds of network allowance on top of each question's visible time. */
+const GRACE_SECONDS = 5
+const DAY = 24 * 60 * 60 * 1000
+/** A win averaging under this per move was played by a script: kept, never shown on a board. */
+const MIN_MS_PER_MOVE = 250
+
+function base64url(bytes: Uint8Array): string {
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+}
+/** 16 bytes = 128 random bits, 22 characters. */
+const randomToken = (bytes = 16) => base64url(crypto.getRandomValues(new Uint8Array(bytes)))
+const randomSeed = () => crypto.getRandomValues(new Uint32Array(1))[0] & 0x7fffffff
+
+async function body(c: Ctx): Promise<Record<string, unknown>> {
+  try {
+    const b = await c.req.json()
+    return b && typeof b === 'object' ? (b as Record<string, unknown>) : {}
+  } catch {
+    return {}
+  }
+}
+
+// ── Health ───────────────────────────────────────────────────────────────
+
+app.get('/api/health', (c) =>
+  c.json<Health>({
+    ok: true,
+    app: 'insignia',
+    env: c.env.APP_ENV,
+    accounts: accountsReady(c.env),
+    google: accountsReady(c.env) && googleReady(c.env),
+    passwordLogin: accountsReady(c.env) && c.env.DEV_PASSWORD_LOGIN === '1',
+  }),
+)
+
+// ── Auth ─────────────────────────────────────────────────────────────────
+
+const notReady = (c: Ctx): Response => c.json({ error: 'Accounts are not switched on for this server yet.' }, 503)
+
+app.on(['GET', 'POST'], '/api/auth/*', async (c): Promise<Response> => (accountsReady(c.env) ? createAuth(c.env).handler(c.req.raw) : notReady(c)))
+
+async function sessionUser(c: Ctx): Promise<User | null> {
+  if (!accountsReady(c.env)) return null
+  const session = await createAuth(c.env).api.getSession({ headers: c.req.raw.headers })
+  return (session?.user as User | undefined) ?? null
+}
+
+const signedIn = createMiddleware<{ Bindings: Env; Variables: { user: User } }>(async (c, next) => {
+  if (!accountsReady(c.env)) return notReady(c)
+  const user = await sessionUser(c)
+  if (!user) return c.json({ error: 'Sign in first.' }, 401)
+  c.set('user', user)
+  await next()
+})
+
+for (const path of ['/api/profile', '/api/runs', '/api/runs/*', '/api/tests', '/api/tests/*']) app.use(path, signedIn)
+
+// ── The player ───────────────────────────────────────────────────────────
+
+// Signed out is the ordinary case, not an error: answer null with a 200, so every
+// visitor's console does not carry a red 401 from loading the page.
+app.get('/api/me', async (c) => {
+  if (!accountsReady(c.env)) return notReady(c)
+  const user = await sessionUser(c)
+  if (!user) return c.json(null)
+  const db = c.env.DB!
+  const [profile, wins, best, certs] = await db.batch([
+    db.prepare('SELECT display_name, country, on_leaderboard FROM profile WHERE user_id = ?').bind(user.id),
+    db.prepare("SELECT COUNT(*) AS won FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0").bind(user.id),
+    db.prepare("SELECT columns, MIN(duration_ms) AS ms, moves FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0 GROUP BY columns ORDER BY columns").bind(user.id),
+    db.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE user_id = ? ORDER BY issued_at DESC').bind(user.id),
+  ])
+  const p = profile.results[0] as { display_name: string; country: string | null; on_leaderboard: number } | undefined
+  const cf = (c.req.raw as { cf?: { country?: unknown } }).cf
+  return c.json<Me>({
+    user: { name: user.name, email: user.email, image: user.image ?? null },
+    profile: p ? { displayName: p.display_name, country: p.country, onLeaderboard: p.on_leaderboard === 1 } : null,
+    suggestedCountry: isCountry(cf?.country) ? (cf!.country as string) : null,
+    record: { won: Number((wins.results[0] as { won: number }).won), best: best.results as unknown as BestTime[] },
+    certificates: (certs.results as unknown as CertificateRow[]).map(
+      (r): CertificateSummary => ({ token: r.token, level: r.level, title: LEVELS[r.level].title, name: r.name, score: r.score, total: r.total, issuedAt: r.issued_at }),
+    ),
+  })
+})
+
+app.put('/api/profile', async (c) => {
+  const user = c.get('user')
+  const b = await body(c)
+  const displayName = cleanDisplayName(b.displayName)
+  if (!displayName) return c.json({ error: 'That display name will not work. Use 2 to 30 letters, numbers and spaces, and no links.' }, 400)
+  const country = b.country === null || b.country === '' || b.country === undefined ? null : isCountry(b.country) ? b.country : undefined
+  if (country === undefined) return c.json({ error: 'Choose a country from the list.' }, 400)
+  const onLeaderboard = b.onLeaderboard === false ? 0 : 1
+  const t = Date.now()
+  await c.env
+    .DB!.prepare(
+      `INSERT INTO profile (user_id, display_name, country, on_leaderboard, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)
+       ON CONFLICT (user_id) DO UPDATE SET display_name = excluded.display_name, country = excluded.country,
+         on_leaderboard = excluded.on_leaderboard, updated_at = excluded.updated_at`,
+    )
+    .bind(user.id, displayName, country, onLeaderboard, t, t)
+    .run()
+  return c.json({ ok: true })
+})
+
+// ── Ranked games ─────────────────────────────────────────────────────────
+
+app.post('/api/runs', async (c) => {
+  const user = c.get('user')
+  const b = await body(c)
+  const columns = Number(b.columns)
+  if (!COLUMNS.includes(columns)) return c.json({ error: 'Deal 5, 6 or 7 columns.' }, 400)
+  const db = c.env.DB!
+  const t = Date.now()
+  const recent = (await db.prepare('SELECT COUNT(*) AS n FROM run WHERE user_id = ? AND issued_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
+  if (recent >= 500) return c.json({ error: 'That is a lot of deals for one day. Ranked games will be back tomorrow.' }, 429)
+  const run: RunIssued = { id: randomToken(12), seed: randomSeed(), columns }
+  await db.prepare('INSERT INTO run (id, user_id, seed, columns, issued_at) VALUES (?, ?, ?, ?, ?)').bind(run.id, user.id, run.seed, columns, t).run()
+  return c.json(run)
+})
+
+/** The leaderboard's best-per-player query and its parameters. */
+function boardQuery(columns: number, country: string | null, insigniaOnly: boolean): { sql: string; params: unknown[] } {
+  const where = ["r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
+  const params: unknown[] = [columns]
+  if (country) {
+    where.push('p.country = ?')
+    params.push(country)
+  }
+  if (insigniaOnly) where.push("r.label_mode = 'insignia'")
+  // SQLite returns the other columns from the row that holds the MIN.
+  const sql = `SELECT r.user_id AS user_id, p.display_name AS name, p.country AS country, MIN(r.duration_ms) AS ms,
+      r.moves AS moves, r.label_mode AS label_mode, r.finished_at AS at
+    FROM run r JOIN profile p ON p.user_id = r.user_id
+    WHERE ${where.join(' AND ')} GROUP BY r.user_id`
+  return { sql, params }
+}
+
+type BoardRow = { user_id: string; name: string; country: string | null; ms: number; moves: number; label_mode: LabelMode; at: number; position?: number }
+
+function toLeaderRow(r: BoardRow, position: number, me: string | null): LeaderRow {
+  return { position, name: r.name, country: r.country, ms: r.ms, moves: r.moves, labelMode: r.label_mode, at: r.at, me: r.user_id === me }
+}
+
+async function positionOf(db: D1Database, userId: string, columns: number, country: string | null, insigniaOnly: boolean): Promise<BoardRow | null> {
+  const { sql, params } = boardQuery(columns, country, insigniaOnly)
+  return db
+    .prepare(
+      `WITH best AS (${sql})
+       SELECT b.*, (SELECT COUNT(*) FROM best o WHERE o.ms < b.ms OR (o.ms = b.ms AND o.at < b.at)) + 1 AS position
+       FROM best b WHERE b.user_id = ?`,
+    )
+    .bind(...params, userId)
+    .first<BoardRow>()
+}
+
+app.post('/api/runs/:id', async (c) => {
+  const user = c.get('user')
+  const db = c.env.DB!
+  const run = await db
+    .prepare('SELECT seed, columns, issued_at, status FROM run WHERE id = ? AND user_id = ?')
+    .bind(c.req.param('id'), user.id)
+    .first<{ seed: number; columns: number; issued_at: number; status: string }>()
+  if (!run) return c.json({ error: 'That ranked game was not found.' }, 404)
+  if (run.status !== 'open') return c.json({ error: 'That game has already been recorded.' }, 409)
+  const b = await body(c)
+  const labelMode = LABEL_MODES.includes(b.labelMode as LabelMode) ? (b.labelMode as LabelMode) : 'full'
+  const hints = Number.isInteger(b.hints) && (b.hints as number) >= 0 ? Math.min(b.hints as number, 100000) : 0
+  const result = replay(run.seed, run.columns, b.log)
+  if (!result.ok) return c.json({ error: `The game could not be checked: ${result.reason}` }, 422)
+  if (!result.won) return c.json({ error: 'That game is not finished.' }, 422)
+  const t = Date.now()
+  const ms = t - run.issued_at
+  const tooFast = ms < result.state.moves * MIN_MS_PER_MOVE
+  const prev = await db
+    .prepare("SELECT MIN(duration_ms) AS ms FROM run WHERE user_id = ? AND columns = ? AND status = 'won' AND too_fast = 0")
+    .bind(user.id, run.columns)
+    .first<{ ms: number | null }>()
+  const update = await db
+    .prepare("UPDATE run SET status = 'won', finished_at = ?, duration_ms = ?, moves = ?, hints = ?, label_mode = ?, too_fast = ? WHERE id = ? AND status = 'open'")
+    .bind(t, ms, result.state.moves, hints, labelMode, tooFast ? 1 : 0, c.req.param('id'))
+    .run()
+  if (update.meta.changes !== 1) return c.json({ error: 'That game has already been recorded.' }, 409)
+  if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true })
+  const mine = await positionOf(db, user.id, run.columns, null, false)
+  return c.json<RunResult>({ ms, moves: result.state.moves, position: mine?.position ?? null, personalBest: prev?.ms == null || ms < prev.ms, tooFast: false })
+})
+
+app.get('/api/leaderboard', async (c) => {
+  if (!c.env.DB) return notReady(c)
+  const columns = Number(c.req.query('columns') ?? 6)
+  if (!COLUMNS.includes(columns)) return c.json({ error: 'Choose 5, 6 or 7 columns.' }, 400)
+  const country = isCountry(c.req.query('country')) ? c.req.query('country')! : null
+  const insigniaOnly = c.req.query('insignia') === '1'
+  const db = c.env.DB
+  const me = (await sessionUser(c))?.id ?? null
+  const { sql, params } = boardQuery(columns, country, insigniaOnly)
+  const rows = (await db.prepare(`${sql} ORDER BY ms, at LIMIT ${BOARD_SIZE}`).bind(...params).all<BoardRow>()).results
+  let mine: LeaderRow | null = null
+  if (me && !rows.some((r) => r.user_id === me)) {
+    const row = await positionOf(db, me, columns, country, insigniaOnly)
+    if (row) mine = toLeaderRow(row, row.position!, me)
+  }
+  c.header('Cache-Control', 'no-store')
+  return c.json<Leaderboard>({ columns, country, insigniaOnly, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
+})
+
+// ── The rank equivalency test ────────────────────────────────────────────
+
+type TestRow = { level: Level; questions: string; answers: string; current: number; question_at: number | null; status: string; score: number | null }
+
+async function loadTest(c: Ctx): Promise<TestRow | null> {
+  return c.env.DB!.prepare('SELECT level, questions, answers, current, question_at, status, score FROM rank_test WHERE id = ? AND user_id = ?')
+    .bind(c.req.param('id'), c.get('user').id)
+    .first<TestRow>()
+}
+
+app.post('/api/tests', async (c) => {
+  const user = c.get('user')
+  const b = await body(c)
+  const level = b.level as Level
+  if (!(level in LEVELS)) return c.json({ error: 'Choose a test level.' }, 400)
+  const db = c.env.DB!
+  const t = Date.now()
+  const recent = (await db.prepare('SELECT COUNT(*) AS n FROM rank_test WHERE user_id = ? AND started_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
+  if (recent >= 50) return c.json({ error: 'That is the most tests for one day. Try again tomorrow.' }, 429)
+  const keys = makeTest(level, randomSeed())
+  const id = randomToken(12)
+  await db
+    .prepare('INSERT INTO rank_test (id, user_id, level, questions, question_at, started_at) VALUES (?, ?, ?, ?, ?, ?)')
+    .bind(id, user.id, level, JSON.stringify(keys), t, t)
+    .run()
+  return c.json<TestStarted>({ id, info: LEVELS[level], question: viewOf(level, keys, 0) })
+})
+
+// The next question. Its clock starts now; asking again does not restart it.
+app.post('/api/tests/:id/next', async (c) => {
+  const test = await loadTest(c)
+  if (!test) return c.json({ error: 'That test was not found.' }, 404)
+  if (test.status !== 'open') return c.json({ error: 'That test is finished.' }, 409)
+  if (test.question_at == null) {
+    await c.env.DB!.prepare('UPDATE rank_test SET question_at = ? WHERE id = ? AND question_at IS NULL').bind(Date.now(), c.req.param('id')).run()
+  }
+  return c.json(viewOf(test.level, JSON.parse(test.questions) as QuestionKey[], test.current))
+})
+
+app.post('/api/tests/:id/answer', async (c) => {
+  const test = await loadTest(c)
+  if (!test) return c.json({ error: 'That test was not found.' }, 404)
+  if (test.status !== 'open') return c.json({ error: 'That test is finished.' }, 409)
+  const b = await body(c)
+  if (b.index !== test.current) return c.json({ error: 'That question has already been answered.' }, 409)
+  if (test.question_at == null) return c.json({ error: 'Ask for the next question first.' }, 409)
+  const keys = JSON.parse(test.questions) as QuestionKey[]
+  const key = keys[test.current]
+  // null = the time ran out with nothing chosen: wrong, and moves the test on.
+  const choice = b.choice === null ? null : typeof b.choice === 'string' && key.options.includes(b.choice) ? b.choice : undefined
+  if (choice === undefined) return c.json({ error: 'Choose one of the options.' }, 400)
+  const elapsed = Date.now() - test.question_at
+  const info = LEVELS[test.level]
+  const late = elapsed > (info.seconds + GRACE_SECONDS) * 1000
+  const correct = !late && choice === key.answer
+  const answers = [...(JSON.parse(test.answers) as { correct: boolean }[]), { choice, correct, ms: elapsed }]
+  const next = test.current + 1
+  const done = next >= keys.length
+  const score = answers.filter((a) => a.correct).length
+  const update = await c.env
+    .DB!.prepare('UPDATE rank_test SET answers = ?, current = ?, question_at = NULL, status = ?, finished_at = ?, score = ? WHERE id = ? AND current = ?')
+    .bind(JSON.stringify(answers), next, done ? 'done' : 'open', done ? Date.now() : null, score, c.req.param('id'), test.current)
+    .run()
+  if (update.meta.changes !== 1) return c.json({ error: 'That question has already been answered.' }, 409)
+  return c.json<AnswerResult>({
+    correct,
+    late,
+    answer: key.answer,
+    explanation: explain(key),
+    done,
+    result: done ? { score, total: keys.length, pass: info.pass, passed: score >= info.pass } : null,
+  })
+})
+
+app.post('/api/tests/:id/certificate', async (c) => {
+  const user = c.get('user')
+  const test = await loadTest(c)
+  if (!test) return c.json({ error: 'That test was not found.' }, 404)
+  const info = LEVELS[test.level]
+  if (test.status !== 'done' || (test.score ?? 0) < info.pass) return c.json({ error: `A certificate needs ${info.pass} of ${info.questions}.` }, 403)
+  const b = await body(c)
+  const name = cleanCertificateName(b.name)
+  if (!name) return c.json({ error: 'Use 2 to 60 letters and spaces for the name on the certificate, and no links.' }, 400)
+  const db = c.env.DB!
+  const id = c.req.param('id')
+  const existing = await db.prepare('SELECT token FROM certificate WHERE test_id = ?').bind(id).first<{ token: string }>()
+  const token = existing?.token ?? randomToken()
+  if (!existing) {
+    await db
+      .prepare('INSERT INTO certificate (token, user_id, test_id, level, name, score, total, issued_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+      .bind(token, user.id, id, test.level, name, test.score, info.questions, Date.now())
+      .run()
+  }
+  return c.json<CertificateIssued>({ token, url: `${c.env.APP_URL}/certificate/${token}` })
+})
 
 app.all('/api/*', (c) => c.json({ error: 'Not found' }, 404))
+
+// ── Certificate pages ────────────────────────────────────────────────────
+
+app.get('/certificate/:token', async (c) => {
+  const token = c.req.param('token')
+  const row =
+    c.env.DB && /^[A-Za-z0-9_-]{22}$/.test(token)
+      ? await c.env.DB.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE token = ?').bind(token).first<CertificateRow>()
+      : null
+  if (!row) return c.body(renderNotFound(), 404, CERTIFICATE_HEADERS)
+  return c.body(renderCertificate(row, c.env.APP_URL), 200, CERTIFICATE_HEADERS)
+})
+
+app.all('/certificate/*', (c) => c.body(renderNotFound(), 404, CERTIFICATE_HEADERS))
 
 export default app

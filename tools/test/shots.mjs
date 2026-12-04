@@ -35,6 +35,13 @@ try {
   for (const view of VIEWS) {
     const ctx = await browser.newContext({ ...view, locale: 'en-AU', deviceScaleFactor: 1 })
     const page = await ctx.newPage()
+    // These checks are about the game, which never needs the server. Answer the API as a server
+    // with accounts switched off, so the run needs no Worker; tools/test/e2e.mjs covers accounts.
+    await ctx.route('**/api/**', (route) =>
+      route.request().url().endsWith('/api/health')
+        ? route.fulfill({ json: { ok: true, app: 'insignia', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        : route.fulfill({ status: 404, json: { error: 'Not found' } }),
+    )
     const errors = []
     page.on('pageerror', (e) => errors.push(e.message))
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))

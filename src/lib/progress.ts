@@ -2,8 +2,10 @@
 // through here (SpellRR's "one client lib per domain" rule).
 
 import { useTable, useValue } from 'tinybase/ui-react'
+import type { RunSubmit } from '../../shared/api'
 import { DEFAULT_SETTINGS, type Columns, type GameRecord, type LabelMode, type Orientation, type Settings } from '../../shared/schema'
 import type { GameState } from '../game/engine'
+import type { Action } from '../game/replay'
 import { store } from '../store/store'
 
 export function useSettings(): Settings {
@@ -28,6 +30,13 @@ export function setColumns(columns: Columns): void {
 export interface SavedGame {
   state: GameState
   seconds: number
+  /** Every action since the deal, for the server's replay of a ranked win. */
+  log?: Action[]
+  /** Set when the server dealt this game (a ranked game). */
+  runId?: string | null
+  hints?: number
+  /** The most assisted card mode used during the game. */
+  assist?: LabelMode
 }
 
 export function loadSavedGame(): SavedGame | null {
@@ -67,4 +76,25 @@ export function useStats(): Stats {
     bestSeconds: wins.length ? Math.min(...wins.map((r) => r.seconds)) : null,
     bestMoves: wins.length ? Math.min(...wins.map((r) => r.moves)) : null,
   }
+}
+
+/** A ranked win the server has not acknowledged yet (offline, or signed out). Sent again when possible. */
+export interface PendingWin {
+  runId: string
+  submit: RunSubmit
+}
+
+export function loadPendingWin(): PendingWin | null {
+  const raw = store.getValue('pendingWin')
+  if (typeof raw !== 'string') return null
+  try {
+    return JSON.parse(raw) as PendingWin
+  } catch {
+    return null
+  }
+}
+
+export function savePendingWin(p: PendingWin | null): void {
+  if (p) store.setValue('pendingWin', JSON.stringify(p))
+  else store.delValue('pendingWin')
 }

@@ -1,0 +1,14 @@
+# Copy to .dev.vars for `wrangler dev` (never commit .dev.vars).
+# Local-only values: a deployed Worker gets real secrets from `wrangler secret put`.
+BETTER_AUTH_SECRET=local-dev-secret-not-for-production-0123456789abcdef
+APP_URL=http://localhost:8787
+# Email+password sign-in so the app and the browser drive can sign in without
+# Google. Never set in a deployed environment.
+DEV_PASSWORD_LOGIN=1
+# wrangler dev rewrites the incoming Origin/Host to the route host declared in
+# wrangler.jsonc, so Better Auth must trust it explicitly.
+TRUSTED_ORIGINS=http://insignia-dev.amhazing.com,https://insignia-dev.amhazing.com,http://localhost:8787
+# Google sign-in locally: fill both and register
+# http://localhost:8787/api/auth/callback/google on the OAuth client. Empty = no Google button.
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=

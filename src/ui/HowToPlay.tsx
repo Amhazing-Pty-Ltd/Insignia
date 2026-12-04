@@ -42,6 +42,21 @@ export function HowToPlay(): ReactElement {
       <Text size="sm" c="dimmed">
         Change these in Settings. The Rank guide shows every rank side by side, including the ones not in the deck.
       </Text>
+      <Title order={4} mt="md" mb="xs">
+        Ranked play
+      </Title>
+      <List spacing={6} mb="sm">
+        <List.Item>
+          Sign in (the trophy button) and every new deal is ranked: the server deals it, times it from the deal, and checks your moves
+          before your time goes on the international leaderboard.
+        </List.Item>
+        <List.Item>
+          The leaderboards split by deal size, and you can filter by country or by games played entirely from the badges.
+        </List.Item>
+        <List.Item>
+          The rank test asks 20 timed questions. Score 18 or more for a certificate of rank equivalency you can print and share.
+        </List.Item>
+      </List>
     </div>
   )
 }

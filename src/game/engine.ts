@@ -349,8 +349,8 @@ export function canAutoFinish(state: GameState): boolean {
   return state.stock.length === 0 && state.waste.length === 0 && state.tableau.every((p) => p.every((c) => c.up)) && !isWon(state)
 }
 
-/** One step of the automatic finish: the lowest available card goes up. */
-export function autoFinishStep(state: GameState): GameState | null {
+/** The move the automatic finish makes next: the lowest available card goes up. */
+export function autoFinishMove(state: GameState): { from: Source; to: Target } | null {
   let best: { from: Source; to: Target; value: number } | null = null
   state.tableau.forEach((pile, col) => {
     if (!pile.length) return
@@ -361,5 +361,11 @@ export function autoFinishStep(state: GameState): GameState | null {
   })
   if (!best) return null
   const { from, to } = best as { from: Source; to: Target }
-  return move(state, from, to)
+  return { from, to }
+}
+
+/** One step of the automatic finish. */
+export function autoFinishStep(state: GameState): GameState | null {
+  const m = autoFinishMove(state)
+  return m ? move(state, m.from, m.to) : null
 }

@@ -5,6 +5,7 @@ service-account-*.json
 .env
 *.env
 .dev.vars*
+!.dev.vars.example
 
 # Build output and tooling
 node_modules/
