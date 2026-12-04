@@ -266,8 +266,9 @@ export function Board({ service, spec, variant, className, title }: BoardProps):
     )
   }
   // Rotate -90°: board (x, y) lands at (y, -x). The button end sits on the left.
+  // Top-aligned: a card's peek shows its top, so the strip must sit there.
   return (
-    <svg className={className} viewBox={`${y0} -100 ${y1 - y0} 100`} preserveAspectRatio="xMidYMid meet" {...a11y}>
+    <svg className={className} viewBox={`${y0} -100 ${y1 - y0} 100`} preserveAspectRatio="xMidYMin meet" {...a11y}>
       <g transform="rotate(-90)">{body}</g>
     </svg>
   )

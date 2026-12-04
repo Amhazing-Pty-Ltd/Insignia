@@ -8,7 +8,7 @@
 export type LabelMode = 'full' | 'abbr' | 'insignia'
 
 export const LABEL_MODES: { value: LabelMode; label: string; help: string }[] = [
-  { value: 'full', label: 'Training', help: 'Rank names, codes and card values on every card. Legal moves light up.' },
+  { value: 'full', label: 'Training', help: 'Card values and abbreviations on every card. Legal moves light up.' },
   { value: 'abbr', label: 'Standard', help: 'Abbreviations only.' },
   { value: 'insignia', label: 'Insignia only', help: 'Just the badge. Read the rank from the insignia.' },
 ]

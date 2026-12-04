@@ -67,7 +67,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   const slots: ReactElement[] = []
   const boxStyle = (px: number, py: number): CSSProperties => ({ left: px, top: py, width: cardW, height: cardH })
 
-  const cardButton = (id: string, src: Source, px: number, py: number, z: number, interactive: boolean) => {
+  const cardButton = (id: string, src: Source, px: number, py: number, z: number, interactive: boolean, covered = false) => {
     const card = cardDef(id)
     const cls = ['card', inSource(selected, src) ? 'is-selected' : '', inSource(highlight.from, src) ? 'is-hint' : ''].join(' ')
     placed.push({
@@ -84,7 +84,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
           onDoubleClick={interactive ? () => onCardDouble(src) : undefined}
           data-card={id}
         >
-          <CardFace card={card} mode={mode} compact={compact} orientation={orientation} />
+          <CardFace card={card} mode={mode} compact={compact} orientation={orientation} covered={covered} />
         </button>
       ),
     })
@@ -142,7 +142,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
     let y = tabY
     pile.forEach((c, index) => {
       if (c.up) {
-        cardButton(c.id, { pile: 'tableau', col, index }, x(col), y, 10 + index, true)
+        cardButton(c.id, { pile: 'tableau', col, index }, x(col), y, 10 + index, true, index < pile.length - 1)
       } else {
         placed.push({ key: c.id, el: <div className="card is-down" style={{ ...boxStyle(x(col), y), zIndex: 10 + index }} aria-hidden data-card={c.id}><CardBack /></div> })
       }

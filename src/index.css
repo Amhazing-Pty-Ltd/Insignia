@@ -79,8 +79,23 @@ body {
   white-space: nowrap;
 }
 
+/* The header is dark in both colour schemes, so the hover is a light wash over
+   it: Mantine's subtle grey hover is near-white in light mode and hid the icon. */
 .tools .tool {
+  --ai-hover: rgb(255 255 255 / 14%);
+  --ai-hover-color: #fff;
   color: #e9ecef;
+}
+
+@media (hover: hover) {
+  .tools .tool:not(:disabled, [data-disabled]):hover {
+    background: rgb(255 255 255 / 14%);
+    color: #fff;
+  }
+}
+
+.tools .tool:not(:disabled, [data-disabled]):active {
+  background: rgb(255 255 255 / 22%);
 }
 
 .tools .tool:disabled,
@@ -261,48 +276,49 @@ body {
   letter-spacing: -0.01em;
 }
 
-.face-strip {
-  display: block;
-  width: 100%;
-  height: calc(var(--cw) * 0.6);
-  flex: none;
-  background: #e9e6da;
-}
-
-.mode-insignia .face-strip {
-  height: calc(var(--cw) * 0.66);
-}
-
-/* Upright board: taller than the strip, so the badge keeps a readable size. */
+/* The board fills the card below the index band. The strip (a board on its
+   side) is width-bound, so it hugs the top and stays inside a covered card's
+   peek; the upright board is height-bound and fills the card. */
+.face-strip,
 .face-upright {
   display: block;
   width: 100%;
-  height: calc(var(--cw) * 0.74);
-  flex: none;
+  flex: 1 1 0;
+  min-height: 0;
   box-sizing: border-box;
-  padding: calc(var(--cw) * 0.025) 0;
   background: #e9e6da;
 }
 
-.mode-insignia .face-upright {
+.face-upright {
+  padding: calc(var(--cw) * 0.03) calc(var(--cw) * 0.02);
+}
+
+/* A covered card keeps its whole board inside the peek (see peekFraction). */
+.face.is-covered .face-strip,
+.face.is-covered .face-upright {
+  flex: none;
+}
+
+.face.is-covered .face-strip {
+  height: calc(var(--cw) * 0.6);
+}
+
+.face.is-covered.mode-insignia .face-strip {
+  height: calc(var(--cw) * 0.66);
+}
+
+.face.is-covered .face-upright {
+  height: calc(var(--cw) * 0.74);
+  padding: calc(var(--cw) * 0.025) 0;
+}
+
+.face.is-covered.mode-insignia .face-upright {
   height: calc(var(--cw) * 0.84);
 }
 
 /* Compact cards carry a taller index band: keep the board inside the peek. */
-.face.is-compact:not(.mode-insignia) .face-upright {
+.face.is-covered.is-compact:not(.mode-insignia) .face-upright {
   height: calc(var(--cw) * 0.68);
-}
-
-.face-foot {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  min-height: 0;
-  padding: 0 calc(var(--cw) * 0.04);
-  text-align: center;
-  line-height: 1.1;
 }
 
 .face.is-compact .face-index {
@@ -317,28 +333,6 @@ body {
   min-width: calc(var(--cw) * 0.24);
   height: calc(var(--cw) * 0.22);
   font-size: calc(var(--cw) * 0.17);
-}
-
-.face-code {
-  font-weight: 700;
-  font-size: calc(var(--cw) * 0.18);
-  opacity: 0.75;
-}
-
-.face-name {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  font-weight: 600;
-  font-size: calc(var(--cw) * 0.12);
-}
-
-.face-meta {
-  margin-top: calc(var(--cw) * 0.02);
-  font-size: calc(var(--cw) * 0.105);
-  opacity: 0.7;
-  white-space: nowrap;
 }
 
 /* Card back */

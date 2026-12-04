@@ -15,15 +15,19 @@ export function peekFraction(mode: LabelMode, orientation: Orientation): number 
 }
 
 /**
- * The face of a card. Top to bottom: an index band (value and abbreviation,
- * hidden in insignia-only mode), the rank board (upright or on its side), then
- * the full name and service. The index band and board are what stay visible
- * when the card is covered in a column.
+ * The face of a card: an index band (value and abbreviation, hidden in
+ * insignia-only mode) and the rank board, which fills the rest of the card.
+ * The border colour carries the service. The full name and code are in the
+ * card's accessible label and the rank guide, not on the face.
+ *
+ * A covered card (another card lies on it in a column) shrinks its board to
+ * fit the part that still shows, so the whole badge stays readable: Air Force
+ * stripes sit at the foot of the board and would otherwise be hidden.
  */
-export function CardFace({ card, mode, compact, orientation }: { card: CardDef; mode: LabelMode; compact: boolean; orientation: Orientation }): ReactElement {
+export function CardFace({ card, mode, compact, orientation, covered = false }: { card: CardDef; mode: LabelMode; compact: boolean; orientation: Orientation; covered?: boolean }): ReactElement {
   const svc = SERVICE_INFO[card.service]
   return (
-    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}`} style={{ borderColor: svc.colour }}>
+    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ borderColor: svc.colour }}>
       {mode !== 'insignia' && (
         <div className="face-index">
           {mode === 'full' && (
@@ -42,19 +46,6 @@ export function CardFace({ card, mode, compact, orientation }: { card: CardDef; 
         variant={orientation === 'vertical' ? 'upright' : 'strip'}
         className={orientation === 'vertical' ? 'face-upright' : 'face-strip'}
       />
-      {compact ? (
-        // Small cards (a phone held upright): the border colour carries the
-        // service, so the foot keeps only what is still readable.
-        <div className="face-foot">{mode === 'full' && <span className="face-code">{card.rank.code}</span>}</div>
-      ) : (
-        <div className="face-foot">
-          {mode === 'full' && <span className="face-name">{card.rank.name}</span>}
-          <span className="face-meta">
-            {svc.short}
-            {mode === 'full' ? ` · ${card.rank.code}` : ''}
-          </span>
-        </div>
-      )}
     </div>
   )
 }

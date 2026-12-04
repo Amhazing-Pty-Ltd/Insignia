@@ -47,8 +47,20 @@ All notable changes to Insignia. Format:
   wins a ranked deal by clicking the cards, checks the leaderboard, passes a
   test, opens the certificate and deletes the account.
 
+### Changed
+
+- The rank board fills the card. The foot line (full name, service and code)
+  is gone: the border colour carries the service, and the full name and code
+  stay in each card's accessible label and in the rank guide. A covered card
+  in a column shrinks its board to fit the part that still shows, so the
+  whole badge stays readable (Air Force stripes sit at the foot of the board).
+
 ### Fixed
 
+- Toolbar icons vanished on hover in light mode: the hover painted a
+  near-white wash behind a near-white icon. The hover is now a light wash
+  over the dark header in both schemes, and `npm run shots` checks the
+  contrast (3:1 or better).
 - The Navy's Admiral is abbreviated ADML, not ADM. A unit test now pins all
   54 abbreviations to the services' official lists.
 

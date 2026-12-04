@@ -65,6 +65,39 @@ try {
     check(onTable + inStock === 39, `${view.name}: 39 cards dealt (${onTable} on the table, ${inStock} in the stock)`)
     await shot('1-deal')
 
+    // The top card of each column shows its board over the whole card; only
+    // covered cards shrink theirs to fit the peek.
+    const shortBoards = await page.evaluate(() =>
+      [...document.querySelectorAll('.card:not(.is-down) .face:not(.is-covered)')]
+        .filter((f) => {
+          const card = f.getBoundingClientRect()
+          const board = f.querySelector('.face-upright').getBoundingClientRect()
+          return card.bottom - board.bottom > card.width * 0.08
+        })
+        .map((f) => f.closest('[aria-label]')?.getAttribute('aria-label')),
+    )
+    check(shortBoards.length === 0, `${view.name}: uncovered boards fill their cards${shortBoards.length ? `: ${shortBoards.join('; ')} fall short` : ''}`)
+
+    // A hovered toolbar icon must stay visible against its hover background
+    // (light mode once painted a near-white wash behind a near-white icon).
+    if (view.name === 'desktop') {
+      const tool = page.getByRole('button', { name: 'Settings', exact: true })
+      await tool.hover()
+      await page.waitForTimeout(250)
+      const hover = await tool.evaluate((el) => {
+        const rgb = (c) => c.match(/[\d.]+/g).map(Number)
+        const lum = ([r, g, b]) => [r, g, b].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4 }).reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0)
+        const header = rgb(getComputedStyle(el.closest('header') ?? document.body).backgroundColor)
+        const [r, g, b, a = 1] = rgb(getComputedStyle(el).backgroundColor)
+        const bg = [r, g, b].map((v, i) => v * a + header[i] * (1 - a))
+        const fg = rgb(getComputedStyle(el).color)
+        const [hi, lo] = [lum(fg), lum(bg)].sort((x, y) => y - x)
+        return (hi + 0.05) / (lo + 0.05)
+      })
+      check(hover >= 3, `${view.name}: hovered toolbar icon contrast ${hover.toFixed(1)}:1 (needs 3:1)`)
+      await page.mouse.move(0, 0)
+    }
+
     // Turn a card from the stock; the waste gains a face-up card.
     const before = await stockLeft()
     await page.getByRole('button', { name: /^Stock, \d+ cards/ }).click()
@@ -150,16 +183,19 @@ try {
     await body.screenshot({ path: `${OUT}/sheet-${view.toLowerCase().replace(/\s+/g, '-')}.png` })
   }
 
-  // Every badge must end inside the part of a card that shows when another card
-  // covers it (the app's own peek fraction, published on the sheet), at every
-  // card size in play, for both board orientations.
+  // Every badge on a COVERED card must end inside the part that still shows
+  // (the app's own peek fraction, published on the sheet), at every card size
+  // in play, for both board orientations. Uncovered cards fill the whole card.
   const boardsFit = async (orientation) => {
     for (const [cw, compact] of [[46, true], [75, true], [76, false], [108, false]]) {
       const cut = await page.evaluate(
         ([cw, compact]) => {
           const sheet = document.querySelector('.guide-sheet')
           sheet.style.setProperty('--cw', `${cw}px`)
-          document.querySelectorAll('.guide-sheet .face').forEach((f) => f.classList.toggle('is-compact', compact))
+          document.querySelectorAll('.guide-sheet .face').forEach((f) => {
+            f.classList.toggle('is-compact', compact)
+            f.classList.add('is-covered')
+          })
           const peek = Number(sheet.dataset.peek)
           const out = []
           for (const face of document.querySelectorAll('.guide-sheet .face')) {

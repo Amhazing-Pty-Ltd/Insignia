@@ -39,7 +39,8 @@ Address the user as "mate" at least once in every reply (the context canary).
   ff of 20261204; first check up, HTTP 200).
 - **Accounts, ranked play, leaderboard and rank tests are live in both
   environments** with Google sign-in (health says `"accounts":true,
-  "google":true`). Both D1s are migrated to 0002; `BETTER_AUTH_SECRET` and
+  "google":true`; Harry confirmed a real Google sign-in on production,
+  20261204). Both D1s are migrated to 0002; `BETTER_AUTH_SECRET` and
   `GOOGLE_CLIENT_SECRET` are set in both. The Google client ID is public and
   sits in `wrangler.jsonc` vars.
 - D1: `insignia-dev` (01e89263…) and `insignia` (6bc193c6…), both region OC.
