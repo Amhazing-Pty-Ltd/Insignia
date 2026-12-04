@@ -5,7 +5,7 @@
 import { useElementSize } from '@mantine/hooks'
 import { IconRefresh } from '@tabler/icons-react'
 import { Fragment, type CSSProperties, type ReactElement } from 'react'
-import type { LabelMode } from '../../shared/schema'
+import type { LabelMode, Orientation } from '../../shared/schema'
 import { cardDef } from '../data/deck'
 import { SERVICE_INFO, SERVICES } from '../data/ranks'
 import { label, type GameState, type Source, type Target } from '../game/engine'
@@ -16,6 +16,7 @@ import { CardBack, CardFace, peekFraction } from './Card'
 interface Props {
   state: GameState
   mode: LabelMode
+  orientation: Orientation
   selected: Source | null
   highlight: Highlight
   onCard: (src: Source) => void
@@ -40,7 +41,7 @@ function inSource(src: Source | null | undefined, s: Source): boolean {
   return src.pile === s.pile && src.pile === 'waste'
 }
 
-export function Table({ state, mode, selected, highlight, onCard, onCardDouble, onTarget, onStock }: Props): ReactElement {
+export function Table({ state, mode, orientation, selected, highlight, onCard, onCardDouble, onTarget, onStock }: Props): ReactElement {
   const { ref, width, height } = useElementSize()
   // Nothing to lay out until the table has been measured; rendering at a guessed
   // size first makes every card slide across the table on the first paint.
@@ -83,7 +84,7 @@ export function Table({ state, mode, selected, highlight, onCard, onCardDouble, 
           onDoubleClick={interactive ? () => onCardDouble(src) : undefined}
           data-card={id}
         >
-          <CardFace card={card} mode={mode} compact={compact} />
+          <CardFace card={card} mode={mode} compact={compact} orientation={orientation} />
         </button>
       ),
     })
@@ -135,7 +136,7 @@ export function Table({ state, mode, selected, highlight, onCard, onCardDouble, 
     const down = Math.max(5, Math.round(cardW * 0.14))
     // Covered cards show their index band and board; squeeze only when the column
     // would overflow the table, and never past the top of the board.
-    let upOff = Math.round(cardH * peekFraction(mode))
+    let upOff = Math.round(cardH * peekFraction(mode, orientation))
     const need = hidden * down + Math.max(0, up - 1) * upOff + cardH
     if (need > avail && up > 1) upOff = Math.max(Math.round(cardH * 0.36), Math.floor((avail - cardH - hidden * down) / (up - 1)))
     let y = tabY

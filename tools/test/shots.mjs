@@ -89,6 +89,8 @@ try {
     await shot('5-guide-cards')
     await close('Rank guide')
 
+    check((await page.locator('.face.orient-vertical').count()) > 0 && (await page.locator('.face.orient-horizontal').count()) === 0, `${view.name}: rank boards stand upright by default`)
+
     // Settings: switch label modes and look at the table in each.
     for (const mode of ['Standard', 'Insignia only']) {
       await open('Settings')
@@ -97,12 +99,20 @@ try {
       await shot(`6-${mode.toLowerCase().replace(/\s+/g, '-')}`)
     }
 
+    // Horizontal boards, in Training mode so the whole face shows.
+    await open('Settings')
+    await page.getByRole('radiogroup', { name: 'Cards show' }).getByText('Training', { exact: true }).click()
+    await page.getByRole('radiogroup', { name: 'Rank board' }).getByText('Horizontal', { exact: true }).click()
+    await close('Settings')
+    check((await page.locator('.face.orient-horizontal').count()) > 0 && (await page.locator('.face.orient-vertical').count()) === 0, `${view.name}: Horizontal lays the boards on their side`)
+    await shot('6-horizontal')
+
     // Settings and the game survive a reload (IndexedDB).
     const firstFace = await page.locator('button.card[data-card]').last().getAttribute('data-card')
     await page.waitForTimeout(400)
     await page.reload()
     await page.waitForSelector('[data-card]')
-    check((await page.locator('.face.mode-insignia').count()) > 0, `${view.name}: label mode persists across reload`)
+    check((await page.locator('.face.mode-full.orient-horizontal').count()) > 0, `${view.name}: label mode and board setting persist across reload`)
     check((await page.locator(`[data-card="${firstFace}"]`).count()) === 1, `${view.name}: game persists across reload`)
 
     await open('Settings')
@@ -133,6 +143,35 @@ try {
     await body.screenshot({ path: `${OUT}/sheet-${view.toLowerCase().replace(/\s+/g, '-')}.png` })
   }
 
+  // Every badge must end inside the part of a card that shows when another card
+  // covers it (the app's own peek fraction, published on the sheet), at every
+  // card size in play, for both board orientations.
+  const boardsFit = async (orientation) => {
+    for (const [cw, compact] of [[46, true], [75, true], [76, false], [108, false]]) {
+      const cut = await page.evaluate(
+        ([cw, compact]) => {
+          const sheet = document.querySelector('.guide-sheet')
+          sheet.style.setProperty('--cw', `${cw}px`)
+          document.querySelectorAll('.guide-sheet .face').forEach((f) => f.classList.toggle('is-compact', compact))
+          const peek = Number(sheet.dataset.peek)
+          const out = []
+          for (const face of document.querySelectorAll('.guide-sheet .face')) {
+            const card = face.getBoundingClientRect()
+            const board = face.querySelector('.face-upright, .face-strip')
+            const r = board.getBoundingClientRect()
+            const pad = parseFloat(getComputedStyle(board).paddingBottom) || 0
+            const shown = card.top + card.height * peek
+            if (r.bottom - pad > shown + 1) out.push(face.closest('[aria-label]')?.getAttribute('aria-label'))
+          }
+          return out
+        },
+        [cw, compact],
+      )
+      check(cut.length === 0, `${orientation} boards stay visible on covered cards at ${cw}px${compact ? ' (compact)' : ''}${cut.length ? `: ${cut.slice(0, 4).join('; ')} cut off` : ''}`)
+    }
+  }
+  await boardsFit('vertical')
+
   // Every abbreviation must fit its index band at the smallest card sizes in
   // play: 46 px (Veteran deal on a 360 px phone, compact face), 75 px (just
   // under the compact threshold) and 76 px (smallest full face).
@@ -150,6 +189,20 @@ try {
     )
     check(overflow.length === 0, `abbreviations fit at ${cw}px${compact ? ' (compact)' : ''}${overflow.length ? `: ${overflow.join(', ')} overflow` : ''}`)
   }
+
+  // The same sheet with the boards on their side.
+  await page.keyboard.press('Escape')
+  await dialog.waitFor({ state: 'detached' })
+  await page.getByRole('button', { name: 'Settings', exact: true }).click()
+  await page.getByRole('radiogroup', { name: 'Rank board' }).getByText('Horizontal', { exact: true }).click()
+  await page.keyboard.press('Escape')
+  await page.getByRole('dialog').waitFor({ state: 'detached' })
+  await page.getByRole('button', { name: 'Rank guide', exact: true }).click()
+  await page.getByRole('dialog').waitFor()
+  await page.getByText('Cards', { exact: true }).click()
+  await page.waitForTimeout(400)
+  await page.locator('.guide').screenshot({ path: `${OUT}/sheet-cards-horizontal.png` })
+  await boardsFit('horizontal')
   await ctx.close()
 } finally {
   await browser.close()

@@ -1,24 +1,29 @@
 import type { CSSProperties, ReactElement } from 'react'
-import type { LabelMode } from '../../shared/schema'
+import type { LabelMode, Orientation } from '../../shared/schema'
 import { CARD_FACES, type CardDef } from '../data/deck'
 import { SERVICE_INFO } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
 
-/** How much of a face-up card shows when another card covers it, as a fraction of card height. */
-export function peekFraction(mode: LabelMode): number {
+/**
+ * How much of a face-up card shows when another card covers it, as a fraction
+ * of card height: enough for the index band and the board. An upright board
+ * needs more height than one lying on its side.
+ */
+export function peekFraction(mode: LabelMode, orientation: Orientation): number {
+  if (orientation === 'vertical') return mode === 'insignia' ? 0.6 : 0.7
   return mode === 'insignia' ? 0.48 : 0.63
 }
 
 /**
  * The face of a card. Top to bottom: an index band (value and abbreviation,
- * hidden in insignia-only mode), the rank board laid sideways, then the full
- * name and service. The index band and board are what stay visible when the
- * card is covered in a column.
+ * hidden in insignia-only mode), the rank board (upright or on its side), then
+ * the full name and service. The index band and board are what stay visible
+ * when the card is covered in a column.
  */
-export function CardFace({ card, mode, compact }: { card: CardDef; mode: LabelMode; compact: boolean }): ReactElement {
+export function CardFace({ card, mode, compact, orientation }: { card: CardDef; mode: LabelMode; compact: boolean; orientation: Orientation }): ReactElement {
   const svc = SERVICE_INFO[card.service]
   return (
-    <div className={`face mode-${mode}${compact ? ' is-compact' : ''}`} style={{ borderColor: svc.colour }}>
+    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}`} style={{ borderColor: svc.colour }}>
       {mode !== 'insignia' && (
         <div className="face-index">
           {mode === 'full' && (
@@ -31,7 +36,12 @@ export function CardFace({ card, mode, compact }: { card: CardDef; mode: LabelMo
           </span>
         </div>
       )}
-      <Board service={card.service} spec={card.rank.insignia} variant="strip" className="face-strip" />
+      <Board
+        service={card.service}
+        spec={card.rank.insignia}
+        variant={orientation === 'vertical' ? 'upright' : 'strip'}
+        className={orientation === 'vertical' ? 'face-upright' : 'face-strip'}
+      />
       {compact ? (
         // Small cards (a phone held upright): the border colour carries the
         // service, so the foot keeps only what is still readable.

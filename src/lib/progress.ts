@@ -2,14 +2,19 @@
 // through here (SpellRR's "one client lib per domain" rule).
 
 import { useTable, useValue } from 'tinybase/ui-react'
-import { DEFAULT_SETTINGS, type Columns, type GameRecord, type LabelMode, type Settings } from '../../shared/schema'
+import { DEFAULT_SETTINGS, type Columns, type GameRecord, type LabelMode, type Orientation, type Settings } from '../../shared/schema'
 import type { GameState } from '../game/engine'
 import { store } from '../store/store'
 
 export function useSettings(): Settings {
   const labelMode = (useValue('labelMode', store) as LabelMode | undefined) ?? DEFAULT_SETTINGS.labelMode
   const columns = (useValue('columns', store) as Columns | undefined) ?? DEFAULT_SETTINGS.columns
-  return { labelMode, columns }
+  const orientation = (useValue('orientation', store) as Orientation | undefined) ?? DEFAULT_SETTINGS.orientation
+  return { labelMode, columns, orientation }
+}
+
+export function setOrientation(orientation: Orientation): void {
+  store.setValue('orientation', orientation)
 }
 
 export function setLabelMode(mode: LabelMode): void {

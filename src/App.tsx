@@ -79,6 +79,7 @@ export default function App(): ReactElement {
         <Table
           state={game.state}
           mode={settings.labelMode}
+          orientation={settings.orientation}
           selected={game.selected}
           highlight={game.highlight}
           onCard={game.tapCard}

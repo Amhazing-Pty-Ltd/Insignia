@@ -1,6 +1,7 @@
 # Rank research
 
-Where the rank data in `src/data/ranks.ts` comes from, checked 4 December 2026.
+Where the rank data in `src/data/ranks.ts` comes from, checked 4 December 2026
+(abbreviations re-checked the same day against the services' own pages).
 Any change to a rank's name, code, equivalence or insignia needs a source added
 here.
 
@@ -14,6 +15,17 @@ here.
 | [Defence news, 1 Aug 2025, "Defence emblems reflect new reign"](https://www.defence.gov.au/news-events/news/2025-08-01/defence-emblems-reflect-new-reign) | St Edward's Crown replaced by King Charles III's Tudor Crown on emblems and insignia | Search-result extract (direct requests refused); the same story is syndicated at [National Tribune](https://www.nationaltribune.com.au/defence-emblems-reflect-new-reign/). |
 | [Australian Army, "Changes to Army emblems 2025"](https://www.army.gov.au/about-us/who-we-are/army-brand/changes-army-emblems-2025) | Army roll-out of the Tudor Crown | Search-result extract. |
 | [Australian Army Journal, "Opinion piece: 2nd Lieutenant, a necessary development pathway for part-time officers"](https://researchcentre.army.gov.au/library/australian-army-journal-aaj/volume-16-number-1/opinion-piece-2nd-lieutenant-necessary-development-pathway-part-time-officers) | Second Lieutenant being phased out of the regular Army, kept for the reserve | Search-result extract. |
+| [Navy, "Ranks"](https://www.navy.gov.au/about-navy/ranks) and [Navy, "Admiral"](https://www.navy.gov.au/ranks/admiral) | Every Navy abbreviation, including **ADML** for Admiral | Search-result extracts, 4 Dec 2026 (the site refused direct requests). The Navy Families Handbook (Aug 2025, navy.gov.au) carries the same set. |
+| [Army, "Ranks"](https://www.army.gov.au/about-us/ranks) and [commissioned officer ranks](https://www.army.gov.au/our-people/ranks/commissioned-officer-ranks) | Every Army abbreviation; Officer Cadet is OCDT, and Staff Cadet (SCDT) at Duntroon | Search-result extracts, 4 Dec 2026. Defence's Military English "Ranks in the Australian Army" sheet (2024) agrees. |
+| [Air Force, "Ranks"](https://www.airforce.gov.au/about-us/ranks) | Every RAAF abbreviation, and the women's forms ACW and LACW | Search-result extracts, 4 Dec 2026. The RAAF history house style guide (2022) says rank abbreviations take no full stops and corrects OCDT to OFFCDT for the Air Force. |
+| [Defence, "Badges of rank"](https://www.defence.gov.au/sites/default/files/2020-11/Badges_of_rank.pdf) | Cross-check of the abbreviations | Search-result extracts only; the PDF refused direct requests. |
+
+**Abbreviation check, 4 Dec 2026.** 53 of the 54 abbreviations matched the
+services' own pages. The one error was Navy Admiral, written ADM here and ADML
+by the Navy; it is fixed, and `src/data/ranks.test.ts` now pins all 54. No
+rank was found renamed since 2023 (including the gender-specific RAAF titles).
+The Style Manual's ADF page (stylemanual.gov.au/node/159) was down when
+checked, so it is still worth a look.
 
 Also seen but not relied on: the Navy, Army and Air Force "ranks" pages on
 navy.gov.au, army.gov.au and airforce.gov.au, and Defence's "Badges of rank"

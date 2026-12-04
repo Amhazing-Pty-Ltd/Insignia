@@ -1,11 +1,15 @@
 // Draws a rank board from its InsigniaSpec.
 //
 // Board space is 100 wide × 250 tall, button end at the top, "AUSTRALIA" at
-// the bottom. Two variants:
-// - "full":  the whole board upright (rank guide).
-// - "strip": the part of the board that carries the insignia, turned on its
-//   side the way a shoulder board lies along the shoulder. Cards use this so
-//   the badge stays visible when cards overlap in a column.
+// the bottom. Three variants:
+// - "full":    the whole board upright (rank guide).
+// - "upright": the part of the board that carries the insignia, standing up.
+//   Cards use this by default ("vertical" setting).
+// - "strip":   the same part turned on its side, the way a shoulder board
+//   lies along the shoulder ("horizontal" setting): a bigger badge on a
+//   small card.
+// Both card variants crop to the same window, so a covered card in a column
+// still shows the badge either way.
 
 import type { ReactElement } from 'react'
 import type { InsigniaSpec, Lace, Service } from './spec'
@@ -215,7 +219,7 @@ function insignia(service: Service, spec: InsigniaSpec, p: Palette): ReactElemen
   }
 }
 
-/** Where along the board (y, top to bottom) the strip variant looks. */
+/** Where along the board (y, top to bottom) the card variants look. */
 function stripWindow(spec: InsigniaSpec): [number, number] {
   switch (spec.kind) {
     case 'navy-board':
@@ -230,7 +234,7 @@ function stripWindow(spec: InsigniaSpec): [number, number] {
 export interface BoardProps {
   service: Service
   spec: InsigniaSpec
-  variant: 'full' | 'strip'
+  variant: 'full' | 'upright' | 'strip'
   className?: string
   /** Accessible description; omit to hide the drawing from screen readers. */
   title?: string
@@ -253,8 +257,15 @@ export function Board({ service, spec, variant, className, title }: BoardProps):
       </svg>
     )
   }
-  // Rotate -90°: board (x, y) lands at (y, -x). The button end sits on the left.
   const [y0, y1] = stripWindow(spec)
+  if (variant === 'upright') {
+    return (
+      <svg className={className} viewBox={`0 ${y0} 100 ${y1 - y0}`} preserveAspectRatio="xMidYMid meet" {...a11y}>
+        {body}
+      </svg>
+    )
+  }
+  // Rotate -90°: board (x, y) lands at (y, -x). The button end sits on the left.
   return (
     <svg className={className} viewBox={`${y0} -100 ${y1 - y0} 100`} preserveAspectRatio="xMidYMid meet" {...a11y}>
       <g transform="rotate(-90)">{body}</g>

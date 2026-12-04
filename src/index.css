@@ -273,6 +273,26 @@ body {
   height: calc(var(--cw) * 0.66);
 }
 
+/* Upright board: taller than the strip, so the badge keeps a readable size. */
+.face-upright {
+  display: block;
+  width: 100%;
+  height: calc(var(--cw) * 0.74);
+  flex: none;
+  box-sizing: border-box;
+  padding: calc(var(--cw) * 0.025) 0;
+  background: #e9e6da;
+}
+
+.mode-insignia .face-upright {
+  height: calc(var(--cw) * 0.84);
+}
+
+/* Compact cards carry a taller index band: keep the board inside the peek. */
+.face.is-compact:not(.mode-insignia) .face-upright {
+  height: calc(var(--cw) * 0.68);
+}
+
 .face-foot {
   display: flex;
   flex: 1;

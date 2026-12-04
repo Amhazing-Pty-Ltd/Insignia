@@ -13,6 +13,14 @@ export const LABEL_MODES: { value: LabelMode; label: string; help: string }[] = 
   { value: 'insignia', label: 'Insignia only', help: 'Just the badge. Read the rank from the insignia.' },
 ]
 
+/** Which way the rank board sits on a card. */
+export type Orientation = 'vertical' | 'horizontal'
+
+export const ORIENTATIONS: { value: Orientation; label: string; help: string }[] = [
+  { value: 'vertical', label: 'Vertical', help: 'The rank board stands upright on each card.' },
+  { value: 'horizontal', label: 'Horizontal', help: 'The rank board lies on its side: a bigger badge on a small screen.' },
+]
+
 export type Columns = 5 | 6 | 7
 
 export const COLUMN_OPTIONS: { value: Columns; label: string; help: string }[] = [
@@ -24,9 +32,10 @@ export const COLUMN_OPTIONS: { value: Columns; label: string; help: string }[] =
 export interface Settings {
   labelMode: LabelMode
   columns: Columns
+  orientation: Orientation
 }
 
-export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', columns: 6 }
+export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', columns: 6, orientation: 'vertical' }
 
 /** A row in the `games` table. */
 export interface GameRecord {

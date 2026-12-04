@@ -6,7 +6,8 @@ import { useState, type CSSProperties, type ReactElement } from 'react'
 import { CARD_FACES, DECK_CODES, cardsAtValue } from '../data/deck'
 import { CODE_ORDER, RANKS, SERVICE_INFO, SERVICES, codeLabel, type Rank, type RankCode } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
-import { CardFace } from './Card'
+import { useSettings } from '../lib/progress'
+import { CardFace, peekFraction } from './Card'
 
 function RankCell({ rank }: { rank: Rank | undefined }): ReactElement {
   if (!rank) return <div className="guide-cell is-none">No equivalent rank</div>
@@ -15,7 +16,7 @@ function RankCell({ rank }: { rank: Rank | undefined }): ReactElement {
       <Board service={rank.service} spec={rank.insignia} variant="full" className="guide-board" title={`${rank.name} insignia: ${rank.describe}`} />
       <div className="guide-text">
         <strong>{rank.name}</strong>
-        {rank.altName && <span className="guide-alt">{rank.altName}</span>}
+        {rank.altName && <span className="guide-alt">{rank.altName}{rank.altAbbr ? ` (${rank.altAbbr})` : ''}</span>}
         <span className="guide-abbr">{rank.abbr}</span>
         <span className="guide-desc">{rank.describe}</span>
         {rank.note && <span className="guide-note">{rank.note}</span>}
@@ -59,14 +60,17 @@ type View = 'deck' | 'all' | 'cards'
 
 /** All 39 cards as they look in play, King row first. */
 function CardSheet(): ReactElement {
+  const { orientation } = useSettings()
   const style = { '--cw': '108px' } as CSSProperties
   return (
-    <div className="guide-sheet" style={style}>
+    // data-peek lets the browser harness check every board stays inside the
+    // part of a covered card that shows.
+    <div className="guide-sheet" style={style} data-peek={peekFraction('full', orientation)}>
       {CARD_FACES.map((_, i) => CARD_FACES.length - i).map((value) => (
         <div key={value} className="guide-sheet-row">
           {cardsAtValue(value).map((card) => (
             <div key={card.id} className="guide-sheet-card" role="img" aria-label={`${card.rank.name}, ${card.rank.abbr}`}>
-              <CardFace card={card} mode="full" compact={false} />
+              <CardFace card={card} mode="full" compact={false} orientation={orientation} />
             </div>
           ))}
         </div>

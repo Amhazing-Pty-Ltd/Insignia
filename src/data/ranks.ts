@@ -12,6 +12,10 @@ import type { InsigniaSpec, Service } from '../insignia/spec'
 // - Defence news, 1 Aug 2025, "Defence emblems reflect new reign": the
 //   St Edward's Crown is being replaced by King Charles III's Tudor Crown, so
 //   every crown here is drawn as a Tudor Crown.
+// - Abbreviations (checked 4 Dec 2026 against the services' own rank pages,
+//   navy.gov.au/about-navy/ranks, army.gov.au/about-us/ranks and
+//   airforce.gov.au/about-us/ranks, plus Defence's "Badges of rank"): Navy
+//   Admiral is ADML, not ADM. Pinned by src/data/ranks.test.ts.
 //
 // Codes are the ADF's own (E-2 … E-10, O-0 … O-10), not NATO codes. Ranks with
 // the same code are equivalent across the services.
@@ -22,6 +26,8 @@ export interface Rank {
   name: string
   /** Female form or alternative title, where one exists. */
   altName?: string
+  /** Official abbreviation of the altName, where it has its own. */
+  altAbbr?: string
   abbr: string
   code: RankCode
   insignia: InsigniaSpec
@@ -90,7 +96,7 @@ export const RANKS: Rank[] = [
   { id: 'navy-vadm', service: 'navy', name: 'Vice Admiral', abbr: 'VADM', code: 'O-9',
     insignia: { kind: 'navy-board', emblem: 'sword-baton', stars: 3 },
     describe: 'Gold shoulder board: crown, crossed sword and baton, three stars.' },
-  { id: 'navy-adm', service: 'navy', name: 'Admiral', abbr: 'ADM', code: 'O-10',
+  { id: 'navy-adm', service: 'navy', name: 'Admiral', abbr: 'ADML', code: 'O-10',
     insignia: { kind: 'navy-board', emblem: 'sword-baton', stars: 4 },
     describe: 'Gold shoulder board: crown, crossed sword and baton, four stars.',
     note: 'Held when a naval officer is Chief of the Defence Force.' },
@@ -118,7 +124,7 @@ export const RANKS: Rank[] = [
     note: 'An appointment held by one person at a time, not a separate rank.' },
   { id: 'army-ocdt', service: 'army', name: 'Officer Cadet', abbr: 'OCDT', code: 'O-0',
     insignia: { kind: 'army-cadet' }, describe: 'A white band across the slide.',
-    note: 'At the Royal Military College, Duntroon the title is Staff Cadet, with "RMC" on the slide.' },
+    note: 'At the Royal Military College, Duntroon the title is Staff Cadet (SCDT), with "RMC" on the slide.' },
   { id: 'army-2lt', service: 'army', name: 'Second Lieutenant', abbr: '2LT', code: 'O-1',
     insignia: { kind: 'army-officer', pips: 1, crown: false, swordBaton: false }, describe: 'One star ("pip").',
     note: 'Rarely used now: Duntroon graduates are commissioned as Lieutenants.' },
@@ -144,9 +150,9 @@ export const RANKS: Rank[] = [
     note: 'Held when an Army officer is Chief of the Defence Force.' },
 
   // ── Air Force ───────────────────────────────────────────────────────────
-  { id: 'raaf-ac', service: 'raaf', name: 'Aircraftman', altName: 'Aircraftwoman', abbr: 'AC', code: 'E-2',
+  { id: 'raaf-ac', service: 'raaf', name: 'Aircraftman', altName: 'Aircraftwoman', altAbbr: 'ACW', abbr: 'AC', code: 'E-2',
     insignia: { kind: 'blank' }, describe: 'No rank badge.' },
-  { id: 'raaf-lac', service: 'raaf', name: 'Leading Aircraftman', altName: 'Leading Aircraftwoman', abbr: 'LAC', code: 'E-3',
+  { id: 'raaf-lac', service: 'raaf', name: 'Leading Aircraftman', altName: 'Leading Aircraftwoman', altAbbr: 'LACW', abbr: 'LAC', code: 'E-3',
     insignia: { kind: 'chevrons', count: 1 }, describe: 'One chevron.' },
   { id: 'raaf-cpl', service: 'raaf', name: 'Corporal', abbr: 'CPL', code: 'E-5',
     insignia: { kind: 'chevrons', count: 2 }, describe: 'Two chevrons.' },

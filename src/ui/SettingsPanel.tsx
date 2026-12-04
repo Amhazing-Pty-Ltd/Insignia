@@ -1,18 +1,19 @@
 import { Button, Group, SegmentedControl, Stack, Text, Title } from '@mantine/core'
 import type { ReactElement } from 'react'
-import { COLUMN_OPTIONS, LABEL_MODES, type Columns, type LabelMode } from '../../shared/schema'
+import { COLUMN_OPTIONS, LABEL_MODES, ORIENTATIONS, type Columns, type LabelMode, type Orientation } from '../../shared/schema'
 import { BUILD_DATE, BUILD_SHA, BUILD_SHORT } from '../lib/env'
-import { setColumns, setLabelMode, useSettings, useStats } from '../lib/progress'
+import { setColumns, setLabelMode, setOrientation, useSettings, useStats } from '../lib/progress'
 
 function clock(seconds: number): string {
   return `${Math.floor(seconds / 60)}:${(seconds % 60).toString().padStart(2, '0')}`
 }
 
 export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => void }): ReactElement {
-  const { labelMode, columns } = useSettings()
+  const { labelMode, columns, orientation } = useSettings()
   const stats = useStats()
   const modeHelp = LABEL_MODES.find((m) => m.value === labelMode)?.help
   const colHelp = COLUMN_OPTIONS.find((c) => c.value === columns)?.help
+  const orientHelp = ORIENTATIONS.find((o) => o.value === orientation)?.help
   return (
     <Stack gap="lg">
       <div>
@@ -28,6 +29,21 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
         />
         <Text size="sm" c="dimmed" mt={6}>
           {modeHelp}
+        </Text>
+      </div>
+      <div>
+        <Title order={4} mb={6}>
+          Rank board
+        </Title>
+        <SegmentedControl
+          fullWidth
+          aria-label="Rank board"
+          value={orientation}
+          onChange={(v) => setOrientation(v as Orientation)}
+          data={ORIENTATIONS.map((o) => ({ value: o.value, label: o.label }))}
+        />
+        <Text size="sm" c="dimmed" mt={6}>
+          {orientHelp}
         </Text>
       </div>
       <div>

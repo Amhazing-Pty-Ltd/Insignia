@@ -25,6 +25,16 @@ All notable changes to Insignia. Format:
   portrait and phone landscape, with screenshots.
 - Every rank abbreviation fits its card at 46 to 108 px wide; the browser
   harness measures all 39.
+- Rank board setting: Vertical (the default, the board as it is worn) or
+  Horizontal (on its side). The harness checks every board stays inside the
+  visible part of a covered card in both.
+- The rank guide shows the Air Force women's forms with their abbreviations
+  (ACW, LACW).
+
+### Fixed
+
+- The Navy's Admiral is abbreviated ADML, not ADM. A unit test now pins all
+  54 abbreviations to the services' official lists.
 
 ### Deploy steps
 
