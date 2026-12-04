@@ -13,7 +13,7 @@
     "test:watch": "vitest",
     "worker:dev": "wrangler dev",
     "shots": "node tools/test/shots.mjs",
-    "deploy:dev": "wrangler deploy",
+    "deploy:dev": "wrangler deploy --env=\"\"",
     "deploy:production": "wrangler deploy --env production"
   },
   "dependencies": {

@@ -132,6 +132,24 @@ try {
     const body = page.locator('.guide')
     await body.screenshot({ path: `${OUT}/sheet-${view.toLowerCase().replace(/\s+/g, '-')}.png` })
   }
+
+  // Every abbreviation must fit its index band at the smallest card sizes in
+  // play: 46 px (Veteran deal on a 360 px phone, compact face), 75 px (just
+  // under the compact threshold) and 76 px (smallest full face).
+  for (const [cw, compact] of [[46, true], [75, true], [76, false], [108, false]]) {
+    const overflow = await page.evaluate(
+      ([cw, compact]) => {
+        const sheet = document.querySelector('.guide-sheet')
+        sheet.style.setProperty('--cw', `${cw}px`)
+        document.querySelectorAll('.guide-sheet .face').forEach((f) => f.classList.toggle('is-compact', compact))
+        return [...document.querySelectorAll('.guide-sheet .face-abbr')]
+          .filter((e) => e.scrollWidth > e.clientWidth + 0.5)
+          .map((e) => e.textContent)
+      },
+      [cw, compact],
+    )
+    check(overflow.length === 0, `abbreviations fit at ${cw}px${compact ? ' (compact)' : ''}${overflow.length ? `: ${overflow.join(', ')} overflow` : ''}`)
+  }
   await ctx.close()
 } finally {
   await browser.close()

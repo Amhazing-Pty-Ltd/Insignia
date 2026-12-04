@@ -255,7 +255,7 @@ body {
 
 .face-abbr {
   /* Long abbreviations (AIRMSHL, MAJGEN) shrink to fit beside the value badge. */
-  font-size: min(calc(var(--cw) * var(--abbr-max, 0.16)), calc(var(--cw) * 0.8 / var(--len, 4)));
+  font-size: min(calc(var(--cw) * var(--abbr-max, 0.16)), calc(var(--cw) * var(--abbr-fit, 0.72) / var(--len, 4)));
   overflow: hidden;
   text-overflow: clip;
   letter-spacing: -0.01em;
@@ -286,7 +286,9 @@ body {
 }
 
 .face.is-compact .face-index {
+  /* Less room beside the bigger badge on small cards: fit tighter. */
   --abbr-max: 0.2;
+  --abbr-fit: 0.68;
   height: calc(var(--cw) * 0.26);
   font-size: calc(var(--cw) * 0.2);
 }
