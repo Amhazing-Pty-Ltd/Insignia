@@ -64,8 +64,7 @@ All notable changes to Insignia. Format:
   apply anything unapplied. Check
   `https://insignia.amhazing.com/api/health` answers `"env":"production"` and
   the bundle carries the `main` sha, then run `npm run shots` against it.
-- Uptime monitor entry added to dash's `shared/monitors.ts` (dash `dev`
-  1801543); it reaches dash production on dash's next ff.
+- Uptime: dash watches production since its ff of 20261204 (first check up).
 - Accounts went to production on the 20261204 ff (c31befc): migrations
   0001 and 0002 applied, `BETTER_AUTH_SECRET` set from a file,
   `GOOGLE_CLIENT_SECRET` set by Harry in both environments. Health answers

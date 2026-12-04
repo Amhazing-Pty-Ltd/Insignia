@@ -35,8 +35,8 @@ Address the user as "mate" at least once in every reply (the context canary).
   `docs/changelog.md` → Deploy steps.
 - GitHub's default branch is `dev`. The remote holds only `dev` and `main`
   (Harry deleted `d-v` and the session branch, 20261204).
-- Uptime: dash's `shared/monitors.ts` carries the production entry (dash
-  `dev` 1801543); it watches once dash is ff'd.
+- Uptime: dash watches production (`shared/monitors.ts`, live since dash's
+  ff of 20261204; first check up, HTTP 200).
 - **Accounts, ranked play, leaderboard and rank tests are live in both
   environments** with Google sign-in (health says `"accounts":true,
   "google":true`). Both D1s are migrated to 0002; `BETTER_AUTH_SECRET` and
