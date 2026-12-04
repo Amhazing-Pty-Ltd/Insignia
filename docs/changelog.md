@@ -23,9 +23,20 @@ All notable changes to Insignia. Format:
   `insignia-dev.amhazing.com` and `insignia.amhazing.com`.
 - Browser harness (`npm run shots`) checking the built app at desktop, phone
   portrait and phone landscape, with screenshots.
+- Every rank abbreviation fits its card at 46 to 108 px wide; the browser
+  harness measures all 39.
 
 ### Deploy steps
 
-- First deploy is manual: `npx wrangler deploy` (dev) and, when Harry says ff,
-  `npx wrangler deploy --env production`. Both attach their custom domain on
-  deploy.
+- Dev is deployed by hand (`npm run deploy:dev`), live at
+  `insignia-dev.amhazing.com` since 20261204. Workers Builds is not connected,
+  so pushing `dev` or `main` deploys nothing yet.
+- At the first ff to `main`:
+  1. Run the deploy-time gate (`git fetch origin dev && git merge-base
+     --is-ancestor origin/dev HEAD`), then `npm run deploy:production`
+     (attaches `insignia.amhazing.com`). The session classifier has blocked
+     production deploys before; if it does, Harry runs it.
+  2. Check `https://insignia.amhazing.com/api/health` answers
+     `"env":"production"` and the bundle carries the `main` sha.
+  3. Add Insignia to dash's `shared/monitors.ts` (Apps section):
+     `{ id: "insignia.amhazing.com", name: "Insignia", url: "https://insignia.amhazing.com/", expect: ["<title>Insignia", 'id="root"'] },`

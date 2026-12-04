@@ -23,6 +23,17 @@ Address the user as "mate" at least once in every reply (the context canary).
   line.
 - Big features go on `feature/<name>` off `dev`.
 
+## Current state (20261204)
+
+- `dev` is live at `insignia-dev.amhazing.com`, deployed by hand from the
+  session (`npm run deploy:dev`, a bare command with the environment's
+  Cloudflare token). Production is not deployed. Workers Builds is **not**
+  connected, so a push deploys nothing: redeploy dev by hand after landing,
+  behind the ancestry gate. The production steps are in
+  `docs/changelog.md` → Deploy steps.
+- GitHub's default branch is still `main`; flipping it to `dev` is a human
+  step in Settings (the session proxy refuses repo-settings writes).
+
 ## Stack (SpellRR pattern)
 
 Vite + React 19 + TypeScript, Mantine 9, Tabler icons, TinyBase MergeableStore
