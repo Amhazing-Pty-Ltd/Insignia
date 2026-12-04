@@ -25,14 +25,19 @@ Address the user as "mate" at least once in every reply (the context canary).
 
 ## Current state (20261204)
 
-- `dev` is live at `insignia-dev.amhazing.com`, deployed by hand from the
-  session (`npm run deploy:dev`, a bare command with the environment's
-  Cloudflare token). Production is not deployed. Workers Builds is **not**
-  connected, so a push deploys nothing: redeploy dev by hand after landing,
-  behind the ancestry gate. The production steps are in
+- **Both environments are live**, deployed by hand from the session (bare
+  commands with the environment's Cloudflare token): dev at
+  `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
+  `insignia.amhazing.com` (`npm run deploy:production`, first ff 20261204,
+  sha e4a2972). Workers Builds is **not** connected, so a push deploys
+  nothing: redeploy dev by hand after landing, and production by hand after
+  each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.
-- GitHub's default branch is still `main`; flipping it to `dev` is a human
-  step in Settings (the session proxy refuses repo-settings writes).
+- GitHub's default branch is `dev`. A stray `d-v` branch (the old `main`,
+  2405f39, renamed in Settings) is left for Harry to delete; it holds nothing
+  that `main` lacks.
+- Uptime: dash's `shared/monitors.ts` carries the production entry (dash
+  `dev` 1801543); it watches once dash is ff'd.
 
 ## Stack (SpellRR pattern)
 
