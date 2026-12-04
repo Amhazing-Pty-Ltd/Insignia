@@ -65,7 +65,7 @@ function CardSheet(): ReactElement {
   return (
     // data-peek lets the browser harness check every board stays inside the
     // part of a covered card that shows.
-    <div className="guide-sheet" style={style} data-peek={peekFraction('full', orientation)}>
+    <div className="guide-sheet" style={style} data-peek={peekFraction('full')}>
       {CARD_FACES.map((_, i) => CARD_FACES.length - i).map((value) => (
         <div key={value} className="guide-sheet-row">
           {cardsAtValue(value).map((card) => (

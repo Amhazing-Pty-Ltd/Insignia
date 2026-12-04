@@ -6,11 +6,11 @@ import { Board } from '../insignia/Insignia'
 
 /**
  * How much of a face-up card shows when another card covers it, as a fraction
- * of card height: enough for the index band and the board. An upright board
- * needs more height than one lying on its side.
+ * of card height: enough for the index band and the board on its side. A
+ * covered card always lies its board sideways, whatever the orientation
+ * setting, so the peek is the same for both.
  */
-export function peekFraction(mode: LabelMode, orientation: Orientation): number {
-  if (orientation === 'vertical') return mode === 'insignia' ? 0.6 : 0.7
+export function peekFraction(mode: LabelMode): number {
   return mode === 'insignia' ? 0.48 : 0.63
 }
 
@@ -20,12 +20,13 @@ export function peekFraction(mode: LabelMode, orientation: Orientation): number 
  * The border colour carries the service. The full name and code are in the
  * card's accessible label and the rank guide, not on the face.
  *
- * A covered card (another card lies on it in a column) shrinks its board to
- * fit the part that still shows, so the whole badge stays readable: Air Force
- * stripes sit at the foot of the board and would otherwise be hidden.
+ * A covered card (another card lies on it in a column) turns its board on its
+ * side to fit the strip that still shows, so the whole badge stays readable:
+ * upright, Air Force stripes sit at the foot of the board and would be hidden.
  */
 export function CardFace({ card, mode, compact, orientation, covered = false }: { card: CardDef; mode: LabelMode; compact: boolean; orientation: Orientation; covered?: boolean }): ReactElement {
   const svc = SERVICE_INFO[card.service]
+  const upright = orientation === 'vertical' && !covered
   return (
     <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ borderColor: svc.colour }}>
       {mode !== 'insignia' && (
@@ -43,8 +44,8 @@ export function CardFace({ card, mode, compact, orientation, covered = false }: 
       <Board
         service={card.service}
         spec={card.rank.insignia}
-        variant={orientation === 'vertical' ? 'upright' : 'strip'}
-        className={orientation === 'vertical' ? 'face-upright' : 'face-strip'}
+        variant={upright ? 'upright' : 'strip'}
+        className={upright ? 'face-upright' : 'face-strip'}
       />
     </div>
   )

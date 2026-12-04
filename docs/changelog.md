@@ -5,6 +5,13 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
+### Changed
+
+- A covered card in a column turns its rank board on its side, so the whole
+  badge shows in the strip that stays visible. Columns of face-up cards sit
+  closer together as a result (covered cards now overlap like the horizontal
+  setting's).
+
 ### Added
 
 - Solitaire with ADF rank boards: three suits (Navy, Army, Air Force) of 13

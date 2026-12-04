@@ -185,7 +185,8 @@ try {
 
   // Every badge on a COVERED card must end inside the part that still shows
   // (the app's own peek fraction, published on the sheet), at every card size
-  // in play, for both board orientations. Uncovered cards fill the whole card.
+  // in play. A covered card always lies its board sideways, so this runs on
+  // the sideways sheet below; uncovered upright cards fill the whole card.
   const boardsFit = async (orientation) => {
     for (const [cw, compact] of [[46, true], [75, true], [76, false], [108, false]]) {
       const cut = await page.evaluate(
@@ -213,7 +214,6 @@ try {
       check(cut.length === 0, `${orientation} boards stay visible on covered cards at ${cw}px${compact ? ' (compact)' : ''}${cut.length ? `: ${cut.slice(0, 4).join('; ')} cut off` : ''}`)
     }
   }
-  await boardsFit('vertical')
 
   // Every abbreviation must fit its index band at the smallest card sizes in
   // play: 46 px (Veteran deal on a 360 px phone, compact face), 75 px (just

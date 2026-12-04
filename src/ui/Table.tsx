@@ -134,9 +134,9 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
     const hidden = pile.filter((c) => !c.up).length
     const up = pile.length - hidden
     const down = Math.max(5, Math.round(cardW * 0.14))
-    // Covered cards show their index band and board; squeeze only when the column
+    // Covered cards show their index band and sideways board; squeeze only when the column
     // would overflow the table, and never past the top of the board.
-    let upOff = Math.round(cardH * peekFraction(mode, orientation))
+    let upOff = Math.round(cardH * peekFraction(mode))
     const need = hidden * down + Math.max(0, up - 1) * upOff + cardH
     if (need > avail && up > 1) upOff = Math.max(Math.round(cardH * 0.36), Math.floor((avail - cardH - hidden * down) / (up - 1)))
     let y = tabY

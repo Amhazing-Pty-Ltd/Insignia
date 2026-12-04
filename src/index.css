@@ -293,32 +293,14 @@ body {
   padding: calc(var(--cw) * 0.03) calc(var(--cw) * 0.02);
 }
 
-/* A covered card keeps its whole board inside the peek (see peekFraction). */
-.face.is-covered .face-strip,
-.face.is-covered .face-upright {
-  flex: none;
-}
-
+/* A covered card lies its board on its side inside the peek (see peekFraction). */
 .face.is-covered .face-strip {
+  flex: none;
   height: calc(var(--cw) * 0.6);
 }
 
 .face.is-covered.mode-insignia .face-strip {
   height: calc(var(--cw) * 0.66);
-}
-
-.face.is-covered .face-upright {
-  height: calc(var(--cw) * 0.74);
-  padding: calc(var(--cw) * 0.025) 0;
-}
-
-.face.is-covered.mode-insignia .face-upright {
-  height: calc(var(--cw) * 0.84);
-}
-
-/* Compact cards carry a taller index band: keep the board inside the peek. */
-.face.is-covered.is-compact:not(.mode-insignia) .face-upright {
-  height: calc(var(--cw) * 0.68);
 }
 
 .face.is-compact .face-index {
