@@ -5,6 +5,12 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
+### Deploy steps
+
+- **Pending: migration 0005** (`run.play`, default `'tri'`). Applied to
+  `insignia-dev` on 20261206. Apply to production BEFORE the next ff:
+  `npx wrangler d1 migrations apply insignia --remote --env production`.
+
 ### Deploy steps (done)
 
 - Migration 0004 (nation, deck and rules columns) applied to `insignia-dev`
@@ -14,6 +20,14 @@ All notable changes to Insignia. Format:
   both on 20261205, before the ff of b9dc668.
 
 ### Added
+
+- **Navy, Army and Air Force leaderboards** (Harry, 20261206). Single-service
+  games at Trained to Elite are now ranked, each service on its own boards at
+  6, 7 and 8 columns (one more than tri-service, as the levels deal). The
+  server records what each ranked deal was played with and replays the win on
+  that deck. The leaderboard window gains a Services choice; the account
+  lists single-service bests after the tri-service ones. Recruit and Custom
+  house rules stay practice.
 
 - **New game screen** (menu → New game): country, services and level, and it
   remembers your last choice. **Services**: tri-service as before, or Navy,

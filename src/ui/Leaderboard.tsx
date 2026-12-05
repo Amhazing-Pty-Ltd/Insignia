@@ -6,7 +6,7 @@ import { Alert, Button, Group, Loader, SegmentedControl, Select, Switch, Table, 
 import { useEffect, useState, type ReactElement } from 'react'
 import type { BoardSort, LeaderRow, Leaderboard } from '../../shared/api'
 import { flag } from '../../shared/people'
-import { COLUMN_OPTIONS, LABEL_MODES, type Columns, type LabelMode } from '../../shared/schema'
+import { LABEL_MODES, PLAYS, rankedColumns, type LabelMode, type Play } from '../../shared/schema'
 import { useAccount } from '../lib/account'
 import { api, clock } from '../lib/api'
 import { COUNTRY_OPTIONS, countryName } from '../lib/countries'
@@ -48,9 +48,12 @@ function Row({ row }: { row: LeaderRow }): ReactElement {
   )
 }
 
-export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns: Columns; onAccount: () => void }): ReactElement {
+export function LeaderboardPanel({ defaultPlay, defaultColumns, onAccount }: { defaultPlay: Play; defaultColumns: number; onAccount: () => void }): ReactElement {
   const account = useAccount()
-  const [columns, setColumns] = useState<Columns>(defaultColumns)
+  const [play, setPlay] = useState<Play>(defaultPlay)
+  const sizes = rankedColumns(play)
+  // The board for the game you play, or the middle size when that one has no board.
+  const [columns, setColumns] = useState<number>(sizes.includes(defaultColumns) ? defaultColumns : sizes[1])
   const [country, setCountry] = useState<string | null>(null)
   const [mode, setMode] = useState<LabelMode | null>(null)
   const [clean, setClean] = useState(false)
@@ -63,7 +66,7 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
     let live = true
     setLoading(true)
     api
-      .leaderboard({ columns, country, mode, clean, sort })
+      .leaderboard({ play, columns, country, mode, clean, sort })
       .then((b) => {
         if (!live) return
         setBoard(b)
@@ -74,7 +77,7 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
     return () => {
       live = false
     }
-  }, [columns, country, mode, clean, sort, account.me])
+  }, [play, columns, country, mode, clean, sort, account.me])
 
   const signedOut = account.ready && !account.me && account.health?.accounts
   const noProfile = account.me && !account.me.profile
@@ -106,12 +109,25 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
         </Alert>
       )}
       <SegmentedControl
+        aria-label="Services"
+        fullWidth
+        mb="xs"
+        value={play}
+        onChange={(v) => {
+          const next = v as Play
+          // Each set of boards has its own sizes: keep the same step (Trained, Standard, Veteran).
+          setColumns(rankedColumns(next)[Math.max(0, sizes.indexOf(columns))])
+          setPlay(next)
+        }}
+        data={PLAYS.map((p) => ({ value: p.value, label: p.label }))}
+      />
+      <SegmentedControl
         aria-label="Deal"
         fullWidth
         mb="xs"
         value={String(columns)}
-        onChange={(v) => setColumns(Number(v) as Columns)}
-        data={COLUMN_OPTIONS.map((o) => ({ value: String(o.value), label: o.label }))}
+        onChange={(v) => setColumns(Number(v))}
+        data={sizes.map((n) => ({ value: String(n), label: `${n} columns` }))}
       />
       <Group gap="sm" mb="sm" align="center" wrap="wrap">
         <Select

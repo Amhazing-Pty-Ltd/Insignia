@@ -370,12 +370,8 @@ GitHub security settings checked 20261205:
   and force pushes on every branch;
 - secret scanning and Dependabot alerts can't be read with the session token.
 
-10. **Open: single-service leaderboards.** Navy, Army and Air Force games
-    (one service in four suits, built 20261205) are practice. A board per
-    service needs the deck id on `run` (`au`, `au-navy` …) beside the
-    version, and the Worker to replay with that deck. Small, but it adds three
-    boards per deal size; worth doing if people play them.
-11. **Open: ranking the house rules.** The Worker could replay a win under
-    the rules it was dealt with (the `run.rules` column exists), giving
-    Recruit and Custom their own boards. The plan so far says house rules are
-    never ranked; Recruit is practice under that rule.
+10. ~~Single-service leaderboards~~ **Decided (Harry, 20261206):** yes, each
+    service its own boards. Built: `run.play` (migration 0005), boards at 6,
+    7 and 8 columns, replay on the run's own deck.
+11. ~~Ranking the house rules~~ **Decided (Harry, 20261206):** no. Recruit
+    and Custom stay practice.

@@ -16,7 +16,7 @@ import type {
   RunSubmit,
   TestStarted,
 } from '../../shared/api'
-import type { LabelMode } from '../../shared/schema'
+import type { LabelMode, Play } from '../../shared/schema'
 import { currentNation } from './nation'
 
 export class ApiError extends Error {
@@ -67,10 +67,10 @@ export const api = {
   signOut: () => call('POST', '/api/auth/sign-out', {}),
   deleteAccount: () => call('POST', '/api/auth/delete-user', {}),
 
-  issueRun: (columns: number) => call<RunIssued>('POST', '/api/runs', { columns, nation: currentNation() }),
+  issueRun: (columns: number, play: Play) => call<RunIssued>('POST', '/api/runs', { columns, play, nation: currentNation() }),
   submitRun: (id: string, s: RunSubmit) => call<RunResult>('POST', `/api/runs/${encodeURIComponent(id)}`, s),
-  leaderboard: (b: { columns: number; country: string | null; mode: LabelMode | null; clean: boolean; sort: BoardSort }) => {
-    const q = new URLSearchParams({ nation: currentNation(), columns: String(b.columns) })
+  leaderboard: (b: { play: Play; columns: number; country: string | null; mode: LabelMode | null; clean: boolean; sort: BoardSort }) => {
+    const q = new URLSearchParams({ nation: currentNation(), play: b.play, columns: String(b.columns) })
     if (b.country) q.set('country', b.country)
     if (b.mode) q.set('mode', b.mode)
     if (b.clean) q.set('clean', '1')

@@ -2,7 +2,7 @@ import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Load
 import { useDisclosure } from '@mantine/hooks'
 import { IconArrowBackUp, IconBulb, IconCards, IconCertificate, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
-import { levelLabelOf, type Columns } from '../shared/schema'
+import { levelLabelOf, playName, type Play } from '../shared/schema'
 import { APP_VERSION } from '../shared/version'
 import { useGame, type Message, type Submission } from './game/useGame'
 import { useAccount } from './lib/account'
@@ -42,7 +42,7 @@ type Panel = 'board' | 'test' | 'account'
 const PANEL_TITLE: Record<Panel, string> = { board: 'Leaderboard', test: 'Rank test', account: 'Account' }
 
 /** What the win dialog says about a ranked game. */
-function RankedOutcome({ submission, columns, onAccount }: { submission: Submission; columns: number; onAccount: () => void }): ReactElement | null {
+function RankedOutcome({ submission, columns, play, onAccount }: { submission: Submission; columns: number; play: Play; onAccount: () => void }): ReactElement | null {
   const account = useAccount()
   switch (submission.status) {
     case 'none':
@@ -68,7 +68,7 @@ function RankedOutcome({ submission, columns, onAccount }: { submission: Submiss
           <Text size="sm">
             Official time {clockMs(r.ms)}, {r.moves} moves{r.personalBest ? ': a personal best' : ''}.{' '}
             {r.position !== null
-              ? `You are number ${r.position} on the ${columns}-column leaderboard.`
+              ? `You are number ${r.position} on the ${columns}-column ${play === 'tri' ? 'tri-service' : playName(play)} leaderboard.`
               : account.me?.profile
                 ? 'You have chosen not to appear on the leaderboards.'
                 : 'Choose a leaderboard name to appear on the boards.'}
@@ -279,6 +279,7 @@ export default function App(): ReactElement {
         <RankedOutcome
           submission={game.submission}
           columns={game.state.tableau.length}
+          play={game.setup.play}
           onAccount={() => {
             game.dismissWin()
             openCompete('account')
@@ -312,7 +313,7 @@ export default function App(): ReactElement {
         <RankGuide />
       </Modal>
       <Modal opened={panel !== null} onClose={() => setPanel(null)} title={panel ? PANEL_TITLE[panel] : ''} size="lg">
-        {panel === 'board' && <LeaderboardPanel defaultColumns={Math.min(7, Math.max(5, settings.setup.columns)) as Columns} onAccount={() => setPanel('account')} />}
+        {panel === 'board' && <LeaderboardPanel defaultPlay={settings.setup.play} defaultColumns={settings.setup.columns} onAccount={() => setPanel('account')} />}
         {panel === 'test' && (
           <RankTestPanel
             onAccount={() => setPanel('account')}

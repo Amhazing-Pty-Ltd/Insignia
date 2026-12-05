@@ -4,13 +4,32 @@
 
 import { DECK_ROWS, deckValue } from '../../src/data/deck'
 import { RANKS } from '../../src/data/ranks'
+import { STANDARD_RULES } from '../../engine/types'
+import type { Play } from '../../shared/schema'
 import { hintPlayout } from '../../src/game/bot'
+import { gameEngine } from '../../src/game/engine'
 import { NONE, type QuestionView } from '../../src/quiz/quiz'
 
 /** A winning action log for the deal, or null when the hint bot cannot win it. */
 export function solveDeal(seed: number, columns: number) {
   const p = hintPlayout(seed, columns)
   return p.won ? p.log : null
+}
+
+/** A winning log for a deal of any kind (tri-service or one service), or null. */
+export function solvePlay(play: Play, seed: number, columns: number) {
+  const e = gameEngine(play, STANDARD_RULES)
+  let s = e.newGame(seed, columns)
+  const log: unknown[] = []
+  for (let i = 0; i < 3000 && !e.isWon(s); i++) {
+    const h = e.hint(s)
+    if (h.kind === 'none') return null
+    const next = h.kind === 'draw' ? e.draw(s) : e.move(s, h.from, h.to)
+    if (!next) return null
+    log.push(h.kind === 'draw' ? { t: 'd' } : { t: 'm', from: h.from, to: h.to })
+    s = next
+  }
+  return e.isWon(s) ? { log, moves: s.moves } : null
 }
 
 /** The right option id for a question, worked out from the badge as a learner would. */

@@ -163,9 +163,10 @@ game and its golden games are unchanged.
 
 Four suits play easier, so a single-service game deals one column more than
 the same tri-service level, which puts it close to the tri-service rate (Trained
-46% against 38%, Standard 23% against 19%, Veteran 10% against 7%). Single-
-service games are practice for now: a leaderboard per service would need its
-own deck id on the run.
+46% against 38%, Standard 23% against 19%, Veteran 10% against 7%). Each
+service has its own leaderboards at 6, 7 and 8 columns (Harry, 20261206); the
+run records what it was played with (`run.play`) and the Worker replays the
+win on that deck.
 
 In Insignia only, a single-service card keeps a small index band with its suit
 symbol, because the suit is part of what decides where it goes.

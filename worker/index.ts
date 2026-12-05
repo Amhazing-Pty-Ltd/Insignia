@@ -17,7 +17,7 @@ import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
 import type { AnswerResult, BestTime, BoardSort, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
-import { isNation, type LabelMode, type Nation } from '../shared/schema'
+import { isNation, isPlay, playName, rankedColumns, type LabelMode, type Nation, type Play } from '../shared/schema'
 import { DECK_VERSION } from '../src/data/deck'
 import { replay } from '../src/game/replay'
 import { LEVELS, explain, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
@@ -30,7 +30,6 @@ type Ctx = Context<{ Bindings: Env; Variables: { user: User } }>
 
 const app = new Hono<{ Bindings: Env; Variables: { user: User } }>()
 
-const COLUMNS = [5, 6, 7]
 const LABEL_MODES: LabelMode[] = ['full', 'abbr', 'insignia']
 const BOARD_SORTS: BoardSort[] = ['time', 'moves', 'mistakes']
 const BOARD_SIZE = 50
@@ -40,6 +39,9 @@ const DECKS: Record<Nation, number> = { au: DECK_VERSION }
 const RANKED_RULES = 'standard'
 /** The nation a request names, or Australia (the v0.1 app names none). */
 const nationOf = (v: unknown): Nation => (isNation(v) ? v : 'au')
+/** What a request plays with, or tri-service (the app before single-service boards names none). */
+const playOf = (v: unknown): Play => (isPlay(v) ? v : 'tri')
+const sizesText = (play: Play): string => `Deal ${rankedColumns(play).join(', ').replace(/, (\d+)$/, ' or $1')} columns for a ${playName(play)} ranked game.`
 /** Seconds of network allowance on top of each question's visible time. */
 const GRACE_SECONDS = 5
 const DAY = 24 * 60 * 60 * 1000
@@ -112,7 +114,7 @@ app.get('/api/me', async (c) => {
     db.prepare('SELECT display_name, country, on_leaderboard FROM profile WHERE user_id = ?').bind(user.id),
     db.prepare("SELECT COUNT(*) AS won FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0").bind(user.id),
     db
-      .prepare("SELECT columns, MIN(duration_ms) AS ms, moves FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND status = 'won' AND too_fast = 0 GROUP BY columns ORDER BY columns")
+      .prepare("SELECT play, columns, MIN(duration_ms) AS ms, moves FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND status = 'won' AND too_fast = 0 GROUP BY play, columns ORDER BY play = 'tri' DESC, play, columns")
       .bind(user.id, nation, DECKS[nation]),
     db.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE user_id = ? ORDER BY issued_at DESC').bind(user.id),
   ])
@@ -155,16 +157,17 @@ app.post('/api/runs', async (c) => {
   const user = c.get('user')
   const b = await body(c)
   const columns = Number(b.columns)
-  if (!COLUMNS.includes(columns)) return c.json({ error: 'Deal 5, 6 or 7 columns.' }, 400)
+  const play = playOf(b.play)
+  if (!rankedColumns(play).includes(columns)) return c.json({ error: sizesText(play) }, 400)
   const db = c.env.DB!
   const t = Date.now()
   const recent = (await db.prepare('SELECT COUNT(*) AS n FROM run WHERE user_id = ? AND issued_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
   if (recent >= 500) return c.json({ error: 'That is a lot of deals for one day. Ranked games will be back tomorrow.' }, 429)
   const nation = nationOf(b.nation)
-  const run: RunIssued = { id: randomToken(12), seed: randomSeed(), columns, nation, deck: DECKS[nation] }
+  const run: RunIssued = { id: randomToken(12), seed: randomSeed(), columns, nation, deck: DECKS[nation], play }
   await db
-    .prepare('INSERT INTO run (id, user_id, seed, columns, issued_at, nation, deck, rules) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
-    .bind(run.id, user.id, run.seed, columns, t, nation, run.deck, RANKED_RULES)
+    .prepare('INSERT INTO run (id, user_id, seed, columns, issued_at, nation, deck, rules, play) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(run.id, user.id, run.seed, columns, t, nation, run.deck, RANKED_RULES, play)
     .run()
   return c.json(run)
 })
@@ -174,6 +177,8 @@ interface BoardFilter {
   nation: Nation
   /** The nation's deck version: wins on an older deck stay in D1 but off the boards. */
   deck: number
+  /** Tri-service or one service: each has its own boards. */
+  play: Play
   columns: number
   country: string | null
   /** Only games whose most helpful card mode was this one. */
@@ -190,8 +195,8 @@ const SORT_KEY: Record<BoardSort, string> = { time: 'r.duration_ms', moves: 'r.m
  * best run under the sort (k), tie-broken by time and then by when it was won.
  */
 function boardQuery(f: BoardFilter): { sql: string; params: unknown[] } {
-  const where = ['r.nation = ?', 'r.deck = ?', "r.rules = 'standard'", "r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
-  const params: unknown[] = [f.nation, f.deck, f.columns]
+  const where = ['r.nation = ?', 'r.deck = ?', 'r.play = ?', "r.rules = 'standard'", "r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
+  const params: unknown[] = [f.nation, f.deck, f.play, f.columns]
   if (f.country) {
     where.push('p.country = ?')
     params.push(f.country)
@@ -250,18 +255,19 @@ app.post('/api/runs/:id', async (c) => {
   const user = c.get('user')
   const db = c.env.DB!
   const run = await db
-    .prepare('SELECT seed, columns, issued_at, status, nation, deck FROM run WHERE id = ? AND user_id = ?')
+    .prepare('SELECT seed, columns, issued_at, status, nation, deck, play FROM run WHERE id = ? AND user_id = ?')
     .bind(c.req.param('id'), user.id)
-    .first<{ seed: number; columns: number; issued_at: number; status: string; nation: string; deck: number }>()
+    .first<{ seed: number; columns: number; issued_at: number; status: string; nation: string; deck: number; play: string }>()
   if (!run) return c.json({ error: 'That ranked game was not found.' }, 404)
   if (run.status !== 'open') return c.json({ error: 'That game has already been recorded.' }, 409)
   // A deal issued before a deck change cannot be replayed on the new deck.
   if (!isNation(run.nation) || run.deck !== DECKS[run.nation]) return c.json({ error: 'That deal was from an older deck. Start a new ranked game.' }, 409)
   const nation: Nation = run.nation
+  const play = playOf(run.play)
   const b = await body(c)
   const labelMode = LABEL_MODES.includes(b.labelMode as LabelMode) ? (b.labelMode as LabelMode) : 'full'
   const hints = Number.isInteger(b.hints) && (b.hints as number) >= 0 ? Math.min(b.hints as number, 100000) : 0
-  const result = replay(run.seed, run.columns, b.log)
+  const result = replay(run.seed, run.columns, b.log, play)
   if (!result.ok) return c.json({ error: `The game could not be checked: ${result.reason}` }, 422)
   if (!result.won) return c.json({ error: 'That game is not finished.' }, 422)
   // The log's mistakes are checked by the replay. The player may claim more
@@ -273,8 +279,8 @@ app.post('/api/runs/:id', async (c) => {
   const ms = t - run.issued_at
   const tooFast = ms < result.state.moves * MIN_MS_PER_MOVE
   const prev = await db
-    .prepare("SELECT MIN(duration_ms) AS ms FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND columns = ? AND status = 'won' AND too_fast = 0")
-    .bind(user.id, nation, run.deck, run.columns)
+    .prepare("SELECT MIN(duration_ms) AS ms FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND play = ? AND columns = ? AND status = 'won' AND too_fast = 0")
+    .bind(user.id, nation, run.deck, play, run.columns)
     .first<{ ms: number | null }>()
   const update = await db
     .prepare("UPDATE run SET status = 'won', finished_at = ?, duration_ms = ?, moves = ?, hints = ?, mistakes = ?, label_mode = ?, too_fast = ? WHERE id = ? AND status = 'open'")
@@ -282,7 +288,7 @@ app.post('/api/runs/:id', async (c) => {
     .run()
   if (update.meta.changes !== 1) return c.json({ error: 'That game has already been recorded.' }, 409)
   if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true, mistakes, hints })
-  const mine = await positionOf(db, user.id, { nation, deck: run.deck, columns: run.columns, country: null, mode: null, clean: false, sort: 'time' })
+  const mine = await positionOf(db, user.id, { nation, deck: run.deck, play, columns: run.columns, country: null, mode: null, clean: false, sort: 'time' })
   return c.json<RunResult>({
     ms,
     moves: result.state.moves,
@@ -296,15 +302,16 @@ app.post('/api/runs/:id', async (c) => {
 
 app.get('/api/leaderboard', async (c) => {
   if (!c.env.DB) return notReady(c)
-  const columns = Number(c.req.query('columns') ?? 6)
-  if (!COLUMNS.includes(columns)) return c.json({ error: 'Choose 5, 6 or 7 columns.' }, 400)
+  const play = playOf(c.req.query('play'))
+  const columns = Number(c.req.query('columns') ?? rankedColumns(play)[1])
+  if (!rankedColumns(play).includes(columns)) return c.json({ error: sizesText(play).replace('Deal', 'Choose') }, 400)
   const country = isCountry(c.req.query('country')) ? c.req.query('country')! : null
   const modeParam = c.req.query('mode') ?? (c.req.query('insignia') === '1' ? 'insignia' : null) // insignia=1: the v0.1 app
   const mode = LABEL_MODES.includes(modeParam as LabelMode) ? (modeParam as LabelMode) : null
   const clean = c.req.query('clean') === '1'
   const sort: BoardSort = BOARD_SORTS.includes(c.req.query('sort') as BoardSort) ? (c.req.query('sort') as BoardSort) : 'time'
   const nation = nationOf(c.req.query('nation'))
-  const filter: BoardFilter = { nation, deck: DECKS[nation], columns, country, mode, clean, sort }
+  const filter: BoardFilter = { nation, deck: DECKS[nation], play, columns, country, mode, clean, sort }
   const db = c.env.DB
   const me = (await sessionUser(c))?.id ?? null
   const { sql, params } = boardQuery(filter)
@@ -315,7 +322,7 @@ app.get('/api/leaderboard', async (c) => {
     if (row) mine = toLeaderRow(row, row.position!, me)
   }
   c.header('Cache-Control', 'no-store')
-  return c.json<Leaderboard>({ nation, deck: DECKS[nation], columns, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
+  return c.json<Leaderboard>({ nation, deck: DECKS[nation], play, columns, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
 })
 
 // ── The rank equivalency test ────────────────────────────────────────────

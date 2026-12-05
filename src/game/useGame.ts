@@ -3,7 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { RunResult } from '../../shared/api'
-import { isRankable, isStandardRules, levelLabelOf, STANDARD_HOUSE_RULES, type GameSetup, type LabelMode } from '../../shared/schema'
+import { isRankable, isStandardRules, levelLabelOf, playName, rankedColumns, STANDARD_HOUSE_RULES, type GameSetup, type LabelMode } from '../../shared/schema'
 import { api, ApiError, clock } from '../lib/api'
 import { loadPendingWin, loadSavedGame, recordGame, saveGame, savePendingWin, setLabelMode, setSetup, type PendingWin } from '../lib/progress'
 import { gameEngine, type GameState, type Source, type Target } from './engine'
@@ -73,9 +73,9 @@ function recordSetup(s: GameSetup): { play: GameSetup['play']; level: GameSetup[
 
 /** Why a setup cannot be ranked, for the deal message. */
 function practiceWhy(s: GameSetup): string {
-  if (s.play !== 'tri') return 'single-service games have no leaderboard yet'
+  if (s.level === 1) return 'Recruit lets any card into an empty column'
   if (!isStandardRules(s.rules)) return 'house rules are on'
-  return 'eight columns has no leaderboard'
+  return `${playName(s.play)} boards are ${rankedColumns(s.play).join(', ')} columns`
 }
 
 interface Past {
@@ -387,7 +387,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
       setDealing(true)
       setMessage({ text: 'Dealing a ranked game…', tone: 'info' })
       api
-        .issueRun(cols)
+        .issueRun(cols, s.play)
         .then((run) => deal(s, run.seed, run.columns, run.id, RANKED_WELCOME))
         .catch((e: unknown) => {
           const why = e instanceof ApiError ? e.message : 'The server did not answer.'

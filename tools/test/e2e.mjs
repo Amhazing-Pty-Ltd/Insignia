@@ -29,7 +29,7 @@ mkdirSync(OUT, { recursive: true })
 // The drive knows the answers the way a player would: from the game's own rules and rank data.
 const bundle = join(tmpdir(), `insignia-oracle-${process.pid}.mjs`)
 await build({ entryPoints: ['tools/test/oracle.ts'], bundle: true, format: 'esm', platform: 'node', outfile: bundle, logLevel: 'error' })
-const { solveDeal, answerFor, newGame, apply, isMistake, pickedUp, SERVICE_INFO } = await import(bundle)
+const { solveDeal, solvePlay, answerFor, newGame, apply, isMistake, pickedUp, SERVICE_INFO } = await import(bundle)
 
 let failures = 0
 function check(ok, what) {
@@ -218,7 +218,7 @@ try {
   await dialog('Every rank is home').waitFor()
   await page.getByText('Verified', { exact: true }).waitFor()
   await settle()
-  check(await page.getByText(/number 1 on the 6-column leaderboard/).isVisible(), 'the win dialog shows the verified place')
+  check(await page.getByText(/number 1 on the 6-column tri-service leaderboard/).isVisible(), 'the win dialog shows the verified place')
   await shot('3-ranked-win')
 
   // ── The leaderboard ──
@@ -327,15 +327,45 @@ try {
   check(missing.status() === 404, 'an unknown certificate is a 404')
   await certPage.close()
 
-  // ── The account lists the certificate; deleting removes everything ──
+  // ── Single-service boards: a Navy win goes on the Navy board, nowhere else ──
   await page.keyboard.press('Escape')
   await dialog('Rank test').waitFor({ state: 'detached' })
+  {
+    const req = page.request
+    check((await req.post(`${BASE}/api/runs`, { data: { columns: 5, play: 'navy', nation: 'au' } })).status() === 400, 'a Navy ranked deal refuses 5 columns (its boards are 6, 7 and 8)')
+    let navyRun = null
+    let navyWin = null
+    for (let tries = 0; !navyWin && tries < 40; tries++) {
+      navyRun = await (await req.post(`${BASE}/api/runs`, { data: { columns: 7, play: 'navy', nation: 'au' } })).json()
+      navyWin = solvePlay(navyRun.play, navyRun.seed, navyRun.columns)
+    }
+    check(navyRun?.play === 'navy' && !!navyWin, `the server deals a Navy ranked game (${navyWin?.moves} moves)`)
+    // Hands need time: a win faster than 250 ms a move stays off the boards.
+    await page.waitForTimeout(navyWin.moves * 250 + 500)
+    const result = await (await req.post(`${BASE}/api/runs/${navyRun.id}`, { data: { log: navyWin.log, labelMode: 'abbr', hints: 0, mistakes: 0 } })).json()
+    check(result.position === 1 && !result.tooFast, `the Navy win is checked by replay on the Navy deck (position ${result.position})`)
+    const navyBoard = await (await fetch(`${BASE}/api/leaderboard?nation=au&play=navy&columns=7`)).json()
+    const triBoard = await (await fetch(`${BASE}/api/leaderboard?nation=au&columns=7`)).json()
+    check(navyBoard.play === 'navy' && listed(navyBoard) && !listed(triBoard), 'it is on the Navy 7-column board and not the tri-service one')
+    await menuItem('Leaderboard')
+    await dialog('Leaderboard').waitFor()
+    await dialog('Leaderboard').getByRole('radiogroup', { name: 'Services' }).getByText('Navy', { exact: true }).click()
+    await dialog('Leaderboard').getByRole('radiogroup', { name: 'Deal' }).getByText('7 columns', { exact: true }).click()
+    await page.getByRole('table', { name: 'Leaderboard' }).getByRole('row').filter({ hasText: 'Edith E2E' }).waitFor()
+    check(true, 'the leaderboard window shows the Navy board')
+    await settle()
+    await shot('4c-navy-board')
+    await page.keyboard.press('Escape')
+    await dialog('Leaderboard').waitFor({ state: 'detached' })
+  }
+
+  // ── The account lists the certificate; deleting removes everything ──
   await page.getByRole('button', { name: 'Account: Edith Example', exact: true }).click()
   await dialog('Account').waitFor()
   await page.getByText('Verified record').waitFor()
   await settle()
   check(await page.getByRole('link', { name: 'Rank equivalency: deck ranks' }).isVisible(), 'the account lists the certificate')
-  check(await page.getByText(/^1 ranked win\. Best: 6 columns/).isVisible(), 'the account shows the verified record')
+  check(await page.getByText(/^2 ranked wins\. Best: 6 columns: .*, Navy 7 columns: /).isVisible(), 'the account shows the verified record, tri-service first, then Navy')
   const certRow = page.locator('.cert-row').first()
   const [rowBox, copyBox] = [await certRow.boundingBox(), await certRow.getByRole('button', { name: /^Copy link/ }).boundingBox()]
   check(rowBox.x + rowBox.width - (copyBox.x + copyBox.width) < 2, 'the copy button sits at the end of the certificate row')
