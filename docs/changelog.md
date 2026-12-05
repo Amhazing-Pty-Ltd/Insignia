@@ -5,6 +5,20 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
+### Added
+
+- Version numbers, starting at v0.1.0. Settings shows the version beside the
+  build stamp, the dev ribbon reads "DEV · v0.1.0 · <sha>", and
+  `/api/health` carries `version`. The number lives in `shared/version.ts`
+  and a unit test keeps it equal to `package.json`; it moves only on a cut.
+
+### Changed
+
+- Cards wear a neutral stone frame with the service colour as a band across
+  the top, instead of a frame in the service colour. The Air Force's light
+  blue frame read as one more rank stripe, worst under a Flying Officer's
+  single pale-blue lace (Harry chose the neutral frame, 20261205).
+
 ### Changed
 
 - The deck grows to fifteen cards a suit, 45 in all, numbered A, 2 … 12, J, Q,

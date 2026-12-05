@@ -28,7 +28,7 @@ export function CardFace({ card, mode, compact, orientation, covered = false }: 
   const svc = SERVICE_INFO[card.service]
   const upright = orientation === 'vertical' && !covered
   return (
-    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ borderColor: svc.colour }}>
+    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ '--svc': svc.colour } as CSSProperties}>
       {mode !== 'insignia' && (
         <div className="face-index">
           {mode === 'full' && (

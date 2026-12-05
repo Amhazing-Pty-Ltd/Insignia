@@ -13,6 +13,7 @@
 // Everything here is for players who sign in.
 
 import { Hono, type Context } from 'hono'
+import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
 import type { AnswerResult, BestTime, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
@@ -59,6 +60,7 @@ app.get('/api/health', (c) =>
   c.json<Health>({
     ok: true,
     app: 'insignia',
+    version: APP_VERSION,
     env: c.env.APP_ENV,
     accounts: accountsReady(c.env),
     google: accountsReady(c.env) && googleReady(c.env),

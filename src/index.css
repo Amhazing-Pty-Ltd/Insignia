@@ -13,6 +13,7 @@
   --select: #ffd43b;
   --target: #69db7c;
   --hint: #74c0fc;
+  --frame: #cfc9b6;
   color-scheme: light dark;
 }
 
@@ -238,7 +239,11 @@ body {
   height: 100%;
   box-sizing: border-box;
   overflow: hidden;
-  border: max(2px, calc(var(--cw) * 0.035)) solid;
+  /* A neutral frame, with the service colour as a band across the top. A
+     coloured frame read as an extra stripe: the RAAF's light blue sat right
+     under a Flying Officer's pale-blue lace (Harry, 20261205). */
+  border: max(2px, calc(var(--cw) * 0.025)) solid var(--frame);
+  border-top: max(3px, calc(var(--cw) * 0.045)) solid var(--svc, var(--frame));
   border-radius: inherit;
   background: var(--card);
   box-shadow: 0 1px 3px rgb(0 0 0 / 40%);
@@ -303,11 +308,17 @@ body {
   height: calc(var(--cw) * 0.66);
 }
 
+/* Small cards: a thinner service band and a slightly shorter index, so a
+   covered card's sideways board still ends inside its peek. */
+.face.is-compact {
+  border-top-width: max(2px, calc(var(--cw) * 0.035));
+}
+
 .face.is-compact .face-index {
   /* Less room beside the bigger badge on small cards: fit tighter. */
   --abbr-max: 0.2;
   --abbr-fit: 0.68;
-  height: calc(var(--cw) * 0.26);
+  height: calc(var(--cw) * 0.25);
   font-size: calc(var(--cw) * 0.2);
 }
 
@@ -514,6 +525,7 @@ body {
   color: #fff;
   font: 700 11px/1.4 ui-monospace, monospace;
   letter-spacing: 1px;
+  white-space: nowrap;
 }
 
 /* ── Accessibility ───────────────────────────────────────────────────── */

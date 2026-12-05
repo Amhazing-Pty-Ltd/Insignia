@@ -1,6 +1,7 @@
 import { Anchor, Button, Group, SegmentedControl, Stack, Text, Title } from '@mantine/core'
 import type { ReactElement } from 'react'
 import { COLUMN_OPTIONS, LABEL_MODES, ORIENTATIONS, type Columns, type LabelMode, type Orientation } from '../../shared/schema'
+import { APP_VERSION } from '../../shared/version'
 import { BUILD_DATE, BUILD_SHA, BUILD_SHORT } from '../lib/env'
 import { setColumns, setLabelMode, setOrientation, useSettings, useStats } from '../lib/progress'
 
@@ -86,7 +87,7 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
         </Anchor>
         .{' '}
         <span title={BUILD_SHA}>
-          build {BUILD_SHORT} · {BUILD_DATE}
+          v{APP_VERSION} · build {BUILD_SHORT} · {BUILD_DATE}
         </span>
       </Text>
     </Stack>

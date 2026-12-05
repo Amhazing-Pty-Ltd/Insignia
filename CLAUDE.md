@@ -22,6 +22,10 @@ Address the user as "mate" at least once in every reply (the context canary).
 - **No pull requests, ever.** Integrate by merge or fast-forward on the command
   line.
 - Big features go on `feature/<name>` off `dev`.
+- **Versions** start at v0.1.0 (Harry, 20261205). The number lives in
+  `package.json` and `shared/version.ts` (a test keeps them equal) and moves
+  only on a cut: bump both, consolidate the changelog under `[x.y.z]`, commit
+  `Release vx.y.z`, ff, then tag (or a release branch if tags are blocked).
 
 ## Current state (20261204)
 

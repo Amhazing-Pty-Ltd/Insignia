@@ -39,7 +39,7 @@ try {
     // with accounts switched off, so the run needs no Worker; tools/test/e2e.mjs covers accounts.
     await ctx.route('**/api/**', (route) =>
       route.request().url().endsWith('/api/health')
-        ? route.fulfill({ json: { ok: true, app: 'insignia', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.1.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
         : route.fulfill({ status: 404, json: { error: 'Not found' } }),
     )
     const errors = []
@@ -77,6 +77,17 @@ try {
         .map((f) => f.closest('[aria-label]')?.getAttribute('aria-label')),
     )
     check(shortBoards.length === 0, `${view.name}: uncovered boards fill their cards${shortBoards.length ? `: ${shortBoards.join('; ')} fall short` : ''}`)
+
+    // Only the top edge of a card carries the service colour: a coloured side or
+    // foot read as one more rank stripe (the RAAF's light blue under a Flying
+    // Officer's lace). The other three edges are the same neutral frame.
+    const framed = await page.evaluate(() => {
+      const faces = [...document.querySelectorAll('.card:not(.is-down) .face')]
+      const edges = new Set(faces.flatMap((f) => { const cs = getComputedStyle(f); return [cs.borderLeftColor, cs.borderRightColor, cs.borderBottomColor] }))
+      const tops = new Set(faces.map((f) => getComputedStyle(f).borderTopColor))
+      return { edges: [...edges], tops: tops.size }
+    })
+    check(framed.edges.length === 1 && framed.tops >= 2, `${view.name}: cards wear a neutral frame with a service band on top (${framed.edges.join(', ')}; ${framed.tops} top colours)`)
 
     // A hovered toolbar icon must stay visible against its hover background
     // (light mode once painted a near-white wash behind a near-white icon).
@@ -205,7 +216,7 @@ try {
             const r = board.getBoundingClientRect()
             const pad = parseFloat(getComputedStyle(board).paddingBottom) || 0
             const shown = card.top + card.height * peek
-            if (r.bottom - pad > shown + 1) out.push(face.closest('[aria-label]')?.getAttribute('aria-label'))
+            if (r.bottom - pad > shown + 1) out.push(`${face.closest('[aria-label]')?.getAttribute('aria-label')} +${(r.bottom - pad - shown).toFixed(1)}px`)
           }
           return out
         },

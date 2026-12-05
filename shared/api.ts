@@ -10,6 +10,8 @@ export type { Action, Level, LevelInfo, QuestionView }
 export interface Health {
   ok: boolean
   app: 'insignia'
+  /** The app version, e.g. 0.1.0 (shared/version.ts). */
+  version: string
   env: string
   /** Accounts work here: a database and an auth secret are configured. */
   accounts: boolean
