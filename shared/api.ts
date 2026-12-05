@@ -2,7 +2,7 @@
 
 import type { Action } from '../src/game/replay'
 import type { Level, LevelInfo, QuestionView } from '../src/quiz/quiz'
-import type { LabelMode } from './schema'
+import type { LabelMode, Nation } from './schema'
 
 export type { Action, Level, LevelInfo, QuestionView }
 
@@ -60,6 +60,9 @@ export interface RunIssued {
   id: string
   seed: number
   columns: number
+  nation: Nation
+  /** The deck version the deal is from. */
+  deck: number
 }
 
 /** POST /api/runs/:id → submit a win. */
@@ -102,6 +105,10 @@ export type BoardSort = 'time' | 'moves' | 'mistakes'
 
 /** GET /api/leaderboard?columns=6&country=AU&mode=insignia&clean=1&sort=moves */
 export interface Leaderboard {
+  /** One board per nation (Harry, 20261205). */
+  nation: Nation
+  /** Only wins on this deck version: the nation's current deck. */
+  deck: number
   columns: number
   country: string | null
   /** Only games whose most helpful card mode was this one; null for every mode. */
