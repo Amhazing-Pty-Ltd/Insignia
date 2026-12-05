@@ -1,0 +1,270 @@
+# Plan: a standard engine with a deck per nation (v0.2 onwards)
+
+Status: **proposed** (20261205). Harry's brief: standardise the engine so the
+community can use it for custom solitaire, then offer the game for each
+nation, starting with Canada and the UK. Each nation gets its own URL (`/au`,
+`/uk`, `/ca`) and the player picks a default. The research behind every rank
+pairing lives in a folder per country. An advanced mode with variant rules
+(draw three, any card into an empty column) sits outside the leaderboard. Results count mistakes as a metric.
+
+The decisions only Harry can make are listed at the end.
+
+## Where the code stands (v0.1.0)
+
+The rules are already pure TypeScript with no React (`src/game/engine.ts`,
+371 lines, tested by 300 seeded playouts), so this is a refactor rather than a
+rewrite. What ties the engine to Australia:
+
+| Coupling | Where | Fix |
+|---|---|---|
+| Services are a fixed union `'navy' \| 'army' \| 'raaf'` | `src/insignia/spec.ts`, `replay.ts`, `GameState.foundations` | Suits come from the deck; foundations become a record keyed by suit id |
+| One global deck (`DECK`, `TOP_VALUE`, `cardDef`) | `src/data/deck.ts`, imported by the engine | The engine takes a `Deck` argument |
+| English explanations name ADF ranks and say "four-star officer" | `canMove`, hint text | The deck supplies names and labels; the engine builds sentences from them |
+| Insignia spec kinds are ADF parts (`raaf-lace`, Commonwealth arms) | `spec.ts`, `Insignia.tsx`, `parts.tsx` | Shared primitives plus per-nation emblems |
+| Rules are fixed (draw one, unlimited passes, top card only into an empty column) | `engine.ts` | A `Rules` object, with `STANDARD_RULES` as the default |
+| Codes are the ADF's own (E-2 … O-10) | `src/data/ranks.ts` | Each nation keeps its own codes for display and adds a NATO code (STANAG 2116, OR-1 … OF-10) for cross-nation comparison |
+
+One gap to fix along the way: the `run` table records no deck version, so on
+the leaderboard, wins from the old 39-card deck sit beside wins from the
+45-card deck. Migration 0003 adds `nation`, `deck` and `rules` to `run`. The
+leaderboard then filters on all three.
+
+## Target shape
+
+```
+engine/                 pure rules, no React, no nation data (the community package)
+  types.ts              Deck, Suit, CardDef, Rules, GameState, Action
+  engine.ts             newGame(deck, rules, seed, columns), canMove, move, draw, hint, autoFinish
+  replay.ts             replay(deck, rules, seed, columns, log)
+  conformance.ts        the test suite every deck must pass
+modules/                one folder per deck: config, art, research (see "The community engine")
+  au/  uk/  ca/  _template/
+src/                    the app: picks a module from the URL, renders it
+```
+
+**The module contract** (`Module` in `engine/types.ts`, loaded from each
+module's config files):
+
+- `id` (`au`, `uk`, `ca`), `name`, `suits` (for us, services: id, name, short
+  name, colour), the cards (one per suit per value), `deckVersion`.
+- Any number of suits (two or more) and any number of values. Australia has
+  three suits and 15 values. Faces are generated: A, 2 … n, J, Q, K.
+- The conformance suite checks:
+  - every row has exactly one rank from each service;
+  - no rank appears twice;
+  - NATO codes never fall as the value rises;
+  - every insignia spec renders;
+  - a run of seeded hint-bot playouts conserves the deck and wins some games.
+  A new nation passes that suite before it ships.
+
+**Determinism is the hard requirement.** An Australian seed must deal the same
+45 cards in the same order after the refactor, or every open ranked run and
+every replay check breaks. The test for it: record about 20 real AU games as
+action logs before the refactor, then assert that the refactored engine
+replays each one to the same final state.
+
+## URLs and the default nation
+
+- `/au`, `/uk`, `/ca` load that nation's deck. `not_found_handling:
+  single-page-application` already serves the SPA on any path, so this needs no
+  Worker routes.
+- `/` goes to the player's default nation, chosen in this order:
+  1. the saved setting on the device;
+  2. the setting on their account, if signed in;
+  3. a suggestion from `request.cf.country`, which the Worker reads with no
+     lookup and stores nothing;
+  4. otherwise `/au`.
+- Settings gets a "Nation" control. Picking one updates the device and the
+  account, and moves the player to that URL.
+- Device data (saved game, stats) is keyed per nation. The current data
+  migrates under `au`, so nobody loses a save.
+- The UK's ISO code is `GB`, but the path is `/uk` (Harry's call). `/gb`
+  redirects to it.
+
+## Advanced rules (never ranked)
+
+`Rules` starts with these, each with a default that matches today's game:
+
+| Rule | Standard | Variants |
+|---|---|---|
+| Cards turned from the stock | 1 | 3 (only the top card of the three plays) |
+| Passes through the stock | unlimited | 1, 3 |
+| What may fill an empty column | the top rank (the King) only | any card or run |
+| Service piles | build up from the Ace | (later) allow cards back down to the table |
+
+- Settings gets an **Advanced rules** section with presets ("Standard", "Draw
+  three", "Relaxed": any card into an empty column) and the individual switches.
+- When any rule differs from Standard, the game is unranked: the Ranked button
+  explains why, and the Worker replays a submitted win with `STANDARD_RULES` and
+  nothing else. A forged client can't rank a relaxed game.
+- Hints, auto-finish and the hint bot all take `Rules`. The win-rate table in
+  `docs/design.md` gains a row per preset (300 deals each), so we know what
+  "Relaxed" really does to the odds.
+- Draw three needs a fanned waste in the UI. It is the only rule that changes
+  the table layout.
+
+## Research per country
+
+`modules/<id>/research.md` is where every card design and pairing gets
+justified, in the same form as Australia's: sources with dates, the
+equivalence table, the deck rows, and every ruling by Harry with its date. A
+rank changes only with a source, which is the rule Australia already follows.
+
+Questions the research has to settle before a deck is drawn (these are open
+questions, not findings):
+
+**United Kingdom** (Royal Navy, British Army, Royal Air Force)
+- The RAF's other ranks were restructured in the 2020s (Air Specialist
+  classes replacing Aircraftman and Leading Aircraftman, if memory serves).
+  Confirm against raf.mod.uk.
+- How many rows a 3-suit deck supports. The Army has OR-3 (Lance Corporal) and
+  OR-7 (Staff Sergeant); the RN and RAF may have no rank at one of those
+  levels, which is the problem Australia's E-3 had.
+- Officer pairs at OF-1: the Army has 2Lt and Lt, the RAF Plt Off and Fg Off,
+  the RN Midshipman and SLt. One row or two?
+- Crown: the Tudor Crown, as for Australia. Confirm the MOD's rollout.
+- Whether Royal Marines join as a fourth suit (the engine allows it; the game
+  gets harder).
+
+**Canada** (Royal Canadian Navy, Canadian Army, Royal Canadian Air Force)
+- The Army and RCAF share most rank names (Corporal, Sergeant, Captain), so
+  the cards tell them apart by insignia and colour alone. Check that the
+  "another service" rule still teaches something there.
+- Recent changes to confirm: the RCN's NCM rank titles (Sailor First Class and
+  so on), the RCAF's Aviator, and restored Army pips and RCAF braid.
+- Crown: Canada adopted its own Royal Crown design in 2023. Confirm it and how
+  it appears on rank insignia.
+- Master Corporal is an appointment rather than a rank. Decide whether it gets
+  a card.
+
+**Every nation: emblem use.** Crowns and national arms are protected emblems
+in all three countries. Our boards are original vector drawings, but each
+`research.md` should record the guidance on using those emblems, and anything
+uncertain goes to Harry before the deck ships. (This is triage, not legal
+advice.)
+
+## Mistakes as a metric
+
+Harry's ask (20261205): results should count the mistakes a player makes.
+In a game built to teach rank, a mistake is the most useful number there is.
+
+- **What counts as a mistake**: a move the engine refuses (wrong service, or
+  not exactly one rank down). The engine already explains each refusal, so
+  only the counting is new. Tapping a card and then cancelling is not a
+  mistake. Hints stay a separate count, as they are now.
+- **Recorded in the action log** as a new action, `{ t: 'x', from, to }`.
+  The Worker's replay checks that each recorded mistake really was illegal at
+  that point. So nobody can be charged a mistake they didn't make, and a log
+  can't be padded to look like learning.
+- **Honest limit**: the client chooses what to send, so a forged client can
+  leave its mistakes out. The server can prove each recorded mistake is real,
+  but not that every mistake was recorded. So the leaderboard keeps ranking on
+  time, and shows mistakes (with hints) beside it as an accuracy column,
+  rather than ranking on a number we can't verify. A "clean wins" board (no
+  hints, no mistakes) is possible later, with that caveat on it.
+- **Where it shows**: the win screen ("Won in 4:12, 96 moves, 3 mistakes"),
+  device stats (average mistakes per game, trending down), the run record
+  (`run.mistakes`, in migration 0003), and the account page.
+- **The teaching payoff**: each mistake names the pair of ranks involved, so
+  the app can say which equivalences a player keeps getting wrong ("you put a
+  Lieutenant on a Flight Lieutenant 4 times") and offer a rank test weighted
+  to those pairs. That's the bridge between the game and the certificate.
+- Works for every module and every rule set: the engine owns the refusal, so
+  a community deck gets mistake counts for free.
+
+## The community engine: clone, configure, play
+
+Harry's model (20261205) works like WordPress plugins. Someone clones the repo
+(or presses GitHub's "Use this template"), drops a deck module into a folder,
+and has their own solitaire game without touching the engine. So the engine
+reads **modules**, and a module is mostly **config files plus artwork**, not
+code.
+
+**A module is a folder** in `modules/` (Australia, the UK and Canada are just
+the first three):
+
+```
+modules/au/
+  module.json        id, name, URL path, suits (name, short name, colour),
+                     card faces, deck version, default rules, licence, author
+  cards.csv          one line per card: value, suit, name, abbreviation,
+                     code, artwork  (a spreadsheet anyone can edit)
+  ranks.json         ranks that are not in the deck (the rank guide's "all ranks")
+  art/               one SVG per card (or a spec the built-in renderer draws)
+  quiz.json          optional: test questions and levels
+  research.md        sources and rulings that justify the cards
+  README.md          what it is, who made it
+```
+
+- **Drop-in discovery.** The app finds every `modules/*/module.json` at build
+  time (Vite `import.meta.glob`). A new folder gets its own URL (`/<id>`) and
+  shows up in the module picker. No registry file needs editing, so modules
+  never collide.
+- **Validated config.** A JSON Schema for `module.json` and a checker
+  (`npm run module:check <id>`) run the conformance suite: every value has one
+  card per suit, artwork files exist, codes never fall, and seeded playouts
+  win sometimes. It prints errors a non-programmer can act on.
+- **Artwork two ways.** A module can supply plain SVG files (any artist, any
+  theme), or use the built-in insignia renderer through a spec in `cards.csv`
+  (what AU, the UK and Canada do). So the same engine can run a military deck,
+  a football-league deck or a periodic-table deck.
+- **Rules from config.** `module.json` can set default rules (draw three, any
+  card into an empty column). The leaderboard only ever ranks Standard rules.
+- **Starter kit.** `npm run module:new <id>` copies `modules/_template/`, a
+  four-suit, ten-value example deck with comments in every file, so a
+  newcomer starts from something that already plays.
+- **Code stays optional.** A module may add a `module.ts` for custom insignia
+  parts or rule hooks, but a config-only module must be enough for a complete
+  game. Hooks are a later step, once a real module needs one.
+- **Hosting their copy.** `docs/modules.md` walks through clone → `module:new` →
+  edit the CSV and art → `npm run dev` → deploy to their own Cloudflare account
+  (`wrangler deploy`, the free tier is enough). Accounts and the leaderboard are
+  optional: with no D1 configured the game runs fully offline as it does now.
+- The engine core (`engine/`) imports nothing from `src/` or `modules/`. A
+  test that greps the imports (like `worker/entry.test.ts`) keeps it that way,
+  so a clone can take engine updates with a `git pull` and keep its modules.
+- Before the repo or a template goes public, grep the code for personal
+  details (the md-claude rule for public repos), and keep secrets, Harry's
+  Worker names and the Amhazing D1 ids out of the template's config.
+
+## Phases
+
+Each phase lands on `dev` behind the usual checks (lint, unit tests, shots,
+e2e against `wrangler dev`, looking at the screenshots), and Harry reviews the
+dev site before "ff".
+
+| Version | Scope | Done when |
+|---|---|---|
+| **v0.2.0** Engine and Australia as a module | `engine/` extracted; AU moved into `modules/au/` as config files with its research; `Rules` with Standard only; `/au` URL and `/` redirect; device data keyed per nation; mistakes counted, logged and replayed; migration 0003 (`run.nation`, `run.deck`, `run.rules`, `run.mistakes`, `profile.nation`, `rank_test.nation`, `certificate.nation`, all defaulting to `au`, safe under v0.1 code); leaderboard filters on deck version | The 20 recorded AU games replay byte-identically; the conformance suite passes for AU; nothing visible changes except the URL and a Nation setting with one option |
+| **v0.3.0** Advanced rules | Draw three, pass limits, any card into an empty column; presets; fanned waste; unranked gating in the app and the Worker; win-rate table per preset | The Worker refuses a relaxed-rules win; shots photograph draw three on all three viewports |
+| **v0.4.0** United Kingdom | `modules/uk/` research, ranks, insignia, deck; `/uk`; per-nation leaderboard and rank test | Research reviewed by Harry; conformance suite and the rank sheets checked by eye |
+| **v0.5.0** Canada | `modules/ca/` likewise; Canadian Royal Crown part | As for the UK |
+| **v0.6.0** Community release | `modules/_template/`, `module:new` and `module:check`, `docs/modules.md`, the import-boundary test, licence per Harry's decisions | A fresh clone builds and deploys a non-military toy deck from the docs alone, with no engine edits |
+
+The UK goes before Canada: its structure and crown are closest to Australia's,
+so it tests the module contract with the fewest new insignia parts. Canada
+then tests a shared rank vocabulary and a new crown.
+
+## Decisions for Harry
+
+1. **Public repo and licence**: the clone-and-configure model needs a public
+   repo. Either make Insignia public, or split it into a public template
+   (`engine/` + `modules/_template/` + docs) with Insignia as our own copy of it.
+   I'd suggest the split: our accounts, Worker names and D1 ids stay private,
+   and the template stays clean. For the licence I'd suggest MIT for the code,
+   and CC BY 4.0 for our research and rank data so people credit the work.
+2. **Community modules coming back to us**: we never use PRs, but an outsider
+   sharing a module would. Options: a public list of community modules that
+   link to the authors' own repos (nothing merges into ours), issues only (we
+   do the work), or fork PRs to the public template as the one exception.
+3. **Order**: UK then Canada (my suggestion), or both in one version.
+4. **Royal Marines, and other fourth services**: in or out for v0.4?
+5. **Leaderboards**: one per nation (my suggestion), or one combined board with
+   a nation filter?
+6. **Mistakes on the leaderboard**: shown beside the time (my suggestion), or
+   also a separate "clean wins" board, knowing the server can't prove a
+   client reported every mistake?
+7. **Certificates**: one per nation's test, or later a cross-nation
+   equivalence test using the NATO codes (for example "which RAF rank equals an
+   Australian Army Major?"). The NATO codes make the second possible; it would
+   be a nice v0.7.
