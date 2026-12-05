@@ -96,6 +96,31 @@ The unit tests re-run a 300-deal playout at the default size on every
 `npm test` and expect more than 45 wins (67 with the 45-card deck; 88 with the 39-card one), so a rule
 change that makes the game unwinnable fails the build.
 
+### Four suits (measured 20261205, for the UK's Royal Marines)
+
+The same bot, 1,000 deals each, on a toy deck of 15 values a suit. With three
+suits the toy deck scores exactly what the Australian deck does, so it is a
+fair stand-in for a deck that does not exist yet.
+
+| Columns | 3 suits (AU) | 4 suits |
+|---|---|---|
+| 5 | 43% | 77% |
+| 6 | 22% | 58% |
+| 7 | 7% | 39% |
+| 8 | 2% | 16% |
+
+A fourth suit makes the game far easier: every card has three suits to go on
+instead of two, and 60 cards leave more of the deck in the stock. On the
+Australian sizes a UK game would be a walkover at Recruit and easy at
+Standard. Shifting a column puts it back in the same range: 6 / 7 / 8 columns
+give 58% / 39% / 16% against Australia's 43% / 22% / 7%. So a deck should name
+its own deal sizes (a decision for Harry before v0.4).
+
+Eight columns fit every phone, with smaller cards: 43 px wide on a 390 px
+phone and 35 px on a 320 px one, under the 40 px the table otherwise keeps as
+a minimum. The layout gives the minimum up before it lets a card fall off the
+edge (`src/ui/layout.ts`).
+
 ## Learning design
 
 - **Label modes** fade the help: Training shows names, codes, card values and
