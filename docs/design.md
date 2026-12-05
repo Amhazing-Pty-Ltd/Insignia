@@ -2,35 +2,50 @@
 
 ## The deck
 
-Three suits, one per service: Navy (RAN), Army and Air Force (RAAF). Thirteen
-cards per suit, 39 in all. Each card value is one ADF equivalence code, so the
-Ace of every suit is the same level of seniority, and so on up to the King.
+Three suits, one per service: Navy (RAN), Army and Air Force (RAAF). Fifteen
+cards per suit, 45 in all, numbered A, 2 … 12, J, Q, K. Each card value is one
+row of equivalent ranks, so the Ace of every suit is the same level of
+seniority, and so on up to the King.
 
 | Card | Code | Navy | Army | Air Force |
 |---|---|---|---|---|
-| A | E-5 | Leading Seaman | Corporal | Corporal |
-| 2 | E-6 | Petty Officer | Sergeant | Sergeant |
-| 3 | E-8 | Chief Petty Officer | Warrant Officer Class 2 | Flight Sergeant |
-| 4 | E-9 | Warrant Officer | Warrant Officer Class 1 | Warrant Officer |
-| 5 | O-2 | Sub Lieutenant | Lieutenant | Flying Officer |
-| 6 | O-3 | Lieutenant | Captain | Flight Lieutenant |
-| 7 | O-4 | Lieutenant Commander | Major | Squadron Leader |
-| 8 | O-5 | Commander | Lieutenant Colonel | Wing Commander |
-| 9 | O-6 | Captain | Colonel | Group Captain |
-| 10 | O-7 | Commodore | Brigadier | Air Commodore |
+| A | E-2 | Seaman | Private | Aircraftman |
+| 2 | E-3 (Army E-4) | Able Seaman | Lance Corporal | Leading Aircraftman |
+| 3 | E-5 | Leading Seaman | Corporal | Corporal |
+| 4 | E-6 | Petty Officer | Sergeant | Sergeant |
+| 5 | E-8 | Chief Petty Officer | Warrant Officer Class 2 | Flight Sergeant |
+| 6 | E-9 | Warrant Officer | Warrant Officer Class 1 | Warrant Officer |
+| 7 | O-2 | Sub Lieutenant | Lieutenant | Flying Officer |
+| 8 | O-3 | Lieutenant | Captain | Flight Lieutenant |
+| 9 | O-4 | Lieutenant Commander | Major | Squadron Leader |
+| 10 | O-5 | Commander | Lieutenant Colonel | Wing Commander |
+| 11 | O-6 | Captain | Colonel | Group Captain |
+| 12 | O-7 | Commodore | Brigadier | Air Commodore |
 | J | O-8 | Rear Admiral | Major General | Air Vice-Marshal |
 | Q | O-9 | Vice Admiral | Lieutenant General | Air Marshal |
 | K | O-10 | Admiral | General | Air Chief Marshal |
+
+### The two junior rows (added 20261205, Harry's ask)
+
+The deck first started at E-5, because below it the services do not line up
+cleanly. Harry asked for the Private and Able ranks, so two rows were added:
+
+- **A, E-2: Seaman, Private, Aircraftman.** A true three-way row. None of the
+  three wears a rank badge, so a blank board is an Ace in every service.
+- **2: Able Seaman, Lance Corporal, Leading Aircraftman.** Able Seaman and
+  Leading Aircraftman are E-3. The Army has no E-3 rank: Defence's pay table
+  sets "Private Proficient" beside them at E03, but that is a pay point with no
+  badge, so it would look exactly like the Army's Ace. Defence's
+  skill-recognition guide lists Lance Corporal as the Able Seaman and Leading
+  Aircraftman equivalent, and it has its own badge (one chevron, like Leading
+  Aircraftman), so it takes the Army's 2 though it is coded E-4. Ruling: Harry,
+  20261205. The rank guide's "In the deck" view shows this row together and
+  says "E-3 (Army E-4)"; "All ranks" keeps every rank at its own code.
 
 ### What is left out, and why
 
 A card value needs a rank in all three services, or one suit has a hole in it.
 
-- **E-2 to E-4** (Seaman, Able Seaman, Private, Lance Corporal, Aircraftman,
-  Leading Aircraftman): the services do not line up cleanly here. The Navy and
-  Air Force have no E-4, and Able Seaman and Leading Aircraftman sit at E-3 while
-  Lance Corporal is E-4. Starting the deck at E-5 keeps every row a true
-  three-way equivalence.
 - **E-7** (Staff Sergeant): Army only, and no longer promoted to.
 - **E-10** (Warrant Officer of the Navy, RSM of the Army, Warrant Officer of the
   Air Force): appointments held by one person at a time, not ranks a learner
@@ -65,18 +80,20 @@ A greedy hint-following bot played 1,000 random deals at each column count
 
 | Columns | Bot wins | Rate | Name in Settings |
 |---|---|---|---|
-| 5 | 472 | 47% | Recruit |
-| 6 | 251 | 25% | Standard (default) |
-| 7 | 90 | 9% | Veteran |
+| 5 | 431 | 43% | Recruit |
+| 6 | 215 | 22% | Standard (default) |
+| 7 | 72 | 7% | Veteran |
 
-Seven columns is classic Klondike's layout, but with only 39 cards it buries
-most of the deck face down (28 dealt, 11 in the stock) and the bot won fewer
-than one game in ten. Six columns deals 21 cards and leaves 18 in the stock. A
+Measured again on 20261205 for the 45-card deck (the 39-card deck gave 47%,
+25% and 9%). Seven columns is classic Klondike's layout, but with only 45 cards
+it buries most of the deck face down (28 dealt, 17 in the stock) and the bot
+won fewer than one game in ten. Six columns deals 21 cards and leaves 24 in the
+stock. A
 person plays better than the greedy bot, so real win rates should be higher;
 the measurement is for comparing settings, not a promise.
 
 The unit tests re-run a 300-deal playout at the default size on every
-`npm test` and expect more than 45 wins (88 at the time of writing), so a rule
+`npm test` and expect more than 45 wins (67 with the 45-card deck; 88 with the 39-card one), so a rule
 change that makes the game unwinnable fails the build.
 
 ## Learning design
@@ -93,7 +110,7 @@ change that makes the game unwinnable fails the build.
   because they are the move that tests whether the player knows equivalence
   rather than order within one service.
 - **The Rank guide** lines every rank up by code, with insignia, abbreviation,
-  description and notes, plus a Cards view showing all 39 faces as they look in
+  description and notes, plus a Cards view showing all 45 faces as they look in
   play.
 
 ## Card face
@@ -114,8 +131,8 @@ by the border colour.
 
 1. Domain: the brief said `Insignia.amazing.com`; the build assumes
    `insignia.amhazing.com`.
-2. Deck range: E-5 to O-10 (above). Should junior ranks (E-2 to E-4) appear in
-   a variant, or officer cadets as a "Joker"?
+2. Deck range: settled 20261205, E-2 to O-10 with Lance Corporal as the Army's
+   2 (above). Officer cadets as a "Joker" is still open.
 3. Coat of Arms and Defence insignia: check whether permission is needed before
    public release (not legal advice).
 4. Audience: ADF Cadets, recruits, families, defence industry? It changes the

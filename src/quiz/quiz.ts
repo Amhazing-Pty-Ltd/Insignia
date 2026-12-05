@@ -6,14 +6,15 @@
 // so the answer is not sitting in the page.
 //
 // Two levels:
-//   deck  — the 13 ranks in the deck, Ace to King. Each question shows a rank
+//   deck  — the 15 rows of the deck, Ace to King. Each question shows a rank
 //           (badge, name and service) and asks for its equivalent in another
-//           service.
+//           service: the rank on the same card row (Lance Corporal, E-4, is the
+//           Army's 2 beside Able Seaman and Leading Aircraftman, E-3).
 //   all   — every rank E-2 to O-10 from the badge alone. Half the questions ask
 //           which rank wears the badge; half ask for the equivalent in another
 //           service, where "No equivalent rank" is sometimes the answer.
 
-import { DECK_CODES } from '../data/deck'
+import { DECK_ROWS, deckValue } from '../data/deck'
 import { CODE_ORDER, RANKS, SERVICE_INFO, SERVICES, codeLabel, type Rank, type RankCode } from '../data/ranks'
 import { mulberry32 } from '../game/rng'
 import type { InsigniaSpec, Service } from '../insignia/spec'
@@ -34,7 +35,7 @@ export const LEVELS: Record<Level, LevelInfo> = {
   deck: {
     level: 'deck',
     title: 'Rank equivalency: deck ranks',
-    summary: 'The 13 ranks in the deck, Ace to King. See a rank and its badge; name its equivalent in another service.',
+    summary: 'The 15 rows of the deck, Ace to King. See a rank and its badge; name its equivalent in another service.',
     questions: 20,
     pass: 18,
     seconds: 30,
@@ -141,6 +142,14 @@ function equivalentQuestion(rank: Rank, target: Service, codes: RankCode[], allo
   return { kind: 'equivalent', rankId: rank.id, target, options, answer }
 }
 
+/** The deck level: the equivalent is the rank on the same card row. */
+function deckQuestion(rank: Rank, target: Service, rand: Rand): QuestionKey {
+  const answer = DECK_ROWS[deckValue(rank.id) - 1][target].id
+  const pool = DECK_ROWS.map((row) => row[target]).filter((r) => r.id !== answer)
+  const distractors = nearest(pool, rank.code, 3, rand).map((r) => r.id)
+  return { kind: 'equivalent', rankId: rank.id, target, options: shuffle([answer, ...distractors], rand), answer }
+}
+
 function identifyQuestion(rank: Rank, rand: Rand): QuestionKey {
   const pool = RANKS.filter((r) => r.service === rank.service && r.id !== rank.id && !sameBadge(r, rank))
   const distractors = nearest(pool, rank.code, 3, rand).map((r) => r.id)
@@ -154,13 +163,12 @@ export function makeTest(level: Level, seed: number): QuestionKey[] {
   const out: QuestionKey[] = []
   if (level === 'deck') {
     const subjects = shuffle(
-      RANKS.filter((r) => DECK_CODES.includes(r.code)),
+      RANKS.filter((r) => deckValue(r.id) > 0),
       rand,
     )
     for (const rank of subjects) {
       if (out.length === total) break
-      const q = equivalentQuestion(rank, otherService(rank.service, rand), DECK_CODES, false, rand)
-      if (q) out.push(q)
+      out.push(deckQuestion(rank, otherService(rank.service, rand), rand))
     }
   } else {
     const subjects = shuffle(RANKS.filter(hasUniqueBadge), rand)
@@ -207,5 +215,8 @@ export function explain(key: QuestionKey): string {
   const target = SERVICE_INFO[key.target!].name
   if (key.answer === NONE) return `The ${svc}'s ${it} is ${codeLabel(rank.code)}. The ${target} has no rank at that level.`
   const eq = byId.get(key.answer)!
+  if (eq.code !== rank.code) {
+    return `The ${svc}'s ${it} (${rank.code}) and the ${target}'s ${eq.name} (${eq.abbr}, ${eq.code}) share a card: the Army has no E-3 rank, and Defence pairs Lance Corporal with Able Seaman and Leading Aircraftman.`
+  }
   return `The ${svc}'s ${it} and the ${target}'s ${eq.name} (${eq.abbr}) are both ${codeLabel(rank.code)}.`
 }

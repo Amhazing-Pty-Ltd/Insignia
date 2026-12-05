@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cardDef, CARD_FACES, DECK, DECK_CODES, TOP_VALUE } from '../data/deck'
+import { cardDef, CARD_FACES, DECK, DECK_ROWS, TOP_VALUE } from '../data/deck'
 import { RANKS, SERVICES } from '../data/ranks'
 import {
   autoFinishStep,
@@ -39,12 +39,12 @@ function allIds(s: GameState): string[] {
 }
 
 describe('rank data', () => {
-  it('has every deck level in every service', () => {
-    for (const service of SERVICES) {
-      for (const code of DECK_CODES) {
-        expect(RANKS.filter((r) => r.service === service && r.code === code)).toHaveLength(1)
-      }
+  it('has a rank from the right service in every deck row', () => {
+    for (const row of DECK_ROWS) {
+      for (const service of SERVICES) expect(row[service].service).toBe(service)
     }
+    const ids = DECK_ROWS.flatMap((row) => SERVICES.map((s) => row[s].id))
+    expect(new Set(ids).size).toBe(ids.length)
   })
 
   it('never gives one service two ranks at the same level', () => {
@@ -70,13 +70,13 @@ describe('rank data', () => {
 })
 
 describe('deck', () => {
-  it('is three suits of thirteen, Ace to King', () => {
-    expect(DECK).toHaveLength(39)
-    expect(TOP_VALUE).toBe(13)
-    expect(CARD_FACES).toHaveLength(13)
+  it('is three suits of fifteen, Ace to King', () => {
+    expect(DECK).toHaveLength(45)
+    expect(TOP_VALUE).toBe(15)
+    expect(CARD_FACES).toEqual(['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', 'J', 'Q', 'K'])
     for (const service of SERVICES) {
       expect(DECK.filter((c) => c.service === service).map((c) => c.value)).toEqual(
-        Array.from({ length: 13 }, (_, i) => i + 1),
+        Array.from({ length: 15 }, (_, i) => i + 1),
       )
     }
   })
@@ -84,8 +84,16 @@ describe('deck', () => {
   it('puts equivalent ranks on the same card value', () => {
     for (let v = 1; v <= TOP_VALUE; v++) {
       const codes = new Set(DECK.filter((c) => c.value === v).map((c) => c.rank.code))
-      expect(codes.size).toBe(1)
+      // The 2 is the one row that spans two codes (ruling: Harry, 20261205).
+      expect(codes.size).toBe(v === 2 ? 2 : 1)
     }
+  })
+
+  it('starts at E-2 and pairs Lance Corporal with Able Seaman and Leading Aircraftman', () => {
+    expect(SERVICES.map((s) => DECK_ROWS[0][s].id)).toEqual(['navy-smn', 'army-pte', 'raaf-ac'])
+    expect(SERVICES.map((s) => DECK_ROWS[1][s].id)).toEqual(['navy-ab', 'army-lcpl', 'raaf-lac'])
+    expect(SERVICES.map((s) => DECK_ROWS[2][s].code)).toEqual(['E-5', 'E-5', 'E-5'])
+    expect(SERVICES.map((s) => DECK_ROWS[TOP_VALUE - 1][s].code)).toEqual(['O-10', 'O-10', 'O-10'])
   })
 })
 
@@ -96,14 +104,14 @@ describe('new game', () => {
     for (const pile of g.tableau) {
       pile.forEach((c, i) => expect(c.up).toBe(i === pile.length - 1))
     }
-    expect(g.stock).toHaveLength(11)
-    expect(new Set(allIds(g)).size).toBe(39)
+    expect(g.stock).toHaveLength(17)
+    expect(new Set(allIds(g)).size).toBe(45)
   })
 
-  it('deals six columns by default, leaving 18 in the stock', () => {
+  it('deals six columns by default, leaving 24 in the stock', () => {
     const g = newGame(42)
     expect(g.tableau.map((p) => p.length)).toEqual([1, 2, 3, 4, 5, 6])
-    expect(g.stock).toHaveLength(18)
+    expect(g.stock).toHaveLength(24)
   })
 
   it('is repeatable from its seed', () => {
@@ -121,17 +129,17 @@ describe('tableau rules', () => {
 
   it('accepts the next rank down from another service', () => {
     const s = empty()
-    put(s, 0, 'army-7') // Major, O-4
-    s.waste = ['navy-6'] // Lieutenant, O-3
+    put(s, 0, 'army-9') // Major, O-4
+    s.waste = ['navy-8'] // Lieutenant, O-3
     expect(canMove(s, waste, col(0))).toEqual({ ok: true })
-    s.waste = ['raaf-6'] // Flight Lieutenant, O-3
+    s.waste = ['raaf-8'] // Flight Lieutenant, O-3
     expect(canMove(s, waste, col(0))).toEqual({ ok: true })
   })
 
   it('refuses the same service and explains the alternation', () => {
     const s = empty()
-    put(s, 0, 'army-7')
-    s.waste = ['army-6'] // Army Captain on Army Major
+    put(s, 0, 'army-9')
+    s.waste = ['army-8'] // Army Captain on Army Major
     const v = canMove(s, waste, col(0))
     expect(v.ok).toBe(false)
     if (!v.ok) {
@@ -142,8 +150,8 @@ describe('tableau rules', () => {
 
   it('refuses a rank that is not exactly one level down and names the right ones', () => {
     const s = empty()
-    put(s, 0, 'navy-9') // Navy Captain, O-6
-    s.waste = ['army-6'] // Army Captain, O-3
+    put(s, 0, 'navy-11') // Navy Captain, O-6
+    s.waste = ['army-8'] // Army Captain, O-3
     const v = canMove(s, waste, col(0))
     expect(v.ok).toBe(false)
     if (!v.ok) {
@@ -155,8 +163,8 @@ describe('tableau rules', () => {
 
   it('uses "an" before ranks that start with a vowel', () => {
     const s = empty()
-    put(s, 0, 'navy-12') // Vice Admiral, O-9
-    s.waste = ['raaf-10'] // Air Commodore, O-7: two levels down
+    put(s, 0, 'navy-14') // Vice Admiral, O-9
+    s.waste = ['raaf-12'] // Air Commodore, O-7: two levels down
     const v = canMove(s, waste, col(0))
     expect(v.ok).toBe(false)
     if (!v.ok) {
@@ -169,23 +177,23 @@ describe('tableau rules', () => {
 
   it('lets only a four-star take an empty column', () => {
     const s = empty()
-    s.waste = ['army-12']
+    s.waste = ['army-14']
     expect(canMove(s, waste, col(3)).ok).toBe(false)
-    s.waste = ['raaf-13']
+    s.waste = ['raaf-15']
     expect(canMove(s, waste, col(3))).toEqual({ ok: true })
   })
 
   it('moves a run and turns up the card it uncovers', () => {
     const s = empty()
     s.tableau[0] = [
-      { id: 'raaf-2', up: false },
-      { id: 'army-9', up: true },
-      { id: 'navy-8', up: true },
+      { id: 'raaf-4', up: false },
+      { id: 'army-11', up: true },
+      { id: 'navy-10', up: true },
     ]
-    put(s, 1, 'raaf-10')
+    put(s, 1, 'raaf-12')
     const next = move(s, { pile: 'tableau', col: 0, index: 1 }, col(1))!
-    expect(next.tableau[1].map((c) => c.id)).toEqual(['raaf-10', 'army-9', 'navy-8'])
-    expect(next.tableau[0]).toEqual([{ id: 'raaf-2', up: true }])
+    expect(next.tableau[1].map((c) => c.id)).toEqual(['raaf-12', 'army-11', 'navy-10'])
+    expect(next.tableau[0]).toEqual([{ id: 'raaf-4', up: true }])
     expect(s.tableau[0]).toHaveLength(3) // original untouched
   })
 })
@@ -197,7 +205,7 @@ describe('service piles', () => {
     const f: Target = { pile: 'foundation', service: 'navy' }
     const v = canMove(s, { pile: 'waste' }, f)
     expect(v.ok).toBe(false)
-    if (!v.ok) expect(v.reason).toContain('Leading Seaman (E-5)')
+    if (!v.ok) expect(v.reason).toContain('Seaman (E-2)')
     s.waste = ['navy-1']
     const after = move(s, { pile: 'waste' }, f)!
     expect(after.foundations.navy).toEqual(['navy-1'])
@@ -231,7 +239,7 @@ describe('finishing', () => {
     let s = empty()
     // Lay each service out as one face-up column, King at the bottom.
     SERVICES.forEach((service, i) => {
-      s.tableau[i] = Array.from({ length: 13 }, (_, k) => ({ id: `${service}-${13 - k}`, up: true }))
+      s.tableau[i] = Array.from({ length: TOP_VALUE }, (_, k) => ({ id: `${service}-${TOP_VALUE - k}`, up: true }))
     })
     expect(canAutoFinish(s)).toBe(true)
     let guard = 0
@@ -254,12 +262,12 @@ describe('hint-driven playouts', () => {
         expect(next).not.toBeNull()
         s = next!
         const ids = allIds(s)
-        expect(ids).toHaveLength(39)
-        expect(new Set(ids).size).toBe(39)
+        expect(ids).toHaveLength(45)
+        expect(new Set(ids).size).toBe(45)
       }
       if (isWon(s)) wins++
     }
-    // The bot is naive (it won 25% at six columns when measured); this only
+    // The bot is naive (it won 22% at six columns when measured); this only
     // guards against the rules becoming impossible.
     expect(wins).toBeGreaterThan(45)
     console.log(`hint bot won ${wins}/300 deals`)

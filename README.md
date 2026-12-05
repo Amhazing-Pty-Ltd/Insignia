@@ -1,8 +1,8 @@
 # Insignia
 
 Solitaire played with Australian Defence Force rank boards. The three suits are
-the Navy, the Army and the Air Force, and each runs from Ace (Leading Seaman,
-Corporal) to King (Admiral, General, Air Chief Marshal). Building the columns
+the Navy, the Army and the Air Force, and each runs from Ace (Seaman, Private,
+Aircraftman) to King (Admiral, General, Air Chief Marshal), fifteen cards a suit. Building the columns
 means stacking a rank on the next rank up from another service, so every move is
 a question about rank equivalence.
 

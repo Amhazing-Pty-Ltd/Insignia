@@ -1,10 +1,12 @@
-// The rank guide: every rank, lined up by its equivalence code so the three
-// services read across. Deck ranks carry their card value.
+// The rank guide: every rank, lined up so the three services read across.
+// "In the deck" shows one row per card value; "All ranks" one row per ADF code.
+// Deck ranks carry their card value.
 
 import { SegmentedControl, Text } from '@mantine/core'
 import { useState, type CSSProperties, type ReactElement } from 'react'
-import { CARD_FACES, DECK_CODES, cardsAtValue } from '../data/deck'
-import { CODE_ORDER, RANKS, SERVICE_INFO, SERVICES, codeLabel, type Rank, type RankCode } from '../data/ranks'
+import { CARD_FACES, DECK_ROWS, cardsAtValue, deckValue } from '../data/deck'
+import { CODE_ORDER, RANKS, SERVICE_INFO, SERVICES, codeLabel, type Rank } from '../data/ranks'
+import type { Service } from '../insignia/spec'
 import { Board } from '../insignia/Insignia'
 import { useSettings } from '../lib/progress'
 import { CardFace, peekFraction } from './Card'
@@ -25,7 +27,33 @@ function RankCell({ rank }: { rank: Rank | undefined }): ReactElement {
   )
 }
 
-function RankTable({ codes }: { codes: RankCode[] }): ReactElement {
+interface GuideRow {
+  key: string
+  heading: string
+  /** Card value (1 = Ace), or 0 when no rank on the row is in the deck. */
+  value: number
+  ranks: Record<Service, Rank | undefined>
+}
+
+/** One row per card value. A row whose ranks carry different codes says so. */
+function deckRows(): GuideRow[] {
+  return DECK_ROWS.map((row, i) => {
+    const base = row.navy.code
+    const odd = SERVICES.filter((s) => row[s].code !== base).map((s) => `${SERVICE_INFO[s].short} ${row[s].code}`)
+    return { key: `v${i + 1}`, heading: odd.length ? `${codeLabel(base)} (${odd.join(', ')})` : codeLabel(base), value: i + 1, ranks: row }
+  })
+}
+
+/** One row per ADF code, every rank included. */
+function allRows(): GuideRow[] {
+  return CODE_ORDER.map((code) => {
+    const ranks = Object.fromEntries(SERVICES.map((s) => [s, RANKS.find((r) => r.service === s && r.code === code)])) as Record<Service, Rank | undefined>
+    const values = new Set(SERVICES.map((s) => (ranks[s] ? deckValue(ranks[s].id) : 0)).filter((v) => v > 0))
+    return { key: code, heading: codeLabel(code), value: values.size === 1 ? [...values][0] : 0, ranks }
+  })
+}
+
+function RankTable({ rows }: { rows: GuideRow[] }): ReactElement {
   return (
     <>
       <div className="guide-head" aria-hidden>
@@ -35,30 +63,27 @@ function RankTable({ codes }: { codes: RankCode[] }): ReactElement {
           </span>
         ))}
       </div>
-      {[...codes].reverse().map((code) => {
-        const value = DECK_CODES.indexOf(code)
-        return (
-          <section key={code} className="guide-row" aria-label={codeLabel(code)}>
-            <h3 className="guide-code">
-              {value >= 0 && <span className="guide-card">{CARD_FACES[value]}</span>}
-              {codeLabel(code)}
-              {value < 0 && <span className="guide-out">not in the deck</span>}
-            </h3>
-            <div className="guide-cells">
-              {SERVICES.map((s) => (
-                <RankCell key={s} rank={RANKS.find((r) => r.service === s && r.code === code)} />
-              ))}
-            </div>
-          </section>
-        )
-      })}
+      {[...rows].reverse().map((row) => (
+        <section key={row.key} className="guide-row" aria-label={row.heading}>
+          <h3 className="guide-code">
+            {row.value > 0 && <span className="guide-card">{CARD_FACES[row.value - 1]}</span>}
+            {row.heading}
+            {row.value === 0 && <span className="guide-out">not in the deck</span>}
+          </h3>
+          <div className="guide-cells">
+            {SERVICES.map((s) => (
+              <RankCell key={s} rank={row.ranks[s]} />
+            ))}
+          </div>
+        </section>
+      ))}
     </>
   )
 }
 
 type View = 'deck' | 'all' | 'cards'
 
-/** All 39 cards as they look in play, King row first. */
+/** Every card as it looks in play, King row first. */
 function CardSheet(): ReactElement {
   const { orientation } = useSettings()
   const style = { '--cw': '108px' } as CSSProperties
@@ -81,7 +106,6 @@ function CardSheet(): ReactElement {
 
 export function RankGuide(): ReactElement {
   const [which, setWhich] = useState<View>('deck')
-  const codes: RankCode[] = which === 'all' ? CODE_ORDER : DECK_CODES
   return (
     <div className="guide">
       <Text size="sm" mb="sm">
@@ -99,7 +123,7 @@ export function RankGuide(): ReactElement {
           { value: 'cards', label: 'Cards' },
         ]}
       />
-      {which === 'cards' ? <CardSheet /> : <RankTable codes={codes} />}
+      {which === 'cards' ? <CardSheet /> : <RankTable rows={which === 'all' ? allRows() : deckRows()} />}
       <Text size="xs" c="dimmed" mt="md">
         Insignia are simplified drawings for learning, with the Tudor Crown introduced from August 2025. Some ranks have more than one
         form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by the Department of

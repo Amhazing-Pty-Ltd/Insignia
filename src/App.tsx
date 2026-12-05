@@ -3,6 +3,7 @@ import { useDisclosure } from '@mantine/hooks'
 import { IconArrowBackUp, IconBulb, IconCards, IconHelp, IconMilitaryRank, IconSettings, IconTrophy } from '@tabler/icons-react'
 import { useEffect, useState, type ReactElement } from 'react'
 import { COLUMN_OPTIONS } from '../shared/schema'
+import { DECK } from './data/deck'
 import { useGame, type Submission } from './game/useGame'
 import { useAccount } from './lib/account'
 import { clock as clockMs } from './lib/api'
@@ -189,7 +190,7 @@ export default function App(): ReactElement {
       <Modal opened={!!game.wonAt} onClose={game.dismissWin} title="Every rank is home" centered>
         {game.wonAt && (
           <Text mb="md">
-            You sorted all 39 ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}.
+            You sorted all {DECK.length} ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}.
           </Text>
         )}
         <RankedOutcome

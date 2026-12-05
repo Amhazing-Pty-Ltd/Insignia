@@ -4,6 +4,7 @@
 import { useTable, useValue } from 'tinybase/ui-react'
 import type { RunSubmit } from '../../shared/api'
 import { DEFAULT_SETTINGS, type Columns, type GameRecord, type LabelMode, type Orientation, type Settings } from '../../shared/schema'
+import { DECK_VERSION } from '../data/deck'
 import type { GameState } from '../game/engine'
 import type { Action } from '../game/replay'
 import { store } from '../store/store'
@@ -37,6 +38,8 @@ export interface SavedGame {
   hints?: number
   /** The most assisted card mode used during the game. */
   assist?: LabelMode
+  /** The deck the game was dealt from (DECK_VERSION); absent means the first deck. */
+  deck?: number
 }
 
 export function loadSavedGame(): SavedGame | null {
@@ -45,6 +48,9 @@ export function loadSavedGame(): SavedGame | null {
   try {
     const saved = JSON.parse(raw) as SavedGame
     if (!saved?.state?.tableau) return null
+    // Card ids are service and value, so a game from another deck would reload
+    // with the wrong ranks in it. Drop it rather than show a scrambled table.
+    if ((saved.deck ?? 1) !== DECK_VERSION) return null
     return saved
   } catch {
     return null
@@ -52,7 +58,7 @@ export function loadSavedGame(): SavedGame | null {
 }
 
 export function saveGame(saved: SavedGame | null): void {
-  if (saved) store.setValue('game', JSON.stringify(saved))
+  if (saved) store.setValue('game', JSON.stringify({ ...saved, deck: DECK_VERSION }))
   else store.delValue('game')
 }
 

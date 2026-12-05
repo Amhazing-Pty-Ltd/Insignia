@@ -16,6 +16,13 @@ import type { InsigniaSpec, Service } from '../insignia/spec'
 //   navy.gov.au/about-navy/ranks, army.gov.au/about-us/ranks and
 //   airforce.gov.au/about-us/ranks, plus Defence's "Badges of rank"): Navy
 //   Admiral is ADML, not ADM. Pinned by src/data/ranks.test.ts.
+// - The deck's 2 (checked 5 Dec 2026): the pay manual's table sets Able
+//   Seaman, "Private Proficient" (a pay point, no badge) and Leading
+//   Aircraftman at E03; Defence's skill-recognition guide
+//   (defence.gov.au/adf-members-families/military-life-cycle/transition/
+//   military-skill-recognition) lists Lance Corporal as their equivalent. The
+//   deck pairs Lance Corporal with them; its code stays E-4 here. Ruling:
+//   Harry, 20261205. See src/data/deck.ts.
 //
 // Codes are the ADF's own (E-2 … E-10, O-0 … O-10), not NATO codes. Ranks with
 // the same code are equivalent across the services.
@@ -107,7 +114,7 @@ export const RANKS: Rank[] = [
     note: '"Private Proficient" (E-3) is a pay point, not a separate rank, and has no badge.' },
   { id: 'army-lcpl', service: 'army', name: 'Lance Corporal', altName: 'Lance Bombardier (artillery)', abbr: 'LCPL', code: 'E-4',
     insignia: { kind: 'chevrons', count: 1 }, describe: 'One chevron.',
-    note: 'The Navy and Air Force have no E-4 rank.' },
+    note: 'The Navy and Air Force have no E-4 rank. In the game it is the 2, beside Able Seaman and Leading Aircraftman: the Army has no E-3 rank, and Defence lists Lance Corporal as their equivalent for skill recognition.' },
   { id: 'army-cpl', service: 'army', name: 'Corporal', altName: 'Bombardier (artillery)', abbr: 'CPL', code: 'E-5',
     insignia: { kind: 'chevrons', count: 2 }, describe: 'Two chevrons.' },
   { id: 'army-sgt', service: 'army', name: 'Sergeant', abbr: 'SGT', code: 'E-6',

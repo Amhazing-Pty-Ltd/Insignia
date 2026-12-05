@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { DECK_CODES } from '../data/deck'
+import { DECK_CODES, DECK_ROWS, deckValue } from '../data/deck'
 import { RANKS } from '../data/ranks'
 import { LEVELS, NONE, explain, makeTest, rankById, viewOf, type Level } from './quiz'
 
@@ -26,7 +26,11 @@ describe('rank test generator', () => {
             for (const o of k.options) if (o !== k.answer) expect(badge(o)).not.toBe(badge(k.answer))
           } else {
             expect(k.target).not.toBe(subject.service)
-            const truth = RANKS.filter((r) => r.service === k.target && r.code === subject.code)
+            // The deck level pairs by card row; the all level by ADF code.
+            const truth =
+              level === 'deck'
+                ? [DECK_ROWS[deckValue(subject.id) - 1][k.target!]]
+                : RANKS.filter((r) => r.service === k.target && r.code === subject.code)
             expect(k.answer).toBe(truth.length ? truth[0].id : NONE)
             for (const o of k.options) if (o !== NONE) expect(rankById(o)!.service).toBe(k.target)
           }

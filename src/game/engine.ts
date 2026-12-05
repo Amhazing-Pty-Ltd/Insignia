@@ -5,8 +5,8 @@
 // - Foundations: one per service, built UP from that service's lowest deck rank.
 // - An empty column takes only a four-star officer (the King).
 // - Draw one from the stock; the waste can be turned over again without limit.
-// - Six columns by default (39 cards is fewer than 52, so seven columns would
-//   hide over half the deck); five and seven are the easy and hard options.
+// - Six columns by default (45 cards is fewer than 52, so seven columns would
+//   hide most of the deck); five and seven are the easy and hard options.
 //
 // The engine is pure: every move returns a new state, so the UI can keep an
 // undo history, and every refusal comes with a reason written for a learner.

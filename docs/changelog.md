@@ -7,6 +7,18 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- The deck grows to fifteen cards a suit, 45 in all, numbered A, 2 … 12, J, Q,
+  K. The new Ace is Seaman, Private and Aircraftman (E-2, no badge in any
+  service); the new 2 is Able Seaman, Lance Corporal and Leading Aircraftman.
+  The Army has no E-3 rank, so Lance Corporal (E-4) takes the Army's 2, as
+  Defence's skill-recognition guide pairs them (ruling: Harry, 20261205).
+  Every other rank moves up two values. The rank guide's "In the deck" view
+  shows one row per card value; the deck-level rank test pairs ranks by card
+  row. A game saved on the old deck is dropped rather than reloaded with the
+  wrong ranks.
+
+### Changed
+
 - A covered card in a column turns its rank board on its side, so the whole
   badge shows in the strip that stays visible. Columns of face-up cards sit
   closer together as a result (covered cards now overlap like the horizontal
