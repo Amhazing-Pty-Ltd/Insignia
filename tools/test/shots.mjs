@@ -211,6 +211,18 @@ try {
       await shot(`6-${mode.toLowerCase().replace(/\s+/g, '-')}`)
     }
 
+    // Insignia only: tapping the picked-up card again puts it down; nothing moves by itself.
+    {
+      const card = page.locator('button.card[data-card]').filter({ hasNot: page.locator('.is-down') }).last()
+      const was = await page.locator('.score').getAttribute('aria-label')
+      await card.click()
+      await page.waitForTimeout(120)
+      await card.click()
+      await page.waitForTimeout(250)
+      const said = (await page.getByRole('status').innerText()).trim()
+      check((await page.locator('.score').getAttribute('aria-label')) === was && said.startsWith('Put down.'), `${view.name}: in Insignia only a second tap puts the card down and moves nothing`)
+    }
+
     // Horizontal boards, in Training mode so the whole face shows.
     await open('Settings')
     await page.getByRole('radiogroup', { name: 'Cards show' }).getByText('Training', { exact: true }).click()
@@ -218,6 +230,21 @@ try {
     await close('Settings')
     check((await page.locator('.face.orient-horizontal').count()) > 0 && (await page.locator('.face.orient-vertical').count()) === 0, `${view.name}: Horizontal lays the boards on their side`)
     await shot('6-horizontal')
+
+    // A double-click moves one card at most. It used to move the card, then the
+    // card the move uncovered, because the browser's dblclick came after the two taps.
+    {
+      const moves = async () => Number((await page.locator('.score').getAttribute('aria-label')).match(/\d+/)[0])
+      const was = await moves()
+      await page.locator('button.card[data-card]').filter({ hasNot: page.locator('.is-down') }).last().dblclick()
+      await page.waitForTimeout(400)
+      const now = await moves()
+      check(now - was <= 1, `${view.name}: a double-click makes at most one move (${was} → ${now})`)
+      if (now > was) {
+        await page.getByRole('button', { name: 'Undo', exact: true }).click()
+        await page.waitForTimeout(250)
+      }
+    }
 
     // Settings and the game survive a reload (IndexedDB).
     const firstFace = await page.locator('button.card[data-card]').last().getAttribute('data-card')

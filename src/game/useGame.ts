@@ -49,6 +49,9 @@ export type Submission =
   | { status: 'waiting'; error: string }
   | { status: 'failed'; error: string }
 
+/** Time between cards when Finish plays them home: each slide takes 0.18 s (index.css), so one lands before the next leaves. */
+const FINISH_STEP_MS = 220
+
 const WELCOME: Message = {
   text: 'Tap a card to pick it up, then tap where it goes. Tap it twice to send it to its best spot. Tap the table to put it down.',
   tone: 'info',
@@ -107,6 +110,9 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
   const [wonAt, setWonAt] = useState<{ moves: number; seconds: number; mistakes: number; hints: number } | null>(null)
   const [submission, setSubmission] = useState<Submission>({ status: 'none' })
   const [dealing, setDealing] = useState(false)
+  const [finishing, setFinishing] = useState(false)
+  /** Dealing, or Finish playing the cards home: taps wait. */
+  const busy = dealing || finishing
   const dealingRef = useRef(false)
   const rankedRef = useRef(ranked)
   rankedRef.current = ranked
@@ -242,9 +248,18 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
 
   const tapCard = useCallback(
     (src: Source) => {
-      if (won || dealing) return
+      if (won || busy) return
       if (selected) {
-        if (sameSource(selected, src)) return autoMove(src)
+        if (sameSource(selected, src)) {
+          // Tapping the picked-up card again sends it to its best spot, except in
+          // Insignia only, where finding the spot is the test: it just goes down.
+          if (labelMode === 'insignia') {
+            select(null)
+            setMessage({ text: 'Put down. In Insignia only, tap where the card goes.', tone: 'info' })
+            return
+          }
+          return autoMove(src)
+        }
         const to = targetFor(src)
         if (to && !(selected.pile === 'tableau' && to.pile === 'tableau' && selected.col === to.col)) return tryMove(selected, to)
       }
@@ -254,7 +269,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       }
       select(src)
     },
-    [won, dealing, selected, state, autoMove, tryMove, select],
+    [won, busy, selected, state, labelMode, autoMove, tryMove, select],
   )
 
   /**
@@ -270,7 +285,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
 
   const tapTarget = useCallback(
     (to: Target) => {
-      if (won || dealing) return
+      if (won || busy) return
       if (!selected) {
         setMessage({
           text:
@@ -283,21 +298,21 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       }
       tryMove(selected, to)
     },
-    [won, dealing, selected, tryMove],
+    [won, busy, selected, tryMove],
   )
 
   const tapStock = useCallback(() => {
-    if (won || dealing) return
+    if (won || busy) return
     const next = draw(state)
     if (!next) {
       setMessage({ text: 'The stock and waste are both empty.', tone: 'info' })
       return
     }
     apply(next, [{ t: 'd' }], state.stock.length === 0 ? { text: 'Turned the waste over. Back through the stock.', tone: 'info' } : undefined)
-  }, [won, dealing, state, apply])
+  }, [won, busy, state, apply])
 
   const undo = useCallback(() => {
-    if (!history.length || won) return
+    if (!history.length || won || busy) return
     const past = history[history.length - 1]
     setState(past.state)
     setLog((l) => l.slice(0, past.logLength))
@@ -305,16 +320,17 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     setSelected(null)
     setHighlight({})
     setMessage({ text: 'Undone.', tone: 'info' })
-  }, [history, won])
+  }, [history, won, busy])
 
   const showHint = useCallback(() => {
+    if (busy) return
     const h = findHint(state)
     setHints((n) => n + 1)
     setSelected(null)
     if (h.kind === 'move') setHighlight({ from: h.from, to: [h.to] })
     else setHighlight({})
     setMessage({ text: h.why, tone: h.kind === 'none' ? 'warn' : 'info' })
-  }, [state])
+  }, [state, busy])
 
   const deal = useCallback(
     (seed: number, cols: number, id: string | null, msg: Message) => {
@@ -364,19 +380,27 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
   )
 
   const finishable = canAutoFinish(state)
+  // Finish plays the cards home one at a time, so each one is seen sliding to its pile.
   const finish = useCallback(() => {
-    let s = state
-    const actions: Action[] = []
-    for (let guard = 0; !isWon(s) && guard < 60; guard++) {
-      const m = autoFinishMove(s)
-      if (!m) break
-      const next = move(s, m.from, m.to)
-      if (!next) break
-      actions.push({ t: 'm', from: m.from, to: m.to })
-      s = next
+    if (!won) setFinishing(true)
+  }, [won])
+  useEffect(() => {
+    if (!finishing) return
+    if (won) {
+      setFinishing(false)
+      return
     }
-    if (actions.length) apply(s, actions)
-  }, [state, apply])
+    const t = window.setTimeout(() => {
+      const m = autoFinishMove(state)
+      const next = m && move(state, m.from, m.to)
+      if (!m || !next) {
+        setFinishing(false)
+        return
+      }
+      apply(next, [{ t: 'm', from: m.from, to: m.to }], { text: ' ', tone: 'info' })
+    }, FINISH_STEP_MS)
+    return () => window.clearTimeout(t)
+  }, [finishing, won, state, apply])
 
   return {
     state,
@@ -391,8 +415,9 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     submission,
     mistakes,
     hints,
-    canUndo: history.length > 0 && !won,
-    finishable,
+    canUndo: history.length > 0 && !won && !busy,
+    finishable: finishable && !finishing,
+    finishing,
     tapCard,
     tapTarget,
     tapStock,

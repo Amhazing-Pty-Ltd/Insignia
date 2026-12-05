@@ -21,7 +21,6 @@ interface Props {
   selected: Source | null
   highlight: Highlight
   onCard: (src: Source) => void
-  onCardDouble: (src: Source) => void
   onTarget: (to: Target) => void
   onStock: () => void
 }
@@ -42,7 +41,7 @@ function inSource(src: Source | null | undefined, s: Source): boolean {
   return src.pile === s.pile && src.pile === 'waste'
 }
 
-export function Table({ state, mode, orientation, selected, highlight, onCard, onCardDouble, onTarget, onStock }: Props): ReactElement {
+export function Table({ state, mode, orientation, selected, highlight, onCard, onTarget, onStock }: Props): ReactElement {
   const { ref, width, height } = useElementSize()
   // Nothing to lay out until the table has been measured; rendering at a guessed
   // size first makes every card slide across the table on the first paint.
@@ -71,7 +70,6 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
           aria-hidden={interactive ? undefined : true}
           aria-label={label(card)}
           onClick={interactive ? () => onCard(src) : undefined}
-          onDoubleClick={interactive ? () => onCardDouble(src) : undefined}
           data-card={id}
         >
           <CardFace card={card} mode={mode} compact={compact} orientation={orientation} covered={covered} />

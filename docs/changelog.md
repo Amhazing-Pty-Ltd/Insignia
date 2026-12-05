@@ -61,6 +61,14 @@ All notable changes to Insignia. Format:
 
 ### Fixed
 
+- A double-click moved two cards: the second tap sent the card home, then the
+  browser's double-click sent whatever that move uncovered. Tapping twice still
+  sends a card to its best spot; the double-click handler is gone.
+- In Insignia only, tapping the picked-up card again puts it down instead of
+  moving it for you: finding the spot is the test.
+- Finish plays the cards home one at a time, so you see each one slide to its
+  pile, and taps wait until it is done.
+- The Finish button in the message no longer gets squashed by a long message.
 - The end-to-end drive's answer key picked the first rank wearing a badge,
   which is not always the deck's rank when two share one; at the deck level
   it now matches the rank by its name.
