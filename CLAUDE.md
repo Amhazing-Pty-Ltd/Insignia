@@ -65,9 +65,11 @@ MergeableStore so it can be added without a data migration).
 |---|---|
 | `shared/schema.ts` | settings, label modes, deal sizes, game record type |
 | `src/data/ranks.ts` | every ADF rank, its code, insignia spec and description |
-| `src/data/deck.ts` | the 13 codes in the deck and the 39 cards |
+| `src/data/deck.ts` | the 15 deck rows, the 45 cards, and `AU_DECK` (the engine's view of them) |
 | `src/insignia/` | SVG insignia renderer (`Board`, full and sideways strip) |
-| `src/game/engine.ts` | pure game rules, hints, auto-finish (unit tested) |
+| `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
+| `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`), re-typed to ADF services |
+| `src/game/golden.test.ts` | the determinism gate: 20 recorded AU games must play out byte-identically |
 | `src/game/useGame.ts` | game controller hook: undo, selection, timer, saving |
 | `src/lib/progress.ts` | every store read and write (settings, saved game, stats) |
 | `src/ui/` | table, card, rank guide, settings, how to play |

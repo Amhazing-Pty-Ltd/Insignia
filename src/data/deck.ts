@@ -1,5 +1,6 @@
+import type { Deck } from '../../engine/types'
 import type { Service } from '../insignia/spec'
-import { RANKS, SERVICES, type Rank, type RankCode } from './ranks'
+import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks'
 
 // The playing deck: three suits (the services) of fifteen cards each, Ace to
 // King, lowest rank to highest. Each card value is one row of equivalent
@@ -94,4 +95,27 @@ export function cardDef(id: string): CardDef {
 
 export function cardsAtValue(value: number): CardDef[] {
   return DECK.filter((c) => c.value === value)
+}
+
+/**
+ * The Australian deck as the engine sees it. The card order is DECK's (suit by
+ * suit, Ace to King), which is what the shuffle starts from: the golden games
+ * (src/game/golden.test.ts) fail if it changes.
+ */
+export const AU_DECK: Deck = {
+  id: 'au',
+  version: DECK_VERSION,
+  suits: SERVICES.map((s) => ({ id: s, ...SERVICE_INFO[s] })),
+  cards: DECK.map((c) => ({ id: c.id, suit: c.service, value: c.value, name: c.rank.name, code: c.rank.code })),
+  topValue: TOP_VALUE,
+  words: {
+    pile: 'service pile',
+    suit: 'service',
+    suits: 'services',
+    unit: 'rank',
+    top: 'four-star officer',
+    topReason: 'nobody outranks them, so they need',
+    bottom: 'most junior rank in the deck',
+    promote: 'Promote',
+  },
 }

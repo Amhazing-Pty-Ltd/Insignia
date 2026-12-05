@@ -12,6 +12,6 @@
     "strict": true,
     "types": ["@cloudflare/workers-types"]
   },
-  "include": ["worker", "shared"],
-  "exclude": ["worker/**/*.test.ts"]
+  "include": ["worker", "shared", "engine"],
+  "exclude": ["worker/**/*.test.ts", "engine/**/*.test.ts"]
 }

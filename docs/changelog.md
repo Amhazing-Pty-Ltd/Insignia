@@ -7,10 +7,23 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- The solitaire engine is now generic (`engine/`): it takes any deck of two
+  or more suits valued Ace to King, explains moves in the deck's own words,
+  and supports house rules (draw three, a limit on redeals, any card into an
+  empty column). The Australian game runs on it unchanged: twenty recorded
+  games (the golden games) replay byte for byte, from deal to hint wording.
+  First step of the module engine in `docs/plan-nations-engine.md`.
+
 - Version numbers, starting at v0.1.0. Settings shows the version beside the
   build stamp, the dev ribbon reads "DEV · v0.1.0 · <sha>", and
   `/api/health` carries `version`. The number lives in `shared/version.ts`
   and a unit test keeps it equal to `package.json`; it moves only on a cut.
+
+### Fixed
+
+- The end-to-end drive's answer key paired ranks by code, so a deck-level
+  question about Lance Corporal (paired by card row with Able Seaman) could
+  stop the drive. It now pairs by row at the deck level.
 
 ### Changed
 
