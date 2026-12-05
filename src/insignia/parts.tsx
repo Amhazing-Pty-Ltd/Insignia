@@ -147,26 +147,33 @@ export function Wreath({ cx, cy, r, colour }: { cx: number; cy: number; r: numbe
 }
 
 /**
- * The warrant officers' badge, drawn as a simplified mark rather than the
- * Commonwealth Coat of Arms: a seven-pointed Commonwealth Star over a plain
- * shield. Using the Arms needs written permission from PM&C, so until that is
- * asked for (Harry, 20261205) no card carries the Arms, its supporters or the
- * state badges. See docs/licences.md. Drawn in a 100 × 92 box.
+ * The Commonwealth Coat of Arms, the warrant officers' badge, in low detail
+ * (Harry, 20261205): the Commonwealth Star, the shield in six parts, and the
+ * kangaroo and emu as plain silhouettes. No state badges and no ribbon, so it
+ * still reads at card size. Use of the Arms needs PM&C's written permission;
+ * see docs/licences.md. Drawn in a 100 × 92 box.
  */
-export function WarrantMark({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
+export function CoatOfArms({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
   const s = w / 100
   const star: string[] = []
   for (let i = 0; i < 14; i++) {
     const a = (Math.PI / 7) * i - Math.PI / 2
-    const rad = i % 2 === 0 ? 18 : 7.6
-    star.push(`${(50 + rad * Math.cos(a)).toFixed(2)},${(19 + rad * Math.sin(a)).toFixed(2)}`)
+    const rad = i % 2 === 0 ? 10 : 4.2
+    star.push(`${(50 + rad * Math.cos(a)).toFixed(2)},${(11 + rad * Math.sin(a)).toFixed(2)}`)
   }
+  const roo = mono ? colour : '#c27a2e'
+  const emu = mono ? colour : '#cfd2d4'
   const shieldFill = mono ? 'none' : '#ffffff'
   return (
     <g transform={`translate(${cx - 50 * s} ${cy - 46 * s}) scale(${s})`}>
       <polygon points={star.join(' ')} fill={mono ? colour : GOLD} />
-      <path d="M22,40 H78 V62 Q78,82 50,91 Q22,82 22,62 Z" fill={shieldFill} stroke={colour} strokeWidth={3.2} />
-      <path d="M29,46 H71 V62 Q71,77 50,84.5 Q29,77 29,62 Z" fill="none" stroke={colour} strokeWidth={1.4} />
+      {/* kangaroo, facing the shield */}
+      <path d="M27,26 L29,19 L31,26 Q35,29 34,33 Q30,34 28,37 Q32,40 33,45 L30,46 Q27,45 26,49 Q31,57 29,65 L35,76 L24,76 Q20,67 18,61 Q11,70 3,81 Q11,65 15,53 Q17,39 23,32 Z" fill={roo} />
+      {/* emu, facing the shield */}
+      <path d="M70,27 Q74,22 78,24 Q81,30 79,39 Q90,42 95,54 Q93,63 85,65 L83,76 L87,78 L79,78 L79,65 L75,65 L73,78 L68,78 L71,64 Q66,56 70,48 Q75,42 75,35 Q74,30 70,27 Z" fill={emu} />
+      {/* shield in six parts */}
+      <path d="M34,24 H66 V56 Q66,72 50,79 Q34,72 34,56 Z" fill={shieldFill} stroke={colour} strokeWidth={3} />
+      <path d="M44.7,24 V75 M55.3,24 V75 M34,40 H66 M34,56 H66" stroke={colour} strokeWidth={1.8} />
     </g>
   )
 }

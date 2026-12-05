@@ -353,6 +353,8 @@ then tests a shared rank vocabulary and a new crown.
 8. ~~Coat of Arms~~ **Decided (Harry, 20261205):** the warrant officers' cards
    carry a simplified mark (the Commonwealth Star over a plain shield) for now.
    Harry will ask PM&C for permission on the education ground later.
+   **Changed after play-testing (Harry, 20261205):** the Arms are back, drawn in
+   low detail (star, six-part shield, kangaroo and emu silhouettes).
 
 9. **Open: deal sizes per deck.** Four suits make the game far easier (the
    bot wins 58% at six columns against Australia's 22%; `docs/design.md`,

@@ -83,6 +83,9 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- Warrant officers' cards carry the Commonwealth Coat of Arms again, drawn in
+  low detail (star, shield, kangaroo and emu) so it reads at card size, in
+  place of the star-over-shield mark.
 - The table's layout counts the deck's suits, ready for a four-suit deck (the
   UK with its Royal Marines): the top row holds the stock, the waste and one
   pile per suit, and when that is wider than the deal the cards size to the
