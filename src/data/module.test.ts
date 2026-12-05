@@ -8,7 +8,7 @@ import { checkDeck } from '../../engine/conformance'
 import AU from '../../modules/au/module.json'
 import AU_RANKS from '../../modules/au/ranks.json'
 import type { InsigniaSpec } from '../insignia/spec'
-import { AU_DECK } from './deck'
+import { AU_DECK, DECK_ROWS } from './deck'
 
 /** Every insignia kind the renderer draws. A missing key here fails to compile. */
 const KINDS: Record<InsigniaSpec['kind'], true> = {
@@ -81,5 +81,17 @@ describe('modules/au', () => {
 
   it('passes the engine conformance check', () => {
     expect(checkDeck(AU_DECK)).toEqual([])
+  })
+})
+
+describe('telling the deck apart', () => {
+  it('no two cards of one service wear the same board (the acting A tells ASLT from SBLT)', () => {
+    for (const service of ['navy', 'army', 'raaf'] as const) {
+      const boards = DECK_ROWS.map((row) => JSON.stringify(row[service].insignia))
+      expect(new Set(boards).size, service).toBe(boards.length)
+    }
+    const aslt = AU_RANKS.find((r) => r.id === 'navy-aslt')!
+    expect(aslt.insignia).toMatchObject({ kind: 'navy-lace', acting: true })
+    expect(aslt.describe).toMatch(/real board has no A/)
   })
 })

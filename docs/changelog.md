@@ -21,6 +21,12 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **An A on the Acting Sub Lieutenant** (Harry, 20261206): the Navy's card 9
+  wore exactly the board of card 10 (Sub Lieutenant), so in Insignia only the
+  two could not be told apart. The game now draws a gold A above the acting
+  rank's stripe. The real board has no A, and the rank guide says so. A test
+  checks that no two cards of one service share a board.
+
 - **Leaderboards by level** (Harry, 20261206): boards are Trained, Standard,
   Veteran and Elite, for tri-service and each service, in place of deal
   sizes. A win goes on the hardest level its deal and card labels reach, so
