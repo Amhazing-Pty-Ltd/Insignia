@@ -1,0 +1,162 @@
+[
+  {
+    "seed": 1,
+    "columns": 6,
+    "deal": "893a13b2fb5ae878",
+    "steps": 86,
+    "won": false,
+    "trail": "a85247534c63b269c01527be"
+  },
+  {
+    "seed": 2,
+    "columns": 6,
+    "deal": "911787aeffc7920e",
+    "steps": 114,
+    "won": true,
+    "trail": "b9d5b8f7bff3e13b7833f494"
+  },
+  {
+    "seed": 3,
+    "columns": 6,
+    "deal": "d8a18f35ccf3afd8",
+    "steps": 67,
+    "won": false,
+    "trail": "f24c6d8deeea88dd2861012e"
+  },
+  {
+    "seed": 4,
+    "columns": 6,
+    "deal": "2baf537a43eacb6f",
+    "steps": 69,
+    "won": false,
+    "trail": "ad32aa72c59f713486557f9a"
+  },
+  {
+    "seed": 5,
+    "columns": 6,
+    "deal": "e922f58b9ba35161",
+    "steps": 68,
+    "won": false,
+    "trail": "8248e862448ee7b3e9cd2229"
+  },
+  {
+    "seed": 6,
+    "columns": 6,
+    "deal": "242d6477e39482ba",
+    "steps": 67,
+    "won": false,
+    "trail": "3376e7714a144cd91f0a63e5"
+  },
+  {
+    "seed": 7,
+    "columns": 6,
+    "deal": "70badac280a67864",
+    "steps": 72,
+    "won": false,
+    "trail": "2eef88185850623bdbe66111"
+  },
+  {
+    "seed": 8,
+    "columns": 6,
+    "deal": "6b5e9d6c95ebd851",
+    "steps": 71,
+    "won": false,
+    "trail": "629df01b3c24fc0e3a43e2a5"
+  },
+  {
+    "seed": 9,
+    "columns": 6,
+    "deal": "57aef79637566046",
+    "steps": 65,
+    "won": false,
+    "trail": "80456973ac8c481d5177639f"
+  },
+  {
+    "seed": 10,
+    "columns": 6,
+    "deal": "e1d53ccf9cb2361d",
+    "steps": 74,
+    "won": false,
+    "trail": "2980d650c24fdf21f081fb9a"
+  },
+  {
+    "seed": 11,
+    "columns": 6,
+    "deal": "c2f606b9c6186b88",
+    "steps": 119,
+    "won": true,
+    "trail": "0212c544d750795379deef1c"
+  },
+  {
+    "seed": 12,
+    "columns": 6,
+    "deal": "a294a23c9a05e0f1",
+    "steps": 88,
+    "won": false,
+    "trail": "6ef387351fc1201b8e5fa9ef"
+  },
+  {
+    "seed": 13,
+    "columns": 6,
+    "deal": "61e1709fc0837e6f",
+    "steps": 69,
+    "won": false,
+    "trail": "5aa95e02054244b45e0646f3"
+  },
+  {
+    "seed": 14,
+    "columns": 6,
+    "deal": "b1a225d4cbb46180",
+    "steps": 119,
+    "won": true,
+    "trail": "dc9623fad26110e156db4ea3"
+  },
+  {
+    "seed": 15,
+    "columns": 6,
+    "deal": "4265362f9785babf",
+    "steps": 113,
+    "won": true,
+    "trail": "3b93a60e1cbe8d85211bb34f"
+  },
+  {
+    "seed": 16,
+    "columns": 6,
+    "deal": "70721c3c415e86eb",
+    "steps": 73,
+    "won": false,
+    "trail": "4f5805b3acb50742a49edf34"
+  },
+  {
+    "seed": 101,
+    "columns": 5,
+    "deal": "e21a7c6db5eeb042",
+    "steps": 141,
+    "won": true,
+    "trail": "302f71dffddce8d88ce0517a"
+  },
+  {
+    "seed": 102,
+    "columns": 5,
+    "deal": "cb10663f48ed47f0",
+    "steps": 128,
+    "won": true,
+    "trail": "b01ffd4e31b84c2676ab0891"
+  },
+  {
+    "seed": 201,
+    "columns": 7,
+    "deal": "8c2c20a280268b62",
+    "steps": 77,
+    "won": false,
+    "trail": "a1409f62312d9498eb81ee63"
+  },
+  {
+    "seed": 202,
+    "columns": 7,
+    "deal": "7048079b6024a0d9",
+    "steps": 102,
+    "won": true,
+    "trail": "d34741dfc1f7050658c4779d"
+  }
+]
