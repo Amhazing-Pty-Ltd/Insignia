@@ -87,8 +87,9 @@ so the drawing is never the only cue.
 ## Still to check against an official source
 
 1. The Commonwealth Coat of Arms: PM&C requires written permission to use
-   it, so the cards show a simplified mark (star and plain shield) until Harry
-   applies on the education ground (20261205). See `docs/licences.md`.
+   it. The cards draw it in low detail (Harry, 20261205, after play-testing:
+   "put back the coat of arms, just make it low detail"); the request to PM&C
+   on the education ground is still to make. See `docs/licences.md`.
 2. Exact star layout on Navy flag officer boards (two-by-two diamond versus a
    column) against current RAN kit.
 3. RAAF lace colours: the drawings use black bands with a light blue line on a

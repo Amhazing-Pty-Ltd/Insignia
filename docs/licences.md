@@ -43,11 +43,13 @@ The insignia include emblems whose **use** is controlled, whoever draws them:
   The Department of the Prime Minister and Cabinet's guidelines say others
   need written permission to use the Arms, granted at its discretion, with
   education among the listed grounds
-  ([PM&C: Commonwealth Coat of Arms](https://pmc.gov.au/cca)). Until we have
-  asked, the cards carry a **simplified mark** instead: the seven-pointed
-  Commonwealth Star over a plain shield, with no supporters or state badges
-  (`WarrantMark` in `src/insignia/parts.tsx`; decision: Harry, 20261205). The
-  rank descriptions still name the real badge and say it is drawn simply.
+  ([PM&C: Commonwealth Coat of Arms](https://pmc.gov.au/cca)). The cards
+  first drew it simply, were then given a star-over-shield mark instead, and
+  now carry the Arms again in **low detail**: the star, the six-part shield,
+  and the kangaroo and emu as silhouettes, with no state badges or ribbon
+  (`CoatOfArms` in `src/insignia/parts.tsx`; decision: Harry, 20261205, after
+  play-testing). The permission request to PM&C on the education ground is
+  still Harry's to make.
 - **The Tudor Crown.** Australian rank insignia use it from 2025. Each new
   nation's research must record its own country's rules on crowns and arms
   (the UK's royal emblems, for one, are controlled: [royal.uk](https://www.royal.uk/use-of-royal-arms)).
