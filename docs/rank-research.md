@@ -84,10 +84,9 @@ so the drawing is never the only cue.
 
 ## Still to check against an official source
 
-1. The Commonwealth Coat of Arms is drawn as a simplified emblem. Check whether
-   using even a simplified Arms in a published game needs permission (the
-   Department of the Prime Minister and Cabinet administers its use). Not legal
-   advice.
+1. The Commonwealth Coat of Arms: PM&C requires written permission to use
+   it, so the cards show a simplified mark (star and plain shield) until Harry
+   applies on the education ground (20261205). See `docs/licences.md`.
 2. Exact star layout on Navy flag officer boards (two-by-two diamond versus a
    column) against current RAN kit.
 3. RAAF lace colours: the drawings use black bands with a light blue line on a

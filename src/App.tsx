@@ -129,8 +129,12 @@ export default function App(): ReactElement {
     <div className="app">
       <header className="bar">
         <div className="brand">
-          <span className="brand-name">Insignia</span>
-          <span className="brand-sub">ADF rank solitaire</span>
+          {/* The Amhazing bulb, baked dark variant from md-claude's brand kit (the header is always dark). */}
+          <img className="brand-logo" src="/amhazing-bulb.svg" alt="Amhazing" width={34} height={34} />
+          <div className="brand-text">
+            <span className="brand-name">Insignia</span>
+            <span className="brand-sub">ADF rank solitaire</span>
+          </div>
         </div>
         <div className="score" aria-label={`${game.runId ? 'Ranked game. ' : ''}${game.state.moves} moves, ${clock(game.seconds)} elapsed`}>
           <span>{game.state.moves} moves</span>

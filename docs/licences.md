@@ -35,17 +35,19 @@ credited in [`rank-research.md`](rank-research.md).
 | defence.gov.au, navy.gov.au, army.gov.au, airforce.gov.au, the Pay and Conditions Manual | Commonwealth copyright, all rights reserved, apart from uses the Copyright Act 1968 permits ([defence.gov.au/copyright](https://defence.gov.au/copyright)) | Facts only, credited. No text, images or PDFs copied. |
 | The Army Research Centre journal | Commonwealth copyright, all rights reserved | One fact (Second Lieutenant kept for the reserve), credited. |
 
-## Emblems: an open question
+## Emblems
 
 The insignia include emblems whose **use** is controlled, whoever draws them:
 
-- **The Commonwealth Coat of Arms** (on the warrant officers' cards). The
-  Department of the Prime Minister and Cabinet's guidelines say others need
-  written permission to use the Arms, granted at its discretion, with
+- **The Commonwealth Coat of Arms** (the real badge of the warrant officers).
+  The Department of the Prime Minister and Cabinet's guidelines say others
+  need written permission to use the Arms, granted at its discretion, with
   education among the listed grounds
-  ([PM&C: Commonwealth Coat of Arms](https://pmc.gov.au/cca)). We have not
-  asked yet. This is Harry's decision: apply for permission on the education
-  ground, or draw a simplified mark in its place.
+  ([PM&C: Commonwealth Coat of Arms](https://pmc.gov.au/cca)). Until we have
+  asked, the cards carry a **simplified mark** instead: the seven-pointed
+  Commonwealth Star over a plain shield, with no supporters or state badges
+  (`WarrantMark` in `src/insignia/parts.tsx`; decision: Harry, 20261205). The
+  rank descriptions still name the real badge and say it is drawn simply.
 - **The Tudor Crown.** Australian rank insignia use it from 2025. Each new
   nation's research must record its own country's rules on crowns and arms
   (the UK's royal emblems, for one, are controlled: [royal.uk](https://www.royal.uk/use-of-royal-arms)).

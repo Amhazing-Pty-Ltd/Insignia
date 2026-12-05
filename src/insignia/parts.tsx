@@ -147,36 +147,26 @@ export function Wreath({ cx, cy, r, colour }: { cx: number; cy: number; r: numbe
 }
 
 /**
- * The Commonwealth Coat of Arms, much simplified: Commonwealth Star, shield,
- * kangaroo and emu, ribbon. Drawn in a 100 × 92 box.
+ * The warrant officers' badge, drawn as a simplified mark rather than the
+ * Commonwealth Coat of Arms: a seven-pointed Commonwealth Star over a plain
+ * shield. Using the Arms needs written permission from PM&C, so until that is
+ * asked for (Harry, 20261205) no card carries the Arms, its supporters or the
+ * state badges. See docs/licences.md. Drawn in a 100 × 92 box.
  */
-export function CoatOfArms({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
+export function WarrantMark({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
   const s = w / 100
   const star: string[] = []
   for (let i = 0; i < 14; i++) {
     const a = (Math.PI / 7) * i - Math.PI / 2
-    const rad = i % 2 === 0 ? 8 : 3.4
-    star.push(`${(50 + rad * Math.cos(a)).toFixed(2)},${(10 + rad * Math.sin(a)).toFixed(2)}`)
+    const rad = i % 2 === 0 ? 18 : 7.6
+    star.push(`${(50 + rad * Math.cos(a)).toFixed(2)},${(19 + rad * Math.sin(a)).toFixed(2)}`)
   }
-  const roo = mono ? colour : '#c27a2e'
-  const emu = mono ? colour : '#cfd2d4'
   const shieldFill = mono ? 'none' : '#ffffff'
-  const quarter = mono ? colour : RED
   return (
     <g transform={`translate(${cx - 50 * s} ${cy - 46 * s}) scale(${s})`}>
       <polygon points={star.join(' ')} fill={mono ? colour : GOLD} />
-      {/* kangaroo, facing the shield */}
-      <path d="M27,22 L29,15 L31,22 Q35,25 34,29 Q30,30 28,33 Q32,36 33,41 L30,42 Q27,41 26,45 Q31,53 29,61 L35,72 L24,72 Q20,63 18,57 Q11,66 3,77 Q11,61 15,49 Q17,35 23,28 Z" fill={roo} />
-      {/* emu, facing the shield */}
-      <path d="M70,23 Q74,18 78,20 Q81,26 79,35 Q90,38 95,50 Q93,59 85,61 L83,72 L87,74 L79,74 L79,61 L75,61 L73,74 L68,74 L71,60 Q66,52 70,44 Q75,38 75,31 Q74,26 70,23 Z" fill={emu} />
-      {/* shield in six parts */}
-      <path d="M35,20 H65 V50 Q65,65 50,71 Q35,65 35,50 Z" fill={shieldFill} stroke={colour} strokeWidth={2.4} />
-      <path d="M45,20 V68 M55,20 V68 M35,35 H65 M35,50 H65" stroke={colour} strokeWidth={1.4} />
-      <rect x={38} y={24} width={4} height={8} fill={quarter} />
-      <rect x={58} y={39} width={4} height={8} fill={quarter} />
-      <rect x={48} y={53} width={4} height={8} fill={mono ? colour : '#2e5fb0'} />
-      {/* ribbon */}
-      <path d="M16,78 H84 L80,84 L84,90 H16 L20,84 Z" fill={mono ? colour : '#ffffff'} stroke={mono ? 'none' : colour} strokeWidth={1.2} />
+      <path d="M22,40 H78 V62 Q78,82 50,91 Q22,82 22,62 Z" fill={shieldFill} stroke={colour} strokeWidth={3.2} />
+      <path d="M29,46 H71 V62 Q71,77 50,84.5 Q29,77 29,62 Z" fill="none" stroke={colour} strokeWidth={1.4} />
     </g>
   )
 }

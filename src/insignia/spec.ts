@@ -16,7 +16,7 @@ export type InsigniaSpec =
   | { kind: 'chevrons'; count: number; crown?: boolean }
   /** A crown on its own (Army WO2). */
   | { kind: 'crown' }
-  /** Commonwealth Coat of Arms (warrant officers), wreathed for the senior appointments. */
+  /** Commonwealth Coat of Arms (warrant officers), wreathed for the senior appointments. Drawn as a simplified mark (WarrantMark). */
   | { kind: 'arms'; wreath: boolean }
   /** Navy Able Seaman: figure-of-eight knot. */
   | { kind: 'knot' }

@@ -13,7 +13,7 @@
 
 import type { ReactElement } from 'react'
 import type { InsigniaSpec, Lace, Service } from './spec'
-import { Anchor, Chevron, CoatOfArms, Crown, GOLD, GOLD_DARK, Knot, NavalStar, Pip, SILVER, SILVER_DARK, SwordBaton, Wreath } from './parts'
+import { Anchor, Chevron, WarrantMark, Crown, GOLD, GOLD_DARK, Knot, NavalStar, Pip, SILVER, SILVER_DARK, SwordBaton, Wreath } from './parts'
 
 const BOARD = {
   army: { fill: '#76643f', edge: '#4f4229', accent: GOLD, text: GOLD },
@@ -172,10 +172,10 @@ function insignia(service: Service, spec: InsigniaSpec, p: Palette): ReactElemen
       return [<Crown key="c" cx={50} cy={150} w={66} mono={service === 'raaf' ? '#ffffff' : undefined} />]
     case 'arms': {
       const mono = service !== 'army'
-      if (!spec.wreath) return [<CoatOfArms key="a" cx={50} cy={150} w={88} colour={p.accent} mono={mono} />]
+      if (!spec.wreath) return [<WarrantMark key="a" cx={50} cy={150} w={88} colour={p.accent} mono={mono} />]
       return [
         <Wreath key="w" cx={50} cy={152} r={44} colour={p.accent} />,
-        <CoatOfArms key="a" cx={50} cy={150} w={62} colour={p.accent} mono={mono} />,
+        <WarrantMark key="a" cx={50} cy={150} w={62} colour={p.accent} mono={mono} />,
       ]
     }
     case 'knot':

@@ -14,6 +14,11 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- The header carries the Amhazing bulb as the app logo during play.
+- Warrant officers' cards show a simplified mark, the Commonwealth Star over a
+  plain shield, in place of a drawing of the Commonwealth Coat of Arms. Using
+  the Arms needs written permission from PM&C, which we haven't asked for yet.
+  The rank guide still names the real badge.
 - Cards wear a neutral stone frame with the service colour as a band across
   the top, instead of a frame in the service colour. The Air Force's light
   blue frame read as one more rank stripe, worst under a Flying Officer's

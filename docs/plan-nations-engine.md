@@ -275,17 +275,27 @@ then tests a shared rank vocabulary and a new crown.
 2. ~~Community modules~~ **Decided:** a public list through GitHub. That
    means a topic tag, a "Share a module" issue form, and
    `docs/community-modules.md` (see "Sharing a module back").
-3. **Order**: UK then Canada (my suggestion), or both in one version.
-4. **Royal Marines, and other fourth services**: in or out for v0.4?
-5. **Leaderboards**: one per nation (my suggestion), or one combined board with
-   a nation filter?
+3. ~~Order~~ **Decided (Harry, 20261205):** the UK first (v0.4), then Canada
+   (v0.5).
+4. ~~Fourth services~~ **Decided (Harry, 20261205):** the UK deck includes the
+   **Royal Marines** as a fourth suit. The engine must handle four suits from
+   v0.2 (foundations, layout, the "another service" rule, colours), and the
+   UK research has to pair Royal Marines ranks with the other three services
+   row by row. The table needs room for four service piles. Measure the
+   four-suit win rate before shipping.
+5. ~~Leaderboards~~ **Decided (Harry, 20261205):** one board per nation.
 6. ~~Mistakes on the leaderboard~~ **Decided (Harry, 20261205):** mistakes
    are shown beside the time, **and** there is a "clean wins" board (no hints,
    no mistakes recorded), with its caveat stated on the board.
-8. **The Commonwealth Coat of Arms** on the warrant officers' cards: apply to
-   PM&C for permission on the education ground, or draw a simplified mark in
-   its place (see `docs/licences.md`).
-7. **Certificates**: one per nation's test, or later a cross-nation
-   equivalence test using the NATO codes (for example "which RAF rank equals an
-   Australian Army Major?"). The NATO codes make the second possible; it would
-   be a nice v0.7.
+7. ~~Certificates~~ **Decided (Harry, 20261205):** a test and certificate per
+   nation now. A cross-nation equivalence test on NATO codes comes later
+   (about v0.7).
+8. ~~Coat of Arms~~ **Decided (Harry, 20261205):** the warrant officers' cards
+   carry a simplified mark (the Commonwealth Star over a plain shield) for now.
+   Harry will ask PM&C for permission on the education ground later.
+
+GitHub security settings checked 20261205:
+- private vulnerability reporting is on;
+- rulesets "Block" and "BlockRule" (duplicates of each other) block deletion
+  and force pushes on every branch;
+- secret scanning and Dependabot alerts can't be read with the session token.
