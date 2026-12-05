@@ -6,9 +6,9 @@ import { useElementSize } from '@mantine/hooks'
 import { IconRefresh } from '@tabler/icons-react'
 import { Fragment, type CSSProperties, type ReactElement } from 'react'
 import type { LabelMode, Orientation } from '../../shared/schema'
-import { cardDef } from '../data/deck'
-import { SERVICE_INFO, SERVICES } from '../data/ranks'
-import { label, type GameState, type Source, type Target } from '../game/engine'
+import { cardDef, PIP_INFO, type Pip } from '../data/deck'
+import { SERVICE_INFO } from '../data/ranks'
+import type { Engine, GameState, Source, Target } from '../game/engine'
 import type { Highlight } from '../game/useGame'
 import type { Service } from '../insignia/spec'
 import { CardBack, CardFace, peekFraction } from './Card'
@@ -16,6 +16,10 @@ import { layoutTable } from './layout'
 
 interface Props {
   state: GameState
+  /** The engine the game is played under: its deck's suits, names and the draw size. */
+  engine: Engine
+  /** Draw three: fan the top of the waste. */
+  fan: boolean
   mode: LabelMode
   orientation: Orientation
   selected: Source | null
@@ -41,7 +45,7 @@ function inSource(src: Source | null | undefined, s: Source): boolean {
   return src.pile === s.pile && src.pile === 'waste'
 }
 
-export function Table({ state, mode, orientation, selected, highlight, onCard, onTarget, onStock }: Props): ReactElement {
+export function Table({ state, engine, fan, mode, orientation, selected, highlight, onCard, onTarget, onStock }: Props): ReactElement {
   const { ref, width, height } = useElementSize()
   // Nothing to lay out until the table has been measured; rendering at a guessed
   // size first makes every card slide across the table on the first paint.
@@ -49,7 +53,9 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   const cols = state.tableau.length
   const W = width
   const H = height
-  const { cardW, cardH, gap, rowY, tabY, stockX, wasteX, pileX, colX, compact } = layoutTable(W, H, cols, SERVICES.length)
+  const suits = engine.deck.suits
+  const pips = suits.some((x) => x.group !== undefined)
+  const { cardW, cardH, gap, rowY, tabY, stockX, wasteX, pileX, colX, compact, fanStep } = layoutTable(W, H, cols, suits.length, fan)
   const avail = Math.max(cardH, H - tabY - gap)
 
   const placed: Placed[] = []
@@ -68,7 +74,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
           style={{ ...boxStyle(px, py), zIndex: z }}
           tabIndex={interactive ? 0 : -1}
           aria-hidden={interactive ? undefined : true}
-          aria-label={label(card)}
+          aria-label={engine.label(engine.card(id))}
           onClick={interactive ? () => onCard(src) : undefined}
           data-card={id}
         >
@@ -81,7 +87,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   // ── Top row: stock, waste, service piles ──
   const stockCount = state.stock.length
   slots.push(
-    <button key="stock" type="button" className={`slot stock ${stockCount ? '' : 'is-empty'}`} style={boxStyle(stockX, rowY)} onClick={onStock} aria-label={stockCount ? `Stock, ${stockCount} cards: turn one over` : 'Turn the waste over'}>
+    <button key="stock" type="button" className={`slot stock ${stockCount ? '' : 'is-empty'}`} style={boxStyle(stockX, rowY)} onClick={onStock} aria-label={stockCount ? `Stock, ${stockCount} cards: turn ${fan ? 'three' : 'one'} over` : 'Turn the waste over'}>
       {stockCount ? (
         <>
           <CardBack />
@@ -92,17 +98,29 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
       )}
     </button>,
   )
+  // Draw three fans the top three waste cards to the right; only the top one plays.
+  const fanned = fan ? Math.min(3, state.waste.length) : 1
   state.waste.forEach((id, i) => {
-    const top = i === state.waste.length - 1
-    cardButton(id, { pile: 'waste' }, wasteX, rowY, 10 + i, top)
+    const fromTop = state.waste.length - 1 - i
+    const top = fromTop === 0
+    const shift = fromTop < fanned ? (fanned - 1 - fromTop) * fanStep : 0
+    cardButton(id, { pile: 'waste' }, wasteX + shift, rowY, 10 + i, top)
   })
-  SERVICES.forEach((service: Service, i) => {
+  suits.forEach((suit, i) => {
     const px = pileX(i)
+    const service = suit.id
     const t: Target = { pile: 'foundation', service }
-    const svc = SERVICE_INFO[service]
+    const pip = pips ? PIP_INFO[service as Pip] : null
+    const colour = pip ? pip.colour : SERVICE_INFO[service as Service].colour
     slots.push(
-      <button key={`f-${service}`} type="button" className={`slot foundation ${isTarget(highlight, t) ? 'is-target' : ''}`} style={{ ...boxStyle(px, rowY), borderColor: svc.colour }} onClick={() => onTarget(t)} aria-label={`${svc.short} pile`}>
-        <span className="slot-label">{svc.short}</span>
+      <button key={`f-${service}`} type="button" className={`slot foundation ${isTarget(highlight, t) ? 'is-target' : ''}${pip ? ' is-pip' : ''}`} style={{ ...boxStyle(px, rowY), borderColor: pip ? 'rgb(255 255 255 / 55%)' : colour }} onClick={() => onTarget(t)} aria-label={`${suit.short} pile`}>
+        {pip ? (
+          <span className="slot-pip" style={{ color: pip.group === 'red' ? '#ff8a80' : '#f1f3f5' }} aria-hidden>
+            {pip.symbol}
+          </span>
+        ) : (
+          <span className="slot-label">{suit.short}</span>
+        )}
       </button>,
     )
     const pile = state.foundations[service]
@@ -124,7 +142,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
     const down = Math.max(5, Math.round(cardW * 0.14))
     // Covered cards show their index band and sideways board; squeeze only when the column
     // would overflow the table, and never past the top of the board.
-    let upOff = Math.round(cardH * peekFraction(mode))
+    let upOff = Math.round(cardH * peekFraction(mode, pips))
     const need = hidden * down + Math.max(0, up - 1) * upOff + cardH
     if (need > avail && up > 1) upOff = Math.max(Math.round(cardH * 0.36), Math.floor((avail - cardH - hidden * down) / (up - 1)))
     let y = tabY

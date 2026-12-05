@@ -1,6 +1,7 @@
 import type { Deck } from '../../engine/types'
 import type { Service } from '../insignia/spec'
 import AU from '../../modules/au/module.json'
+import type { Play } from '../../shared/schema'
 import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks'
 
 // The playing deck (modules/au/module.json): three suits (the services) of eighteen cards each, Ace to
@@ -58,10 +59,15 @@ export function deckValue(rankId: string): number {
 }
 
 export interface CardDef {
-  /** Stable id, e.g. "army-7". */
+  /** Stable id, e.g. "army-7", or "army-7-h" in a single-service deck. */
   id: string
+  /** The engine's suit: the service in the tri-service deck, a playing-card suit in a single-service one. */
+  suit: string
+  /** Whose rank board the card carries. */
   service: Service
-  /** 1 (Ace, lowest) … 15 (King, highest). */
+  /** A single-service card's playing-card suit. */
+  pip?: Pip
+  /** 1 (Ace, lowest) … TOP_VALUE (King, highest). */
   value: number
   rank: Rank
 }
@@ -70,7 +76,7 @@ function buildDeck(): CardDef[] {
   const cards: CardDef[] = []
   for (const service of SERVICES) {
     DECK_ROWS.forEach((row, i) => {
-      cards.push({ id: `${service}-${i + 1}`, service, value: i + 1, rank: row[service] })
+      cards.push({ id: `${service}-${i + 1}`, suit: service, service, value: i + 1, rank: row[service] })
     })
   }
   return cards
@@ -78,12 +84,74 @@ function buildDeck(): CardDef[] {
 
 export const DECK: CardDef[] = buildDeck()
 
-const BY_ID = new Map(DECK.map((c) => [c.id, c]))
+/**
+ * A single-service game: one service's ranks in the four playing-card suits,
+ * stacked red on black like ordinary Klondike (Harry's idea, 20261205). The
+ * same eighteen ranks, so the same card values; four suits make it easier,
+ * which its deal sizes allow for (docs/design.md).
+ */
+export type Pip = 'spades' | 'hearts' | 'diamonds' | 'clubs'
+
+export interface PipInfo {
+  id: Pip
+  name: string
+  symbol: string
+  group: 'red' | 'black'
+  colour: string
+}
+
+export const PIPS: PipInfo[] = [
+  { id: 'spades', name: 'Spades', symbol: '♠', group: 'black', colour: '#1d1d1f' },
+  { id: 'hearts', name: 'Hearts', symbol: '♥', group: 'red', colour: '#c62828' },
+  { id: 'diamonds', name: 'Diamonds', symbol: '♦', group: 'red', colour: '#c62828' },
+  { id: 'clubs', name: 'Clubs', symbol: '♣', group: 'black', colour: '#1d1d1f' },
+]
+
+export const PIP_INFO = Object.fromEntries(PIPS.map((p) => [p.id, p])) as Record<Pip, PipInfo>
+
+function buildServiceDeck(service: Service): CardDef[] {
+  return PIPS.flatMap((p) =>
+    DECK_ROWS.map((row, i) => ({ id: `${service}-${i + 1}-${p.id[0]}`, suit: p.id, service, pip: p.id, value: i + 1, rank: row[service] })),
+  )
+}
+
+const SERVICE_DECKS = Object.fromEntries(SERVICES.map((s) => [s, buildServiceDeck(s)])) as Record<Service, CardDef[]>
+
+const BY_ID = new Map([...DECK, ...Object.values(SERVICE_DECKS).flat()].map((c) => [c.id, c]))
 
 export function cardDef(id: string): CardDef {
   const c = BY_ID.get(id)
   if (!c) throw new Error(`Unknown card ${id}`)
   return c
+}
+
+export type { Play } from '../../shared/schema'
+
+/** The cards of one kind of game, in the engine's fixed order. */
+export function cardsFor(play: Play): CardDef[] {
+  return play === 'tri' ? DECK : SERVICE_DECKS[play]
+}
+
+const SINGLE_WORDS = { ...AU.words, pile: 'suit pile', suit: 'suit', suits: 'suits', groups: 'colours' }
+
+const DECKS = new Map<Play, Deck>()
+
+/** The engine's view of a kind of game. The tri-service deck is AU_DECK. */
+export function deckFor(play: Play): Deck {
+  if (play === 'tri') return AU_DECK
+  let d = DECKS.get(play)
+  if (!d) {
+    d = {
+      id: `au-${play}`,
+      version: DECK_VERSION,
+      suits: PIPS.map((p) => ({ id: p.id, name: p.name, short: p.name, colour: p.colour, group: p.group })),
+      cards: SERVICE_DECKS[play].map((c) => ({ id: c.id, suit: c.suit, value: c.value, name: c.rank.name, code: c.rank.code })),
+      topValue: TOP_VALUE,
+      words: SINGLE_WORDS,
+    }
+    DECKS.set(play, d)
+  }
+  return d
 }
 
 export function cardsAtValue(value: number): CardDef[] {

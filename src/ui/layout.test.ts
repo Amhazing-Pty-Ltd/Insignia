@@ -59,3 +59,21 @@ describe('layoutTable', () => {
     expect(four.colX(0)).toBeGreaterThan(four.stockX) // centred, half a slot in
   })
 })
+
+describe('draw three', () => {
+  for (const suits of [3, 4])
+    for (const cols of [5, 6, 7, 8])
+      it(`${suits} suits, ${cols} columns: the fanned waste ends before the first suit pile`, () => {
+        for (const [where, W, H] of AREAS) {
+          const l = layoutTable(W, H, cols, suits, true)
+          const fanEnd = l.wasteX + 2 * l.fanStep + l.cardW
+          expect(fanEnd, `${where}: fan ends at ${fanEnd}, first pile at ${l.pileX(0)}`).toBeLessThanOrEqual(l.pileX(0))
+          expect(l.fanStep, where).toBeGreaterThan(l.cardW * 0.25)
+          expect(l.pileX(suits - 1) + l.cardW, where).toBeLessThanOrEqual(W)
+        }
+      })
+
+  it('takes no room when drawing one', () => {
+    expect(layoutTable(1280, 640, 6, 3).fanStep).toBe(0)
+  })
+})

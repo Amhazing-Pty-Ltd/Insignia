@@ -23,10 +23,16 @@ export interface TableLayout {
   colX: (i: number) => number
   /** Small cards: the faces drop to their compact form. */
   compact: boolean
+  /** How far each of draw three's fanned waste cards sits right of the one under it (0 without a fan). */
+  fanStep: number
 }
 
-export function layoutTable(W: number, H: number, cols: number, suits: number): TableLayout {
-  const slots = Math.max(cols, 2 + suits)
+/**
+ * @param fan draw three: the waste shows its top three cards fanned to the
+ *   right, which takes one more slot on the top row.
+ */
+export function layoutTable(W: number, H: number, cols: number, suits: number, fan = false): TableLayout {
+  const slots = Math.max(cols, 2 + suits + (fan ? 1 : 0))
   const gap = Math.max(4, Math.min(12, W * 0.012))
   // Width decides card size, except on short screens (a phone on its side),
   // where the top row plus a dealt column must still fit the height.
@@ -52,5 +58,7 @@ export function layoutTable(W: number, H: number, cols: number, suits: number): 
     pileX: (i) => x(slots - suits + i),
     colX: (i) => x(i) + shift,
     compact: cardW < 76,
+    // Two steps cover most of the spare slot, leaving a gap before the first pile.
+    fanStep: fan ? Math.floor((cardW + gap) * 0.42) : 0,
   }
 }

@@ -3,29 +3,10 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { RunResult } from '../../shared/api'
-import type { Columns, LabelMode } from '../../shared/schema'
-import { cardDef } from '../data/deck'
+import { isRankable, isStandardRules, levelLabelOf, STANDARD_HOUSE_RULES, type GameSetup, type LabelMode } from '../../shared/schema'
 import { api, ApiError, clock } from '../lib/api'
-import { loadPendingWin, loadSavedGame, recordGame, saveGame, savePendingWin, type PendingWin } from '../lib/progress'
-import {
-  autoFinishMove,
-  autoTarget,
-  canAutoFinish,
-  canMove,
-  draw,
-  explainNoMove,
-  hint as findHint,
-  isMistake,
-  isWon,
-  label,
-  legalTargets,
-  move,
-  newGame,
-  pickedUp,
-  type GameState,
-  type Source,
-  type Target,
-} from './engine'
+import { loadPendingWin, loadSavedGame, recordGame, saveGame, savePendingWin, setLabelMode, setSetup, type PendingWin } from '../lib/progress'
+import { gameEngine, type GameState, type Source, type Target } from './engine'
 import type { Action } from './replay'
 import { randomSeed } from './rng'
 
@@ -85,6 +66,18 @@ function targetFor(src: Source): Target | null {
   return null
 }
 
+/** What a game record keeps of its setup. */
+function recordSetup(s: GameSetup): { play: GameSetup['play']; level: GameSetup['level']; houseRules?: boolean } {
+  return isStandardRules(s.rules) ? { play: s.play, level: s.level } : { play: s.play, level: s.level, houseRules: true }
+}
+
+/** Why a setup cannot be ranked, for the deal message. */
+function practiceWhy(s: GameSetup): string {
+  if (s.play !== 'tri') return 'single-service games have no leaderboard yet'
+  if (!isStandardRules(s.rules)) return 'house rules are on'
+  return 'eight columns has no leaderboard'
+}
+
 interface Past {
   state: GameState
   logLength: number
@@ -94,9 +87,19 @@ interface Past {
  * @param ranked signed in and online on a server with accounts: new deals come
  *   from the server and wins are sent to it.
  */
-export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean) {
+export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: boolean) {
   const saved = useRef(loadSavedGame())
-  const [state, setState] = useState<GameState>(() => saved.current?.state ?? newGame(randomSeed(), columns))
+  // The setup the game on the table was dealt with. A game saved before setups
+  // existed was tri-service under the standard rules.
+  const [setup, setGameSetup] = useState<GameSetup>(() => {
+    const s = saved.current
+    if (!s) return nextSetup
+    return s.setup ?? { play: 'tri', level: 0, columns: s.state.tableau.length, labelMode, rules: STANDARD_HOUSE_RULES }
+  })
+  const engine = gameEngine(setup.play, setup.rules)
+  const { autoFinishMove, autoTarget, canAutoFinish, canMove, draw, explainNoMove, isMistake, isWon, legalTargets, move, pickedUp } = engine
+  const findHint = engine.hint
+  const [state, setState] = useState<GameState>(() => saved.current?.state ?? engine.newGame(randomSeed(), setup.columns))
   const [seconds, setSeconds] = useState(saved.current?.seconds ?? 0)
   const [log, setLog] = useState<Action[]>(saved.current?.log ?? [])
   const [runId, setRunId] = useState<string | null>(saved.current?.runId ?? null)
@@ -141,8 +144,8 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
 
   // Save the game in progress.
   useEffect(() => {
-    saveGame(won ? null : { state, seconds, log, runId, hints, mistakes, assist })
-  }, [state, seconds, won, log, runId, hints, mistakes, assist])
+    saveGame(won ? null : { state, seconds, log, runId, hints, mistakes, assist, setup })
+  }, [state, seconds, won, log, runId, hints, mistakes, assist, setup])
 
   const sendWin = useCallback((pending: PendingWin, later: boolean) => {
     savePendingWin(pending)
@@ -185,12 +188,12 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       if (msg) setMessage(msg)
       if (isWon(next)) {
         setWonAt({ moves: next.moves, seconds, mistakes, hints })
-        recordGame({ seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
+        recordGame({ ...recordSetup(setup), seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
         setMessage({ text: 'Every rank is home. Well done.', tone: 'good' })
         if (runId) sendWin({ runId, submit: { log: nextLog, labelMode: assist, hints, mistakes } }, false)
       }
     },
-    [state, log, seconds, labelMode, runId, assist, hints, mistakes, sendWin],
+    [state, log, seconds, labelMode, runId, assist, hints, mistakes, sendWin, setup, isWon],
   )
 
   const select = useCallback(
@@ -204,12 +207,11 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       setHighlight(labelMode === 'full' ? { to: legalTargets(state, src) } : {})
       const ids = pickedUp(state, src)
       if (ids.length) {
-        const card = cardDef(ids[0])
-        const what = labelMode === 'insignia' ? 'a card' : `the ${label(card)}`
+        const what = labelMode === 'insignia' ? 'a card' : `the ${engine.label(engine.card(ids[0]))}`
         setMessage({ text: `Picked up ${what}${ids.length > 1 ? ` and ${ids.length - 1} below it` : ''}. Tap where it goes, or tap the table to put it down.`, tone: 'info' })
       }
     },
-    [state, labelMode],
+    [state, labelMode, engine, legalTargets, pickedUp],
   )
 
   const tryMove = useCallback(
@@ -229,7 +231,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       const next = move(state, from, to)
       if (next) apply(next, [{ t: 'm', from, to }], { text: ' ', tone: 'info' })
     },
-    [state, apply],
+    [state, apply, canMove, isMistake, move],
   )
 
   const autoMove = useCallback(
@@ -243,7 +245,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       }
       tryMove(from, to)
     },
-    [state, tryMove],
+    [state, tryMove, autoTarget, explainNoMove],
   )
 
   const tapCard = useCallback(
@@ -269,7 +271,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       }
       select(src)
     },
-    [won, busy, selected, state, labelMode, autoMove, tryMove, select],
+    [won, busy, selected, state, labelMode, autoMove, tryMove, select, pickedUp],
   )
 
   /**
@@ -290,26 +292,36 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
         setMessage({
           text:
             to.pile === 'tableau'
-              ? 'An empty column takes a four-star officer: Admiral, General or Air Chief Marshal.'
-              : 'Each service pile is built up from that service’s most junior rank in the deck.',
+              ? setup.rules.emptyColumn === 'any'
+                ? 'An empty column takes any card, or a run of cards.'
+                : setup.play === 'tri'
+                  ? 'An empty column takes a four-star officer: Admiral, General or Air Chief Marshal.'
+                  : 'An empty column takes a four-star officer, the King.'
+              : setup.play === 'tri'
+                ? 'Each service pile is built up from that service’s most junior rank in the deck.'
+                : 'Each suit pile is built up from the most junior rank in the deck, in that suit.',
           tone: 'info',
         })
         return
       }
       tryMove(selected, to)
     },
-    [won, busy, selected, tryMove],
+    [won, busy, selected, tryMove, setup],
   )
 
   const tapStock = useCallback(() => {
     if (won || busy) return
     const next = draw(state)
     if (!next) {
-      setMessage({ text: 'The stock and waste are both empty.', tone: 'info' })
+      const passes = setup.rules.redeals
+      setMessage({
+        text: state.waste.length && passes !== null ? `No passes left: this game allows ${passes + 1} through the stock.` : 'The stock and waste are both empty.',
+        tone: 'info',
+      })
       return
     }
     apply(next, [{ t: 'd' }], state.stock.length === 0 ? { text: 'Turned the waste over. Back through the stock.', tone: 'info' } : undefined)
-  }, [won, busy, state, apply])
+  }, [won, busy, state, apply, draw, setup])
 
   const undo = useCallback(() => {
     if (!history.length || won || busy) return
@@ -330,17 +342,22 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     if (h.kind === 'move') setHighlight({ from: h.from, to: [h.to] })
     else setHighlight({})
     setMessage({ text: h.why, tone: h.kind === 'none' ? 'warn' : 'info' })
-  }, [state, busy])
+  }, [state, busy, findHint])
 
   const deal = useCallback(
-    (seed: number, cols: number, id: string | null, msg: Message) => {
-      setState(newGame(seed, cols))
+    (s: GameSetup, seed: number, cols: number, id: string | null, msg: Message) => {
+      // The level sets the card labels. Marking them as already seen keeps the
+      // label-change effect from treating the deal as a mid-game switch.
+      firstMode.current = s.labelMode
+      if (s.labelMode !== labelMode) setLabelMode(s.labelMode)
+      setGameSetup(s)
+      setState(gameEngine(s.play, s.rules).newGame(seed, cols))
       setSeconds(0)
       setLog([])
       setRunId(id)
       setHints(0)
       setMistakes(0)
-      setAssist(labelMode)
+      setAssist(s.labelMode)
       setHistory([])
       setSelected(null)
       setHighlight({})
@@ -351,14 +368,19 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     [labelMode],
   )
 
+  /** Deal a new game: with a setup from the new game screen (remembered for next time), or the last one again. */
   const startNew = useCallback(
-    (cols: Columns = columns) => {
+    (chosen?: GameSetup) => {
       if (dealingRef.current) return
+      const s = chosen ?? nextSetup
+      if (chosen) setSetup(chosen)
       if (!won && state.moves > 0) {
-        recordGame({ seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
+        recordGame({ ...recordSetup(setup), seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
       }
-      if (!rankedRef.current) {
-        deal(randomSeed(), cols, null, WELCOME)
+      const cols = s.columns
+      const welcome: Message = { text: `${levelLabelOf(s)}. ${WELCOME.text}`, tone: 'info' }
+      if (!rankedRef.current || !isRankable(s)) {
+        deal(s, randomSeed(), cols, null, rankedRef.current ? { text: `${levelLabelOf(s)}: practice, not ranked (${practiceWhy(s)}). ${WELCOME.text}`, tone: 'info' } : welcome)
         return
       }
       dealingRef.current = true
@@ -366,17 +388,17 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       setMessage({ text: 'Dealing a ranked game…', tone: 'info' })
       api
         .issueRun(cols)
-        .then((run) => deal(run.seed, run.columns, run.id, RANKED_WELCOME))
+        .then((run) => deal(s, run.seed, run.columns, run.id, RANKED_WELCOME))
         .catch((e: unknown) => {
           const why = e instanceof ApiError ? e.message : 'The server did not answer.'
-          deal(randomSeed(), cols, null, { text: `${why} This game is practice and will not go on the leaderboard.`, tone: 'warn' })
+          deal(s, randomSeed(), cols, null, { text: `${why} This game is practice and will not go on the leaderboard.`, tone: 'warn' })
         })
         .finally(() => {
           dealingRef.current = false
           setDealing(false)
         })
     },
-    [columns, won, state, labelMode, seconds, mistakes, hints, deal],
+    [nextSetup, setup, won, state, labelMode, seconds, mistakes, hints, deal],
   )
 
   const finishable = canAutoFinish(state)
@@ -400,10 +422,12 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       apply(next, [{ t: 'm', from: m.from, to: m.to }], { text: ' ', tone: 'info' })
     }, FINISH_STEP_MS)
     return () => window.clearTimeout(t)
-  }, [finishing, won, state, apply])
+  }, [finishing, won, state, apply, autoFinishMove, move])
 
   return {
     state,
+    setup,
+    engine,
     seconds,
     selected,
     highlight,

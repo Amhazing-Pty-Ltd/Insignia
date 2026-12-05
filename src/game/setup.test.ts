@@ -1,0 +1,139 @@
+// Single-service decks (one service in four playing-card suits, red on black),
+// the five levels and the setup the new game screen remembers.
+
+import { describe, expect, it } from 'vitest'
+import { checkDeck } from '../../engine/conformance'
+import { DEFAULT_SETUP, isRankable, LEVELS, setupFor, STANDARD_HOUSE_RULES } from '../../shared/schema'
+import { cardsFor, deckFor, TOP_VALUE } from '../data/deck'
+import { parseSetup } from '../lib/progress'
+import { gameEngine } from './engine'
+import type { GameState } from './engine'
+
+const navy = gameEngine('navy', STANDARD_HOUSE_RULES)
+
+/** A table with one card face up in column 0 and another in column 1. */
+function table(over: string, under: string): GameState {
+  const g = navy.newGame(1, 5)
+  return { ...g, stock: [], waste: [], tableau: [[{ id: under, up: true }], [{ id: over, up: true }], [], [], []] }
+}
+
+describe('single-service decks', () => {
+  for (const play of ['navy', 'army', 'raaf'] as const)
+    it(`${play}: four suits of the one service, every rank in each, a sound deck`, () => {
+      const deck = deckFor(play)
+      expect(checkDeck(deck)).toEqual([])
+      expect(deck.cards).toHaveLength(4 * TOP_VALUE)
+      expect(deck.suits.map((s) => s.group)).toEqual(['black', 'red', 'red', 'black'])
+      expect(new Set(cardsFor(play).map((c) => c.service))).toEqual(new Set([play]))
+    })
+
+  it('stacks red on black, one rank up', () => {
+    // Navy 5 of hearts (red) on Navy 6 of spades (black).
+    const s = table('navy-5-h', 'navy-6-s')
+    expect(navy.canMove(s, { pile: 'tableau', col: 1, index: 0 }, { pile: 'tableau', col: 0 })).toEqual({ ok: true })
+  })
+
+  it('refuses red on red, and says it in colours', () => {
+    const s = table('navy-5-h', 'navy-6-d')
+    const v = navy.canMove(s, { pile: 'tableau', col: 1, index: 0 }, { pile: 'tableau', col: 0 })
+    expect(v.ok).toBe(false)
+    if (!v.ok) {
+      expect(v.reason).toMatch(/^Both cards are red\. Alternate the colours:/)
+      // The cards it names are the black ones.
+      expect(v.reason).toContain('(Spades)')
+      expect(v.reason).toContain('(Clubs)')
+      expect(v.reason).not.toContain('(Diamonds)')
+    }
+  })
+
+  it('leaves the tri-service rule alone: another service, by name', () => {
+    const tri = gameEngine('tri', STANDARD_HOUSE_RULES)
+    const g = tri.newGame(1, 5)
+    const s: GameState = { ...g, stock: [], waste: [], tableau: [[{ id: 'navy-6', up: true }], [{ id: 'navy-5', up: true }], [], [], []] }
+    const v = tri.canMove(s, { pile: 'tableau', col: 1, index: 0 }, { pile: 'tableau', col: 0 })
+    expect(v.ok).toBe(false)
+    if (!v.ok) expect(v.reason).toMatch(/^Both cards are Navy\. Alternate the services:/)
+  })
+
+  it('can be won by following the hints', () => {
+    let wins = 0
+    for (let seed = 1; seed <= 40; seed++) {
+      let s = navy.newGame(seed, 6)
+      for (let i = 0; i < 3000 && !navy.isWon(s); i++) {
+        const h = navy.hint(s)
+        if (h.kind === 'none') break
+        const next = h.kind === 'draw' ? navy.draw(s) : navy.move(s, h.from, h.to)
+        if (!next) break
+        s = next
+      }
+      if (navy.isWon(s)) wins++
+    }
+    // The bot wins 46% of 1,000 deals at six columns (docs/design.md).
+    expect(wins).toBeGreaterThan(8)
+  }, 30_000)
+})
+
+describe('draw three hints', () => {
+  it('stop asking for the stock once nothing in it can surface and play', () => {
+    const e = gameEngine('tri', { draw: 3, redeals: null, emptyColumn: 'top' })
+    for (let seed = 1; seed <= 30; seed++) {
+      let s = e.newGame(seed, 6)
+      let draws = 0
+      for (let i = 0; i < 3000 && !e.isWon(s); i++) {
+        const h = e.hint(s)
+        if (h.kind === 'none') break
+        if (h.kind === 'draw') draws++
+        else draws = 0
+        // Two full passes with nothing played means the hint was going round for ever.
+        expect(draws, `seed ${seed}`).toBeLessThan(2 * 54)
+        const next = h.kind === 'draw' ? e.draw(s) : e.move(s, h.from, h.to)
+        if (!next) break
+        s = next
+      }
+    }
+  }, 30_000)
+})
+
+describe('levels', () => {
+  it('run from Recruit to Elite, each at least as hard as the last', () => {
+    expect(LEVELS.map((l) => l.name)).toEqual(['Recruit', 'Trained', 'Standard', 'Veteran', 'Elite'])
+    const order = ['full', 'abbr', 'insignia']
+    for (let i = 1; i < LEVELS.length; i++) {
+      expect(LEVELS[i].columns).toBeGreaterThanOrEqual(LEVELS[i - 1].columns)
+      expect(order.indexOf(LEVELS[i].labelMode)).toBeGreaterThanOrEqual(order.indexOf(LEVELS[i - 1].labelMode))
+    }
+  })
+
+  it('deal a single-service game one column wider', () => {
+    expect(setupFor('tri', 3).columns).toBe(6)
+    expect(setupFor('army', 3).columns).toBe(7)
+  })
+
+  it('rank tri-service games on the standard rules only', () => {
+    expect(LEVELS.map((l) => isRankable(setupFor('tri', l.value)))).toEqual([false, true, true, true, true])
+    expect(isRankable(setupFor('navy', 3))).toBe(false)
+    expect(isRankable({ ...setupFor('tri', 3), columns: 8 })).toBe(false)
+  })
+})
+
+describe('the remembered setup', () => {
+  it('starts a new player at Trained, tri-service', () => {
+    expect(parseSetup(undefined)).toEqual(DEFAULT_SETUP)
+    expect(DEFAULT_SETUP).toMatchObject({ play: 'tri', level: 2 })
+  })
+
+  it('turns the old deal size setting into the nearest level', () => {
+    expect(parseSetup(undefined, 5, 'full')).toMatchObject({ level: 2, columns: 5 })
+    expect(parseSetup(undefined, 7, 'abbr')).toMatchObject({ level: 4, columns: 7 })
+    // Six columns with Training labels is no level: it comes back as Custom.
+    expect(parseSetup(undefined, 6, 'full')).toMatchObject({ level: 0, columns: 6, labelMode: 'full' })
+  })
+
+  it('rebuilds a level from the level, and keeps a custom setup field by field', () => {
+    expect(parseSetup(JSON.stringify({ play: 'raaf', level: 4, columns: 99 }))).toEqual(setupFor('raaf', 4))
+    const custom = { play: 'army', level: 0, columns: 8, labelMode: 'insignia', rules: { draw: 3, redeals: 2, emptyColumn: 'any' } }
+    expect(parseSetup(JSON.stringify(custom))).toEqual(custom)
+    expect(parseSetup(JSON.stringify({ ...custom, columns: 40, rules: { draw: 9 } }))).toMatchObject({ columns: 6, rules: STANDARD_HOUSE_RULES })
+    expect(parseSetup('not json')).toEqual(DEFAULT_SETUP)
+  })
+})

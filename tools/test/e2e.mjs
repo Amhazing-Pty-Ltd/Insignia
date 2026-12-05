@@ -62,6 +62,17 @@ try {
   await page.waitForSelector('[data-card]')
   check((await page.locator('.ranked-mark').count()) === 0, 'signed out: the deal is practice, not ranked')
 
+  // Choose Standard on the new game screen: the ranked deals below are six columns.
+  async function newDeal(level) {
+    await menuItem('New game')
+    await dialog('New game').waitFor()
+    if (level) await dialog('New game').getByRole('radio', { name: level, exact: true }).click()
+    await dialog('New game').getByRole('button', { name: 'Deal', exact: true }).click()
+    await dialog('New game').waitFor({ state: 'detached' })
+  }
+  await newDeal('Standard')
+  check((await page.locator('.slot.column').count()) === 6, 'the new game screen deals Standard: six columns')
+
   // ── Signed out: the panel explains, and offers sign-in ──
   await menuItem('Leaderboard')
   await dialog('Leaderboard').waitFor()
@@ -108,7 +119,7 @@ try {
   let log = solveDeal(run.seed, run.columns)
   for (let tries = 0; !log && tries < 30; tries++) {
     const next = page.waitForResponse((r) => r.url().endsWith('/api/runs') && r.request().method() === 'POST')
-    await menuItem('New game')
+    await newDeal()
     run = await (await next).json()
     log = solveDeal(run.seed, run.columns)
   }
@@ -207,7 +218,7 @@ try {
   await dialog('Every rank is home').waitFor()
   await page.getByText('Verified', { exact: true }).waitFor()
   await settle()
-  check(await page.getByText(/number 1 on the Standard leaderboard/).isVisible(), 'the win dialog shows the verified place')
+  check(await page.getByText(/number 1 on the 6-column leaderboard/).isVisible(), 'the win dialog shows the verified place')
   await shot('3-ranked-win')
 
   // ── The leaderboard ──
@@ -228,12 +239,12 @@ try {
   await page.getByRole('option', { name: 'Insignia only games', exact: true }).click()
   await page.getByText('No ranked wins on this board yet.').waitFor()
   await modeFilter.click()
-  await page.getByRole('option', { name: 'Training games', exact: true }).click()
+  await page.getByRole('option', { name: 'Standard games', exact: true }).click()
   await row.waitFor()
-  check(true, 'the card-mode filter shows a Training win under Training and not under Insignia only')
+  check(true, 'the card-mode filter shows a Standard win under Standard and not under Insignia only')
   await shot('4b-leaderboard-filters')
   await modeFilter.click()
-  await page.getByRole('option', { name: 'Training games', exact: true }).click() // deselect: every mode
+  await page.getByRole('option', { name: 'Standard games', exact: true }).click() // deselect: every mode
   await row.waitFor()
   await page.getByRole('switch', { name: 'Clean wins', exact: true }).click()
   await page.getByText('No ranked wins on this board yet.').waitFor()
@@ -324,7 +335,7 @@ try {
   await page.getByText('Verified record').waitFor()
   await settle()
   check(await page.getByRole('link', { name: 'Rank equivalency: deck ranks' }).isVisible(), 'the account lists the certificate')
-  check(await page.getByText(/^1 ranked win\. Best: Standard/).isVisible(), 'the account shows the verified record')
+  check(await page.getByText(/^1 ranked win\. Best: 6 columns/).isVisible(), 'the account shows the verified record')
   const certRow = page.locator('.cert-row').first()
   const [rowBox, copyBox] = [await certRow.boundingBox(), await certRow.getByRole('button', { name: /^Copy link/ }).boundingBox()]
   check(rowBox.x + rowBox.width - (copyBox.x + copyBox.width) < 2, 'the copy button sits at the end of the certificate row')

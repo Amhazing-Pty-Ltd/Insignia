@@ -264,6 +264,60 @@ try {
     await shot('8-help')
     await close('How to play')
 
+    // New game screen: a single-service deal, then Custom with draw three.
+    {
+      const dlg = page.getByRole('dialog', { name: 'New game' })
+      await open('New game')
+      check(
+        (await dlg.getByRole('radio', { name: 'Trained', exact: true }).getAttribute('aria-checked')) === 'true',
+        `${view.name}: a new player's game is Trained, tri-service`,
+      )
+      await shot('9-new-game')
+      await dlg.getByRole('radiogroup', { name: 'Services' }).getByText('Navy', { exact: true }).click()
+      await dlg.getByRole('radio', { name: 'Standard', exact: true }).click()
+      await dlg.getByRole('button', { name: 'Deal', exact: true }).click()
+      await dlg.waitFor({ state: 'detached' })
+      await page.waitForTimeout(700)
+      const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+      const cols = await page.locator('.slot.column').count()
+      check(ids.length + (await stockLeft()) === 72 && cols === 7, `${view.name}: Navy at Standard deals 72 cards in 7 columns (${ids.length} + stock, ${cols} columns)`)
+      check(ids.every((id) => /^navy-\d+-[shdc]$/.test(id)), `${view.name}: every card is a Navy rank in a playing-card suit`)
+      check((await page.getByRole('button', { name: /^(Spades|Hearts|Diamonds|Clubs) pile$/ }).count()) === 4, `${view.name}: four suit piles`)
+      check((await page.locator('.face-pip').count()) > 0, `${view.name}: the cards show their suit`)
+      await shot('9b-navy')
+
+      await open('New game')
+      check(
+        (await dlg.getByRole('radio', { name: 'Standard', exact: true }).getAttribute('aria-checked')) === 'true',
+        `${view.name}: the new game screen remembers the last level`,
+      )
+      await dlg.getByRole('radiogroup', { name: 'Services' }).getByText('Tri-service', { exact: true }).click()
+      await dlg.getByRole('radio', { name: 'Custom', exact: true }).click()
+      await dlg.getByRole('radiogroup', { name: 'Turn from the stock' }).getByText('Three cards', { exact: true }).click()
+      await page.waitForTimeout(250)
+      await shot('9c-custom')
+      await dlg.getByRole('button', { name: 'Deal', exact: true }).click()
+      await dlg.waitFor({ state: 'detached' })
+      await page.waitForTimeout(700)
+      await page.getByRole('button', { name: /^Stock, \d+ cards: turn three over/ }).click()
+      await page.waitForTimeout(500)
+      // The waste is the cards on the top row left of the first suit pile, other than the stock.
+      const fanned = async () => {
+        const stock = await page.locator('.slot.stock').boundingBox()
+        const pile = await page.locator('.slot.foundation').first().boundingBox()
+        const boxes = await page.locator('button.card[data-card]').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().toJSON()))
+        return boxes.filter((b) => Math.abs(b.y - stock.y) < 2 && b.x > stock.x + 4 && b.x + b.width <= pile.x + 1).map((b) => Math.round(b.x))
+      }
+      const xs = await fanned()
+      check(xs.length === 3 && new Set(xs).size === 3, `${view.name}: draw three fans three waste cards (${xs.join(', ')})`)
+      await shot('9d-draw-three')
+      await page.waitForTimeout(400)
+      await page.reload()
+      await page.waitForSelector('[data-card]')
+      await page.waitForTimeout(400)
+      check((await fanned()).length === 3, `${view.name}: a draw-three game reloads as draw three`)
+    }
+
     check(errors.length === 0, `${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
     await ctx.close()
   }

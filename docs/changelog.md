@@ -15,6 +15,20 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **New game screen** (menu → New game): country, services and level, and it
+  remembers your last choice. **Services**: tri-service as before, or Navy,
+  Army or Air Force alone, one service's ranks in spades, hearts, diamonds
+  and clubs, stacked red on black. **Levels**: Recruit (five columns, every
+  card labelled, any card into an empty column), Trained, Standard, Veteran
+  and Elite (seven columns, insignia only), plus **Custom** with 5 to 8
+  columns, the card labels and three house rules: draw three (the waste fans
+  out), one or three passes, and any card into an empty column. Tri-service
+  games on the standard rules are ranked as before; Recruit, single-service
+  and house-rule games are practice, and the deal says why.
+- The deal size has moved from Settings to the new game screen. Settings still
+  changes the card labels mid-game. A player who had chosen a deal size starts
+  at the nearest level.
+
 - Ranked games, rank tests and certificates now record their nation, and a
   ranked game its deck version and rules. Each leaderboard is one nation's
   board on that nation's current deck, so a deck change starts fresh boards
@@ -82,6 +96,11 @@ All notable changes to Insignia. Format:
   stop the drive. It now pairs by row at the deck level.
 
 ### Changed
+
+- The leaderboards are named by deal size ("6 columns"), since the level names
+  now mean something else. The hint no longer asks you to turn the stock when
+  nothing in it can come up and play (it used to loop for ever under draw
+  three).
 
 - **Deck 3: 54 cards, 18 a suit.** Play-testing asked for the missing officer
   ranks and the E-10 appointments, so three rows sit between E-9 and O-2:

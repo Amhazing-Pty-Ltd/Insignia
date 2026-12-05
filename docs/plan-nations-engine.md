@@ -317,7 +317,7 @@ dev site before "ff".
 | Version | Scope | Done when |
 |---|---|---|
 | **v0.2.0** Engine and Australia as a module | `engine/` extracted; AU moved into `modules/au/` as config files with its research; `Rules` with Standard only; `/au` URL and `/` redirect; device data keyed per nation; mistakes counted, logged and replayed, with the clean-wins board; migrations 0003 (`run.mistakes`, built 20261205) and 0004 (`run.nation`, `run.deck`, `run.rules`, `profile.nation`, `rank_test.nation`, `certificate.nation`, all defaulting to `au`, safe under v0.1 code); leaderboard filters on deck version (0004 and the deck filter built 20261205) | The 20 recorded AU games replay byte-identically; the conformance suite passes for AU; nothing visible changes except the URL and a Nation setting with one option |
-| **v0.3.0** Advanced rules | Draw three, pass limits, any card into an empty column; presets; fanned waste; unranked gating in the app and the Worker; win-rate table per preset | The Worker refuses a relaxed-rules win; shots photograph draw three on all three viewports |
+| **v0.3.0** Advanced rules | Draw three, pass limits, any card into an empty column; presets; fanned waste; unranked gating in the app and the Worker; win-rate table per preset. **Built 20261205 as the new game screen**: five levels (the presets) plus Custom (the switches), single-service games, the fanned waste and the win-rate tables (`docs/design.md`, "Levels"). Still to come: the classic deck | The Worker refuses a relaxed-rules win; shots photograph draw three on all three viewports |
 | **v0.4.0** United Kingdom | `modules/uk/` research, ranks, insignia, deck; `/uk`; per-nation leaderboard and rank test | Research reviewed by Harry; conformance suite and the rank sheets checked by eye |
 | **v0.5.0** Canada | `modules/ca/` likewise; Canadian Royal Crown part | As for the UK |
 | **v0.6.0** Community release | `modules/_template/`, `module:new` and `module:check`, `npm run init`, `docs/modules.md`, `docs/community-modules.md`, the "Share a module" issue form, the import-boundary test | A fresh clone builds and deploys a non-military toy deck from the docs alone, with no engine edits |
@@ -369,3 +369,13 @@ GitHub security settings checked 20261205:
 - rulesets "Block" and "BlockRule" (duplicates of each other) block deletion
   and force pushes on every branch;
 - secret scanning and Dependabot alerts can't be read with the session token.
+
+10. **Open: single-service leaderboards.** Navy, Army and Air Force games
+    (one service in four suits, built 20261205) are practice. A board per
+    service needs the deck id on `run` (`au`, `au-navy` …) beside the
+    version, and the Worker to replay with that deck. Small, but it adds three
+    boards per deal size; worth doing if people play them.
+11. **Open: ranking the house rules.** The Worker could replay a win under
+    the rules it was dealt with (the `run.rules` column exists), giving
+    Recruit and Custom their own boards. The plan so far says house rules are
+    never ranked; Recruit is practice under that rule.

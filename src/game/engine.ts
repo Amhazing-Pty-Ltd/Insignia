@@ -4,23 +4,21 @@
 // in the engine; this file only binds and re-types.
 
 import { createEngine, withArticle } from '../../engine/engine'
-import type { GameState as EngineState, TabCard, Verdict } from '../../engine/types'
-import { AU_DECK, type CardDef } from '../data/deck'
-import type { Service } from '../insignia/spec'
+import type { GameState as EngineState, Rules, TabCard, Verdict } from '../../engine/types'
+import { AU_DECK, deckFor, type CardDef, type Play } from '../data/deck'
 
 export type { TabCard, Verdict }
 export { withArticle }
 
-export interface GameState extends Omit<EngineState, 'foundations'> {
-  foundations: Record<Service, string[]>
-}
+/** Foundations are keyed by suit: a service, or a playing-card suit in a single-service game. */
+export type GameState = EngineState
 
 export type Source =
   | { pile: 'waste' }
-  | { pile: 'foundation'; service: Service }
+  | { pile: 'foundation'; service: string }
   | { pile: 'tableau'; col: number; index: number }
 
-export type Target = { pile: 'foundation'; service: Service } | { pile: 'tableau'; col: number }
+export type Target = { pile: 'foundation'; service: string } | { pile: 'tableau'; col: number }
 
 export type Hint =
   | { kind: 'move'; from: Source; to: Target; why: string }
@@ -33,10 +31,25 @@ export const COLUMN_CHOICES = [5, 6, 7] as const
 
 /** The engine bound to the Australian deck and the standard rules: what ranked play uses. */
 export const AU_ENGINE = createEngine(AU_DECK)
+
+export type Engine = ReturnType<typeof createEngine>
+
+const ENGINES = new Map<string, Engine>()
+
+/** The engine for a kind of game under a set of house rules (made once, then reused). */
+export function gameEngine(play: Play, rules: Rules): Engine {
+  const key = `${play}|${rules.draw}|${rules.redeals}|${rules.emptyColumn}`
+  let e = ENGINES.get(key)
+  if (!e) {
+    e = play === 'tri' && rules.draw === 1 && rules.redeals === null && rules.emptyColumn === 'top' ? AU_ENGINE : createEngine(deckFor(play), rules)
+    ENGINES.set(key, e)
+  }
+  return e
+}
 const E = AU_ENGINE
 
-// The engine's states carry suit ids as plain strings; for this deck they are
-// always Services, so the narrowing casts below are safe.
+// The tri-service engine under the standard rules: what ranked play, its replay
+// and the tests use. A game in the app uses gameEngine(play, rules) instead.
 type S = EngineState
 const st = (s: GameState): S => s as S
 const out = (s: S | null): GameState | null => s as GameState | null

@@ -3,7 +3,7 @@
 
 import { useTable, useValue } from 'tinybase/ui-react'
 import type { RunSubmit } from '../../shared/api'
-import { DEFAULT_SETTINGS, isNation, type Columns, type GameRecord, type LabelMode, type Nation, type Orientation, type Settings } from '../../shared/schema'
+import { DEFAULT_SETTINGS, isNation, LEVELS, PLAYS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type Settings } from '../../shared/schema'
 import { DECK_VERSION } from '../data/deck'
 import type { GameState } from '../game/engine'
 import type { Action } from '../game/replay'
@@ -12,12 +12,55 @@ import { currentNation } from './nation'
 
 export function useSettings(): Settings {
   const labelMode = (useValue('labelMode', store) as LabelMode | undefined) ?? DEFAULT_SETTINGS.labelMode
-  const columns = (useValue('columns', store) as Columns | undefined) ?? DEFAULT_SETTINGS.columns
+  const setupRaw = useValue('setup', store)
+  const oldColumns = useValue('columns', store)
   const orientation = (useValue('orientation', store) as Orientation | undefined) ?? DEFAULT_SETTINGS.orientation
   const stored = useValue('nation', store)
   const nation = isNation(stored) ? stored : DEFAULT_SETTINGS.nation
-  return { labelMode, columns, orientation, nation }
+  const setup = parseSetup(setupRaw, oldColumns, labelMode)
+  return { labelMode, orientation, nation, setup }
 }
+
+const LABELS: LabelMode[] = ['full', 'abbr', 'insignia']
+
+/** A setup read back from the store, checked field by field; anything odd falls back to a level's. */
+export function parseSetup(raw: unknown, oldColumns?: unknown, labelMode?: LabelMode): GameSetup {
+  if (typeof raw === 'string') {
+    try {
+      const v = JSON.parse(raw) as Partial<GameSetup>
+      const play = PLAYS.some((p) => p.value === v.play) ? v.play! : 'tri'
+      const level = ([0, 1, 2, 3, 4, 5] as Level[]).includes(v.level as Level) ? (v.level as Level) : 3
+      if (level !== 0) return setupFor(play, level)
+      const r = v.rules
+      return {
+        play,
+        level: 0,
+        columns: typeof v.columns === 'number' && v.columns >= 5 && v.columns <= 8 ? v.columns : 6,
+        labelMode: LABELS.includes(v.labelMode as LabelMode) ? (v.labelMode as LabelMode) : 'full',
+        rules: {
+          draw: r?.draw === 3 ? 3 : 1,
+          redeals: r?.redeals === 0 || r?.redeals === 2 ? r.redeals : null,
+          emptyColumn: r?.emptyColumn === 'any' ? 'any' : 'top',
+        },
+      }
+    } catch {
+      // fall through
+    }
+  }
+  // Before the new game screen, Settings kept a deal size and a label mode: the
+  // nearest level is the one with that many columns, at the labels in use.
+  if (oldColumns === undefined) return setupFor('tri', 2)
+  const level = oldColumns === 5 ? 2 : oldColumns === 7 ? 4 : 3
+  const base = setupFor('tri', level)
+  return labelMode && labelMode !== base.labelMode ? { ...base, level: 0, labelMode } : base
+}
+
+/** Remember the setup for the next new game. A level's setup is rebuilt from the level when read, so retuning a level reaches everyone. */
+export function setSetup(setup: GameSetup): void {
+  store.setValue('setup', JSON.stringify(setup))
+}
+
+export const levelName = (level: Level): string => (level === 0 ? 'Custom' : LEVELS.find((l) => l.value === level)!.name)
 
 /** The default nation, read once outside React (for routing the bare address). */
 export function defaultNation(): Nation {
@@ -37,9 +80,6 @@ export function setLabelMode(mode: LabelMode): void {
   store.setValue('labelMode', mode)
 }
 
-export function setColumns(columns: Columns): void {
-  store.setValue('columns', columns)
-}
 
 /**
  * Where a nation's game in progress is kept. Australia keeps the key it has
@@ -64,6 +104,8 @@ export interface SavedGame {
   assist?: LabelMode
   /** The deck the game was dealt from (DECK_VERSION); absent means the first deck. */
   deck?: number
+  /** What the game was dealt with; absent on games from before the new game screen (tri-service, standard rules). */
+  setup?: GameSetup
 }
 
 export function loadSavedGame(): SavedGame | null {
