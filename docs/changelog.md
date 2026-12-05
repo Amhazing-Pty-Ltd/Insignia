@@ -22,6 +22,14 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **History** (Harry, 20261206, #27): a menu item showing this device's
+  games for the nation in play. A weekly table covers the last eight weeks,
+  with games won of played, a bar for each week (its green part is the
+  wins), the fastest win and mistakes a game. Below it are the latest 40
+  games: level and service, won or left, date, time, moves, mistakes, hints
+  and the deal's rating. A Games filter narrows both to one kind of game.
+  After twenty games, a line compares the last ten with the ten before.
+
 - **Playing cards** (Harry, 20261206): a menu item that deals classic
   patience with an ordinary 52-card deck: seven columns, Ace to King in
   spades, hearts, diamonds and clubs, red on black, the standard rules. The

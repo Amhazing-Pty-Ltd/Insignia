@@ -1,6 +1,6 @@
 import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, Stack, Text, Tooltip } from '@mantine/core'
 import { useDisclosure } from '@mantine/hooks'
-import { IconArrowBackUp, IconBulb, IconCards, IconPlayCard, IconCertificate, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
+import { IconArrowBackUp, IconBulb, IconCards, IconPlayCard, IconCertificate, IconChartBar, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
 import { CARDS_SETUP, isBoardLevel, levelLabelOf, levelName, playName, type Play } from '../shared/schema'
 import { APP_VERSION } from '../shared/version'
@@ -15,6 +15,7 @@ import { NewGamePanel } from './ui/NewGamePanel'
 import { LeaderboardPanel } from './ui/Leaderboard'
 import { RankGuide } from './ui/RankGuide'
 import { RankTestPanel } from './ui/RankTest'
+import { HistoryPanel } from './ui/HistoryPanel'
 import { SettingsPanel } from './ui/SettingsPanel'
 import { Table } from './ui/Table'
 import { GameToast } from './ui/Toast'
@@ -103,6 +104,7 @@ export default function App(): ReactElement {
   const [guideOpen, guide] = useDisclosure(false)
   const [helpOpen, help] = useDisclosure(false)
   const [settingsOpen, settingsModal] = useDisclosure(false)
+  const [historyOpen, history] = useDisclosure(false)
   const [newOpen, newGame] = useDisclosure(false)
   const [menuOpen, menu] = useDisclosure(false)
   const menuButton = useRef<HTMLButtonElement>(null)
@@ -155,6 +157,7 @@ export default function App(): ReactElement {
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
     { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
     { label: 'Rank test', hint: 'Test your rank knowledge for a certificate', icon: <IconCertificate size={20} />, run: () => openCompete('test'), disabled: false },
+    { label: 'History', hint: 'Your games and how you are improving', icon: <IconChartBar size={20} />, run: history.open, disabled: false },
     { label: 'How to play', hint: undefined, icon: <IconHelp size={20} />, run: help.open, disabled: false },
     { label: 'Settings', hint: undefined, icon: <IconSettings size={20} />, run: settingsModal.open, disabled: false },
   ]
@@ -332,6 +335,9 @@ export default function App(): ReactElement {
       </Modal>
       <Modal opened={helpOpen} onClose={help.close} title="How to play" size="lg">
         <HowToPlay />
+      </Modal>
+      <Modal opened={historyOpen} onClose={history.close} title="History" size="lg">
+        <HistoryPanel />
       </Modal>
       <Modal opened={settingsOpen} onClose={settingsModal.close} title="Settings" size="lg">
         <SettingsPanel />
