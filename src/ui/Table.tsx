@@ -12,6 +12,7 @@ import { label, type GameState, type Source, type Target } from '../game/engine'
 import type { Highlight } from '../game/useGame'
 import type { Service } from '../insignia/spec'
 import { CardBack, CardFace, peekFraction } from './Card'
+import { layoutTable } from './layout'
 
 interface Props {
   state: GameState
@@ -49,19 +50,8 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   const cols = state.tableau.length
   const W = width
   const H = height
-  const gap = Math.max(4, Math.min(12, W * 0.012))
-  // Width decides card size, except on short screens (a phone on its side),
-  // where the top row plus a dealt column must still fit the height.
-  const byWidth = (W - gap * (cols + 1)) / cols
-  const byHeight = (H - gap * 4) / (1.4 * 2.4)
-  const cardW = Math.floor(Math.max(40, Math.min(byWidth, byHeight, 140)))
-  const cardH = Math.round(cardW * 1.4)
-  const ox = Math.max(0, (W - (cols * cardW + (cols + 1) * gap)) / 2)
-  const x = (slot: number) => ox + gap + slot * (cardW + gap)
-  const rowY = gap
-  const tabY = gap * 2 + cardH + Math.max(4, gap)
+  const { cardW, cardH, gap, rowY, tabY, stockX, wasteX, pileX, colX, compact } = layoutTable(W, H, cols, SERVICES.length)
   const avail = Math.max(cardH, H - tabY - gap)
-  const compact = cardW < 76
 
   const placed: Placed[] = []
   const slots: ReactElement[] = []
@@ -93,7 +83,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   // ── Top row: stock, waste, service piles ──
   const stockCount = state.stock.length
   slots.push(
-    <button key="stock" type="button" className={`slot stock ${stockCount ? '' : 'is-empty'}`} style={boxStyle(x(0), rowY)} onClick={onStock} aria-label={stockCount ? `Stock, ${stockCount} cards: turn one over` : 'Turn the waste over'}>
+    <button key="stock" type="button" className={`slot stock ${stockCount ? '' : 'is-empty'}`} style={boxStyle(stockX, rowY)} onClick={onStock} aria-label={stockCount ? `Stock, ${stockCount} cards: turn one over` : 'Turn the waste over'}>
       {stockCount ? (
         <>
           <CardBack />
@@ -106,21 +96,21 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   )
   state.waste.forEach((id, i) => {
     const top = i === state.waste.length - 1
-    cardButton(id, { pile: 'waste' }, x(1), rowY, 10 + i, top)
+    cardButton(id, { pile: 'waste' }, wasteX, rowY, 10 + i, top)
   })
   SERVICES.forEach((service: Service, i) => {
-    const slot = cols - 3 + i
+    const px = pileX(i)
     const t: Target = { pile: 'foundation', service }
     const svc = SERVICE_INFO[service]
     slots.push(
-      <button key={`f-${service}`} type="button" className={`slot foundation ${isTarget(highlight, t) ? 'is-target' : ''}`} style={{ ...boxStyle(x(slot), rowY), borderColor: svc.colour }} onClick={() => onTarget(t)} aria-label={`${svc.short} pile`}>
+      <button key={`f-${service}`} type="button" className={`slot foundation ${isTarget(highlight, t) ? 'is-target' : ''}`} style={{ ...boxStyle(px, rowY), borderColor: svc.colour }} onClick={() => onTarget(t)} aria-label={`${svc.short} pile`}>
         <span className="slot-label">{svc.short}</span>
       </button>,
     )
     const pile = state.foundations[service]
-    pile.forEach((id, k) => cardButton(id, { pile: 'foundation', service }, x(slot), rowY, 10 + k, k === pile.length - 1))
+    pile.forEach((id, k) => cardButton(id, { pile: 'foundation', service }, px, rowY, 10 + k, k === pile.length - 1))
     if (pile.length && isTarget(highlight, t)) {
-      slots.push(<div key={`ft-${service}`} className="target-ring" style={{ ...boxStyle(x(slot), rowY), zIndex: 60 }} aria-hidden />)
+      slots.push(<div key={`ft-${service}`} className="target-ring" style={{ ...boxStyle(px, rowY), zIndex: 60 }} aria-hidden />)
     }
   })
 
@@ -129,7 +119,7 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
   state.tableau.forEach((pile, col) => {
     const t: Target = { pile: 'tableau', col }
     slots.push(
-      <button key={`col-${col}`} type="button" className={`slot column ${isTarget(highlight, t) ? 'is-target' : ''}`} style={boxStyle(x(col), tabY)} onClick={() => onTarget(t)} aria-label={`Column ${col + 1}${pile.length ? '' : ', empty'}`} tabIndex={pile.length ? -1 : 0} />,
+      <button key={`col-${col}`} type="button" className={`slot column ${isTarget(highlight, t) ? 'is-target' : ''}`} style={boxStyle(colX(col), tabY)} onClick={() => onTarget(t)} aria-label={`Column ${col + 1}${pile.length ? '' : ', empty'}`} tabIndex={pile.length ? -1 : 0} />,
     )
     const hidden = pile.filter((c) => !c.up).length
     const up = pile.length - hidden
@@ -142,15 +132,15 @@ export function Table({ state, mode, orientation, selected, highlight, onCard, o
     let y = tabY
     pile.forEach((c, index) => {
       if (c.up) {
-        cardButton(c.id, { pile: 'tableau', col, index }, x(col), y, 10 + index, true, index < pile.length - 1)
+        cardButton(c.id, { pile: 'tableau', col, index }, colX(col), y, 10 + index, true, index < pile.length - 1)
       } else {
-        placed.push({ key: c.id, el: <div className="card is-down" style={{ ...boxStyle(x(col), y), zIndex: 10 + index }} aria-hidden data-card={c.id}><CardBack /></div> })
+        placed.push({ key: c.id, el: <div className="card is-down" style={{ ...boxStyle(colX(col), y), zIndex: 10 + index }} aria-hidden data-card={c.id}><CardBack /></div> })
       }
       if (index < pile.length - 1) y += c.up ? upOff : down
     })
     maxBottom = Math.max(maxBottom, y + cardH)
     if (pile.length && isTarget(highlight, t)) {
-      slots.push(<div key={`tt-${col}`} className="target-ring" style={{ ...boxStyle(x(col), y), zIndex: 60 }} aria-hidden />)
+      slots.push(<div key={`tt-${col}`} className="target-ring" style={{ ...boxStyle(colX(col), y), zIndex: 60 }} aria-hidden />)
     }
   })
 

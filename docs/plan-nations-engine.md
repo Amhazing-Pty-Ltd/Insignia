@@ -354,6 +354,14 @@ then tests a shared rank vocabulary and a new crown.
    carry a simplified mark (the Commonwealth Star over a plain shield) for now.
    Harry will ask PM&C for permission on the education ground later.
 
+9. **Open: deal sizes per deck.** Four suits make the game far easier (the
+   bot wins 58% at six columns against Australia's 22%; `docs/design.md`,
+   "Four suits"). Proposed: a module names its own three deal sizes, and the
+   UK deals 6 / 7 / 8 columns for Recruit / Standard / Veteran, which lands
+   close to Australia's spread. It touches the Worker's allowed column counts
+   and the leaderboard's deal-size choice, so it wants a yes before v0.4.
+   (The four-suit table layout itself is built, 20261205: `src/ui/layout.ts`.)
+
 GitHub security settings checked 20261205:
 - private vulnerability reporting is on;
 - rulesets "Block" and "BlockRule" (duplicates of each other) block deletion

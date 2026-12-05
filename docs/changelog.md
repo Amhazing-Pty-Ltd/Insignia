@@ -75,6 +75,11 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- The table's layout counts the deck's suits, ready for a four-suit deck (the
+  UK with its Royal Marines): the top row holds the stock, the waste and one
+  pile per suit, and when that is wider than the deal the cards size to the
+  top row and the columns centre beneath it. Australia's table is unchanged
+  (a test pins it to the old layout).
 - The Australian deck is now a module of config files, `modules/au/`:
   `ranks.json` (every rank and its insignia), `module.json` (services, code
   order, the fifteen deck rows, the engine's words) and `research.md` (moved
