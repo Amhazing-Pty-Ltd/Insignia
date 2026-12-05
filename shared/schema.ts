@@ -68,9 +68,9 @@ export interface LevelDef {
 export const LEVELS: LevelDef[] = [
   { value: 1, name: 'Recruit', columns: 5, labelMode: 'full', rules: { draw: 1, redeals: null, emptyColumn: 'any' }, help: 'Every card labelled, legal moves light up, and any card may fill an empty column. Practice: not ranked.' },
   { value: 2, name: 'Trained', columns: 5, labelMode: 'full', rules: STANDARD_HOUSE_RULES, help: 'Every card labelled and legal moves light up. Only a four-star officer fills an empty column.' },
-  { value: 3, name: 'Standard', columns: 6, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and a sixth column.' },
-  { value: 4, name: 'Veteran', columns: 7, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and seven columns: more of the deck face down.' },
-  { value: 5, name: 'Elite', columns: 7, labelMode: 'insignia', rules: STANDARD_HOUSE_RULES, help: 'Seven columns and the badge alone. Read every rank from its insignia, and tap where each card goes.' },
+  { value: 3, name: 'Standard', columns: 6, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and one more column.' },
+  { value: 4, name: 'Veteran', columns: 7, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and another column: more of the deck face down.' },
+  { value: 5, name: 'Elite', columns: 7, labelMode: 'insignia', rules: STANDARD_HOUSE_RULES, help: 'Veteran’s columns and the badge alone. Read every rank from its insignia, and tap where each card goes.' },
 ]
 
 /** Everything a deal is made from. Remembered, so the next new game starts where the last one did. */

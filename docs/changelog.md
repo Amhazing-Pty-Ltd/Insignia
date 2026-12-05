@@ -21,6 +21,11 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **Deal again** (Harry, 20261206): the top of the New game window offers
+  the last game again in one tap, above the choices. The level descriptions
+  no longer name a column count, which was wrong for single-service games
+  (each level's card shows its columns).
+
 - **Winnable deals and solver hints** (Harry, 20261206). A solver
   (`engine/solver.ts`) searches each deal before it is dealt, and only deals
   it can prove winnable go on the table: practice deals are picked on the

@@ -291,6 +291,18 @@ try {
       check((await page.locator('.face-pip').count()) > 0, `${view.name}: the cards show their suit`)
       await shot('9b-navy')
 
+      // Deal again, at the top of the new game screen, deals the same game with no choosing.
+      await open('New game')
+      check(/Same again\s*Standard, Navy/.test(await dlg.locator('.deal-again').innerText()), `${view.name}: the new game screen offers the last game again at the top`)
+      await shot('9a-deal-again')
+      const navyBefore = ids.join(',')
+      await dlg.getByRole('button', { name: 'Deal again', exact: true }).click()
+      await dlg.waitFor({ state: 'detached' })
+      await page.waitForFunction(() => /Standard, Navy\. A winnable deal/.test(document.querySelector('[role="status"]')?.textContent ?? ''), null, { timeout: 10_000 })
+      await page.waitForTimeout(700)
+      const again = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+      check(again.every((id) => /^navy-/.test(id)) && (await page.locator('.slot.column').count()) === 7 && again.join(',') !== navyBefore, `${view.name}: Deal again deals a fresh Navy game at Standard`)
+
       await open('New game')
       check(
         (await dlg.getByRole('radio', { name: 'Standard', exact: true }).getAttribute('aria-checked')) === 'true',
