@@ -83,6 +83,10 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- Leaderboard, Rank test and Account are each their own window. Leaderboard
+  and Rank test are menu items; the account is a person icon at the top right
+  of the header (your Google picture once signed in). The "Ranked play" window
+  with its three tabs is gone.
 - Warrant officers' cards carry the Commonwealth Coat of Arms again, drawn in
   low detail (star, shield, kangaroo and emu) so it reads at card size, in
   place of the star-over-shield mark.

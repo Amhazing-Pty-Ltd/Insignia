@@ -145,12 +145,14 @@ try {
     const toast = page.locator('.toast.is-shown')
     await toast.waitFor()
     await page.waitForTimeout(250)
-    const [tb, hb] = [await toast.boundingBox(), await page.locator('header').boundingBox()]
+    const [tb, hb] = [await toast.boundingBox(), await page.locator('header.bar').boundingBox()]
     const vh = page.viewportSize().height
     if (vh <= 500) {
       // A phone on its side: the toast sits in the header's empty middle, over no card.
       const covered = await page.evaluate((t) => [...document.querySelectorAll('[data-card]')].some((c) => { const r = c.getBoundingClientRect(); return r.bottom > t.y && r.top < t.y + t.height && r.right > t.x && r.left < t.x + t.width }), tb)
       check(tb.y + tb.height <= hb.y + hb.height + 1 && !covered, `${view.name}: hint shows as a toast in the header, over no card`)
+      const sb = await page.locator('.score').boundingBox()
+      check(tb.x + tb.width <= sb.x, `${view.name}: the header toast clears the score (toast ends ${Math.round(tb.x + tb.width)}, score starts ${Math.round(sb.x)})`)
     } else {
       check(tb.y > hb.y + hb.height && tb.y + tb.height <= vh && tb.y > vh / 2, `${view.name}: hint shows as a toast at the foot of the screen (top ${Math.round(tb.y)} of ${vh})`)
     }
@@ -160,8 +162,8 @@ try {
     check((await page.getByRole('status').innerText()).trim() === msg.trim(), `${view.name}: dismissing the toast keeps the text in the live region`)
 
     // The menu is a left drawer behind the hamburger; the header keeps only play.
-    const headerButtons = await page.locator('header').getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')))
-    check(headerButtons.join(',') === 'Menu,Undo,Hint', `${view.name}: header holds Menu, Undo and Hint (${headerButtons.join(', ')})`)
+    const headerButtons = await page.locator('header.bar').getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')))
+    check(headerButtons.join(',') === 'Menu,Undo,Hint,Account: sign in', `${view.name}: header holds Menu, Undo, Hint and the account icon (${headerButtons.join(', ')})`)
     await page.getByRole('button', { name: 'Menu', exact: true }).click()
     await page.getByRole('dialog', { name: 'Menu' }).waitFor()
     await page.waitForTimeout(350)

@@ -63,12 +63,18 @@ try {
   check((await page.locator('.ranked-mark').count()) === 0, 'signed out: the deal is practice, not ranked')
 
   // ── Signed out: the panel explains, and offers sign-in ──
-  await menuItem('Ranked play')
-  await dialog('Ranked play').waitFor()
+  await menuItem('Leaderboard')
+  await dialog('Leaderboard').waitFor()
   await settle()
   check(await page.getByText('No ranked wins on this board yet.').isVisible(), 'an empty leaderboard says so')
-  await page.getByRole('radiogroup', { name: 'Ranked play' }).getByText('Sign in', { exact: true }).click()
-  await settle() // the tab indicator slides
+  await page.keyboard.press('Escape')
+  await dialog('Leaderboard').waitFor({ state: 'detached' })
+  // The account is its own window, behind the person icon at the top right.
+  const headerButtons = await page.locator('header.bar').getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')))
+  check(headerButtons[headerButtons.length - 1] === 'Account: sign in', `the account icon sits at the top right (${headerButtons.join(', ')})`)
+  await page.getByRole('button', { name: 'Account: sign in', exact: true }).click()
+  await dialog('Account').waitFor()
+  await settle()
   check(await page.getByText('Google sign-in is not switched on for this server yet.').isVisible(), 'without a Google client the panel says sign-in is not switched on')
   await shot('1-signed-out')
 
@@ -94,7 +100,7 @@ try {
   // Signing in turns the untouched practice deal into a ranked one.
   let run = await (await firstDeal).json()
   await page.keyboard.press('Escape')
-  await dialog('Ranked play').waitFor({ state: 'detached' })
+  await dialog('Account').waitFor({ state: 'detached' })
   await page.locator('.ranked-mark').waitFor()
   check(true, 'signing in re-dealt a ranked game')
 
@@ -189,7 +195,8 @@ try {
         seen.add((await page.locator('.score span').first().innerText()).trim())
         await page.waitForTimeout(40)
       }
-      check(seen.size >= 3, `Finish plays the cards home one at a time (${seen.size} move counts seen on the way)`)
+      const left = state.stock.length + state.waste.length + state.tableau.reduce((n, c) => n + c.length, 0) // cards not yet home
+      check(seen.size >= Math.min(3, left), `Finish plays the cards home one at a time (${seen.size} move counts seen for ${left} cards)`)
       break
     }
   }
@@ -205,7 +212,7 @@ try {
 
   // ── The leaderboard ──
   await page.getByRole('button', { name: 'Leaderboard', exact: true }).click()
-  await dialog('Ranked play').waitFor()
+  await dialog('Leaderboard').waitFor()
   await settle()
   const row = page.getByRole('table', { name: 'Leaderboard' }).getByRole('row').filter({ hasText: 'Edith E2E' })
   check((await row.count()) === 1, 'the leaderboard lists the player')
@@ -256,7 +263,10 @@ try {
   check(true, 'the country filter hides other countries')
 
   // ── The rank test ──
-  await page.getByRole('radiogroup', { name: 'Ranked play' }).getByText('Rank test', { exact: true }).click()
+  await page.keyboard.press('Escape')
+  await dialog('Leaderboard').waitFor({ state: 'detached' })
+  await menuItem('Rank test')
+  await dialog('Rank test').waitFor()
   let viewWait = page.waitForResponse((r) => /\/api\/tests$/.test(r.url()))
   await page.getByRole('button', { name: 'Start: Rank equivalency: deck ranks', exact: true }).click()
   let view = (await (await viewWait).json()).question
@@ -307,7 +317,10 @@ try {
   await certPage.close()
 
   // ── The account lists the certificate; deleting removes everything ──
-  await page.getByRole('radiogroup', { name: 'Ranked play' }).getByText('Account', { exact: true }).click()
+  await page.keyboard.press('Escape')
+  await dialog('Rank test').waitFor({ state: 'detached' })
+  await page.getByRole('button', { name: 'Account: Edith Example', exact: true }).click()
+  await dialog('Account').waitFor()
   await page.getByText('Verified record').waitFor()
   await settle()
   check(await page.getByRole('link', { name: 'Rank equivalency: deck ranks' }).isVisible(), 'the account lists the certificate')

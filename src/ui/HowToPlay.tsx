@@ -47,7 +47,7 @@ export function HowToPlay(): ReactElement {
       </Title>
       <List spacing={6} mb="sm">
         <List.Item>
-          Sign in (menu → Ranked play) and every new deal is ranked: the server deals it, times it from the deal, and checks your moves
+          Sign in (the person icon at the top right) and every new deal is ranked: the server deals it, times it from the deal, and checks your moves
           before your time goes on the international leaderboard.
         </List.Item>
         <List.Item>
