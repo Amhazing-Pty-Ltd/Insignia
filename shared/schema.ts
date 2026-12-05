@@ -21,13 +21,86 @@ export const ORIENTATIONS: { value: Orientation; label: string; help: string }[]
   { value: 'horizontal', label: 'Horizontal', help: 'The rank board lies on its side: a bigger badge on a small screen.' },
 ]
 
+/** Columns a ranked game may deal (the leaderboards are one per size). */
 export type Columns = 5 | 6 | 7
 
 export const COLUMN_OPTIONS: { value: Columns; label: string; help: string }[] = [
-  { value: 5, label: 'Recruit', help: 'Five columns: an easier deal.' },
-  { value: 6, label: 'Standard', help: 'Six columns.' },
-  { value: 7, label: 'Veteran', help: 'Seven columns: more cards face down.' },
+  { value: 5, label: '5 columns', help: 'Five columns: an easier deal.' },
+  { value: 6, label: '6 columns', help: 'Six columns.' },
+  { value: 7, label: '7 columns', help: 'Seven columns: more cards face down.' },
 ]
+
+/** What a game is played with: all three services, or one service in four playing-card suits. */
+export type Play = 'tri' | 'navy' | 'army' | 'raaf'
+
+export const PLAYS: { value: Play; label: string; help: string }[] = [
+  { value: 'tri', label: 'Tri-service', help: 'Navy, Army and Air Force as the three suits. Stack each rank on the next one up from another service: the equivalence game.' },
+  { value: 'navy', label: 'Navy', help: 'Navy ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.' },
+  { value: 'army', label: 'Army', help: 'Army ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.' },
+  { value: 'raaf', label: 'Air Force', help: 'Air Force ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.' },
+]
+
+/** House rules, the engine's `Rules`. Only the standard set (draw 1, unlimited passes, King to an empty column) is ranked. */
+export interface HouseRules {
+  draw: 1 | 3
+  /** Times the waste may go back into the stock; null for no limit. */
+  redeals: number | null
+  emptyColumn: 'top' | 'any'
+}
+
+export const STANDARD_HOUSE_RULES: HouseRules = { draw: 1, redeals: null, emptyColumn: 'top' }
+
+export const isStandardRules = (r: HouseRules): boolean => r.draw === 1 && r.redeals === null && r.emptyColumn === 'top'
+
+/** 1 (easiest) to 5, or 0 for Custom. */
+export type Level = 0 | 1 | 2 | 3 | 4 | 5
+
+export interface LevelDef {
+  value: Exclude<Level, 0>
+  name: string
+  help: string
+  /** Tri-service columns; a single-service deal adds one (four suits play easier, docs/design.md). */
+  columns: number
+  labelMode: LabelMode
+  rules: HouseRules
+}
+
+/**
+ * The five levels (Harry's play-test ask, 20261205), each a step harder than
+ * the last. The greedy hint bot's tri-service win rates (docs/design.md) run
+ * 88%, 38%, 19%, 7% and 7%; Elite is Veteran with the labels gone, so the
+ * difference is the reading, which the bot cannot measure.
+ */
+export const LEVELS: LevelDef[] = [
+  { value: 1, name: 'Recruit', columns: 5, labelMode: 'full', rules: { draw: 1, redeals: null, emptyColumn: 'any' }, help: 'Every card labelled, legal moves light up, and any card may fill an empty column. Practice: not ranked.' },
+  { value: 2, name: 'Trained', columns: 5, labelMode: 'full', rules: STANDARD_HOUSE_RULES, help: 'Every card labelled and legal moves light up. Only a four-star officer fills an empty column.' },
+  { value: 3, name: 'Standard', columns: 6, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and a sixth column.' },
+  { value: 4, name: 'Veteran', columns: 7, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and seven columns: more of the deck face down.' },
+  { value: 5, name: 'Elite', columns: 7, labelMode: 'insignia', rules: STANDARD_HOUSE_RULES, help: 'Seven columns and the badge alone. Read every rank from its insignia, and tap where each card goes.' },
+]
+
+/** Everything a deal is made from. Remembered, so the next new game starts where the last one did. */
+export interface GameSetup {
+  play: Play
+  level: Level
+  columns: number
+  labelMode: LabelMode
+  rules: HouseRules
+}
+
+/** The setup a level gives for a kind of game. */
+export function setupFor(play: Play, level: Exclude<Level, 0>): GameSetup {
+  const l = LEVELS.find((x) => x.value === level)!
+  return { play, level, columns: l.columns + (play === 'tri' ? 0 : 1), labelMode: l.labelMode, rules: { ...l.rules } }
+}
+
+export const DEFAULT_SETUP: GameSetup = setupFor('tri', 2)
+
+export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', orientation: 'vertical', nation: 'au', setup: DEFAULT_SETUP }
+
+/** A ranked deal: tri-service, the standard rules and a ranked column count. */
+export const isRankable = (s: Pick<GameSetup, 'play' | 'columns' | 'rules'>): boolean =>
+  s.play === 'tri' && isStandardRules(s.rules) && s.columns >= 5 && s.columns <= 7
 
 /**
  * A nation's deck, at its own address (`/au`). Australia is the only one so
@@ -40,14 +113,14 @@ export const NATIONS: { value: Nation; label: string; flag: string }[] = [{ valu
 export const isNation = (v: unknown): v is Nation => NATIONS.some((n) => n.value === v)
 
 export interface Settings {
+  /** The card labels in use; a new game sets them from its level, and Settings can change them mid-game. */
   labelMode: LabelMode
-  columns: Columns
   orientation: Orientation
   /** The nation the bare address opens. A nation's own address always opens that nation. */
   nation: Nation
+  /** The last new game's setup, which the new game screen starts from. */
+  setup: GameSetup
 }
-
-export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', columns: 6, orientation: 'vertical', nation: 'au' }
 
 /** A row in the `games` table. */
 export interface GameRecord {
@@ -62,8 +135,21 @@ export interface GameRecord {
   hints?: number
   /** The nation the game was played in; absent on games from before nations, which were all Australian. */
   nation?: Nation
+  /** Tri-service or one service; absent means tri-service. */
+  play?: Play
+  /** The level (0 Custom); absent on games from before levels. */
+  level?: Level
+  /** Draw three, pass limits or any card into an empty column were on. */
+  houseRules?: boolean
   /** ISO timestamp. */
   endedAt: string
 }
 
 export const STORE_DB_NAME = 'insignia'
+
+/** "Standard, tri-service" or "Custom, Navy": the level and what it is played with. */
+export function levelLabelOf(s: Pick<GameSetup, 'play' | 'level'>): string {
+  const level = s.level === 0 ? 'Custom' : LEVELS.find((l) => l.value === s.level)!.name
+  const play = s.play === 'tri' ? 'tri-service' : PLAYS.find((p) => p.value === s.play)!.label
+  return `${level}, ${play}`
+}

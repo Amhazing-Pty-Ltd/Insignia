@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactElement } from 'react'
 import type { LabelMode, Orientation } from '../../shared/schema'
-import { CARD_FACES, type CardDef } from '../data/deck'
+import { CARD_FACES, PIP_INFO, type CardDef } from '../data/deck'
 import { SERVICE_INFO } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
 
@@ -10,8 +10,10 @@ import { Board } from '../insignia/Insignia'
  * covered card always lies its board sideways, whatever the orientation
  * setting, so the peek is the same for both.
  */
-export function peekFraction(mode: LabelMode): number {
-  return mode === 'insignia' ? 0.48 : 0.63
+export function peekFraction(mode: LabelMode, pips = false): number {
+  // A single-service card keeps its suit in the index band even in Insignia
+  // only, so its covered strip is as tall as the other modes'.
+  return mode === 'insignia' && !pips ? 0.48 : 0.63
 }
 
 /**
@@ -25,20 +27,29 @@ export function peekFraction(mode: LabelMode): number {
  * upright, Air Force stripes sit at the foot of the board and would be hidden.
  */
 export function CardFace({ card, mode, compact, orientation, covered = false }: { card: CardDef; mode: LabelMode; compact: boolean; orientation: Orientation; covered?: boolean }): ReactElement {
-  const svc = SERVICE_INFO[card.service]
+  const pip = card.pip ? PIP_INFO[card.pip] : null
+  // A single-service card's colour is its suit's (red or black), which is what it stacks by.
+  const colour = pip ? pip.colour : SERVICE_INFO[card.service].colour
   const upright = orientation === 'vertical' && !covered
   return (
-    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ '--svc': svc.colour } as CSSProperties}>
-      {mode !== 'insignia' && (
+    <div className={`face mode-${mode} orient-${orientation}${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}${pip ? ' has-pip' : ''}`} style={{ '--svc': colour } as CSSProperties}>
+      {(mode !== 'insignia' || pip) && (
         <div className="face-index">
           {mode === 'full' && (
-            <span className="face-value" style={{ background: svc.colour }}>
+            <span className="face-value" style={{ background: colour }}>
               {CARD_FACES[card.value - 1]}
             </span>
           )}
-          <span className="face-abbr" style={{ '--len': card.rank.abbr.length } as CSSProperties}>
-            {card.rank.abbr}
-          </span>
+          {pip && (
+            <span className="face-pip" style={{ color: pip.colour }} aria-hidden>
+              {pip.symbol}
+            </span>
+          )}
+          {mode !== 'insignia' && (
+            <span className="face-abbr" style={{ '--len': card.rank.abbr.length + (pip ? 1 : 0) } as CSSProperties}>
+              {card.rank.abbr}
+            </span>
+          )}
         </div>
       )}
       <Board

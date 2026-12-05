@@ -14,6 +14,12 @@ export interface SuitInfo {
   short: string
   /** The suit's colour (badges, pile outlines). */
   colour: string
+  /**
+   * Stacking group. A card goes on one from another group. Left out, each suit
+   * is its own group (Insignia's services); a classic deck sets "red" and
+   * "black", which is Klondike's alternating colours.
+   */
+  group?: string
 }
 
 /** What the engine needs to know about a card. */
@@ -50,6 +56,8 @@ export interface Vocabulary {
   bottom: string
   /** The verb for sending a card to its pile: "Promote". */
   promote: string
+  /** Several groups, when suits share them: "colours". */
+  groups?: string
 }
 
 export interface Deck {

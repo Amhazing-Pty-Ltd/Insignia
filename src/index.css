@@ -388,6 +388,17 @@ body {
   height: calc(var(--cw) * 0.66);
 }
 
+/* A single-service card keeps its index band (the suit) in Insignia only. */
+.face.is-covered.mode-insignia.has-pip .face-strip {
+  height: calc(var(--cw) * 0.6);
+}
+
+.face-pip {
+  flex: none;
+  font-size: calc(var(--cw) * 0.19);
+  line-height: 1;
+}
+
 /* Small cards: a thinner service band and a slightly shorter index, so a
    covered card's sideways board still ends inside its peek. */
 .face.is-compact {
@@ -451,6 +462,11 @@ body {
   font-size: calc(var(--cw) * 0.14);
   font-weight: 700;
   text-align: center;
+}
+
+.slot-pip {
+  font-size: calc(var(--cw) * 0.42);
+  line-height: 1;
 }
 
 .slot.stock {

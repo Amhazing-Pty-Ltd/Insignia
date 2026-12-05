@@ -5,12 +5,10 @@ import { Alert, Anchor, Button, Checkbox, CopyButton, Divider, Group, PasswordIn
 import { IconBrandGoogleFilled } from '@tabler/icons-react'
 import { useEffect, useState, type ReactElement } from 'react'
 import { cleanDisplayName, NAME_RULE } from '../../shared/people'
-import { COLUMN_OPTIONS } from '../../shared/schema'
 import { useAccount } from '../lib/account'
 import { api, ApiError, clock } from '../lib/api'
 import { COUNTRY_OPTIONS } from '../lib/countries'
 
-const DEAL_NAME = Object.fromEntries(COLUMN_OPTIONS.map((o) => [o.value, o.label])) as Record<number, string>
 
 /** A first name and initial: a friendlier default than a full name on a public board. */
 function suggestName(full: string): string {
@@ -213,7 +211,7 @@ function SignedIn(): ReactElement {
           {me.record.won === 0
             ? 'No verified ranked wins yet. New deals are ranked while you are signed in and online.'
             : `${me.record.won} ranked ${me.record.won === 1 ? 'win' : 'wins'}. Best: ${me.record.best
-                .map((b) => `${DEAL_NAME[b.columns]} ${clock(b.ms)} (${b.moves} moves)`)
+                .map((b) => `${b.columns} columns: ${clock(b.ms)} (${b.moves} moves)`)
                 .join(', ')}.`}
         </Text>
       </div>

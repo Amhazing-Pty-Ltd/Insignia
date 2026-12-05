@@ -41,6 +41,8 @@ export function createEngine(deck: Deck, rules: Rules = STANDARD_RULES) {
   const BY_ID = new Map(deck.cards.map((c) => [c.id, c]))
 
   const short = (suit: string): string => SUIT.get(suit)!.short
+  const groupOf = (suit: string): string => SUIT.get(suit)!.group ?? suit
+  const grouped = deck.suits.some((s) => s.group !== undefined)
 
   function card(id: string): EngineCard {
     const c = BY_ID.get(id)
@@ -93,7 +95,7 @@ export function createEngine(deck: Deck, rules: Rules = STANDARD_RULES) {
 
   function namesAt(value: number, except?: string): string {
     return cardsAtValue(value)
-      .filter((c) => c.suit !== except)
+      .filter((c) => except === undefined || groupOf(c.suit) !== groupOf(except))
       .map((c) => `${c.name} (${short(c.suit)})`)
       .join(' or ')
   }
@@ -185,10 +187,11 @@ export function createEngine(deck: Deck, rules: Rules = STANDARD_RULES) {
         reason: `${Article(label(c))} goes on the next ${W.unit} up in another ${W.suit}: ${namesAt(c.value + 1, c.suit)}. That card is ${withArticle(label(under))}.`,
       }
     }
-    if (under.suit === c.suit) {
+    if (groupOf(under.suit) === groupOf(c.suit)) {
+      const both = grouped ? groupOf(c.suit) : short(c.suit)
       return {
         ok: false,
-        reason: `Both cards are ${short(c.suit)}. Alternate the ${W.suits}: ${withArticle(c.name)} goes on ${namesAt(c.value + 1, c.suit)}.`,
+        reason: `Both cards are ${both}. Alternate the ${grouped ? (W.groups ?? 'colours') : W.suits}: ${withArticle(c.name)} goes on ${namesAt(c.value + 1, c.suit)}.`,
       }
     }
     return { ok: true }
@@ -339,14 +342,20 @@ export function createEngine(deck: Deck, rules: Rules = STANDARD_RULES) {
     return found
   }
 
-  /** True when some card waiting in the stock or waste could be played right now. */
+  /**
+   * True when turning the stock will bring up a card that can be played. It
+   * turns the stock for real on a copy, so with draw three only the cards that
+   * actually surface count, and the redeal limit is respected. Two passes are
+   * enough: with nothing played in between, every pass repeats the last.
+   */
   function stockHasPlay(state: GameState): boolean {
-    // With the redeals used up, only the cards still in the stock can come.
-    // (With draw three this is optimistic: not every stock card will surface.)
-    const waiting = canRedeal(state) ? [...state.stock, ...state.waste] : state.stock
-    for (const id of waiting) {
-      const probe: GameState = { ...state, waste: [id] }
-      if (legalTargets(probe, { pile: 'waste' }).length) return true
+    const limit = 2 * (state.stock.length + state.waste.length + 2)
+    let s: GameState = state
+    for (let i = 0; i < limit; i++) {
+      const next = draw(s)
+      if (!next) return false
+      s = next
+      if (s.waste.length && legalTargets(s, { pile: 'waste' }).length) return true
     }
     return false
   }

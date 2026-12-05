@@ -107,6 +107,69 @@ The unit tests re-run a 300-deal playout at the default size on every
 the 45-card one, 88 with the 39-card one), so a rule change that makes the
 game unwinnable fails the build.
 
+## Levels (20261205, Harry's play-test ask)
+
+The new game screen offers five levels and Custom. Each level sets the deal,
+the card labels and the house rules; the bot's tri-service win rate over 1,000
+deals (300 for the house rules) is the step between them.
+
+| Level | Columns | Labels | House rules | Bot wins | Ranked |
+|---|---|---|---|---|---|
+| 1 Recruit | 5 | Training | any card into an empty column | 88% | no |
+| 2 Trained | 5 | Training | standard | 38% | yes, 5-column board |
+| 3 Standard | 6 | Standard | standard | 19% | yes, 6-column board |
+| 4 Veteran | 7 | Standard | standard | 7% | yes, 7-column board |
+| 5 Elite | 7 | Insignia only | standard | 7% | yes, 7-column board |
+
+Elite plays Veteran's deal with the labels gone, so its extra difficulty is the
+reading, which a bot cannot measure. Insignia only also drops tap-twice, so
+the player has to find each card's place. A new player starts at Trained;
+after that the screen opens on the last game's choices.
+
+Custom sets columns (5 to 8), labels and three house rules. The bot's rates
+with them, 300 deals each:
+
+| House rule | 5 columns | 6 columns | 7 columns |
+|---|---|---|---|
+| Any card into an empty column | 88% | 81% | 68% |
+| Three cards from the stock, unlimited passes | 2% | 2% | 1% |
+| Three cards, three passes | | 0% | |
+
+Draw three is brutal with 54 cards in three suits: the greedy bot almost never
+wins, though people do better than the bot. It stays in Custom rather than in
+a level. Only the standard rules are ranked, and the Worker replays every
+ranked win under them, so a forged client cannot rank a relaxed game.
+
+The draw-three measurement first hung: the hint said "turn the stock" for ever
+when the cards that could play never surfaced in threes. The hint now turns
+the stock on a copy, two full passes at most, and suggests it only when a
+playable card actually comes up (`stockHasPlay` in `engine/engine.ts`).
+
+### Single-service games (Harry's idea, 20261205)
+
+Navy, Army or Air Force alone: the service's eighteen ranks in each of the
+four playing-card suits, 72 cards, stacked red on black as in ordinary
+patience. It teaches one service's ladder where tri-service teaches
+equivalence. The engine needed one addition, a suit `group`, shared with the
+planned classic deck: each military suit is its own group, so the Australian
+game and its golden games are unchanged.
+
+| Columns | Tri-service (54 cards) | Single-service (72 cards) |
+|---|---|---|
+| 5 | 38% | 61% |
+| 6 | 19% | 46% |
+| 7 | 7% | 23% |
+| 8 | 1% | 10% |
+
+Four suits play easier, so a single-service game deals one column more than
+the same tri-service level, which puts it close to the tri-service rate (Trained
+46% against 38%, Standard 23% against 19%, Veteran 10% against 7%). Single-
+service games are practice for now: a leaderboard per service would need its
+own deck id on the run.
+
+In Insignia only, a single-service card keeps a small index band with its suit
+symbol, because the suit is part of what decides where it goes.
+
 ### Four suits (measured 20261205, for the UK's Royal Marines)
 
 The same bot, 1,000 deals each, on a toy deck of 15 values a suit. With three

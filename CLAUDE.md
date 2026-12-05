@@ -63,17 +63,17 @@ MergeableStore so it can be added without a data migration).
 
 | Path | What |
 |---|---|
-| `shared/schema.ts` | settings, label modes, deal sizes, game record type |
+| `shared/schema.ts` | settings, label modes, deal sizes, plays (tri or one service), levels, house rules, `GameSetup`, game record type |
 | `modules/au/` | the Australian module: `ranks.json`, `module.json` (suits, rows, words), `research.md` |
 | `src/data/ranks.ts` | reads `modules/au/ranks.json`: the `Rank` type, codes, services |
-| `src/data/deck.ts` | the 18 deck rows (from `module.json`), the 54 cards, and `AU_DECK` (the engine's view of them) |
+| `src/data/deck.ts` | the 18 deck rows (from `module.json`), the 54 cards, `AU_DECK` (the engine's view of them), and the single-service decks (`deckFor(play)`, `PIPS`) |
 | `src/insignia/` | SVG insignia renderer (`Board`, full and sideways strip) |
 | `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
-| `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`), re-typed to ADF services |
+| `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`, ranked play) and `gameEngine(play, rules)` for any setup |
 | `src/game/golden.test.ts` | the determinism gate: 20 recorded AU games must play out byte-identically |
 | `src/game/useGame.ts` | game controller hook: undo, selection, timer, saving |
 | `src/lib/progress.ts` | every store read and write (settings, saved game, stats) |
-| `src/ui/` | table, card, rank guide, settings, how to play |
+| `src/ui/` | table, card, rank guide, settings, how to play, the new game screen (`NewGamePanel.tsx`) |
 | `src/game/replay.ts` | action log replay: the server's check of a ranked win |
 | `src/quiz/quiz.ts` | rank test questions, levels, answer key (server-held) |
 | `src/lib/api.ts`, `account.tsx` | API client and the signed-in context |

@@ -1,21 +1,20 @@
-import { Anchor, Button, Group, SegmentedControl, Stack, Text, Title } from '@mantine/core'
+import { Anchor, SegmentedControl, Stack, Text, Title } from '@mantine/core'
 import type { ReactElement } from 'react'
 import { flag } from '../../shared/people'
-import { COLUMN_OPTIONS, LABEL_MODES, NATIONS, ORIENTATIONS, type Columns, type LabelMode, type Nation, type Orientation } from '../../shared/schema'
+import { LABEL_MODES, NATIONS, ORIENTATIONS, type LabelMode, type Nation, type Orientation } from '../../shared/schema'
 import { APP_VERSION } from '../../shared/version'
 import { BUILD_DATE, BUILD_SHA, BUILD_SHORT } from '../lib/env'
 import { currentNation } from '../lib/nation'
-import { setColumns, setLabelMode, setNation, setOrientation, useSettings, useStats } from '../lib/progress'
+import { setLabelMode, setNation, setOrientation, useSettings, useStats } from '../lib/progress'
 
 function clock(seconds: number): string {
   return `${Math.floor(seconds / 60)}:${(seconds % 60).toString().padStart(2, '0')}`
 }
 
-export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => void }): ReactElement {
-  const { labelMode, columns, orientation, nation } = useSettings()
+export function SettingsPanel(): ReactElement {
+  const { labelMode, orientation, nation } = useSettings()
   const stats = useStats()
   const modeHelp = LABEL_MODES.find((m) => m.value === labelMode)?.help
-  const colHelp = COLUMN_OPTIONS.find((c) => c.value === columns)?.help
   const orientHelp = ORIENTATIONS.find((o) => o.value === orientation)?.help
   return (
     <Stack gap="lg">
@@ -47,7 +46,7 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
           data={LABEL_MODES.map((m) => ({ value: m.value, label: m.label }))}
         />
         <Text size="sm" c="dimmed" mt={6}>
-          {modeHelp}
+          {modeHelp} Each new game sets this from its level; change it here mid-game.
         </Text>
       </div>
       <div>
@@ -64,26 +63,6 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
         <Text size="sm" c="dimmed" mt={6}>
           {orientHelp}
         </Text>
-      </div>
-      <div>
-        <Title order={4} mb={6}>
-          Deal
-        </Title>
-        <SegmentedControl
-          fullWidth
-          aria-label="Deal"
-          value={String(columns)}
-          onChange={(v) => setColumns(Number(v) as Columns)}
-          data={COLUMN_OPTIONS.map((c) => ({ value: String(c.value), label: c.label }))}
-        />
-        <Group justify="space-between" mt={6} wrap="nowrap" align="flex-start">
-          <Text size="sm" c="dimmed">
-            {colHelp} Applies to the next game.
-          </Text>
-          <Button size="compact-sm" variant="light" style={{ flex: 'none' }} onClick={() => onNewGame(columns)}>
-            Deal now
-          </Button>
-        </Group>
       </div>
       <div>
         <Title order={4} mb={6}>

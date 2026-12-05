@@ -22,8 +22,25 @@ export function HowToPlay(): ReactElement {
           Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander.
         </List.Item>
         <List.Item>You can move a run of face-up cards together, as long as its top card fits where it goes.</List.Item>
-        <List.Item>Only a four-star officer (Admiral, General, Air Chief Marshal) can go into an empty column.</List.Item>
-        <List.Item>Tap the stock to turn a card over. When it runs out, tap again to turn the waste back over.</List.Item>
+        <List.Item>Only a four-star officer (Admiral, General, Air Chief Marshal) can go into an empty column, unless the level says any card can.</List.Item>
+        <List.Item>Tap the stock to turn a card over (three at a time under that house rule, when only the top one plays). When it runs out, tap again to turn the waste back over.</List.Item>
+      </List>
+      <Title order={4} mt="md" mb="xs">
+        New game: services and levels
+      </Title>
+      <List spacing={6} mb="sm">
+        <List.Item>
+          <strong>Tri-service</strong> is the game above: three services, and each rank goes on the next one up from another service. It teaches
+          equivalence.
+        </List.Item>
+        <List.Item>
+          <strong>Navy</strong>, <strong>Army</strong> or <strong>Air Force</strong> plays one service&rsquo;s ranks in the four playing-card suits.
+          Stack red on black, as in ordinary patience. It teaches one service&rsquo;s ladder, and deals one more column because four suits play easier.
+        </List.Item>
+        <List.Item>
+          Five levels run from <strong>Recruit</strong> (every card labelled, any card into an empty column) to <strong>Elite</strong> (seven
+          columns and the badge alone). <strong>Custom</strong> sets your own deal, labels and house rules. Your last choice is remembered.
+        </List.Item>
       </List>
       <Title order={4} mt="md" mb="xs">
         Learning the ranks
@@ -40,15 +57,16 @@ export function HowToPlay(): ReactElement {
         </List.Item>
       </List>
       <Text size="sm" c="dimmed">
-        Change these in Settings. The Rank guide shows every rank side by side, including the ones not in the deck.
+        Each level sets these when you deal, and Settings changes them mid-game. The Rank guide shows every rank side by side, including the ones not in the deck.
       </Text>
       <Title order={4} mt="md" mb="xs">
         Ranked play
       </Title>
       <List spacing={6} mb="sm">
         <List.Item>
-          Sign in (the person icon at the top right) and every new deal is ranked: the server deals it, times it from the deal, and checks your moves
-          before your time goes on the international leaderboard.
+          Sign in (the person icon at the top right) and every new tri-service deal at Trained, Standard, Veteran or Elite is ranked: the server
+          deals it, times it from the deal, and checks your moves before your time goes on the international leaderboard. Recruit, single-service
+          games and Custom house rules are practice.
         </List.Item>
         <List.Item>
           The leaderboards split by deal size, and you can filter by country or by games played entirely from the badges.

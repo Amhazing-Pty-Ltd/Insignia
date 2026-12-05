@@ -2,9 +2,8 @@ import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Load
 import { useDisclosure } from '@mantine/hooks'
 import { IconArrowBackUp, IconBulb, IconCards, IconCertificate, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
-import { COLUMN_OPTIONS } from '../shared/schema'
+import { levelLabelOf, type Columns } from '../shared/schema'
 import { APP_VERSION } from '../shared/version'
-import { DECK } from './data/deck'
 import { useGame, type Message, type Submission } from './game/useGame'
 import { useAccount } from './lib/account'
 import { clock as clockMs } from './lib/api'
@@ -12,6 +11,7 @@ import { BUILD_SHA, BUILD_SHORT } from './lib/env'
 import { useSettings } from './lib/progress'
 import { AccountPanel } from './ui/AccountPanel'
 import { HowToPlay } from './ui/HowToPlay'
+import { NewGamePanel } from './ui/NewGamePanel'
 import { LeaderboardPanel } from './ui/Leaderboard'
 import { RankGuide } from './ui/RankGuide'
 import { RankTestPanel } from './ui/RankTest'
@@ -41,8 +41,6 @@ type Panel = 'board' | 'test' | 'account'
 
 const PANEL_TITLE: Record<Panel, string> = { board: 'Leaderboard', test: 'Rank test', account: 'Account' }
 
-const DEAL_NAME = Object.fromEntries(COLUMN_OPTIONS.map((o) => [o.value, o.label])) as Record<number, string>
-
 /** What the win dialog says about a ranked game. */
 function RankedOutcome({ submission, columns, onAccount }: { submission: Submission; columns: number; onAccount: () => void }): ReactElement | null {
   const account = useAccount()
@@ -70,7 +68,7 @@ function RankedOutcome({ submission, columns, onAccount }: { submission: Submiss
           <Text size="sm">
             Official time {clockMs(r.ms)}, {r.moves} moves{r.personalBest ? ': a personal best' : ''}.{' '}
             {r.position !== null
-              ? `You are number ${r.position} on the ${DEAL_NAME[columns]} leaderboard.`
+              ? `You are number ${r.position} on the ${columns}-column leaderboard.`
               : account.me?.profile
                 ? 'You have chosen not to appear on the leaderboards.'
                 : 'Choose a leaderboard name to appear on the boards.'}
@@ -101,10 +99,11 @@ function RankedOutcome({ submission, columns, onAccount }: { submission: Submiss
 export default function App(): ReactElement {
   const settings = useSettings()
   const account = useAccount()
-  const game = useGame(settings.columns, settings.labelMode, account.canRank)
+  const game = useGame(settings.setup, settings.labelMode, account.canRank)
   const [guideOpen, guide] = useDisclosure(false)
   const [helpOpen, help] = useDisclosure(false)
   const [settingsOpen, settingsModal] = useDisclosure(false)
+  const [newOpen, newGame] = useDisclosure(false)
   const [menuOpen, menu] = useDisclosure(false)
   const menuButton = useRef<HTMLButtonElement>(null)
   const [panel, setPanel] = useState<Panel | null>(null)
@@ -147,7 +146,7 @@ export default function App(): ReactElement {
   )
 
   const menuItems = [
-    { label: 'New game', hint: 'Deal again', icon: <IconCards size={20} />, run: () => game.startNew(), disabled: game.dealing },
+    { label: 'New game', hint: `Now: ${levelLabelOf(game.setup)}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
     ...(offerFinish ? [{ label: 'Finish', hint: 'Send every rank home', icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
     { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
@@ -243,6 +242,8 @@ export default function App(): ReactElement {
       >
         <Table
           state={game.state}
+          engine={game.engine}
+          fan={game.setup.rules.draw === 3}
           mode={settings.labelMode}
           orientation={settings.orientation}
           selected={game.selected}
@@ -255,7 +256,7 @@ export default function App(): ReactElement {
 
       <GameToast
         message={toastMessage}
-        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || panel !== null || !!game.wonAt}
+        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || newOpen || panel !== null || !!game.wonAt}
         persist={offerFinish}
         action={
           offerFinish ? (
@@ -269,7 +270,7 @@ export default function App(): ReactElement {
       <Modal opened={!!game.wonAt} onClose={game.dismissWin} title="Every rank is home" centered>
         {game.wonAt && (
           <Text mb="md">
-            You sorted all {DECK.length} ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}, with{' '}
+            You sorted all {game.engine.deck.cards.length} ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}, with{' '}
             {game.wonAt.mistakes === 0 ? 'no mistakes' : `${game.wonAt.mistakes} mistake${game.wonAt.mistakes === 1 ? '' : 's'}`} and{' '}
             {game.wonAt.hints === 0 ? 'no hints' : `${game.wonAt.hints} hint${game.wonAt.hints === 1 ? '' : 's'}`}.
             {game.wonAt.mistakes === 0 && game.wonAt.hints === 0 ? ' A clean win.' : ''}
@@ -311,7 +312,7 @@ export default function App(): ReactElement {
         <RankGuide />
       </Modal>
       <Modal opened={panel !== null} onClose={() => setPanel(null)} title={panel ? PANEL_TITLE[panel] : ''} size="lg">
-        {panel === 'board' && <LeaderboardPanel defaultColumns={settings.columns} onAccount={() => setPanel('account')} />}
+        {panel === 'board' && <LeaderboardPanel defaultColumns={Math.min(7, Math.max(5, settings.setup.columns)) as Columns} onAccount={() => setPanel('account')} />}
         {panel === 'test' && (
           <RankTestPanel
             onAccount={() => setPanel('account')}
@@ -327,7 +328,17 @@ export default function App(): ReactElement {
         <HowToPlay />
       </Modal>
       <Modal opened={settingsOpen} onClose={settingsModal.close} title="Settings" size="lg">
-        <SettingsPanel onNewGame={(cols) => { game.startNew(cols); settingsModal.close() }} />
+        <SettingsPanel />
+      </Modal>
+      <Modal opened={newOpen} onClose={newGame.close} title="New game" size="lg">
+        <NewGamePanel
+          initial={game.setup}
+          signedIn={account.canRank}
+          onDeal={(setup) => {
+            newGame.close()
+            game.startNew(setup)
+          }}
+        />
       </Modal>
     </div>
   )
