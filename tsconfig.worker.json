@@ -5,6 +5,7 @@
     "lib": ["ES2022"],
     "module": "ESNext",
     "moduleResolution": "bundler",
+    "resolveJsonModule": true,
     "skipLibCheck": true,
     "isolatedModules": true,
     "moduleDetection": "force",
@@ -12,6 +13,6 @@
     "strict": true,
     "types": ["@cloudflare/workers-types"]
   },
-  "include": ["worker", "shared", "engine"],
+  "include": ["worker", "shared", "engine", "modules/**/*.json"],
   "exclude": ["worker/**/*.test.ts", "engine/**/*.test.ts"]
 }

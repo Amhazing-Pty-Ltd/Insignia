@@ -1,6 +1,8 @@
-# Rank research
+# Australia: rank research
 
-Where the rank data in `src/data/ranks.ts` comes from, checked 4 December 2026
+Licence: CC BY-SA 4.0 (Amhazing Pty Ltd), like all research in this repo.
+
+Where the rank data in `ranks.json` and the deck rows in `module.json` come from, checked 4 December 2026
 (abbreviations re-checked the same day against the services' own pages).
 Any change to a rank's name, code, equivalence or insignia needs a source added
 here.

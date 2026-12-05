@@ -31,6 +31,15 @@ leaderboard then filters on all three.
 
 ## Target shape
 
+**AU as a module, built 20261205** (`modules/au/`): `module.json`,
+`ranks.json`, `research.md`, `README.md`. Two changes from the shape below:
+the deck rows are a `rows` list inside `module.json` rather than a
+`cards.csv`, because the Worker's bundler and Vite import JSON the same way
+and neither imports CSV without a per-tool loader (a CSV export for
+spreadsheet editing can come with `module:check`); and the artwork stays the
+built-in insignia renderer, driven by each rank's `insignia` spec. Discovery
+by `import.meta.glob` waits for the second module.
+
 ```
 engine/                 pure rules, no React, no nation data (the community package)
   types.ts              Deck, Suit, CardDef, Rules, GameState, Action

@@ -1,0 +1,42 @@
+{
+  "id": "au",
+  "name": "Australia",
+  "title": "Australian Defence Force",
+  "path": "/au",
+  "deckVersion": 2,
+  "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
+  "author": "Amhazing Pty Ltd",
+  "suits": [
+    {"id": "navy", "name": "Royal Australian Navy", "short": "Navy", "colour": "#1b2f6b"},
+    {"id": "army", "name": "Australian Army", "short": "Army", "colour": "#b3262e"},
+    {"id": "raaf", "name": "Royal Australian Air Force", "short": "Air Force", "colour": "#4a9bd4"}
+  ],
+  "codeOrder": ["E-2", "E-3", "E-4", "E-5", "E-6", "E-7", "E-8", "E-9", "E-10", "O-0", "O-1", "O-2", "O-3", "O-4", "O-5", "O-6", "O-7", "O-8", "O-9", "O-10"],
+  "rows": [
+    {"navy": "navy-smn", "army": "army-pte", "raaf": "raaf-ac"},
+    {"navy": "navy-ab", "army": "army-lcpl", "raaf": "raaf-lac"},
+    {"navy": "navy-ls", "army": "army-cpl", "raaf": "raaf-cpl"},
+    {"navy": "navy-po", "army": "army-sgt", "raaf": "raaf-sgt"},
+    {"navy": "navy-cpo", "army": "army-wo2", "raaf": "raaf-fsgt"},
+    {"navy": "navy-wo", "army": "army-wo1", "raaf": "raaf-woff"},
+    {"navy": "navy-sblt", "army": "army-lt", "raaf": "raaf-flgoff"},
+    {"navy": "navy-leut", "army": "army-capt", "raaf": "raaf-fltlt"},
+    {"navy": "navy-lcdr", "army": "army-maj", "raaf": "raaf-sqnldr"},
+    {"navy": "navy-cmdr", "army": "army-ltcol", "raaf": "raaf-wgcdr"},
+    {"navy": "navy-capt", "army": "army-col", "raaf": "raaf-gpcapt"},
+    {"navy": "navy-cdre", "army": "army-brig", "raaf": "raaf-aircdre"},
+    {"navy": "navy-radm", "army": "army-majgen", "raaf": "raaf-avm"},
+    {"navy": "navy-vadm", "army": "army-ltgen", "raaf": "raaf-airmshl"},
+    {"navy": "navy-adm", "army": "army-gen", "raaf": "raaf-acm"}
+  ],
+  "words": {
+    "pile": "service pile",
+    "suit": "service",
+    "suits": "services",
+    "unit": "rank",
+    "top": "four-star officer",
+    "topReason": "nobody outranks them, so they need",
+    "bottom": "most junior rank in the deck",
+    "promote": "Promote"
+  }
+}

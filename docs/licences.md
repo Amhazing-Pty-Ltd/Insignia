@@ -27,7 +27,7 @@ are installed, not committed, and carry their own licences.
 We take **facts** from these sources: rank names, abbreviations, codes, which
 ranks are equivalent, and what an insignia looks like. Facts are not
 copyright, and we reproduce no text or images from any of them. Every source is
-credited in [`rank-research.md`](rank-research.md).
+credited in each module's research, for Australia [`modules/au/research.md`](../modules/au/research.md).
 
 | Source | Its terms | How we use it |
 |---|---|---|
