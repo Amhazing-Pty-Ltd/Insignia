@@ -7,6 +7,8 @@ import App from './App'
 import { AccountProvider } from './lib/account'
 import './index.css'
 import { isDevSite } from './lib/env'
+import { routeNation } from './lib/nation'
+import { defaultNation } from './lib/progress'
 import { startPersistence, store } from './store/store'
 import { DevRibbon } from './ui/DevRibbon'
 
@@ -23,6 +25,7 @@ async function boot(): Promise<void> {
   // Load the saved game and settings before the first render, so the game
   // controller starts from them rather than dealing a fresh hand first.
   await startPersistence()
+  routeNation(defaultNation())
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
       <Provider store={store}>

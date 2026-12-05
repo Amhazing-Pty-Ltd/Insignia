@@ -13,6 +13,12 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- Each nation has its own address: the Australian game is at `/au`. The bare
+  address opens your default nation, chosen under Settings → Nation
+  (Australia is the only one until the United Kingdom arrives), and an
+  address naming no nation goes there too, keeping its query so Google
+  sign-in still returns to the right place. A game in progress is kept per
+  nation; Australia keeps the store key it always had, so saved games load.
 - Mistakes count. A mistake is a move the rules refuse (putting a card down
   is not one, and undo does not take one back). The win dialog says how many
   mistakes and hints a game took, Settings shows clean wins and mistakes a

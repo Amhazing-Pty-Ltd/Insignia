@@ -56,6 +56,14 @@ try {
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
     await page.goto(BASE)
     await page.waitForSelector('[data-card]')
+    // The bare address opens the default nation's own address; an unknown one does too, keeping its query.
+    check(new URL(page.url()).pathname === '/au', `${view.name}: the bare address opens /au (${new URL(page.url()).pathname})`)
+    if (view.name === 'desktop') {
+      await page.goto(`${BASE}/zz?x=1`)
+      await page.waitForSelector('[data-card]')
+      const u = new URL(page.url())
+      check(u.pathname + u.search === '/au?x=1', `${view.name}: an unknown nation's address goes to /au with its query (${u.pathname + u.search})`)
+    }
     const shot = (n) => page.screenshot({ path: `${OUT}/${view.name}-${n}.png` })
     const open = async (name) => {
       await menuItem(page, name)

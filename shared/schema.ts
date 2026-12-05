@@ -29,13 +29,25 @@ export const COLUMN_OPTIONS: { value: Columns; label: string; help: string }[] =
   { value: 7, label: 'Veteran', help: 'Seven columns: more cards face down.' },
 ]
 
+/**
+ * A nation's deck, at its own address (`/au`). Australia is the only one so
+ * far; the United Kingdom and then Canada follow (docs/plan-nations-engine.md).
+ */
+export type Nation = 'au'
+
+export const NATIONS: { value: Nation; label: string; flag: string }[] = [{ value: 'au', label: 'Australia', flag: 'AU' }]
+
+export const isNation = (v: unknown): v is Nation => NATIONS.some((n) => n.value === v)
+
 export interface Settings {
   labelMode: LabelMode
   columns: Columns
   orientation: Orientation
+  /** The nation the bare address opens. A nation's own address always opens that nation. */
+  nation: Nation
 }
 
-export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', columns: 6, orientation: 'vertical' }
+export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', columns: 6, orientation: 'vertical', nation: 'au' }
 
 /** A row in the `games` table. */
 export interface GameRecord {

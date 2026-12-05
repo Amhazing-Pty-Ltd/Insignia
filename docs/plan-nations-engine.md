@@ -65,6 +65,12 @@ replays each one to the same final state.
 
 ## URLs and the default nation
 
+**Built 20261205** (on `dev`): `src/lib/nation.ts` routes the address before
+the first render (`/` and unknown paths → `/<default>`, query and hash kept),
+Settings → Nation stores the default, and the saved game is keyed per nation
+(`game` for Australia, `game.<id>` for the rest). The nation columns in D1
+come with the UK, when a second nation first writes them.
+
 - `/au`, `/uk`, `/ca` load that nation's deck. `not_found_handling:
   single-page-application` already serves the SPA on any path, so this needs no
   Worker routes.
