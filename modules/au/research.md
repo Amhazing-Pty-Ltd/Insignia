@@ -53,6 +53,12 @@ a normal browser is the obvious next check.
   curl); the guide shows both.
 - **E-10 appointments** (Warrant Officer of the Navy, RSM of the Army, Warrant
   Officer of the Air Force) are shown as appointments, not ranks.
+- **Deck 3 (20261205, Harry's play-test ask)** puts E-10, O-0 and O-1 in the
+  deck as cards 7, 8 and 9. E-10 is one row: WO-N, RSM-A and WOFF-AF hold one
+  appointment each, and they are the senior warrant officer of their service,
+  so they line up exactly. O-0 is MIDN, OCDT and OFFCDT. O-1 is ASLT, 2LT and
+  PLTOFF. Because ASLT and SBLT share an insignia, cards 9 and 10 of the Navy
+  look the same in Insignia only.
 - **O-11** (Admiral of the Fleet, Field Marshal, Marshal of the RAAF) is left
   out: honorary or ceremonial, never in a learner's chain of command.
 

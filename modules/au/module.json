@@ -3,7 +3,7 @@
   "name": "Australia",
   "title": "Australian Defence Force",
   "path": "/au",
-  "deckVersion": 2,
+  "deckVersion": 3,
   "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
   "author": "Amhazing Pty Ltd",
   "suits": [
@@ -19,6 +19,9 @@
     {"navy": "navy-po", "army": "army-sgt", "raaf": "raaf-sgt"},
     {"navy": "navy-cpo", "army": "army-wo2", "raaf": "raaf-fsgt"},
     {"navy": "navy-wo", "army": "army-wo1", "raaf": "raaf-woff"},
+    {"navy": "navy-won", "army": "army-rsma", "raaf": "raaf-woffaf"},
+    {"navy": "navy-midn", "army": "army-ocdt", "raaf": "raaf-offcdt"},
+    {"navy": "navy-aslt", "army": "army-2lt", "raaf": "raaf-pltoff"},
     {"navy": "navy-sblt", "army": "army-lt", "raaf": "raaf-flgoff"},
     {"navy": "navy-leut", "army": "army-capt", "raaf": "raaf-fltlt"},
     {"navy": "navy-lcdr", "army": "army-maj", "raaf": "raaf-sqnldr"},

@@ -66,7 +66,7 @@ MergeableStore so it can be added without a data migration).
 | `shared/schema.ts` | settings, label modes, deal sizes, game record type |
 | `modules/au/` | the Australian module: `ranks.json`, `module.json` (suits, rows, words), `research.md` |
 | `src/data/ranks.ts` | reads `modules/au/ranks.json`: the `Rank` type, codes, services |
-| `src/data/deck.ts` | the 15 deck rows (from `module.json`), the 45 cards, and `AU_DECK` (the engine's view of them) |
+| `src/data/deck.ts` | the 18 deck rows (from `module.json`), the 54 cards, and `AU_DECK` (the engine's view of them) |
 | `src/insignia/` | SVG insignia renderer (`Board`, full and sideways strip) |
 | `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
 | `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`), re-typed to ADF services |
@@ -123,13 +123,13 @@ restarts its runtime when the port's holder dies, so stop it by PID
 
 - **The Australian deck is config, in `modules/au/`**: `ranks.json` (every
   rank, its code, insignia spec and description), `module.json` (services,
-  code order, the 15 deck rows, deck version, the engine's words) and
+  code order, the 18 deck rows, deck version, the engine's words) and
   `research.md` (sources and rulings). `src/data/ranks.ts` and `deck.ts`
   read them; `src/data/module.test.ts` checks they are whole.
 - A rank's insignia, name or equivalence changes only with a source. Record it
   in `modules/au/research.md`.
 - Codes are the ADF's own (E-2 … O-10). Same code means equivalent rank. The
-  deck uses 13 of them (`DECK_CODES`); changing the rows changes the game, so
+  deck uses 16 of them (`DECK_CODES`); changing the rows changes the game, so
   bump `deckVersion`, re-record the golden games, and re-run the win-rate
   measurement in `docs/design.md`.
 - Crowns are the Tudor Crown (from August 2025).

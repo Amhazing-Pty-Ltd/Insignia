@@ -83,6 +83,15 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- **Deck 3: 54 cards, 18 a suit.** Play-testing asked for the missing officer
+  ranks and the E-10 appointments, so three rows sit between E-9 and O-2:
+  the senior warrant officer appointments (7), midshipman and officer cadets
+  (8), and Acting Sub Lieutenant, Second Lieutenant and Pilot Officer (9).
+  The officers now run 10 to 15, J, Q, K. The leaderboards start fresh on
+  deck 3 (deck-2 wins stay recorded, off the boards), and a ranked deal
+  dealt before the change is refused with the "older deck" message. The
+  greedy bot now wins 38% / 19% / 7% at 5 / 6 / 7 columns.
+
 - Leaderboard, Rank test and Account are each their own window. Leaderboard
   and Rank test are menu items; the account is a person icon at the top right
   of the header (your Google picture once signed in). The "Ranked play" window
