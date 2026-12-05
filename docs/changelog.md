@@ -5,13 +5,11 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
-### Deploy steps (pending)
+### Deploy steps (done)
 
-- **Before the next ff:** apply migration 0003 (`run.mistakes` and the
-  clean-board index) to production:
-  `npx wrangler d1 migrations apply insignia --remote --env production`.
-  It is safe under the code now in production, which neither reads nor
-  writes the column. Applied to `insignia-dev` on 20261205.
+- Migration 0003 (`run.mistakes` and the clean-board index) applied to
+  `insignia-dev` and then to production on 20261205, before the ff of
+  b9dc668. Nothing pending.
 
 ### Added
 
