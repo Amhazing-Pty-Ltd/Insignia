@@ -161,7 +161,8 @@ In a game built to teach rank, a mistake is the most useful number there is.
   but not that every mistake was recorded. So the leaderboard keeps ranking on
   time, and shows mistakes (with hints) beside it as an accuracy column,
   rather than ranking on a number we can't verify. A "clean wins" board (no
-  hints, no mistakes) is possible later, with that caveat on it.
+  hints, no mistakes recorded) sits beside it, with that caveat printed on the
+  board (Harry: yes, 20261205).
 - **Where it shows**: the win screen ("Won in 4:12, 96 moves, 3 mistakes"),
   device stats (average mistakes per game, trending down), the run record
   (`run.mistakes`, in migration 0003), and the account page.
@@ -223,9 +224,29 @@ modules/au/
 - The engine core (`engine/`) imports nothing from `src/` or `modules/`. A
   test that greps the imports (like `worker/entry.test.ts`) keeps it that way,
   so a clone can take engine updates with a `git pull` and keep its modules.
-- Before the repo or a template goes public, grep the code for personal
-  details (the md-claude rule for public repos), and keep secrets, Harry's
-  Worker names and the Amhazing D1 ids out of the template's config.
+- **Making it yours.** Insignia is already public (Amhazing's 25th
+  anniversary, paying it forward), so the repo itself is the template. A
+  clone runs `npm run init -- --name "My Game" --domain example.com` (the
+  www-template `init:site` pattern). That rewrites the Worker names, domains
+  and D1 ids in `wrangler.jsonc`, swaps the Amhazing icons for a placeholder,
+  and leaves the modules alone. Secrets never sit in the repo, so a clone
+  inherits none.
+- **Sharing a module back, through GitHub, with no PRs.** Authors keep their
+  module in their own repo and tag it with the GitHub topic
+  `insignia-solitaire-module`, so anyone can find every module through GitHub's
+  topic search without us doing anything. To be listed in the game itself,
+  they open an issue with the **Share a module** issue form (repo link,
+  licence, sources). We review it and add the module to
+  `docs/community-modules.md`. Nothing of theirs merges into our code. A
+  module we adopt as an official nation (like the UK or Canada) is rebuilt
+  here from its research, credited to its author.
+- **Licence.** Code GPL-3.0 (the repo's licence from its first commit), and
+  research and docs CC BY-SA 4.0, matching the Wikipedia sources and one-way
+  compatible with GPLv3. A module states its own licence in `module.json`.
+  See `docs/licences.md`.
+- Before every push, grep for personal details (email-shaped strings) and
+  secrets. That's the md-claude rule for public repos, and this repo has been
+  public from day one.
 
 ## Phases
 
@@ -235,11 +256,11 @@ dev site before "ff".
 
 | Version | Scope | Done when |
 |---|---|---|
-| **v0.2.0** Engine and Australia as a module | `engine/` extracted; AU moved into `modules/au/` as config files with its research; `Rules` with Standard only; `/au` URL and `/` redirect; device data keyed per nation; mistakes counted, logged and replayed; migration 0003 (`run.nation`, `run.deck`, `run.rules`, `run.mistakes`, `profile.nation`, `rank_test.nation`, `certificate.nation`, all defaulting to `au`, safe under v0.1 code); leaderboard filters on deck version | The 20 recorded AU games replay byte-identically; the conformance suite passes for AU; nothing visible changes except the URL and a Nation setting with one option |
+| **v0.2.0** Engine and Australia as a module | `engine/` extracted; AU moved into `modules/au/` as config files with its research; `Rules` with Standard only; `/au` URL and `/` redirect; device data keyed per nation; mistakes counted, logged and replayed, with the clean-wins board; migration 0003 (`run.nation`, `run.deck`, `run.rules`, `run.mistakes`, `profile.nation`, `rank_test.nation`, `certificate.nation`, all defaulting to `au`, safe under v0.1 code); leaderboard filters on deck version | The 20 recorded AU games replay byte-identically; the conformance suite passes for AU; nothing visible changes except the URL and a Nation setting with one option |
 | **v0.3.0** Advanced rules | Draw three, pass limits, any card into an empty column; presets; fanned waste; unranked gating in the app and the Worker; win-rate table per preset | The Worker refuses a relaxed-rules win; shots photograph draw three on all three viewports |
 | **v0.4.0** United Kingdom | `modules/uk/` research, ranks, insignia, deck; `/uk`; per-nation leaderboard and rank test | Research reviewed by Harry; conformance suite and the rank sheets checked by eye |
 | **v0.5.0** Canada | `modules/ca/` likewise; Canadian Royal Crown part | As for the UK |
-| **v0.6.0** Community release | `modules/_template/`, `module:new` and `module:check`, `docs/modules.md`, the import-boundary test, licence per Harry's decisions | A fresh clone builds and deploys a non-military toy deck from the docs alone, with no engine edits |
+| **v0.6.0** Community release | `modules/_template/`, `module:new` and `module:check`, `npm run init`, `docs/modules.md`, `docs/community-modules.md`, the "Share a module" issue form, the import-boundary test | A fresh clone builds and deploys a non-military toy deck from the docs alone, with no engine edits |
 
 The UK goes before Canada: its structure and crown are closest to Australia's,
 so it tests the module contract with the fewest new insignia parts. Canada
@@ -247,23 +268,23 @@ then tests a shared rank vocabulary and a new crown.
 
 ## Decisions for Harry
 
-1. **Public repo and licence**: the clone-and-configure model needs a public
-   repo. Either make Insignia public, or split it into a public template
-   (`engine/` + `modules/_template/` + docs) with Insignia as our own copy of it.
-   I'd suggest the split: our accounts, Worker names and D1 ids stay private,
-   and the template stays clean. For the licence I'd suggest MIT for the code,
-   and CC BY 4.0 for our research and rank data so people credit the work.
-2. **Community modules coming back to us**: we never use PRs, but an outsider
-   sharing a module would. Options: a public list of community modules that
-   link to the authors' own repos (nothing merges into ours), issues only (we
-   do the work), or fork PRs to the public template as the one exception.
+1. ~~Public repo and licence~~ **Decided (Harry, 20261205):** Insignia is
+   public, as part of Amhazing's 25th anniversary (paying it forward), and the
+   licence was left to Claude: code stays GPL-3.0, research and docs are CC
+   BY-SA 4.0 (`docs/licences.md`).
+2. ~~Community modules~~ **Decided:** a public list through GitHub. That
+   means a topic tag, a "Share a module" issue form, and
+   `docs/community-modules.md` (see "Sharing a module back").
 3. **Order**: UK then Canada (my suggestion), or both in one version.
 4. **Royal Marines, and other fourth services**: in or out for v0.4?
 5. **Leaderboards**: one per nation (my suggestion), or one combined board with
    a nation filter?
-6. **Mistakes on the leaderboard**: shown beside the time (my suggestion), or
-   also a separate "clean wins" board, knowing the server can't prove a
-   client reported every mistake?
+6. ~~Mistakes on the leaderboard~~ **Decided (Harry, 20261205):** mistakes
+   are shown beside the time, **and** there is a "clean wins" board (no hints,
+   no mistakes recorded), with its caveat stated on the board.
+8. **The Commonwealth Coat of Arms** on the warrant officers' cards: apply to
+   PM&C for permission on the education ground, or draw a simplified mark in
+   its place (see `docs/licences.md`).
 7. **Certificates**: one per nation's test, or later a cross-nation
    equivalence test using the NATO codes (for example "which RAF rank equals an
    Australian Army Major?"). The NATO codes make the second possible; it would

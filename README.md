@@ -37,4 +37,8 @@ the game design and `docs/rank-research.md` for where the rank data comes from.
 
 ## Licence
 
-GPL-3.0. See `LICENSE`.
+Insignia is public as part of Amhazing's 25th anniversary: paying it forward.
+The code is GPL-3.0 (see `LICENSE`), and the written research is CC BY-SA 4.0.
+The Amhazing name and logos are not licensed. `docs/licences.md` has the
+detail, including the terms of every source we read. To report a security
+problem, see `SECURITY.md`.
