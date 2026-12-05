@@ -87,7 +87,7 @@ export function saveGame(saved: SavedGame | null): void {
 }
 
 export function recordGame(record: GameRecord): void {
-  store.addRow('games', { ...record })
+  store.addRow('games', { ...record, nation: record.nation ?? currentNation() })
 }
 
 export interface Stats {
@@ -101,8 +101,13 @@ export interface Stats {
   recentMistakes: number | null
 }
 
+/** This device's record in one nation. Each nation keeps its own (a UK win says nothing about ADF rank). */
 export function useStats(): Stats {
-  const rows = Object.values(useTable('games', store)) as unknown as GameRecord[]
+  return statsFor(Object.values(useTable('games', store)) as unknown as GameRecord[], currentNation())
+}
+
+export function statsFor(all: GameRecord[], nation: Nation): Stats {
+  const rows = all.filter((r) => (r.nation ?? 'au') === nation)
   const wins = rows.filter((r) => r.won)
   return {
     played: rows.length,

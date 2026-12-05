@@ -60,6 +60,8 @@ export interface GameRecord {
   /** Moves tried and refused; absent on games from before v0.2. */
   mistakes?: number
   hints?: number
+  /** The nation the game was played in; absent on games from before nations, which were all Australian. */
+  nation?: Nation
   /** ISO timestamp. */
   endedAt: string
 }

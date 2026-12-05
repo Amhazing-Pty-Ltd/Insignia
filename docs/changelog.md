@@ -22,6 +22,9 @@ All notable changes to Insignia. Format:
   board on that nation's current deck, so a deck change starts fresh boards
   instead of mixing old wins with new (the old wins stay recorded). A ranked
   deal from an older deck is refused at submission with a plain message.
+- Your record on this device (games played, wins, best time and moves, clean
+  wins, recent mistakes) is kept per nation. Games from before nations
+  existed count as Australian.
 
 - Each nation has its own address: the Australian game is at `/au`. The bare
   address opens your default nation, chosen under Settings → Nation
