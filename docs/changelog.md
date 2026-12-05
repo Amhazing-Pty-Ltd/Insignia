@@ -21,6 +21,13 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **Playing cards** (Harry, 20261206): a menu item that deals classic
+  patience with an ordinary 52-card deck: seven columns, Ace to King in
+  spades, hearts, diamonds and clubs, red on black, the standard rules. The
+  solver proves each deal winnable and rates it, and the hints follow its
+  line, as in the rank games. Practice only, with no leaderboard. New game's
+  Deal again offers it again; its choices start from a rank game.
+
 - **An A on the Acting Sub Lieutenant** (Harry, 20261206): the Navy's card 9
   wore exactly the board of card 10 (Sub Lieutenant), so in Insignia only the
   two could not be told apart. The game now draws a gold A above the acting

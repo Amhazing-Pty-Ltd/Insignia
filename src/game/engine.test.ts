@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cardDef, CARD_FACES, DECK, DECK_ROWS, TOP_VALUE } from '../data/deck'
+import { cardDef, CARD_FACES, DECK, DECK_ROWS, TOP_VALUE, type CardDef } from '../data/deck'
 import { RANKS, SERVICES } from '../data/ranks'
 import {
   autoFinishStep,
@@ -281,6 +281,6 @@ describe('hint-driven playouts', () => {
   }, 30_000)
 
   it('names every card in a way the UI can show', () => {
-    for (const c of DECK) expect(cardDef(c.id).rank.name.length).toBeGreaterThan(0)
+    for (const c of DECK) expect((cardDef(c.id) as CardDef).rank.name.length).toBeGreaterThan(0)
   })
 })

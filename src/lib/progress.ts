@@ -29,8 +29,9 @@ export function parseSetup(raw: unknown, oldColumns?: unknown, labelMode?: Label
   if (typeof raw === 'string') {
     try {
       const v = JSON.parse(raw) as Partial<GameSetup>
-      const play = PLAYS.some((p) => p.value === v.play) ? v.play! : 'tri'
-      const level = ([0, 1, 2, 3, 4, 5] as Level[]).includes(v.level as Level) ? (v.level as Level) : 3
+      const play = PLAYS.some((p) => p.value === v.play) || v.play === 'cards' ? v.play! : 'tri'
+      // Playing cards has no levels: it is always dealt as Custom.
+      const level = play === 'cards' ? 0 : ([0, 1, 2, 3, 4, 5] as Level[]).includes(v.level as Level) ? (v.level as Level) : 3
       if (level !== 0) return setupFor(play, level)
       const r = v.rules
       return {

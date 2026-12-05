@@ -41,6 +41,10 @@ export function HowToPlay(): ReactElement {
           Five levels run from <strong>Recruit</strong> (every card labelled, any card into an empty column) to <strong>Elite</strong> (seven
           columns and the badge alone). <strong>Custom</strong> sets your own deal, labels and house rules. Your last choice is remembered.
         </List.Item>
+        <List.Item>
+          <strong>Playing cards</strong>, in the menu, deals classic patience with an ordinary deck: seven columns, Ace to King in four
+          suits, red on black. It is practice, with no leaderboard.
+        </List.Item>
       </List>
       <Title order={4} mt="md" mb="xs">
         Learning the ranks

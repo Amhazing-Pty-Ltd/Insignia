@@ -24,8 +24,12 @@ export const ORIENTATIONS: { value: Orientation; label: string; help: string }[]
 /** Columns a tri-service ranked game may deal. Each play's sizes are rankedColumns(play). */
 export type Columns = 5 | 6 | 7
 
-/** What a game is played with: all three services, or one service in four playing-card suits. */
-export type Play = 'tri' | 'navy' | 'army' | 'raaf'
+/**
+ * What a game is played with: all three services, one service in four
+ * playing-card suits, or an ordinary deck of playing cards ('cards', from the
+ * menu: practice only, never ranked, and not one of PLAYS).
+ */
+export type Play = 'tri' | 'navy' | 'army' | 'raaf' | 'cards'
 
 export const PLAYS: { value: Play; label: string; help: string }[] = [
   { value: 'tri', label: 'Tri-service', help: 'Navy, Army and Air Force as the three suits. Stack each rank on the next one up from another service: the equivalence game.' },
@@ -90,6 +94,12 @@ export function setupFor(play: Play, level: Exclude<Level, 0>): GameSetup {
 
 export const DEFAULT_SETUP: GameSetup = setupFor('tri', 2)
 
+/**
+ * Classic patience with an ordinary deck (Harry, 20261206; the menu's
+ * Playing cards): seven columns and the standard rules. Practice only.
+ */
+export const CARDS_SETUP: GameSetup = { play: 'cards', level: 0, columns: 7, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES }
+
 export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', orientation: 'vertical', nation: 'au', setup: DEFAULT_SETUP }
 
 export const isPlay = (v: unknown): v is Play => PLAYS.some((p) => p.value === v)
@@ -98,7 +108,7 @@ export const isPlay = (v: unknown): v is Play => PLAYS.some((p) => p.value === v
  * The deal sizes with leaderboards: Trained to Elite's columns. A single-service
  * game deals one more column, so its boards are 6, 7 and 8.
  */
-export const rankedColumns = (play: Play): number[] => (play === 'tri' ? [5, 6, 7] : [6, 7, 8])
+export const rankedColumns = (play: Play): number[] => (play === 'tri' ? [5, 6, 7] : play === 'cards' ? [] : [6, 7, 8])
 
 /** A ranked deal: the standard rules and a deal size with a board. Recruit and Custom house rules are practice. */
 export const isRankable = (s: Pick<GameSetup, 'play' | 'columns' | 'rules'>): boolean =>
@@ -131,7 +141,7 @@ export const levelName = (level: Level): string => (level === 0 ? 'Custom' : LEV
 export const isBoardLevel = (v: unknown): v is BoardLevel => BOARD_LEVELS.includes(v as BoardLevel)
 
 /** "Navy" or "tri-service", for sentences about a board. */
-export const playName = (play: Play): string => (play === 'tri' ? 'tri-service' : PLAYS.find((p) => p.value === play)!.label)
+export const playName = (play: Play): string => (play === 'tri' ? 'tri-service' : play === 'cards' ? 'playing-card' : PLAYS.find((p) => p.value === play)!.label)
 
 /**
  * A nation's deck, at its own address (`/au`). Australia is the only one so
@@ -182,6 +192,7 @@ export const STORE_DB_NAME = 'insignia'
 
 /** "Standard, tri-service" or "Custom, Navy": the level and what it is played with. */
 export function levelLabelOf(s: Pick<GameSetup, 'play' | 'level'>): string {
+  if (s.play === 'cards') return 'Playing cards'
   const level = s.level === 0 ? 'Custom' : LEVELS.find((l) => l.value === s.level)!.name
   const play = s.play === 'tri' ? 'tri-service' : PLAYS.find((p) => p.value === s.play)!.label
   return `${level}, ${play}`

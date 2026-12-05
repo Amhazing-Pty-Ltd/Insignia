@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactElement } from 'react'
 import type { LabelMode, Orientation } from '../../shared/schema'
-import { CARD_FACES, PIP_INFO, type CardDef } from '../data/deck'
+import { CARD_FACES, PIP_INFO, PLAIN_FACES, type AnyCard, type PlainCard } from '../data/deck'
 import { SERVICE_INFO } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
 
@@ -10,7 +10,9 @@ import { Board } from '../insignia/Insignia'
  * covered card always lies its board sideways, whatever the orientation
  * setting, so the peek is the same for both.
  */
-export function peekFraction(mode: LabelMode, pips = false): number {
+export function peekFraction(mode: LabelMode, pips = false, plain = false): number {
+  // An ordinary card needs only its index band to show.
+  if (plain) return 0.3
   // A single-service card keeps its suit in the index band even in Insignia
   // only, so its covered strip is as tall as the other modes'.
   return mode === 'insignia' && !pips ? 0.48 : 0.63
@@ -26,7 +28,33 @@ export function peekFraction(mode: LabelMode, pips = false): number {
  * side to fit the strip that still shows, so the whole badge stays readable:
  * upright, Air Force stripes sit at the foot of the board and would be hidden.
  */
-export function CardFace({ card, mode, compact, orientation, covered = false }: { card: CardDef; mode: LabelMode; compact: boolean; orientation: Orientation; covered?: boolean }): ReactElement {
+/**
+ * An ordinary playing card: the value and suit in the index band (always
+ * shown: there is no rank to read), and a large suit, or a court card's
+ * letter over its suit, below it.
+ */
+function PlainFace({ card, compact, covered }: { card: PlainCard; compact: boolean; covered: boolean }): ReactElement {
+  const pip = PIP_INFO[card.pip]
+  const face = PLAIN_FACES[card.value - 1]
+  const court = card.value > 10
+  return (
+    <div className={`face face-plain${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ '--svc': pip.colour } as CSSProperties}>
+      <div className="face-index" style={{ color: pip.colour }}>
+        <span className="plain-value">{face}</span>
+        <span className="face-pip" aria-hidden>
+          {pip.symbol}
+        </span>
+      </div>
+      <div className="plain-body" style={{ color: pip.colour }} aria-hidden>
+        {court && <span className="plain-court">{face}</span>}
+        <span className={court ? 'plain-pip is-small' : 'plain-pip'}>{pip.symbol}</span>
+      </div>
+    </div>
+  )
+}
+
+export function CardFace({ card, mode, compact, orientation, covered = false }: { card: AnyCard; mode: LabelMode; compact: boolean; orientation: Orientation; covered?: boolean }): ReactElement {
+  if ('plain' in card) return <PlainFace card={card} compact={compact} covered={covered} />
   const pip = card.pip ? PIP_INFO[card.pip] : null
   // A single-service card's colour is its suit's (red or black), which is what it stacks by.
   const colour = pip ? pip.colour : SERVICE_INFO[card.service].colour
