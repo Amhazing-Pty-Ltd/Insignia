@@ -2,7 +2,7 @@
 
 import type { Action } from '../src/game/replay'
 import type { Level, LevelInfo, QuestionView } from '../src/quiz/quiz'
-import type { LabelMode, Nation } from './schema'
+import type { LabelMode, Nation, Play } from './schema'
 
 export type { Action, Level, LevelInfo, QuestionView }
 
@@ -29,6 +29,8 @@ export interface Profile {
 }
 
 export interface BestTime {
+  /** Tri-service or one service; absent from servers before single-service boards. */
+  play?: Play
   columns: number
   ms: number
   moves: number
@@ -63,6 +65,8 @@ export interface RunIssued {
   nation: Nation
   /** The deck version the deal is from. */
   deck: number
+  /** Tri-service or one service. */
+  play: Play
 }
 
 /** POST /api/runs/:id → submit a win. */
@@ -109,6 +113,8 @@ export interface Leaderboard {
   nation: Nation
   /** Only wins on this deck version: the nation's current deck. */
   deck: number
+  /** Tri-service or one service: each has its own boards. */
+  play: Play
   columns: number
   country: string | null
   /** Only games whose most helpful card mode was this one; null for every mode. */

@@ -3,11 +3,12 @@
 
 import { describe, expect, it } from 'vitest'
 import { checkDeck } from '../../engine/conformance'
-import { DEFAULT_SETUP, isRankable, LEVELS, setupFor, STANDARD_HOUSE_RULES } from '../../shared/schema'
+import { DEFAULT_SETUP, isRankable, LEVELS, rankedColumns, setupFor, STANDARD_HOUSE_RULES } from '../../shared/schema'
 import { cardsFor, deckFor, TOP_VALUE } from '../data/deck'
 import { parseSetup } from '../lib/progress'
 import { gameEngine } from './engine'
 import type { GameState } from './engine'
+import { replay, type Action } from './replay'
 
 const navy = gameEngine('navy', STANDARD_HOUSE_RULES)
 
@@ -109,10 +110,17 @@ describe('levels', () => {
     expect(setupFor('army', 3).columns).toBe(7)
   })
 
-  it('rank tri-service games on the standard rules only', () => {
-    expect(LEVELS.map((l) => isRankable(setupFor('tri', l.value)))).toEqual([false, true, true, true, true])
-    expect(isRankable(setupFor('navy', 3))).toBe(false)
+  it('rank Trained to Elite, tri-service and single-service, on the standard rules only', () => {
+    for (const play of ['tri', 'navy', 'army', 'raaf'] as const)
+      expect(LEVELS.map((l) => isRankable(setupFor(play, l.value)))).toEqual([false, true, true, true, true])
     expect(isRankable({ ...setupFor('tri', 3), columns: 8 })).toBe(false)
+    expect(isRankable({ ...setupFor('navy', 3), columns: 5 })).toBe(false)
+    expect(isRankable({ ...setupFor('tri', 3), rules: { draw: 3, redeals: null, emptyColumn: 'top' } })).toBe(false)
+  })
+
+  it('give every ranked level a board: its columns are a ranked size', () => {
+    for (const play of ['tri', 'navy'] as const)
+      for (const l of LEVELS.slice(1)) expect(rankedColumns(play)).toContain(setupFor(play, l.value).columns)
   })
 })
 
@@ -136,4 +144,33 @@ describe('the remembered setup', () => {
     expect(parseSetup(JSON.stringify({ ...custom, columns: 40, rules: { draw: 9 } }))).toMatchObject({ columns: 6, rules: STANDARD_HOUSE_RULES })
     expect(parseSetup('not json')).toEqual(DEFAULT_SETUP)
   })
+})
+
+describe('single-service ranked wins', () => {
+  it('replay on their own kind of deck, not the tri-service one', () => {
+    // Play a Navy deal to a win by the hints, keeping the log, then replay it as the Worker does.
+    let found = false
+    for (let seed = 1; seed <= 40 && !found; seed++) {
+      let s = navy.newGame(seed, 7)
+      const log: Action[] = []
+      for (let i = 0; i < 3000 && !navy.isWon(s); i++) {
+        const h = navy.hint(s)
+        if (h.kind === 'none') break
+        const a: Action = h.kind === 'draw' ? { t: 'd' } : { t: 'm', from: h.from, to: h.to }
+        const next = a.t === 'd' ? navy.draw(s) : navy.move(s, a.from, a.to)
+        if (!next) break
+        s = next
+        log.push(a)
+      }
+      if (!navy.isWon(s)) continue
+      found = true
+      const json = JSON.parse(JSON.stringify(log))
+      const r = replay(seed, 7, json, 'navy')
+      expect(r.ok && r.won).toBe(true)
+      // (The Army deck shuffles to the same positions, so the same moves win it too. That is
+      // harmless: the server stores what each run was dealt as, and replays it as that.)
+      expect(replay(seed, 7, json, 'tri').ok).toBe(false)
+    }
+    expect(found).toBe(true)
+  }, 30_000)
 })

@@ -64,9 +64,9 @@ export function HowToPlay(): ReactElement {
       </Title>
       <List spacing={6} mb="sm">
         <List.Item>
-          Sign in (the person icon at the top right) and every new tri-service deal at Trained, Standard, Veteran or Elite is ranked: the server
-          deals it, times it from the deal, and checks your moves before your time goes on the international leaderboard. Recruit, single-service
-          games and Custom house rules are practice.
+          Sign in (the person icon at the top right) and every new deal at Trained, Standard, Veteran or Elite is ranked: the server deals it,
+          times it from the deal, and checks your moves before your time goes on the international leaderboard. Tri-service, Navy, Army and Air
+          Force each have their own boards. Recruit and Custom house rules are practice.
         </List.Item>
         <List.Item>
           The leaderboards split by deal size, and you can filter by country or by games played entirely from the badges.

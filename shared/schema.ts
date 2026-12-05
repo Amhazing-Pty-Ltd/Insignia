@@ -21,14 +21,8 @@ export const ORIENTATIONS: { value: Orientation; label: string; help: string }[]
   { value: 'horizontal', label: 'Horizontal', help: 'The rank board lies on its side: a bigger badge on a small screen.' },
 ]
 
-/** Columns a ranked game may deal (the leaderboards are one per size). */
+/** Columns a tri-service ranked game may deal. Each play's sizes are rankedColumns(play). */
 export type Columns = 5 | 6 | 7
-
-export const COLUMN_OPTIONS: { value: Columns; label: string; help: string }[] = [
-  { value: 5, label: '5 columns', help: 'Five columns: an easier deal.' },
-  { value: 6, label: '6 columns', help: 'Six columns.' },
-  { value: 7, label: '7 columns', help: 'Seven columns: more cards face down.' },
-]
 
 /** What a game is played with: all three services, or one service in four playing-card suits. */
 export type Play = 'tri' | 'navy' | 'army' | 'raaf'
@@ -98,9 +92,20 @@ export const DEFAULT_SETUP: GameSetup = setupFor('tri', 2)
 
 export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', orientation: 'vertical', nation: 'au', setup: DEFAULT_SETUP }
 
-/** A ranked deal: tri-service, the standard rules and a ranked column count. */
+export const isPlay = (v: unknown): v is Play => PLAYS.some((p) => p.value === v)
+
+/**
+ * The deal sizes with leaderboards: Trained to Elite's columns. A single-service
+ * game deals one more column, so its boards are 6, 7 and 8.
+ */
+export const rankedColumns = (play: Play): number[] => (play === 'tri' ? [5, 6, 7] : [6, 7, 8])
+
+/** A ranked deal: the standard rules and a deal size with a board. Recruit and Custom house rules are practice. */
 export const isRankable = (s: Pick<GameSetup, 'play' | 'columns' | 'rules'>): boolean =>
-  s.play === 'tri' && isStandardRules(s.rules) && s.columns >= 5 && s.columns <= 7
+  isStandardRules(s.rules) && rankedColumns(s.play).includes(s.columns)
+
+/** "Navy" or "tri-service", for sentences about a board. */
+export const playName = (play: Play): string => (play === 'tri' ? 'tri-service' : PLAYS.find((p) => p.value === play)!.label)
 
 /**
  * A nation's deck, at its own address (`/au`). Australia is the only one so

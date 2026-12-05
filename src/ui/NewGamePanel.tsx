@@ -7,6 +7,8 @@ import { useState, type ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import {
   isRankable,
+  playName,
+  rankedColumns,
   LABEL_MODES,
   LEVELS,
   NATIONS,
@@ -183,9 +185,11 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
         <Text size="sm" c="dimmed">
           {signedIn
             ? rankable
-              ? 'Ranked: your win goes on the leaderboard.'
-              : 'Practice: only tri-service games on the standard rules, with 5 to 7 columns, are ranked.'
-            : 'Practice. Sign in to put tri-service wins on the leaderboard.'}
+              ? `Ranked: your win goes on the ${setup.columns}-column ${playName(setup.play)} leaderboard.`
+              : setup.level === 1
+                ? 'Practice: Recruit is not ranked.'
+                : `Practice: ranked games use the standard rules, and ${playName(setup.play)} boards are ${rankedColumns(setup.play).join(', ')} columns.`
+            : 'Practice. Sign in to put your wins on the leaderboards.'}
         </Text>
         <Button size="md" style={{ flex: 'none' }} onClick={() => onDeal(setup)}>
           Deal
