@@ -28,7 +28,7 @@ All notable changes to Insignia. Format:
   wins), the fastest win and mistakes a game. Below it are the latest 40
   games: level and service, won or left, date, time, moves, mistakes, hints
   and the deal's rating. A Games filter narrows both to one kind of game.
-  After twenty games, a line compares the last ten with the ten before.
+  After fifteen games, a line compares the last ten with the ten before.
 
 - **Playing cards** (Harry, 20261206): a menu item that deals classic
   patience with an ordinary 52-card deck: seven columns, Ace to King in
