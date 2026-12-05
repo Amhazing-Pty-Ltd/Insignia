@@ -7,11 +7,12 @@ All notable changes to Insignia. Format:
 
 ### Deploy steps
 
-- **Pending: migration 0005** (`run.play`, default `'tri'`). Applied to
-  `insignia-dev` on 20261206. Apply to production BEFORE the next ff:
-  `npx wrangler d1 migrations apply insignia --remote --env production`.
+- Nothing pending.
 
 ### Deploy steps (done)
+
+- Migration 0005 (`run.play`) applied to `insignia-dev` and then to
+  production on 20261206, before the ff of 3edcfed.
 
 - Migration 0004 (nation, deck and rules columns) applied to `insignia-dev`
   and then to production on 20261205, before the ff of e81e883. Nothing
