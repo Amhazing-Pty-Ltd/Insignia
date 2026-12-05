@@ -2,11 +2,12 @@
 // service in four suits), and a level from Recruit to Elite, or Custom. It
 // starts from the last game's choices and remembers the new ones on Deal.
 
-import { Button, Group, Radio, SegmentedControl, Stack, Text, Title } from '@mantine/core'
+import { Button, Divider, Group, Radio, SegmentedControl, Stack, Text, Title } from '@mantine/core'
 import { useState, type ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import {
   isRankable,
+  levelLabelOf,
   playName,
   rankedColumns,
   LABEL_MODES,
@@ -46,6 +47,25 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
 
   return (
     <Stack gap="lg">
+      {/* One tap for the same game again, before any of the choices. */}
+      <div>
+        <Group justify="space-between" wrap="nowrap" align="center" className="deal-again">
+          <div>
+            <Text fw={700} lh={1.2}>
+              Same again
+            </Text>
+            <Text size="sm" c="dimmed">
+              {levelLabelOf(initial)}
+              {initial.level === 0 ? `, ${initial.columns} columns` : ''}
+            </Text>
+          </div>
+          <Button size="md" style={{ flex: 'none' }} onClick={() => onDeal(initial)}>
+            Deal again
+          </Button>
+        </Group>
+        <Divider mt="lg" label="Or choose a new game" labelPosition="center" />
+      </div>
+
       <div>
         <Title order={4} mb={6}>
           Country
