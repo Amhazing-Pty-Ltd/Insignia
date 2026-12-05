@@ -3,8 +3,9 @@
 
 import { describe, expect, it } from 'vitest'
 import { checkDeck } from '../../engine/conformance'
-import { DEFAULT_SETUP, isRankable, LEVELS, rankedColumns, setupFor, STANDARD_HOUSE_RULES } from '../../shared/schema'
-import { cardsFor, deckFor, TOP_VALUE } from '../data/deck'
+import { pickWinnableDeal, solve } from '../../engine/solver'
+import { CARDS_SETUP, DEFAULT_SETUP, isRankable, levelLabelOf, LEVELS, rankedColumns, setupFor, STANDARD_HOUSE_RULES } from '../../shared/schema'
+import { cardsFor, deckFor, PLAIN_DECK, PLAIN_ENGINE_DECK, TOP_VALUE } from '../data/deck'
 import { parseSetup } from '../lib/progress'
 import { gameEngine } from './engine'
 import type { GameState } from './engine'
@@ -173,4 +174,30 @@ describe('single-service ranked wins', () => {
     }
     expect(found).toBe(true)
   }, 30_000)
+})
+
+describe('playing cards', () => {
+  it('is an ordinary 52-card deck, a sound one, and never ranked', () => {
+    expect(PLAIN_DECK).toHaveLength(52)
+    expect(checkDeck(PLAIN_ENGINE_DECK)).toEqual([])
+    expect(PLAIN_ENGINE_DECK.cards.find((c) => c.id === 'card-12-h')?.name).toBe('Queen of Hearts')
+    expect(isRankable(CARDS_SETUP)).toBe(false)
+    expect(levelLabelOf(CARDS_SETUP)).toBe('Playing cards')
+  })
+
+  it('deals seven columns and the solver proves deals winnable', () => {
+    const e = gameEngine('cards', STANDARD_HOUSE_RULES)
+    const s = e.newGame(1, 7)
+    expect(s.tableau.map((p) => p.length)).toEqual([1, 2, 3, 4, 5, 6, 7])
+    expect(s.stock).toHaveLength(24)
+    let seed = 1
+    const pick = pickWinnableDeal(e, 7, () => seed++)
+    expect(pick.outcome).toBe('won')
+    const r = solve(e, e.newGame(pick.seed, 7))
+    expect(r.outcome).toBe('won')
+  })
+
+  it('a remembered playing-card setup reads back as one', () => {
+    expect(parseSetup(JSON.stringify(CARDS_SETUP))).toEqual(CARDS_SETUP)
+  })
 })

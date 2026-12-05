@@ -117,9 +117,43 @@ function buildServiceDeck(service: Service): CardDef[] {
 
 const SERVICE_DECKS = Object.fromEntries(SERVICES.map((s) => [s, buildServiceDeck(s)])) as Record<Service, CardDef[]>
 
-const BY_ID = new Map([...DECK, ...Object.values(SERVICE_DECKS).flat()].map((c) => [c.id, c]))
+/** An ordinary playing card (the menu's Playing cards): no rank board. */
+export interface PlainCard {
+  /** e.g. "card-12-h", the Queen of Hearts. */
+  id: string
+  suit: Pip
+  pip: Pip
+  /** 1 (Ace) … 13 (King). */
+  value: number
+  plain: true
+}
 
-export function cardDef(id: string): CardDef {
+/** Ace to King of an ordinary deck. */
+export const PLAIN_FACES = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']
+const PLAIN_NAMES = ['Ace', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Jack', 'Queen', 'King']
+
+/** The 52 cards, suit by suit, Ace to King: the order the shuffle starts from. */
+export const PLAIN_DECK: PlainCard[] = PIPS.flatMap((p) =>
+  PLAIN_FACES.map((_, i) => ({ id: `card-${i + 1}-${p.id[0]}`, suit: p.id, pip: p.id, value: i + 1, plain: true as const })),
+)
+
+export const plainName = (c: Pick<PlainCard, 'value' | 'pip'>): string => `${PLAIN_NAMES[c.value - 1]} of ${PIP_INFO[c.pip].name}`
+
+/** The engine's view of an ordinary deck. */
+export const PLAIN_ENGINE_DECK: Deck = {
+  id: 'cards',
+  version: 1,
+  suits: PIPS.map((p) => ({ id: p.id, name: p.name, short: p.name, colour: p.colour, group: p.group })),
+  cards: PLAIN_DECK.map((c) => ({ id: c.id, suit: c.suit, value: c.value, name: plainName(c) })),
+  topValue: PLAIN_FACES.length,
+  words: { pile: 'suit pile', suit: 'suit', suits: 'suits', groups: 'colours', unit: 'card', top: 'King', topReason: 'nothing ranks above a King, so it needs', bottom: 'Ace', promote: 'Play' },
+}
+
+export type AnyCard = CardDef | PlainCard
+
+const BY_ID = new Map<string, AnyCard>([...DECK, ...Object.values(SERVICE_DECKS).flat(), ...PLAIN_DECK].map((c) => [c.id, c]))
+
+export function cardDef(id: string): AnyCard {
   const c = BY_ID.get(id)
   if (!c) throw new Error(`Unknown card ${id}`)
   return c
@@ -128,7 +162,7 @@ export function cardDef(id: string): CardDef {
 export type { Play } from '../../shared/schema'
 
 /** The cards of one kind of game, in the engine's fixed order. */
-export function cardsFor(play: Play): CardDef[] {
+export function cardsFor(play: Exclude<Play, 'cards'>): CardDef[] {
   return play === 'tri' ? DECK : SERVICE_DECKS[play]
 }
 
@@ -139,6 +173,7 @@ const DECKS = new Map<Play, Deck>()
 /** The engine's view of a kind of game. The tri-service deck is AU_DECK. */
 export function deckFor(play: Play): Deck {
   if (play === 'tri') return AU_DECK
+  if (play === 'cards') return PLAIN_ENGINE_DECK
   let d = DECKS.get(play)
   if (!d) {
     d = {

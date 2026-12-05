@@ -83,6 +83,7 @@ function recordSetup(s: GameSetup): { play: GameSetup['play']; level: GameSetup[
 
 /** Why a setup cannot be ranked, for the deal message. */
 function practiceWhy(s: GameSetup): string {
+  if (s.play === 'cards') return 'an ordinary deck has no leaderboard'
   if (s.level === 1) return 'Recruit lets any card into an empty column'
   if (!isStandardRules(s.rules)) return 'house rules are on'
   return `${playName(s.play)} boards are ${rankedColumns(s.play).join(', ')} columns`
@@ -207,7 +208,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
       if (isWon(next)) {
         setWonAt({ moves: next.moves, seconds, mistakes, hints })
         recordGame({ ...recordSetup(setup), ...(difficulty ? { difficulty } : {}), seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
-        setMessage({ text: 'Every rank is home. Well done.', tone: 'good' })
+        setMessage({ text: setup.play === 'cards' ? 'Every card is home. Well done.' : 'Every rank is home. Well done.', tone: 'good' })
         if (runId) sendWin({ runId, submit: { log: nextLog, labelMode: assist, hints, mistakes } }, false)
       }
     },
@@ -314,10 +315,14 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
                 ? 'An empty column takes any card, or a run of cards.'
                 : setup.play === 'tri'
                   ? 'An empty column takes a four-star officer: Admiral, General or Air Chief Marshal.'
-                  : 'An empty column takes a four-star officer, the King.'
+                  : setup.play === 'cards'
+                    ? 'An empty column takes a King.'
+                    : 'An empty column takes a four-star officer, the King.'
               : setup.play === 'tri'
                 ? 'Each service pile is built up from that service’s most junior rank in the deck.'
-                : 'Each suit pile is built up from the most junior rank in the deck, in that suit.',
+                : setup.play === 'cards'
+                  ? 'Each suit pile is built up from its Ace to its King.'
+                  : 'Each suit pile is built up from the most junior rank in the deck, in that suit.',
           tone: 'info',
         })
         return

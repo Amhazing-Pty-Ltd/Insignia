@@ -335,6 +335,24 @@ try {
       check((await fanned()).length === 3, `${view.name}: a draw-three game reloads as draw three`)
     }
 
+    // Playing cards, from the menu: classic patience with an ordinary deck.
+    await menuItem(page, 'Playing cards')
+    await page.waitForFunction(() => /^Playing cards\./.test((document.querySelector('[role="status"]')?.textContent ?? '').trim()), null, { timeout: 10_000 })
+    await page.waitForTimeout(700)
+    {
+      const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+      const cols = await page.locator('.slot.column').count()
+      check(ids.length + (await stockLeft()) === 52 && cols === 7 && ids.every((id) => /^card-\d+-[shdc]$/.test(id)), `${view.name}: Playing cards deals 52 ordinary cards in 7 columns (${ids.length} + stock)`)
+      check((await page.locator('.face-plain').count()) === 7 && (await page.locator('.face-plain .face-abbr, .face-plain svg').count()) === 0, `${view.name}: the faces are plain cards, no rank boards`)
+      const label = await page.locator('[data-card]').last().getAttribute('aria-label')
+      check(/^(Ace|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Jack|Queen|King) of (Spades|Hearts|Diamonds|Clubs)/.test(label), `${view.name}: cards are named as playing cards ("${label}")`)
+      await shot('10-playing-cards')
+      // The new game screen offers it again, and starts its choices at a rank game.
+      await open('New game')
+      check(/Same again\s*Playing cards/.test(await page.getByRole('dialog', { name: 'New game' }).locator('.deal-again').innerText()), `${view.name}: New game offers Playing cards again`)
+      await close('New game')
+    }
+
     check(errors.length === 0, `${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
     await ctx.close()
   }

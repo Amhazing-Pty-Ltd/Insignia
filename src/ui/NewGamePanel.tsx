@@ -7,6 +7,7 @@ import { useState, type ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import {
   boardLevel,
+  DEFAULT_SETUP,
   isRankable,
   levelName,
   levelLabelOf,
@@ -34,7 +35,8 @@ const PASSES: { value: string; label: string; redeals: number | null }[] = [
 const passesValue = (r: HouseRules): string => PASSES.find((p) => p.redeals === r.redeals)?.value ?? 'unlimited'
 
 export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup; signedIn: boolean; onDeal: (setup: GameSetup) => void }): ReactElement {
-  const [setup, setSetup] = useState<GameSetup>(initial)
+  // From a game of Playing cards (the menu item), the choices start at a rank game.
+  const [setup, setSetup] = useState<GameSetup>(initial.play === 'cards' ? DEFAULT_SETUP : initial)
   const nation = currentNation()
 
   const choosePlay = (play: Play) => setSetup((s) => (s.level === 0 ? { ...s, play } : setupFor(play, s.level)))
@@ -58,7 +60,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
             </Text>
             <Text size="sm" c="dimmed">
               {levelLabelOf(initial)}
-              {initial.level === 0 ? `, ${initial.columns} columns` : ''}
+              {initial.level === 0 && initial.play !== 'cards' ? `, ${initial.columns} columns` : ''}
             </Text>
           </div>
           <Button size="md" style={{ flex: 'none' }} onClick={() => onDeal(initial)}>

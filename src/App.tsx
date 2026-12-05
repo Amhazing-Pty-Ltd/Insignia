@@ -1,8 +1,8 @@
 import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, Stack, Text, Tooltip } from '@mantine/core'
 import { useDisclosure } from '@mantine/hooks'
-import { IconArrowBackUp, IconBulb, IconCards, IconCertificate, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
+import { IconArrowBackUp, IconBulb, IconCards, IconPlayCard, IconCertificate, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
-import { isBoardLevel, levelLabelOf, levelName, playName, type Play } from '../shared/schema'
+import { CARDS_SETUP, isBoardLevel, levelLabelOf, levelName, playName, type Play } from '../shared/schema'
 import { APP_VERSION } from '../shared/version'
 import { useGame, type Message, type Submission } from './game/useGame'
 import { useAccount } from './lib/account'
@@ -138,15 +138,19 @@ export default function App(): ReactElement {
     if (account.canRank && !game.runId && game.state.moves === 0 && !game.won) game.startNew()
   }, [account.canRank])
 
+  /** What a card is called in the game on the table: a rank, or a playing card. */
+  const unit = game.setup.play === 'cards' ? 'card' : 'rank'
+
   // Every card can go home: offer Finish in the toast (and in the menu), even after a plain move.
   const offerFinish = game.finishable && !game.won
   const toastMessage = useMemo<Message>(
-    () => (offerFinish && !game.message.text.trim() ? { text: 'Every rank can go home from here.', tone: 'good' } : game.message),
-    [game.message, offerFinish],
+    () => (offerFinish && !game.message.text.trim() ? { text: `Every ${unit} can go home from here.`, tone: 'good' } : game.message),
+    [game.message, offerFinish, unit],
   )
 
   const menuItems = [
     { label: 'New game', hint: `Now: ${levelLabelOf(game.setup)}${game.difficulty ? `, ${game.difficulty} deal` : ''}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
+    { label: 'Playing cards', hint: 'Classic patience with an ordinary deck', icon: <IconPlayCard size={20} />, run: () => game.startNew(CARDS_SETUP), disabled: game.dealing },
     ...(offerFinish ? [{ label: 'Finish', hint: 'Send every rank home', icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
     { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
@@ -267,10 +271,10 @@ export default function App(): ReactElement {
         }
       />
 
-      <Modal opened={!!game.wonAt} onClose={game.dismissWin} title="Every rank is home" centered>
+      <Modal opened={!!game.wonAt} onClose={game.dismissWin} title={`Every ${unit} is home`} centered>
         {game.wonAt && (
           <Text mb="md">
-            You sorted all {game.engine.deck.cards.length} ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}, with{' '}
+            You sorted all {game.engine.deck.cards.length} {unit}s in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}, with{' '}
             {game.wonAt.mistakes === 0 ? 'no mistakes' : `${game.wonAt.mistakes} mistake${game.wonAt.mistakes === 1 ? '' : 's'}`} and{' '}
             {game.wonAt.hints === 0 ? 'no hints' : `${game.wonAt.hints} hint${game.wonAt.hints === 1 ? '' : 's'}`}.
             {game.wonAt.mistakes === 0 && game.wonAt.hints === 0 ? ' A clean win.' : ''}

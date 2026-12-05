@@ -419,6 +419,38 @@ body {
   font-size: calc(var(--cw) * 0.17);
 }
 
+/* An ordinary playing card (the menu's Playing cards): value and suit in the
+   index band, a large suit (or a court card's letter) below. Sizes follow the
+   card width, like the rank faces. */
+.face-plain .plain-value {
+  font-size: calc(var(--cw) * 0.2);
+  letter-spacing: -0.04em;
+}
+
+.plain-body {
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.plain-pip {
+  font-size: calc(var(--cw) * 0.62);
+}
+
+.plain-pip.is-small {
+  font-size: calc(var(--cw) * 0.34);
+}
+
+.plain-court {
+  font-size: calc(var(--cw) * 0.5);
+  font-weight: 800;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
 /* Card back */
 
 .back {
