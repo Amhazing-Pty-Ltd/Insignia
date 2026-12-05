@@ -353,6 +353,21 @@ try {
       await close('New game')
     }
 
+    // History: the games left for new deals above are on it, with the weekly trend.
+    await menuItem(page, 'History')
+    {
+      const dlg = page.getByRole('dialog', { name: 'History' })
+      await dlg.waitFor()
+      await page.waitForTimeout(400)
+      const games = await dlg.locator('.history-game').count()
+      const weeks = await dlg.locator('.history-weeks tbody tr').count()
+      check(games >= 1 && weeks === 8, `${view.name}: History lists the games played (${games}) and eight weeks`)
+      check(/\bleft\b/i.test(await dlg.locator('.history-game').first().innerText()), `${view.name}: a game left for a new deal shows as Left`)
+      await shot('11-history')
+      await page.keyboard.press('Escape')
+      await dlg.waitFor({ state: 'detached' })
+    }
+
     check(errors.length === 0, `${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
     await ctx.close()
   }

@@ -856,3 +856,73 @@ body {
   border-block-end: 1px solid var(--mantine-color-default-border);
   padding-block-end: 6px;
 }
+
+/* Game history (HistoryPanel). Guides: responsive-table. */
+.history-scroll {
+  overflow-x: auto;
+  max-inline-size: 100%;
+}
+
+.history-weeks {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-size: var(--mantine-font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.history-weeks th,
+.history-weeks td {
+  padding: 4px 6px;
+  text-align: start;
+  white-space: nowrap;
+  border-block-end: 1px solid var(--mantine-color-default-border);
+}
+
+.history-weeks thead th {
+  font-weight: 600;
+  color: var(--mantine-color-dimmed);
+}
+
+.history-weeks tbody th {
+  font-weight: 500;
+}
+
+.history-weeks .history-barcol {
+  inline-size: 40%;
+  min-inline-size: 60px;
+}
+
+.history-quiet {
+  color: var(--mantine-color-dimmed);
+}
+
+.history-bar {
+  display: block;
+  block-size: 10px;
+  border-radius: 5px;
+  background: var(--mantine-color-gray-4);
+  overflow: hidden;
+}
+
+.history-bar-won {
+  display: block;
+  block-size: 100%;
+  background: var(--mantine-color-green-6);
+}
+
+.history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.history-game {
+  padding-block: 6px;
+  border-block-end: 1px solid var(--mantine-color-default-border);
+}
+
+.history-kind {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
