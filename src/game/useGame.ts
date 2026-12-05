@@ -49,7 +49,7 @@ export type Submission =
   | { status: 'failed'; error: string }
 
 const WELCOME: Message = {
-  text: 'Tap a card to pick it up, then tap where it goes. Tap it twice to send it to its best spot.',
+  text: 'Tap a card to pick it up, then tap where it goes. Tap it twice to send it to its best spot. Tap the table to put it down.',
   tone: 'info',
 }
 
@@ -198,7 +198,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       if (ids.length) {
         const card = cardDef(ids[0])
         const what = labelMode === 'insignia' ? 'a card' : `the ${label(card)}`
-        setMessage({ text: `Picked up ${what}${ids.length > 1 ? ` and ${ids.length - 1} below it` : ''}. Tap where it goes.`, tone: 'info' })
+        setMessage({ text: `Picked up ${what}${ids.length > 1 ? ` and ${ids.length - 1} below it` : ''}. Tap where it goes, or tap the table to put it down.`, tone: 'info' })
       }
     },
     [state, labelMode],
@@ -249,6 +249,17 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     },
     [won, dealing, selected, state, autoMove, tryMove, select],
   )
+
+  /**
+   * Put a picked-up card back without moving it: a tap on the bare table, or
+   * Escape. A change of mind, never a mistake, so it records nothing.
+   */
+  const putDown = useCallback(() => {
+    if (!selected) return
+    setSelected(null)
+    setHighlight({})
+    setMessage({ text: 'Put down. Tap a card to pick it up.', tone: 'info' })
+  }, [selected])
 
   const tapTarget = useCallback(
     (to: Target) => {
@@ -375,6 +386,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     tapCard,
     tapTarget,
     tapStock,
+    putDown,
     autoMove,
     undo,
     showHint,

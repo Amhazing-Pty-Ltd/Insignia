@@ -1,12 +1,14 @@
-import { ActionIcon, Alert, Button, Group, Loader, Modal, SegmentedControl, Text, Tooltip } from '@mantine/core'
+import { ActionIcon, Alert, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, SegmentedControl, Stack, Text, Tooltip } from '@mantine/core'
 import { useDisclosure } from '@mantine/hooks'
-import { IconArrowBackUp, IconBulb, IconCards, IconHelp, IconMilitaryRank, IconSettings, IconTrophy } from '@tabler/icons-react'
-import { useEffect, useState, type ReactElement } from 'react'
+import { IconArrowBackUp, IconBulb, IconCards, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy } from '@tabler/icons-react'
+import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
 import { COLUMN_OPTIONS } from '../shared/schema'
+import { APP_VERSION } from '../shared/version'
 import { DECK } from './data/deck'
-import { useGame, type Submission } from './game/useGame'
+import { useGame, type Message, type Submission } from './game/useGame'
 import { useAccount } from './lib/account'
 import { clock as clockMs } from './lib/api'
+import { BUILD_SHA, BUILD_SHORT } from './lib/env'
 import { useSettings } from './lib/progress'
 import { AccountPanel } from './ui/AccountPanel'
 import { HowToPlay } from './ui/HowToPlay'
@@ -15,6 +17,7 @@ import { RankGuide } from './ui/RankGuide'
 import { RankTestPanel } from './ui/RankTest'
 import { SettingsPanel } from './ui/SettingsPanel'
 import { Table } from './ui/Table'
+import { GameToast } from './ui/Toast'
 
 function clock(seconds: number): string {
   const m = Math.floor(seconds / 60)
@@ -100,6 +103,8 @@ export default function App(): ReactElement {
   const [helpOpen, help] = useDisclosure(false)
   const [settingsOpen, settingsModal] = useDisclosure(false)
   const [competeOpen, compete] = useDisclosure(false)
+  const [menuOpen, menu] = useDisclosure(false)
+  const menuButton = useRef<HTMLButtonElement>(null)
   const [tab, setTab] = useState<CompeteTab>('board')
   const [signInFailed, setSignInFailed] = useState(false)
 
@@ -120,21 +125,45 @@ export default function App(): ReactElement {
     window.history.replaceState(null, '', url.pathname + url.search + url.hash)
   }, [])
 
+  // Escape puts a picked-up card down, unless a dialog is open (Escape closes that instead).
+  const putDown = game.putDown
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !e.defaultPrevented && !document.querySelector('[role="dialog"]')) putDown()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [putDown])
+
   // Signing in turns an untouched practice deal into a ranked one.
   useEffect(() => {
     if (account.canRank && !game.runId && game.state.moves === 0 && !game.won) game.startNew()
   }, [account.canRank])
 
+  // Every card can go home: offer Finish in the toast (and in the menu), even after a plain move.
+  const offerFinish = game.finishable && !game.won
+  const toastMessage = useMemo<Message>(
+    () => (offerFinish && !game.message.text.trim() ? { text: 'Every rank can go home from here.', tone: 'good' } : game.message),
+    [game.message, offerFinish],
+  )
+
+  const menuItems = [
+    { label: 'New game', hint: 'Deal again', icon: <IconCards size={20} />, run: () => game.startNew(), disabled: game.dealing },
+    ...(offerFinish ? [{ label: 'Finish', hint: 'Send every rank home', icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
+    { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
+    { label: 'Ranked play', hint: 'Leaderboard, rank test and account', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
+    { label: 'How to play', hint: undefined, icon: <IconHelp size={20} />, run: help.open, disabled: false },
+    { label: 'Settings', hint: undefined, icon: <IconSettings size={20} />, run: settingsModal.open, disabled: false },
+  ]
+
   return (
     <div className="app">
       <header className="bar">
+        <Burger ref={menuButton} opened={menuOpen} onClick={menu.toggle} size="sm" color="#e9ecef" aria-label="Menu" aria-expanded={menuOpen} className="menu-button" />
         <div className="brand">
           {/* The Amhazing bulb, baked dark variant from md-claude's brand kit (the header is always dark). */}
-          <img className="brand-logo" src="/amhazing-bulb.svg" alt="Amhazing" width={34} height={34} />
-          <div className="brand-text">
-            <span className="brand-name">Insignia</span>
-            <span className="brand-sub">ADF rank solitaire</span>
-          </div>
+          <img className="brand-logo" src="/amhazing-bulb.svg" alt="Amhazing" width={30} height={30} />
+          <span className="brand-name">Insignia</span>
         </div>
         <div className="score" aria-label={`${game.runId ? 'Ranked game. ' : ''}${game.state.moves} moves, ${clock(game.seconds)} elapsed`}>
           <span>{game.state.moves} moves</span>
@@ -144,40 +173,71 @@ export default function App(): ReactElement {
           </span>
         </div>
         <Group gap={2} wrap="nowrap" className="tools">
-          <ToolButton label="New game" onClick={() => game.startNew()} disabled={game.dealing}>
-            <IconCards />
-          </ToolButton>
           <ToolButton label="Undo" onClick={game.undo} disabled={!game.canUndo}>
             <IconArrowBackUp />
           </ToolButton>
           <ToolButton label="Hint" onClick={game.showHint} disabled={game.won}>
             <IconBulb />
           </ToolButton>
-          <ToolButton label="Rank guide" onClick={guide.open}>
-            <IconMilitaryRank />
-          </ToolButton>
-          <ToolButton label="Leaderboard, test and account" onClick={() => openCompete('board')}>
-            <IconTrophy />
-          </ToolButton>
-          <ToolButton label="How to play" onClick={help.open}>
-            <IconHelp />
-          </ToolButton>
-          <ToolButton label="Settings" onClick={settingsModal.open}>
-            <IconSettings />
-          </ToolButton>
         </Group>
       </header>
 
-      <div className={`message tone-${game.message.tone}`} role="status" aria-live="polite">
-        <span>{game.message.text}</span>
-        {game.finishable && !game.won && (
-          <Button size="compact-sm" color="yellow" onClick={game.finish}>
-            Finish
-          </Button>
-        )}
-      </div>
+      {/* The menu: SpellRR's left drawer, so the table keeps the screen. */}
+      <Drawer
+        opened={menuOpen}
+        onClose={menu.close}
+        position="left"
+        size={296}
+        withCloseButton={false}
+        padding={0}
+        title="Menu"
+        styles={{ header: { display: 'none' } }}
+        overlayProps={{ backgroundOpacity: 0.45, blur: 1 }}
+        transitionProps={{ transition: 'slide-right' }}
+      >
+        <Stack h="100dvh" gap={0} className="menu">
+          <div className="menu-brand">
+            <img src="/amhazing-bulb.svg" alt="" width={40} height={40} />
+            <div>
+              <div className="brand-name">Insignia</div>
+              <div className="menu-sub">ADF rank solitaire</div>
+            </div>
+          </div>
+          <Divider />
+          <Stack gap={2} p="sm" style={{ flex: 1 }}>
+            {menuItems.map((item) => (
+              <NavLink
+                key={item.label}
+                component="button"
+                label={item.label}
+                description={item.hint}
+                aria-label={item.label}
+                leftSection={item.icon}
+                disabled={item.disabled}
+                onClick={() => {
+                  // Focus the menu button first, so a dialog the item opens hands focus back there.
+                  menuButton.current?.focus()
+                  menu.close()
+                  item.run()
+                }}
+                styles={{ root: { borderRadius: 999, fontWeight: 600 }, label: { fontSize: 15 } }}
+              />
+            ))}
+          </Stack>
+          <Divider />
+          <Text px="md" pt="sm" size="xs" c="dimmed" title={BUILD_SHA} className="menu-foot">
+            Amhazing Pty Ltd · v{APP_VERSION} · build {BUILD_SHORT}
+          </Text>
+        </Stack>
+      </Drawer>
 
-      <main className="felt">
+      {/* A tap on the bare table (anything but a card or a pile, which are all buttons) puts a picked-up card down. */}
+      <main
+        className="felt"
+        onClick={(e) => {
+          if (!(e.target as Element).closest('button')) game.putDown()
+        }}
+      >
         <Table
           state={game.state}
           mode={settings.labelMode}
@@ -190,6 +250,19 @@ export default function App(): ReactElement {
           onStock={game.tapStock}
         />
       </main>
+
+      <GameToast
+        message={toastMessage}
+        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || competeOpen || !!game.wonAt}
+        persist={offerFinish}
+        action={
+          offerFinish ? (
+            <Button size="compact-sm" color="yellow" onClick={game.finish}>
+              Finish
+            </Button>
+          ) : undefined
+        }
+      />
 
       <Modal opened={!!game.wonAt} onClose={game.dismissWin} title="Every rank is home" centered>
         {game.wonAt && (

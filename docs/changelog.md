@@ -21,12 +21,26 @@ All notable changes to Insignia. Format:
 
 ### Fixed
 
+- A picked-up card can be put down: tap the bare table or press Escape. Before,
+  the only way to change your mind was to try another move, which could count
+  as a mistake.
+
 - The end-to-end drive's answer key paired ranks by code, so a deck-level
   question about Lance Corporal (paired by card row with Able Seaman) could
   stop the drive. It now pairs by row at the deck level.
 
 ### Changed
 
+- The menu moved into a left drawer behind a hamburger button (SpellRR's
+  pattern): New game, Rank guide, Ranked play, How to play and Settings, with
+  the version at its foot. The header keeps only the bulb, the title, the
+  moves and clock, Undo and Hint, so the table gains the room.
+- Game messages are a toast instead of a bar under the header: at the foot of
+  the screen, or in the header's empty middle on a phone held sideways (there
+  a bottom toast sat on the very card a hint named). Messages clear
+  themselves after a few seconds, have a close button, and are still read
+  out by a live region. The Finish offer keeps the toast up and also appears
+  in the menu.
 - The header carries the Amhazing bulb as the app logo during play.
 - Warrant officers' cards show a simplified mark, the Commonwealth Star over a
   plain shield, in place of a drawing of the Commonwealth Coat of Arms. Using

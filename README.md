@@ -14,7 +14,8 @@ training aid, not produced or endorsed by the Department of Defence.
 
 ## Playing
 
-- Tap a card to pick it up, then tap where it goes. Tap a card twice to send it
+- Tap a card to pick it up, then tap where it goes. Tap the table (or press
+  Escape) to put it down again. Tap a card twice to send it
   to its best spot.
 - In the columns, a card goes on the next rank up from a different service.
 - Only a four-star officer goes into an empty column.

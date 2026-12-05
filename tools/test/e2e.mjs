@@ -50,13 +50,19 @@ try {
   const shot = (n) => page.screenshot({ path: `${OUT}/e2e-${n}.png` })
   const dialog = (name) => page.getByRole('dialog', { name })
   const settle = () => page.waitForTimeout(400) // modals fade in
+  // Everything but Undo and Hint lives in the hamburger menu's drawer.
+  const menuItem = async (name) => {
+    await page.getByRole('button', { name: 'Menu', exact: true }).click()
+    await dialog('Menu').waitFor()
+    await dialog('Menu').getByRole('button', { name, exact: true }).click()
+  }
 
   await page.goto(BASE)
   await page.waitForSelector('[data-card]')
   check((await page.locator('.ranked-mark').count()) === 0, 'signed out: the deal is practice, not ranked')
 
   // ── Signed out: the panel explains, and offers sign-in ──
-  await page.getByRole('button', { name: 'Leaderboard, test and account', exact: true }).click()
+  await menuItem('Ranked play')
   await dialog('Ranked play').waitFor()
   await settle()
   check(await page.getByText('No ranked wins on this board yet.').isVisible(), 'an empty leaderboard says so')
@@ -95,7 +101,7 @@ try {
   let log = solveDeal(run.seed, run.columns)
   for (let tries = 0; !log && tries < 30; tries++) {
     const next = page.waitForResponse((r) => r.url().endsWith('/api/runs') && r.request().method() === 'POST')
-    await page.getByRole('button', { name: 'New game', exact: true }).click()
+    await menuItem('New game')
     run = await (await next).json()
     log = solveDeal(run.seed, run.columns)
   }

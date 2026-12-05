@@ -248,6 +248,44 @@ modules/au/
   secrets. That's the md-claude rule for public repos, and this repo has been
   public from day one.
 
+## Classic playing cards: the worked example (proposed, Harry's ask 20261205)
+
+A traditional 52-card deck playing ordinary Klondike, at `/classic`, shipped as
+`modules/classic/`. It is the best possible example module: everyone already
+knows the game, so a newcomer reading the folder sees only what the module
+says, not what Klondike is. It replaces the toy deck as `modules/_template/`'s
+model.
+
+What it needs from the engine, and nothing else:
+
+- **Suit colour groups.** Klondike stacks alternate *red and black*, not
+  "another suit". Add `group` to `SuitInfo` (`hearts`/`diamonds` → `red`,
+  `clubs`/`spades` → `black`) and make the stacking rule "a different group".
+  Each military suit is its own group, so the Australian game, its golden
+  games and its explanations are unchanged; the test that proves it is the
+  golden gate itself. The explanation for a refused move reads the group's
+  name from the vocabulary ("Both cards are red. Alternate the colours: …").
+- **Four suits on the table**, which the Royal Marines need for the UK anyway:
+  one layout change serves both.
+- **Words.** `{pile:'foundation', suit:'suit', unit:'card', top:'King',
+  bottom:'Ace', promote:'Move'}`.
+
+What it is not:
+
+- **Not ranked at first.** Its own leaderboard can come later; the classic
+  deal is well studied and solvers exist, so a "no hints, under N minutes"
+  board would need more care than the military decks. It does pair well with
+  the v0.3.0 house rules: draw three is the version most people grew up with.
+- **No copied art.** Our own SVG pips and simple lettered court cards (K, Q,
+  J in a framed panel), drawn as plain-fill parts like the insignia. Card
+  faces in commercial packs are often copyright even where the design is old.
+- **No rank test.** The module simply omits `quiz.json`, which shows the
+  community that a module without one is complete.
+
+Suggested placement: **v0.3.0 with the advanced rules** (draw three is the
+classic's natural home, and the group hook is small), so the template in
+v0.6.0 is built from a deck that has already shipped.
+
 ## Phases
 
 Each phase lands on `dev` behind the usual checks (lint, unit tests, shots,

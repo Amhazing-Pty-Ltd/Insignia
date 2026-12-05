@@ -24,6 +24,15 @@ function check(ok, what) {
   if (!ok) failures++
 }
 
+/** Open the hamburger menu and choose an item (the drawer closes as the item opens). */
+async function menuItem(page, name) {
+  await page.getByRole('button', { name: 'Menu', exact: true }).click()
+  const drawer = page.getByRole('dialog', { name: 'Menu' })
+  await drawer.waitFor()
+  await drawer.getByRole('button', { name, exact: true }).click()
+  await drawer.waitFor({ state: 'detached' })
+}
+
 const VIEWS = [
   { name: 'desktop', viewport: { width: 1280, height: 800 } },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -49,7 +58,7 @@ try {
     await page.waitForSelector('[data-card]')
     const shot = (n) => page.screenshot({ path: `${OUT}/${view.name}-${n}.png` })
     const open = async (name) => {
-      await page.getByRole('button', { name, exact: true }).click()
+      await menuItem(page, name)
       await page.getByRole('dialog', { name }).waitFor()
       await page.waitForTimeout(350) // let the modal finish fading in
     }
@@ -92,7 +101,7 @@ try {
     // A hovered toolbar icon must stay visible against its hover background
     // (light mode once painted a near-white wash behind a near-white icon).
     if (view.name === 'desktop') {
-      const tool = page.getByRole('button', { name: 'Settings', exact: true })
+      const tool = page.getByRole('button', { name: 'Hint', exact: true })
       await tool.hover()
       await page.waitForTimeout(250)
       const hover = await tool.evaluate((el) => {
@@ -124,13 +133,57 @@ try {
     await page.getByRole('button', { name: 'Hint', exact: true }).click()
     const msg = await page.getByRole('status').innerText()
     check(msg.trim().length > 0, `${view.name}: hint explains itself ("${msg.trim().slice(0, 60)}")`)
+    // The message is a toast at the foot of the screen, not a bar under the header.
+    const toast = page.locator('.toast.is-shown')
+    await toast.waitFor()
+    await page.waitForTimeout(250)
+    const [tb, hb] = [await toast.boundingBox(), await page.locator('header').boundingBox()]
+    const vh = page.viewportSize().height
+    if (vh <= 500) {
+      // A phone on its side: the toast sits in the header's empty middle, over no card.
+      const covered = await page.evaluate((t) => [...document.querySelectorAll('[data-card]')].some((c) => { const r = c.getBoundingClientRect(); return r.bottom > t.y && r.top < t.y + t.height && r.right > t.x && r.left < t.x + t.width }), tb)
+      check(tb.y + tb.height <= hb.y + hb.height + 1 && !covered, `${view.name}: hint shows as a toast in the header, over no card`)
+    } else {
+      check(tb.y > hb.y + hb.height && tb.y + tb.height <= vh && tb.y > vh / 2, `${view.name}: hint shows as a toast at the foot of the screen (top ${Math.round(tb.y)} of ${vh})`)
+    }
     await shot('2-hint')
+    await toast.getByRole('button', { name: 'Dismiss message', exact: true }).click()
+    await page.locator('.toast.is-shown').waitFor({ state: 'detached' })
+    check((await page.getByRole('status').innerText()).trim() === msg.trim(), `${view.name}: dismissing the toast keeps the text in the live region`)
+
+    // The menu is a left drawer behind the hamburger; the header keeps only play.
+    const headerButtons = await page.locator('header').getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')))
+    check(headerButtons.join(',') === 'Menu,Undo,Hint', `${view.name}: header holds Menu, Undo and Hint (${headerButtons.join(', ')})`)
+    await page.getByRole('button', { name: 'Menu', exact: true }).click()
+    await page.getByRole('dialog', { name: 'Menu' }).waitFor()
+    await page.waitForTimeout(350)
+    await shot('2b-menu')
+    await page.keyboard.press('Escape')
+    await page.getByRole('dialog', { name: 'Menu' }).waitFor({ state: 'detached' })
+    await page.waitForTimeout(250)
 
     // Pick up the last face-up card of the first column: Training mode lights legal targets.
     const top = page.locator('button.card[data-card]').filter({ hasNot: page.locator('.is-down') })
     await top.nth(0).click()
     await page.waitForTimeout(200)
     await shot('3-picked')
+
+    // A change of mind: a tap on the bare table, or Escape, puts the card down
+    // without a move (and, once mistakes count, without a mistake).
+    const movesBefore = await page.locator('.score').getAttribute('aria-label')
+    const felt = await page.locator('main.felt').boundingBox()
+    await page.mouse.click(felt.x + felt.width - 4, felt.y + felt.height - 4)
+    await page.waitForTimeout(150)
+    const downByTap = (await page.locator('button.card.is-selected').count()) === 0 && (await page.getByRole('status').innerText()).startsWith('Put down.')
+    await top.nth(0).click()
+    await page.waitForTimeout(150)
+    await page.keyboard.press('Escape')
+    await page.waitForTimeout(150)
+    const downByKey = (await page.locator('button.card.is-selected').count()) === 0
+    const movesAfter = await page.locator('.score').getAttribute('aria-label')
+    check(downByTap && downByKey && movesBefore === movesAfter, `${view.name}: tapping the table or pressing Escape puts a picked-up card down, with no move made`)
+    await top.nth(0).click()
+    await page.waitForTimeout(200)
 
     // Rank guide, each view.
     await open('Rank guide')
@@ -184,7 +237,7 @@ try {
   const page = await ctx.newPage()
   await page.goto(BASE)
   await page.waitForSelector('[data-card]')
-  await page.getByRole('button', { name: 'Rank guide', exact: true }).click()
+  await menuItem(page, 'Rank guide')
   const dialog = page.getByRole('dialog')
   await dialog.waitFor()
   for (const view of ['All ranks', 'Cards']) {
@@ -247,11 +300,11 @@ try {
   // The same sheet with the boards on their side.
   await page.keyboard.press('Escape')
   await dialog.waitFor({ state: 'detached' })
-  await page.getByRole('button', { name: 'Settings', exact: true }).click()
+  await menuItem(page, 'Settings')
   await page.getByRole('radiogroup', { name: 'Rank board' }).getByText('Horizontal', { exact: true }).click()
   await page.keyboard.press('Escape')
   await page.getByRole('dialog').waitFor({ state: 'detached' })
-  await page.getByRole('button', { name: 'Rank guide', exact: true }).click()
+  await menuItem(page, 'Rank guide')
   await page.getByRole('dialog').waitFor()
   await page.getByText('Cards', { exact: true }).click()
   await page.waitForTimeout(400)
