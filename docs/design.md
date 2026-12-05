@@ -2,8 +2,8 @@
 
 ## The deck
 
-Three suits, one per service: Navy (RAN), Army and Air Force (RAAF). Fifteen
-cards per suit, 45 in all, numbered A, 2 … 12, J, Q, K. Each card value is one
+Three suits, one per service: Navy (RAN), Army and Air Force (RAAF). Eighteen
+cards per suit, 54 in all, numbered A, 2 … 15, J, Q, K. Each card value is one
 row of equivalent ranks, so the Ace of every suit is the same level of
 seniority, and so on up to the King.
 
@@ -15,12 +15,15 @@ seniority, and so on up to the King.
 | 4 | E-6 | Petty Officer | Sergeant | Sergeant |
 | 5 | E-8 | Chief Petty Officer | Warrant Officer Class 2 | Flight Sergeant |
 | 6 | E-9 | Warrant Officer | Warrant Officer Class 1 | Warrant Officer |
-| 7 | O-2 | Sub Lieutenant | Lieutenant | Flying Officer |
-| 8 | O-3 | Lieutenant | Captain | Flight Lieutenant |
-| 9 | O-4 | Lieutenant Commander | Major | Squadron Leader |
-| 10 | O-5 | Commander | Lieutenant Colonel | Wing Commander |
-| 11 | O-6 | Captain | Colonel | Group Captain |
-| 12 | O-7 | Commodore | Brigadier | Air Commodore |
+| 7 | E-10 | Warrant Officer of the Navy | Regimental Sergeant Major of the Army | Warrant Officer of the Air Force |
+| 8 | O-0 | Midshipman | Officer Cadet | Officer Cadet |
+| 9 | O-1 | Acting Sub Lieutenant | Second Lieutenant | Pilot Officer |
+| 10 | O-2 | Sub Lieutenant | Lieutenant | Flying Officer |
+| 11 | O-3 | Lieutenant | Captain | Flight Lieutenant |
+| 12 | O-4 | Lieutenant Commander | Major | Squadron Leader |
+| 13 | O-5 | Commander | Lieutenant Colonel | Wing Commander |
+| 14 | O-6 | Captain | Colonel | Group Captain |
+| 15 | O-7 | Commodore | Brigadier | Air Commodore |
 | J | O-8 | Rear Admiral | Major General | Air Vice-Marshal |
 | Q | O-9 | Vice Admiral | Lieutenant General | Air Marshal |
 | K | O-10 | Admiral | General | Air Chief Marshal |
@@ -42,19 +45,25 @@ cleanly. Harry asked for the Private and Able ranks, so two rows were added:
   20261205. The rank guide's "In the deck" view shows this row together and
   says "E-3 (Army E-4)"; "All ranks" keeps every rank at its own code.
 
+### The E-10, O-0 and O-1 rows (deck 3, added 20261205, Harry's play-test ask)
+
+Play-testing asked for the "two missing officer ranks" and the E-10
+appointments, so three rows went in between E-9 and O-2: the Warrant Officer
+of the Navy, RSM of the Army and Warrant Officer of the Air Force (7); the
+midshipman and officer cadets (8); and the Acting Sub Lieutenant, Second
+Lieutenant and Pilot Officer (9). Every later card moves up three, so the
+officers run 10 to 15, then J, Q, K.
+
+One look-alike: the Navy's Acting Sub Lieutenant (9) and Sub Lieutenant (10)
+wear the same shoulder board. In Insignia only they can be told apart only by
+working out what fits; in the other label modes the index band names them.
+
 ### What is left out, and why
 
 A card value needs a rank in all three services, or one suit has a hole in it.
 
 - **E-7** (Staff Sergeant): Army only, and no longer promoted to.
-- **E-10** (Warrant Officer of the Navy, RSM of the Army, Warrant Officer of the
-  Air Force): appointments held by one person at a time, not ranks a learner
-  will meet.
-- **O-0 and O-1** (officer cadets, midshipmen, second lieutenants, pilot
-  officers): training ranks, and Second Lieutenant is rarely used now (Duntroon
-  graduates are commissioned as Lieutenants).
-
-All of these still appear in the Rank guide under "All ranks".
+E-10, O-0 and O-1 were left out until deck 3 (above). It still appears in the Rank guide under "All ranks".
 
 ## Rules
 
@@ -80,21 +89,23 @@ A greedy hint-following bot played 1,000 random deals at each column count
 
 | Columns | Bot wins | Rate | Name in Settings |
 |---|---|---|---|
-| 5 | 431 | 43% | Recruit |
-| 6 | 215 | 22% | Standard (default) |
-| 7 | 72 | 7% | Veteran |
+| 5 | 384 | 38% | Recruit |
+| 6 | 189 | 19% | Standard (default) |
+| 7 | 68 | 7% | Veteran |
+| 8 | 10 | 1% | (not offered) |
 
-Measured again on 20261205 for the 45-card deck (the 39-card deck gave 47%,
-25% and 9%). Seven columns is classic Klondike's layout, but with only 45 cards
-it buries most of the deck face down (28 dealt, 17 in the stock) and the bot
-won fewer than one game in ten. Six columns deals 21 cards and leaves 24 in the
-stock. A
-person plays better than the greedy bot, so real win rates should be higher;
-the measurement is for comparing settings, not a promise.
+Measured again on 20261205 for the 54-card deck 3 (deck 2's 45 cards gave
+43%, 22% and 7%; the 39-card deck 47%, 25% and 9%). Three more rows made the
+game a little harder at five and six columns and left seven where it was.
+Seven columns is classic Klondike's layout; with 54 cards it deals 28 and
+leaves 26 in the stock. Six columns deals 21 and leaves 33. A person plays
+better than the greedy bot, so real win rates should be higher; the
+measurement is for comparing settings, not a promise.
 
 The unit tests re-run a 300-deal playout at the default size on every
-`npm test` and expect more than 45 wins (67 with the 45-card deck; 88 with the 39-card one), so a rule
-change that makes the game unwinnable fails the build.
+`npm test` and expect more than 45 wins (58 with the 54-card deck, 67 with
+the 45-card one, 88 with the 39-card one), so a rule change that makes the
+game unwinnable fails the build.
 
 ### Four suits (measured 20261205, for the UK's Royal Marines)
 
@@ -135,7 +146,7 @@ edge (`src/ui/layout.ts`).
   because they are the move that tests whether the player knows equivalence
   rather than order within one service.
 - **The Rank guide** lines every rank up by code, with insignia, abbreviation,
-  description and notes, plus a Cards view showing all 45 faces as they look in
+  description and notes, plus a Cards view showing all 54 faces as they look in
   play.
 
 ## Card face

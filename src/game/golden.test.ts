@@ -1,7 +1,7 @@
 // The determinism gate for the engine refactor (docs/plan-nations-engine.md).
 //
 // The fixture was recorded from the v0.1 engine with the Australian deck
-// (DECK_VERSION 2): for each seed, a digest of the deal, of every state the
+// (DECK_VERSION 2, then re-recorded for deck 3 on 20261205): for each seed, a digest of the deal, of every state the
 // hint bot passes through, of every hint it reads, and of the verdict (and
 // reason) for a fixed grid of moves at every step. Any refactor must leave all
 // of it byte-identical, or open ranked runs, replays and the learner's
@@ -11,10 +11,11 @@
 import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
+import { DECK_VERSION } from '../data/deck'
 import { SERVICES } from '../data/ranks'
 import { autoTarget, canMove, draw, explainNoMove, hint, isWon, move, newGame, type GameState, type Source, type Target } from './engine'
 
-const FIXTURE = new URL('./golden/au-deck2.json', import.meta.url)
+const FIXTURE = new URL(`./golden/au-deck${DECK_VERSION}.json`, import.meta.url)
 const CASES: [number, number][] = [
   ...Array.from({ length: 16 }, (_, i): [number, number] => [i + 1, 6]),
   [101, 5], [102, 5], [201, 7], [202, 7],
@@ -47,7 +48,7 @@ function digest(seed: number, columns: number) {
   return { seed, columns, deal, steps, won: isWon(state), trail: trail.digest('hex').slice(0, 24) }
 }
 
-describe('golden games (Australian deck 2)', () => {
+describe(`golden games (Australian deck ${DECK_VERSION})`, () => {
   const got = CASES.map(([s, c]) => digest(s, c))
   if (process.env.RECORD === '1') writeFileSync(FIXTURE, JSON.stringify(got, null, 2) + '\n')
   const want = JSON.parse(readFileSync(FIXTURE, 'utf8')) as typeof got

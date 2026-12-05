@@ -3,11 +3,11 @@ import type { Service } from '../insignia/spec'
 import AU from '../../modules/au/module.json'
 import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks'
 
-// The playing deck (modules/au/module.json): three suits (the services) of fifteen cards each, Ace to
+// The playing deck (modules/au/module.json): three suits (the services) of eighteen cards each, Ace to
 // King, lowest rank to highest. Each card value is one row of equivalent
 // ranks, one per service.
 //
-// Why these fifteen rows (see docs/design.md):
+// Why these eighteen rows (see docs/design.md):
 // - Most rows are one ADF code held by all three services.
 // - The Ace (E-2: Seaman, Private, Aircraftman) wears no badge in any service:
 //   a blank board is the Ace.
@@ -15,9 +15,12 @@ import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks
 //   (E-4). The Army has no E-3 rank ("Private Proficient" is a pay point with
 //   no badge), and Defence's skill-recognition guide lists Lance Corporal as
 //   the Able Seaman equivalent. Ruling: Harry, 20261205.
-// - E-7 (Army only, no longer promoted to), E-10 (one-person appointments),
-//   O-0 and O-1 (training ranks; the Navy's Acting Sub Lieutenant wears the
-//   same stripe as a Sub Lieutenant) are left out. They stay in the rank guide.
+// - E-10 (the three one-person appointments), O-0 (Midshipman and the Officer
+//   Cadets) and O-1 were left out of the first decks and added in deck 3 at
+//   Harry's ask after play-testing (20261205). The Navy's Acting Sub
+//   Lieutenant (O-1) wears the same stripe as a Sub Lieutenant (O-2), so in
+//   Insignia only those two Navy cards can only be told apart by their value.
+// - E-7 (Army only, no longer promoted to) is left out. It stays in the rank guide.
 
 /** The rank ids of each row, Ace first (modules/au/module.json "rows"). */
 const ROW_IDS = AU.rows as Record<Service, string>[]
@@ -40,7 +43,7 @@ export const DECK_CODES: RankCode[] = [...new Set(DECK_ROWS.flatMap((row) => SER
 
 export const TOP_VALUE = DECK_ROWS.length
 
-/** Card faces, Ace to King: A, 2 … 12, J, Q, K for fifteen values. */
+/** Card faces, Ace to King: A, 2 … 15, J, Q, K for eighteen values. */
 export const CARD_FACES: string[] = ['A', ...Array.from({ length: TOP_VALUE - 4 }, (_, i) => String(i + 2)), 'J', 'Q', 'K']
 
 /**

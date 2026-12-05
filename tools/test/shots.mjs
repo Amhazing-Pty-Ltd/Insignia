@@ -79,7 +79,7 @@ try {
     const stockLeft = async () => Number((await page.getByRole('button', { name: /^Stock, \d+ cards/ }).getAttribute('aria-label')).match(/\d+/)[0])
     const onTable = await page.locator('[data-card]').count()
     const inStock = await stockLeft()
-    check(onTable + inStock === 45, `${view.name}: 45 cards dealt (${onTable} on the table, ${inStock} in the stock)`)
+    check(onTable + inStock === 54, `${view.name}: 54 cards dealt (${onTable} on the table, ${inStock} in the stock)`)
     await shot('1-deal')
 
     // The top card of each column shows its board over the whole card; only
