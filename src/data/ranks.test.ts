@@ -4,7 +4,7 @@ import { RANKS } from './ranks'
 // Every abbreviation as Defence writes it, checked 4 Dec 2026 against the
 // services' own rank pages (navy.gov.au/about-navy/ranks,
 // army.gov.au/about-us/ranks, airforce.gov.au/about-us/ranks) and Defence's
-// "Badges of rank". The trail is in docs/rank-research.md. Change a value here
+// "Badges of rank". The trail is in modules/au/research.md. Change a value here
 // only with a new source recorded there.
 const OFFICIAL: Record<string, string> = {
   'navy-smn': 'SMN',

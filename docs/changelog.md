@@ -64,6 +64,13 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- The Australian deck is now a module of config files, `modules/au/`:
+  `ranks.json` (every rank and its insignia), `module.json` (services, code
+  order, the fifteen deck rows, the engine's words) and `research.md` (moved
+  from `docs/rank-research.md`). Nothing a player sees changes: the data
+  read back from the files is identical to the old TypeScript, and the
+  twenty recorded games replay byte for byte. `src/data/module.test.ts`
+  checks the files are whole.
 - The menu moved into a left drawer behind a hamburger button (SpellRR's
   pattern): New game, Rank guide, Ranked play, How to play and Settings, with
   the version at its foot. The header keeps only the bulb, the title, the

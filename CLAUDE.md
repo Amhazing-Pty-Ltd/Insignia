@@ -33,7 +33,7 @@ Address the user as "mate" at least once in every reply (the context canary).
   commands with the environment's Cloudflare token): dev at
   `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
   `insignia.amhazing.com` (`npm run deploy:production`; first ff 20261204
-  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, and b9dc668 with mistakes and leaderboard sorting). Workers Builds is **not** connected, so a push deploys
+  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, and 9c6eda2 with nation addresses). Workers Builds is **not** connected, so a push deploys
   nothing: redeploy dev by hand after landing, and production by hand after
   each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.
@@ -64,8 +64,9 @@ MergeableStore so it can be added without a data migration).
 | Path | What |
 |---|---|
 | `shared/schema.ts` | settings, label modes, deal sizes, game record type |
-| `src/data/ranks.ts` | every ADF rank, its code, insignia spec and description |
-| `src/data/deck.ts` | the 15 deck rows, the 45 cards, and `AU_DECK` (the engine's view of them) |
+| `modules/au/` | the Australian module: `ranks.json`, `module.json` (suits, rows, words), `research.md` |
+| `src/data/ranks.ts` | reads `modules/au/ranks.json`: the `Rank` type, codes, services |
+| `src/data/deck.ts` | the 15 deck rows (from `module.json`), the 45 cards, and `AU_DECK` (the engine's view of them) |
 | `src/insignia/` | SVG insignia renderer (`Board`, full and sideways strip) |
 | `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
 | `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`), re-typed to ADF services |
@@ -120,18 +121,24 @@ restarts its runtime when the port's holder dies, so stop it by PID
 
 ## Rank data rules
 
+- **The Australian deck is config, in `modules/au/`**: `ranks.json` (every
+  rank, its code, insignia spec and description), `module.json` (services,
+  code order, the 15 deck rows, deck version, the engine's words) and
+  `research.md` (sources and rulings). `src/data/ranks.ts` and `deck.ts`
+  read them; `src/data/module.test.ts` checks they are whole.
 - A rank's insignia, name or equivalence changes only with a source. Record it
-  in `docs/rank-research.md` and in the header comment of `src/data/ranks.ts`.
+  in `modules/au/research.md`.
 - Codes are the ADF's own (E-2 … O-10). Same code means equivalent rank. The
-  deck uses 13 of them (`DECK_CODES`); changing that list changes the game, so
-  re-run the win-rate measurement in `docs/design.md`.
+  deck uses 13 of them (`DECK_CODES`); changing the rows changes the game, so
+  bump `deckVersion`, re-record the golden games, and re-run the win-rate
+  measurement in `docs/design.md`.
 - Crowns are the Tudor Crown (from August 2025).
 - The SVG parts use plain fill attributes, no `<style>` and no ids, so many
   boards can share a page.
 
 ## Hot shared files
 
-`src/data/ranks.ts`, `src/game/engine.ts`, `src/index.css`, `shared/schema.ts`,
+`modules/au/*.json`, `src/game/engine.ts`, `src/index.css`, `shared/schema.ts`,
 `package.json`, `docs/changelog.md`. Keep edits additive where you can.
 Devlog entries are fragments in `docs/devlog/` (see its README), never direct
 edits to `docs/devlog.md`'s Done section.

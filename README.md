@@ -34,7 +34,7 @@ npm run lint && npm test && npm run build
 ```
 
 See `CLAUDE.md` for the workflow and verification steps, `docs/design.md` for
-the game design and `docs/rank-research.md` for where the rank data comes from.
+the game design and `modules/au/research.md` for where the rank data comes from.
 
 ## Licence
 

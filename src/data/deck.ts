@@ -1,8 +1,9 @@
 import type { Deck } from '../../engine/types'
 import type { Service } from '../insignia/spec'
+import AU from '../../modules/au/module.json'
 import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks'
 
-// The playing deck: three suits (the services) of fifteen cards each, Ace to
+// The playing deck (modules/au/module.json): three suits (the services) of fifteen cards each, Ace to
 // King, lowest rank to highest. Each card value is one row of equivalent
 // ranks, one per service.
 //
@@ -18,19 +19,8 @@ import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks
 //   O-0 and O-1 (training ranks; the Navy's Acting Sub Lieutenant wears the
 //   same stripe as a Sub Lieutenant) are left out. They stay in the rank guide.
 
-/** The rank ids of each row, Ace first. */
-const ROW_IDS: Record<Service, string>[] = [
-  { navy: 'navy-smn', army: 'army-pte', raaf: 'raaf-ac' },
-  { navy: 'navy-ab', army: 'army-lcpl', raaf: 'raaf-lac' },
-  ...(['E-5', 'E-6', 'E-8', 'E-9', 'O-2', 'O-3', 'O-4', 'O-5', 'O-6', 'O-7', 'O-8', 'O-9', 'O-10'] as RankCode[]).map((code) => {
-    const at = (service: Service) => {
-      const rank = RANKS.find((r) => r.service === service && r.code === code)
-      if (!rank) throw new Error(`No ${service} rank at ${code}`)
-      return rank.id
-    }
-    return { navy: at('navy'), army: at('army'), raaf: at('raaf') }
-  }),
-]
+/** The rank ids of each row, Ace first (modules/au/module.json "rows"). */
+const ROW_IDS = AU.rows as Record<Service, string>[]
 
 function rankOf(id: string): Rank {
   const rank = RANKS.find((r) => r.id === id)
@@ -57,7 +47,7 @@ export const CARD_FACES: string[] = ['A', ...Array.from({ length: TOP_VALUE - 4 
  * Bumped whenever the deck changes. A card id is service and value, so a game
  * saved under another deck would reload with the wrong ranks; it is dropped.
  */
-export const DECK_VERSION = 2
+export const DECK_VERSION: number = AU.deckVersion
 
 /** A rank's card value (1 = Ace), or 0 if it is not in the deck. */
 export function deckValue(rankId: string): number {
@@ -108,14 +98,5 @@ export const AU_DECK: Deck = {
   suits: SERVICES.map((s) => ({ id: s, ...SERVICE_INFO[s] })),
   cards: DECK.map((c) => ({ id: c.id, suit: c.service, value: c.value, name: c.rank.name, code: c.rank.code })),
   topValue: TOP_VALUE,
-  words: {
-    pile: 'service pile',
-    suit: 'service',
-    suits: 'services',
-    unit: 'rank',
-    top: 'four-star officer',
-    topReason: 'nobody outranks them, so they need',
-    bottom: 'most junior rank in the deck',
-    promote: 'Promote',
-  },
+  words: AU.words,
 }
