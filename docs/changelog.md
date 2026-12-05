@@ -5,13 +5,11 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
-### Deploy steps
+### Deploy steps (done)
 
-- **Pending for production, BEFORE the next ff:** migration 0004 (nation,
-  deck and rules columns): `npx wrangler d1 migrations apply insignia
-  --remote --env production`. Applied to `insignia-dev` on 20261205. Safe
-  under the code now serving: its defaults (`au`, deck 2, `standard`) are
-  what that code plays, and it reads none of them.
+- Migration 0004 (nation, deck and rules columns) applied to `insignia-dev`
+  and then to production on 20261205, before the ff of e81e883. Nothing
+  pending.
 - Migration 0003 (`run.mistakes` and the clean-board index) applied to
   both on 20261205, before the ff of b9dc668.
 

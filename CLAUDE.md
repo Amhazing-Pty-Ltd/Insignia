@@ -33,7 +33,7 @@ Address the user as "mate" at least once in every reply (the context canary).
   commands with the environment's Cloudflare token): dev at
   `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
   `insignia.amhazing.com` (`npm run deploy:production`; first ff 20261204
-  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, 9c6eda2 with nation addresses, and e19b3f4 with the AU module as config). Workers Builds is **not** connected, so a push deploys
+  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, 9c6eda2 with nation addresses, e19b3f4 with the AU module as config, and e81e883 with nation/deck columns and per-nation stats). Workers Builds is **not** connected, so a push deploys
   nothing: redeploy dev by hand after landing, and production by hand after
   each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.
@@ -44,7 +44,7 @@ Address the user as "mate" at least once in every reply (the context canary).
 - **Accounts, ranked play, leaderboard and rank tests are live in both
   environments** with Google sign-in (health says `"accounts":true,
   "google":true`; Harry confirmed a real Google sign-in on production,
-  20261204). Dev's D1 is migrated to 0004 (nation, deck, rules), production's to 0003 (mistakes): apply 0004 to production before the next ff; `BETTER_AUTH_SECRET` and
+  20261204). Both D1s are migrated to 0004 (nation, deck, rules); `BETTER_AUTH_SECRET` and
   `GOOGLE_CLIENT_SECRET` are set in both. The Google client ID is public and
   sits in `wrangler.jsonc` vars.
 - D1: `insignia-dev` (01e89263…) and `insignia` (6bc193c6…), both region OC.
