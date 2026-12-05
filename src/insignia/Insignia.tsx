@@ -198,8 +198,16 @@ function insignia(service: Service, spec: InsigniaSpec, p: Palette): ReactElemen
         <Wreath key="w" cx={50} cy={168} r={40} colour={p.accent} />,
         <Anchor key="a" cx={50} cy={166} h={54} colour={p.accent} />,
       ]
-    case 'navy-lace':
-      return lace(spec.stripes, 'navy')
+    case 'navy-lace': {
+      const out = lace(spec.stripes, 'navy')
+      // The game's acting mark: a gold A, drawn as strokes so no font is needed.
+      if (spec.acting) {
+        out.push(
+          <path key="acting" d="M34,178 L50,136 L66,178 M40,164 H60" fill="none" stroke={BOARD.navy.accent} strokeWidth={7} strokeLinejoin="miter" strokeLinecap="butt" />,
+        )
+      }
+      return out
+    }
     case 'raaf-lace':
       return lace(spec.stripes, 'raaf')
     case 'navy-board':

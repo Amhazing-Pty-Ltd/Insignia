@@ -55,8 +55,9 @@ Lieutenant and Pilot Officer (9). Every later card moves up three, so the
 officers run 10 to 15, then J, Q, K.
 
 One look-alike: the Navy's Acting Sub Lieutenant (9) and Sub Lieutenant (10)
-wear the same shoulder board. In Insignia only they can be told apart only by
-working out what fits; in the other label modes the index band names them.
+wear the same shoulder board. The game draws an A for acting above the Acting
+Sub Lieutenant's stripe (Harry, 20261206), so they can be told apart in
+Insignia only. The real board carries no A, and the rank guide says so.
 
 ### What is left out, and why
 

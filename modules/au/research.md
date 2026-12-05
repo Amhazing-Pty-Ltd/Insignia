@@ -58,7 +58,11 @@ a normal browser is the obvious next check.
   appointment each, and they are the senior warrant officer of their service,
   so they line up exactly. O-0 is MIDN, OCDT and OFFCDT. O-1 is ASLT, 2LT and
   PLTOFF. Because ASLT and SBLT share an insignia, cards 9 and 10 of the Navy
-  look the same in Insignia only.
+  looked the same in Insignia only.
+- **The acting mark (Harry, 20261206):** the game draws an A above the
+  Acting Sub Lieutenant's stripe so cards 9 and 10 can be told apart. It is
+  the game's own mark, not part of the real board, and the rank guide's
+  description says so.
 - **O-11** (Admiral of the Fleet, Field Marshal, Marshal of the RAAF) is left
   out: honorary or ceremonial, never in a learner's chain of command.
 

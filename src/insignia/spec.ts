@@ -27,7 +27,12 @@ export type InsigniaSpec =
   /** Navy Chief Petty Officer: anchor in a wreath under a crown. */
   | { kind: 'anchor-wreath' }
   /** Navy officers below Commodore: gold lace with the executive curl. */
-  | { kind: 'navy-lace'; stripes: Lace[] }
+  /**
+   * acting: an A above the stripes. Not worn on the real board: the game's own
+   * mark so the Acting Sub Lieutenant can be told from the Sub Lieutenant
+   * (Harry, 20261206).
+   */
+  | { kind: 'navy-lace'; stripes: Lace[]; acting?: boolean }
   /** Navy flag officers' gold shoulder boards. */
   | { kind: 'navy-board'; emblem: 'anchor' | 'sword-baton'; stars: number }
   /** Navy Midshipman: white patch with a button. */
