@@ -16,7 +16,7 @@ import type {
   RunSubmit,
   TestStarted,
 } from '../../shared/api'
-import type { LabelMode, Play } from '../../shared/schema'
+import type { BoardLevel, Play } from '../../shared/schema'
 import { currentNation } from './nation'
 
 export class ApiError extends Error {
@@ -69,10 +69,9 @@ export const api = {
 
   issueRun: (columns: number, play: Play) => call<RunIssued>('POST', '/api/runs', { columns, play, nation: currentNation() }),
   submitRun: (id: string, s: RunSubmit) => call<RunResult>('POST', `/api/runs/${encodeURIComponent(id)}`, s),
-  leaderboard: (b: { play: Play; columns: number; country: string | null; mode: LabelMode | null; clean: boolean; sort: BoardSort }) => {
-    const q = new URLSearchParams({ nation: currentNation(), play: b.play, columns: String(b.columns) })
+  leaderboard: (b: { play: Play; level: BoardLevel; country: string | null; clean: boolean; sort: BoardSort }) => {
+    const q = new URLSearchParams({ nation: currentNation(), play: b.play, level: String(b.level) })
     if (b.country) q.set('country', b.country)
-    if (b.mode) q.set('mode', b.mode)
     if (b.clean) q.set('clean', '1')
     if (b.sort !== 'time') q.set('sort', b.sort)
     return call<Leaderboard>('GET', `/api/leaderboard?${q}`)

@@ -196,6 +196,16 @@ phone and 35 px on a 320 px one, under the 40 px the table otherwise keeps as
 a minimum. The layout gives the minimum up before it lets a card fall off the
 edge (`src/ui/layout.ts`).
 
+## Leaderboards by level (20261206, Harry's ask)
+
+A ranked win goes on one board: the hardest level whose deal and card labels
+it matched or beat, counting columns from the tri-service deal (single
+service deals one more). Elite: 7 columns, insignia only. Veteran: 7
+columns, abbreviations or better. Standard: 6 or more, abbreviations or
+better. Trained: everything else. `boardLevel` in `shared/schema.ts`, and
+the same rule in SQL in `worker/boards.ts`; a test runs both over every
+combination.
+
 ## Winnable deals and difficulty (20261206, Harry's ask)
 
 Every deal is searched before it is dealt, and only deals the solver proves

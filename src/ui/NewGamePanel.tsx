@@ -6,7 +6,9 @@ import { Button, Divider, Group, Radio, SegmentedControl, Stack, Text, Title } f
 import { useState, type ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import {
+  boardLevel,
   isRankable,
+  levelName,
   levelLabelOf,
   playName,
   rankedColumns,
@@ -205,7 +207,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
         <Text size="sm" c="dimmed">
           {signedIn
             ? rankable
-              ? `Ranked: your win goes on the ${setup.columns}-column ${playName(setup.play)} leaderboard.`
+              ? `Ranked: your win goes on the ${levelName(boardLevel(setup.play, setup.columns, setup.labelMode))} ${playName(setup.play)} leaderboard.`
               : setup.level === 1
                 ? 'Practice: Recruit is not ranked.'
                 : `Practice: ranked games use the standard rules, and ${playName(setup.play)} boards are ${rankedColumns(setup.play).join(', ')} columns.`

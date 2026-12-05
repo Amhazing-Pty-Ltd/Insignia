@@ -1,12 +1,12 @@
-// The international leaderboard: each player's best verified win on a deal
-// size, filtered by country, by games played entirely from the badges, and by
-// clean wins (no hints, no mistakes recorded).
+// The international leaderboard: each player's best verified win at a level
+// (Trained to Elite, for tri-service or one service), filtered by country and
+// by clean wins (no hints, no mistakes recorded).
 
 import { Alert, Button, Group, Loader, SegmentedControl, Select, Switch, Table, Text } from '@mantine/core'
 import { useEffect, useState, type ReactElement } from 'react'
 import type { BoardSort, LeaderRow, Leaderboard } from '../../shared/api'
 import { flag } from '../../shared/people'
-import { LABEL_MODES, PLAYS, rankedColumns, type LabelMode, type Play } from '../../shared/schema'
+import { BOARD_LEVELS, LABEL_MODES, LEVELS, PLAYS, type BoardLevel, type Play } from '../../shared/schema'
 import { useAccount } from '../lib/account'
 import { api, clock } from '../lib/api'
 import { COUNTRY_OPTIONS, countryName } from '../lib/countries'
@@ -17,6 +17,14 @@ const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`
 
 /** The line under a player's name: the card mode and the hints. */
 const detail = (row: LeaderRow): string => `${MODE_LABEL[row.labelMode]} · ${plural(row.hints, 'hint')}`
+
+/** What puts a win on each board: the hardest level its deal and card labels reach. */
+const LEVEL_RULE: Record<BoardLevel, string> = {
+  2: 'Wins at Trained, and wins at any deal played with Training labels on.',
+  3: 'Wins at Standard’s deal or bigger, read from abbreviations or badges.',
+  4: 'Wins at Veteran’s deal, read from abbreviations.',
+  5: 'Wins at Veteran’s deal, read from the badges alone.',
+}
 
 const SORTS: { value: BoardSort; label: string }[] = [
   { value: 'time', label: 'Time' },
@@ -48,14 +56,11 @@ function Row({ row }: { row: LeaderRow }): ReactElement {
   )
 }
 
-export function LeaderboardPanel({ defaultPlay, defaultColumns, onAccount }: { defaultPlay: Play; defaultColumns: number; onAccount: () => void }): ReactElement {
+export function LeaderboardPanel({ defaultPlay, defaultLevel, onAccount }: { defaultPlay: Play; defaultLevel: BoardLevel; onAccount: () => void }): ReactElement {
   const account = useAccount()
   const [play, setPlay] = useState<Play>(defaultPlay)
-  const sizes = rankedColumns(play)
-  // The board for the game you play, or the middle size when that one has no board.
-  const [columns, setColumns] = useState<number>(sizes.includes(defaultColumns) ? defaultColumns : sizes[1])
+  const [level, setLevel] = useState<BoardLevel>(defaultLevel)
   const [country, setCountry] = useState<string | null>(null)
-  const [mode, setMode] = useState<LabelMode | null>(null)
   const [clean, setClean] = useState(false)
   const [sort, setSort] = useState<BoardSort>('time')
   const [board, setBoard] = useState<Leaderboard | null>(null)
@@ -66,7 +71,7 @@ export function LeaderboardPanel({ defaultPlay, defaultColumns, onAccount }: { d
     let live = true
     setLoading(true)
     api
-      .leaderboard({ play, columns, country, mode, clean, sort })
+      .leaderboard({ play, level, country, clean, sort })
       .then((b) => {
         if (!live) return
         setBoard(b)
@@ -77,7 +82,7 @@ export function LeaderboardPanel({ defaultPlay, defaultColumns, onAccount }: { d
     return () => {
       live = false
     }
-  }, [play, columns, country, mode, clean, sort, account.me])
+  }, [play, level, country, clean, sort, account.me])
 
   const signedOut = account.ready && !account.me && account.health?.accounts
   const noProfile = account.me && !account.me.profile
@@ -113,22 +118,20 @@ export function LeaderboardPanel({ defaultPlay, defaultColumns, onAccount }: { d
         fullWidth
         mb="xs"
         value={play}
-        onChange={(v) => {
-          const next = v as Play
-          // Each set of boards has its own sizes: keep the same step (Trained, Standard, Veteran).
-          setColumns(rankedColumns(next)[Math.max(0, sizes.indexOf(columns))])
-          setPlay(next)
-        }}
+        onChange={(v) => setPlay(v as Play)}
         data={PLAYS.map((p) => ({ value: p.value, label: p.label }))}
       />
       <SegmentedControl
-        aria-label="Deal"
+        aria-label="Level"
         fullWidth
         mb="xs"
-        value={String(columns)}
-        onChange={(v) => setColumns(Number(v))}
-        data={sizes.map((n) => ({ value: String(n), label: `${n} columns` }))}
+        value={String(level)}
+        onChange={(v) => setLevel(Number(v) as BoardLevel)}
+        data={BOARD_LEVELS.map((l) => ({ value: String(l), label: LEVELS.find((x) => x.value === l)!.name }))}
       />
+      <Text size="xs" c="dimmed" mb="xs">
+        {LEVEL_RULE[level]}
+      </Text>
       <Group gap="sm" mb="sm" align="center" wrap="wrap">
         <Select
           aria-label="Country"
@@ -140,16 +143,6 @@ export function LeaderboardPanel({ defaultPlay, defaultColumns, onAccount }: { d
           clearable
           nothingFoundMessage="No country by that name"
           className="board-country"
-        />
-        <Select
-          aria-label="Card mode"
-          placeholder="Every card mode"
-          data={LABEL_MODES.map((m) => ({ value: m.value, label: `${m.label} games` }))}
-          value={mode}
-          onChange={(v) => setMode(v as LabelMode | null)}
-          clearable
-          allowDeselect
-          className="board-mode-filter"
         />
         <Switch label="Clean wins" checked={clean} onChange={(e) => setClean(e.currentTarget.checked)} />
       </Group>
