@@ -16,7 +16,7 @@ export function HowToPlay(): ReactElement {
         Moving cards
       </Title>
       <List spacing={6} mb="sm">
-        <List.Item>Tap a card to pick it up, then tap where it goes. Tap a card twice to send it to its best spot. Changed your mind? Tap the table (or press Escape) to put it down.</List.Item>
+        <List.Item>Tap a card to pick it up, then tap where it goes. Tap a card twice to send it to its best spot (not in Insignia only, where finding the spot is the point). Changed your mind? Tap the table (or press Escape) to put it down.</List.Item>
         <List.Item>
           In the columns, a card goes on the next rank <em>up</em>, from a <em>different</em> service. A Navy Lieutenant can sit on an
           Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander.

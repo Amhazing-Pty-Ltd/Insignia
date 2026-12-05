@@ -245,7 +245,6 @@ export default function App(): ReactElement {
           selected={game.selected}
           highlight={game.highlight}
           onCard={game.tapCard}
-          onCardDouble={game.autoMove}
           onTarget={game.tapTarget}
           onStock={game.tapStock}
         />
@@ -257,7 +256,7 @@ export default function App(): ReactElement {
         persist={offerFinish}
         action={
           offerFinish ? (
-            <Button size="compact-sm" color="yellow" onClick={game.finish}>
+            <Button size="compact-sm" color="yellow" className="toast-action" onClick={game.finish}>
               Finish
             </Button>
           ) : undefined

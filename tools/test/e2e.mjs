@@ -176,6 +176,22 @@ try {
       check(false, `move counter after action ${i}: page ${moves}, engine ${state.moves}`)
       break
     }
+    // Once every card can go home, the toast offers Finish: press it and watch the
+    // cards go one at a time (the counter climbs through each value), not all at once.
+    const finishButton = page.locator('.toast.is-shown .toast-action')
+    if (i > 20 && (await finishButton.isVisible())) {
+      const box = await finishButton.boundingBox()
+      check(box.width >= 50, `the Finish button keeps its size (${Math.round(box.width)} px wide)`)
+      await finishButton.click()
+      const seen = new Set()
+      const winDialog = dialog('Every rank is home')
+      for (let t = 0; t < 400 && !(await winDialog.isVisible()); t++) {
+        seen.add((await page.locator('.score span').first().innerText()).trim())
+        await page.waitForTimeout(40)
+      }
+      check(seen.size >= 3, `Finish plays the cards home one at a time (${seen.size} move counts seen on the way)`)
+      break
+    }
   }
   const verdict = await submitted
   check(verdict.status() === 200, `the server accepted the win (${verdict.status()})`)
