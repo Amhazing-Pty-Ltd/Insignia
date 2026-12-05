@@ -11,5 +11,5 @@
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["vite.config.ts", "vitest.config.ts", "worker/**/*.test.ts"]
+  "include": ["vite.config.ts", "vitest.config.ts", "worker/**/*.test.ts", "src/**/golden.test.ts", "engine/**/*.test.ts"]
 }

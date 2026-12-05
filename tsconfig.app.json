@@ -16,5 +16,7 @@
     "noEmit": true,
     "types": ["vite/client", "vite-plugin-pwa/client"]
   },
-  "include": ["src", "shared"]
+  "include": ["src", "shared", "engine"],
+  // Tests that read files run under Node: tsconfig.node.json checks them.
+  "exclude": ["src/**/golden.test.ts", "engine/**/*.test.ts"]
 }
