@@ -1,6 +1,6 @@
-import { ActionIcon, Alert, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, SegmentedControl, Stack, Text, Tooltip } from '@mantine/core'
+import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, Stack, Text, Tooltip } from '@mantine/core'
 import { useDisclosure } from '@mantine/hooks'
-import { IconArrowBackUp, IconBulb, IconCards, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy } from '@tabler/icons-react'
+import { IconArrowBackUp, IconBulb, IconCards, IconCertificate, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
 import { COLUMN_OPTIONS } from '../shared/schema'
 import { APP_VERSION } from '../shared/version'
@@ -36,7 +36,10 @@ function ToolButton({ label, onClick, disabled, children }: { label: string; onC
   )
 }
 
-type CompeteTab = 'board' | 'test' | 'account'
+/** The three online panels, each its own window: the leaderboard, the rank test and your account. */
+type Panel = 'board' | 'test' | 'account'
+
+const PANEL_TITLE: Record<Panel, string> = { board: 'Leaderboard', test: 'Rank test', account: 'Account' }
 
 const DEAL_NAME = Object.fromEntries(COLUMN_OPTIONS.map((o) => [o.value, o.label])) as Record<number, string>
 
@@ -102,16 +105,12 @@ export default function App(): ReactElement {
   const [guideOpen, guide] = useDisclosure(false)
   const [helpOpen, help] = useDisclosure(false)
   const [settingsOpen, settingsModal] = useDisclosure(false)
-  const [competeOpen, compete] = useDisclosure(false)
   const [menuOpen, menu] = useDisclosure(false)
   const menuButton = useRef<HTMLButtonElement>(null)
-  const [tab, setTab] = useState<CompeteTab>('board')
+  const [panel, setPanel] = useState<Panel | null>(null)
   const [signInFailed, setSignInFailed] = useState(false)
 
-  const openCompete = (which: CompeteTab) => {
-    setTab(which)
-    compete.open()
-  }
+  const openCompete = (which: Panel) => setPanel(which)
 
   // Back from Google: show the account, then tidy the address bar.
   useEffect(() => {
@@ -151,7 +150,8 @@ export default function App(): ReactElement {
     { label: 'New game', hint: 'Deal again', icon: <IconCards size={20} />, run: () => game.startNew(), disabled: game.dealing },
     ...(offerFinish ? [{ label: 'Finish', hint: 'Send every rank home', icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
-    { label: 'Ranked play', hint: 'Leaderboard, rank test and account', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
+    { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
+    { label: 'Rank test', hint: 'Test your rank knowledge for a certificate', icon: <IconCertificate size={20} />, run: () => openCompete('test'), disabled: false },
     { label: 'How to play', hint: undefined, icon: <IconHelp size={20} />, run: help.open, disabled: false },
     { label: 'Settings', hint: undefined, icon: <IconSettings size={20} />, run: settingsModal.open, disabled: false },
   ]
@@ -178,6 +178,9 @@ export default function App(): ReactElement {
           </ToolButton>
           <ToolButton label="Hint" onClick={game.showHint} disabled={game.won}>
             <IconBulb />
+          </ToolButton>
+          <ToolButton label={account.me ? `Account: ${account.me.user.name}` : 'Account: sign in'} onClick={() => openCompete('account')}>
+            {account.me?.user.image ? <Avatar src={account.me.user.image} alt="" size={30} radius="xl" /> : <IconUserCircle />}
           </ToolButton>
         </Group>
       </header>
@@ -252,7 +255,7 @@ export default function App(): ReactElement {
 
       <GameToast
         message={toastMessage}
-        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || competeOpen || !!game.wonAt}
+        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || panel !== null || !!game.wonAt}
         persist={offerFinish}
         action={
           offerFinish ? (
@@ -307,30 +310,18 @@ export default function App(): ReactElement {
       <Modal opened={guideOpen} onClose={guide.close} title="Rank guide" size="xl" fullScreen={false} classNames={{ body: 'guide-body' }}>
         <RankGuide />
       </Modal>
-      <Modal opened={competeOpen} onClose={compete.close} title="Ranked play" size="lg">
-        <SegmentedControl
-          aria-label="Ranked play"
-          fullWidth
-          mb="md"
-          value={tab}
-          onChange={(v) => setTab(v as CompeteTab)}
-          data={[
-            { value: 'board', label: 'Leaderboard' },
-            { value: 'test', label: 'Rank test' },
-            { value: 'account', label: account.me ? 'Account' : 'Sign in' },
-          ]}
-        />
-        {tab === 'board' && <LeaderboardPanel defaultColumns={settings.columns} onAccount={() => setTab('account')} />}
-        {tab === 'test' && (
+      <Modal opened={panel !== null} onClose={() => setPanel(null)} title={panel ? PANEL_TITLE[panel] : ''} size="lg">
+        {panel === 'board' && <LeaderboardPanel defaultColumns={settings.columns} onAccount={() => setPanel('account')} />}
+        {panel === 'test' && (
           <RankTestPanel
-            onAccount={() => setTab('account')}
+            onAccount={() => setPanel('account')}
             onGuide={() => {
-              compete.close()
+              setPanel(null)
               guide.open()
             }}
           />
         )}
-        {tab === 'account' && <AccountPanel signInFailed={signInFailed} />}
+        {panel === 'account' && <AccountPanel signInFailed={signInFailed} />}
       </Modal>
       <Modal opened={helpOpen} onClose={help.close} title="How to play" size="lg">
         <HowToPlay />

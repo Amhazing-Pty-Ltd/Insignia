@@ -221,7 +221,7 @@ body {
 @media (max-height: 500px) {
   .toast {
     inset: max(3px, env(safe-area-inset-top)) 0 auto 0;
-    max-width: min(460px, calc(100vw - 400px));
+    max-width: min(460px, calc(100vw - 480px)); /* clear of the brand on the left and the score and four buttons on the right */
     padding: 3px 4px 3px 12px;
     font-size: 13px;
     line-height: 1.25;

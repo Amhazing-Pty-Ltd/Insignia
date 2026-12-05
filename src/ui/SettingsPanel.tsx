@@ -97,7 +97,7 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
           {stats.recentMistakes !== null && ` Mistakes over your last ten games: ${stats.recentMistakes.toFixed(1)} a game.`}
         </Text>
         <Text size="xs" c="dimmed" mt={4}>
-          Every game on this device, ranked or not. Verified ranked wins are in Ranked play, under Account.
+          Every game on this device, ranked or not. Verified ranked wins are under Account (the person icon at the top right).
         </Text>
       </div>
       <Text size="xs" c="dimmed">
