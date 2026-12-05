@@ -11,6 +11,7 @@
 //
 // Exits non-zero on any failed check or page error. Look at the pictures.
 
+import { execFileSync } from 'node:child_process'
 import { mkdirSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { tmpdir } from 'node:os'
@@ -217,6 +218,22 @@ try {
   await page.getByRole('switch', { name: 'Clean wins', exact: true }).click()
   await row.waitFor()
   await shot('4-leaderboard')
+
+  // One board per nation and deck: the API names both, and a win from an older
+  // deck leaves the board. The deck is moved back in the local D1 and restored.
+  const auBoard = async () => (await fetch(`${BASE}/api/leaderboard?nation=au&columns=6`)).json()
+  const listed = (b) => b.rows.some((r) => r.name === 'Edith E2E')
+  const now = await auBoard()
+  check(now.nation === 'au' && Number.isInteger(now.deck) && listed(now), `the board names its nation and deck (au, deck ${now.deck}) and lists the win`)
+  const d1 = (sql) => execFileSync('npx', ['wrangler', 'd1', 'execute', 'insignia-dev', '--local', '--command', sql], { stdio: 'pipe' })
+  d1(`UPDATE run SET deck = deck - 1 WHERE status = 'won'`)
+  try {
+    check(!listed(await auBoard()), 'a win on an older deck is off the board')
+  } finally {
+    d1(`UPDATE run SET deck = deck + 1 WHERE status = 'won'`)
+  }
+  check(listed(await auBoard()), 'and back on it once the deck matches again')
+  check(listed(await (await fetch(`${BASE}/api/leaderboard?nation=zz&columns=6`)).json()), 'an unknown nation falls back to Australia')
   await page.getByLabel('Country', { exact: true }).first().fill('New Zea')
   await page.getByRole('option', { name: /New Zealand$/ }).click()
   await page.getByText('No ranked wins on this board yet.').waitFor()

@@ -5,13 +5,23 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
-### Deploy steps (done)
+### Deploy steps
 
+- **Pending for production, BEFORE the next ff:** migration 0004 (nation,
+  deck and rules columns): `npx wrangler d1 migrations apply insignia
+  --remote --env production`. Applied to `insignia-dev` on 20261205. Safe
+  under the code now serving: its defaults (`au`, deck 2, `standard`) are
+  what that code plays, and it reads none of them.
 - Migration 0003 (`run.mistakes` and the clean-board index) applied to
-  `insignia-dev` and then to production on 20261205, before the ff of
-  b9dc668. Nothing pending.
+  both on 20261205, before the ff of b9dc668.
 
 ### Added
+
+- Ranked games, rank tests and certificates now record their nation, and a
+  ranked game its deck version and rules. Each leaderboard is one nation's
+  board on that nation's current deck, so a deck change starts fresh boards
+  instead of mixing old wins with new (the old wins stay recorded). A ranked
+  deal from an older deck is refused at submission with a plain message.
 
 - Each nation has its own address: the Australian game is at `/au`. The bare
   address opens your default nation, chosen under Settings → Nation

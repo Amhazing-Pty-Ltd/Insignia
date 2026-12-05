@@ -17,7 +17,8 @@ import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
 import type { AnswerResult, BestTime, BoardSort, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
-import type { LabelMode } from '../shared/schema'
+import { isNation, type LabelMode, type Nation } from '../shared/schema'
+import { DECK_VERSION } from '../src/data/deck'
 import { replay } from '../src/game/replay'
 import { LEVELS, explain, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
 import { accountsReady, createAuth, googleReady } from './auth'
@@ -33,6 +34,12 @@ const COLUMNS = [5, 6, 7]
 const LABEL_MODES: LabelMode[] = ['full', 'abbr', 'insignia']
 const BOARD_SORTS: BoardSort[] = ['time', 'moves', 'mistakes']
 const BOARD_SIZE = 50
+/** The deck each nation deals now. A ranked win counts only on its own deck's boards. */
+const DECKS: Record<Nation, number> = { au: DECK_VERSION }
+/** The only rules a ranked game is played under (engine STANDARD_RULES). */
+const RANKED_RULES = 'standard'
+/** The nation a request names, or Australia (the v0.1 app names none). */
+const nationOf = (v: unknown): Nation => (isNation(v) ? v : 'au')
 /** Seconds of network allowance on top of each question's visible time. */
 const GRACE_SECONDS = 5
 const DAY = 24 * 60 * 60 * 1000
@@ -99,11 +106,14 @@ app.get('/api/me', async (c) => {
   if (!accountsReady(c.env)) return notReady(c)
   const user = await sessionUser(c)
   if (!user) return c.json(null)
+  const nation = nationOf(c.req.query('nation'))
   const db = c.env.DB!
   const [profile, wins, best, certs] = await db.batch([
     db.prepare('SELECT display_name, country, on_leaderboard FROM profile WHERE user_id = ?').bind(user.id),
     db.prepare("SELECT COUNT(*) AS won FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0").bind(user.id),
-    db.prepare("SELECT columns, MIN(duration_ms) AS ms, moves FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0 GROUP BY columns ORDER BY columns").bind(user.id),
+    db
+      .prepare("SELECT columns, MIN(duration_ms) AS ms, moves FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND status = 'won' AND too_fast = 0 GROUP BY columns ORDER BY columns")
+      .bind(user.id, nation, DECKS[nation]),
     db.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE user_id = ? ORDER BY issued_at DESC').bind(user.id),
   ])
   const p = profile.results[0] as { display_name: string; country: string | null; on_leaderboard: number } | undefined
@@ -150,13 +160,20 @@ app.post('/api/runs', async (c) => {
   const t = Date.now()
   const recent = (await db.prepare('SELECT COUNT(*) AS n FROM run WHERE user_id = ? AND issued_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
   if (recent >= 500) return c.json({ error: 'That is a lot of deals for one day. Ranked games will be back tomorrow.' }, 429)
-  const run: RunIssued = { id: randomToken(12), seed: randomSeed(), columns }
-  await db.prepare('INSERT INTO run (id, user_id, seed, columns, issued_at) VALUES (?, ?, ?, ?, ?)').bind(run.id, user.id, run.seed, columns, t).run()
+  const nation = nationOf(b.nation)
+  const run: RunIssued = { id: randomToken(12), seed: randomSeed(), columns, nation, deck: DECKS[nation] }
+  await db
+    .prepare('INSERT INTO run (id, user_id, seed, columns, issued_at, nation, deck, rules) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(run.id, user.id, run.seed, columns, t, nation, run.deck, RANKED_RULES)
+    .run()
   return c.json(run)
 })
 
 /** What a board can be filtered and sorted by (GET /api/leaderboard). */
 interface BoardFilter {
+  nation: Nation
+  /** The nation's deck version: wins on an older deck stay in D1 but off the boards. */
+  deck: number
   columns: number
   country: string | null
   /** Only games whose most helpful card mode was this one. */
@@ -173,8 +190,8 @@ const SORT_KEY: Record<BoardSort, string> = { time: 'r.duration_ms', moves: 'r.m
  * best run under the sort (k), tie-broken by time and then by when it was won.
  */
 function boardQuery(f: BoardFilter): { sql: string; params: unknown[] } {
-  const where = ["r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
-  const params: unknown[] = [f.columns]
+  const where = ['r.nation = ?', 'r.deck = ?', "r.rules = 'standard'", "r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
+  const params: unknown[] = [f.nation, f.deck, f.columns]
   if (f.country) {
     where.push('p.country = ?')
     params.push(f.country)
@@ -233,11 +250,14 @@ app.post('/api/runs/:id', async (c) => {
   const user = c.get('user')
   const db = c.env.DB!
   const run = await db
-    .prepare('SELECT seed, columns, issued_at, status FROM run WHERE id = ? AND user_id = ?')
+    .prepare('SELECT seed, columns, issued_at, status, nation, deck FROM run WHERE id = ? AND user_id = ?')
     .bind(c.req.param('id'), user.id)
-    .first<{ seed: number; columns: number; issued_at: number; status: string }>()
+    .first<{ seed: number; columns: number; issued_at: number; status: string; nation: string; deck: number }>()
   if (!run) return c.json({ error: 'That ranked game was not found.' }, 404)
   if (run.status !== 'open') return c.json({ error: 'That game has already been recorded.' }, 409)
+  // A deal issued before a deck change cannot be replayed on the new deck.
+  if (!isNation(run.nation) || run.deck !== DECKS[run.nation]) return c.json({ error: 'That deal was from an older deck. Start a new ranked game.' }, 409)
+  const nation: Nation = run.nation
   const b = await body(c)
   const labelMode = LABEL_MODES.includes(b.labelMode as LabelMode) ? (b.labelMode as LabelMode) : 'full'
   const hints = Number.isInteger(b.hints) && (b.hints as number) >= 0 ? Math.min(b.hints as number, 100000) : 0
@@ -253,8 +273,8 @@ app.post('/api/runs/:id', async (c) => {
   const ms = t - run.issued_at
   const tooFast = ms < result.state.moves * MIN_MS_PER_MOVE
   const prev = await db
-    .prepare("SELECT MIN(duration_ms) AS ms FROM run WHERE user_id = ? AND columns = ? AND status = 'won' AND too_fast = 0")
-    .bind(user.id, run.columns)
+    .prepare("SELECT MIN(duration_ms) AS ms FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND columns = ? AND status = 'won' AND too_fast = 0")
+    .bind(user.id, nation, run.deck, run.columns)
     .first<{ ms: number | null }>()
   const update = await db
     .prepare("UPDATE run SET status = 'won', finished_at = ?, duration_ms = ?, moves = ?, hints = ?, mistakes = ?, label_mode = ?, too_fast = ? WHERE id = ? AND status = 'open'")
@@ -262,7 +282,7 @@ app.post('/api/runs/:id', async (c) => {
     .run()
   if (update.meta.changes !== 1) return c.json({ error: 'That game has already been recorded.' }, 409)
   if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true, mistakes, hints })
-  const mine = await positionOf(db, user.id, { columns: run.columns, country: null, mode: null, clean: false, sort: 'time' })
+  const mine = await positionOf(db, user.id, { nation, deck: run.deck, columns: run.columns, country: null, mode: null, clean: false, sort: 'time' })
   return c.json<RunResult>({
     ms,
     moves: result.state.moves,
@@ -283,7 +303,8 @@ app.get('/api/leaderboard', async (c) => {
   const mode = LABEL_MODES.includes(modeParam as LabelMode) ? (modeParam as LabelMode) : null
   const clean = c.req.query('clean') === '1'
   const sort: BoardSort = BOARD_SORTS.includes(c.req.query('sort') as BoardSort) ? (c.req.query('sort') as BoardSort) : 'time'
-  const filter: BoardFilter = { columns, country, mode, clean, sort }
+  const nation = nationOf(c.req.query('nation'))
+  const filter: BoardFilter = { nation, deck: DECKS[nation], columns, country, mode, clean, sort }
   const db = c.env.DB
   const me = (await sessionUser(c))?.id ?? null
   const { sql, params } = boardQuery(filter)
@@ -294,15 +315,15 @@ app.get('/api/leaderboard', async (c) => {
     if (row) mine = toLeaderRow(row, row.position!, me)
   }
   c.header('Cache-Control', 'no-store')
-  return c.json<Leaderboard>({ columns, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
+  return c.json<Leaderboard>({ nation, deck: DECKS[nation], columns, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
 })
 
 // ── The rank equivalency test ────────────────────────────────────────────
 
-type TestRow = { level: Level; questions: string; answers: string; current: number; question_at: number | null; status: string; score: number | null }
+type TestRow = { level: Level; questions: string; answers: string; current: number; question_at: number | null; status: string; score: number | null; nation: Nation }
 
 async function loadTest(c: Ctx): Promise<TestRow | null> {
-  return c.env.DB!.prepare('SELECT level, questions, answers, current, question_at, status, score FROM rank_test WHERE id = ? AND user_id = ?')
+  return c.env.DB!.prepare('SELECT level, questions, answers, current, question_at, status, score, nation FROM rank_test WHERE id = ? AND user_id = ?')
     .bind(c.req.param('id'), c.get('user').id)
     .first<TestRow>()
 }
@@ -319,8 +340,8 @@ app.post('/api/tests', async (c) => {
   const keys = makeTest(level, randomSeed())
   const id = randomToken(12)
   await db
-    .prepare('INSERT INTO rank_test (id, user_id, level, questions, question_at, started_at) VALUES (?, ?, ?, ?, ?, ?)')
-    .bind(id, user.id, level, JSON.stringify(keys), t, t)
+    .prepare('INSERT INTO rank_test (id, user_id, level, questions, question_at, started_at, nation) VALUES (?, ?, ?, ?, ?, ?, ?)')
+    .bind(id, user.id, level, JSON.stringify(keys), t, t, nationOf(b.nation))
     .run()
   return c.json<TestStarted>({ id, info: LEVELS[level], question: viewOf(level, keys, 0) })
 })
@@ -386,8 +407,8 @@ app.post('/api/tests/:id/certificate', async (c) => {
   const token = existing?.token ?? randomToken()
   if (!existing) {
     await db
-      .prepare('INSERT INTO certificate (token, user_id, test_id, level, name, score, total, issued_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
-      .bind(token, user.id, id, test.level, name, test.score, info.questions, Date.now())
+      .prepare('INSERT INTO certificate (token, user_id, test_id, level, name, score, total, issued_at, nation) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
+      .bind(token, user.id, id, test.level, name, test.score, info.questions, Date.now(), test.nation)
       .run()
   }
   return c.json<CertificateIssued>({ token, url: `${c.env.APP_URL}/certificate/${token}` })

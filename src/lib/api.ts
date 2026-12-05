@@ -17,6 +17,7 @@ import type {
   TestStarted,
 } from '../../shared/api'
 import type { LabelMode } from '../../shared/schema'
+import { currentNation } from './nation'
 
 export class ApiError extends Error {
   /** 0 means the request never reached the server (offline). */
@@ -48,7 +49,7 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
 
 export const api = {
   health: () => call<Health>('GET', '/api/health'),
-  me: () => call<Me | null>('GET', '/api/me'),
+  me: () => call<Me | null>('GET', `/api/me?nation=${currentNation()}`),
   saveProfile: (p: Profile) => call<{ ok: true }>('PUT', '/api/profile', p),
 
   /** Starts Google sign-in: the browser leaves for Google and comes back to callbackURL. */
@@ -66,10 +67,10 @@ export const api = {
   signOut: () => call('POST', '/api/auth/sign-out', {}),
   deleteAccount: () => call('POST', '/api/auth/delete-user', {}),
 
-  issueRun: (columns: number) => call<RunIssued>('POST', '/api/runs', { columns }),
+  issueRun: (columns: number) => call<RunIssued>('POST', '/api/runs', { columns, nation: currentNation() }),
   submitRun: (id: string, s: RunSubmit) => call<RunResult>('POST', `/api/runs/${encodeURIComponent(id)}`, s),
   leaderboard: (b: { columns: number; country: string | null; mode: LabelMode | null; clean: boolean; sort: BoardSort }) => {
-    const q = new URLSearchParams({ columns: String(b.columns) })
+    const q = new URLSearchParams({ nation: currentNation(), columns: String(b.columns) })
     if (b.country) q.set('country', b.country)
     if (b.mode) q.set('mode', b.mode)
     if (b.clean) q.set('clean', '1')
@@ -77,7 +78,7 @@ export const api = {
     return call<Leaderboard>('GET', `/api/leaderboard?${q}`)
   },
 
-  startTest: (level: Level) => call<TestStarted>('POST', '/api/tests', { level }),
+  startTest: (level: Level) => call<TestStarted>('POST', '/api/tests', { level, nation: currentNation() }),
   nextQuestion: (id: string) => call<QuestionView>('POST', `/api/tests/${encodeURIComponent(id)}/next`),
   answer: (id: string, index: number, choice: string | null) => call<AnswerResult>('POST', `/api/tests/${encodeURIComponent(id)}/answer`, { index, choice }),
   certificate: (id: string, name: string) => call<CertificateIssued>('POST', `/api/tests/${encodeURIComponent(id)}/certificate`, { name }),
