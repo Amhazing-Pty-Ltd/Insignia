@@ -3,6 +3,7 @@
 
 import type {
   AnswerResult,
+  BoardSort,
   CertificateIssued,
   Health,
   Leaderboard,
@@ -15,6 +16,7 @@ import type {
   RunSubmit,
   TestStarted,
 } from '../../shared/api'
+import type { LabelMode } from '../../shared/schema'
 
 export class ApiError extends Error {
   /** 0 means the request never reached the server (offline). */
@@ -66,10 +68,12 @@ export const api = {
 
   issueRun: (columns: number) => call<RunIssued>('POST', '/api/runs', { columns }),
   submitRun: (id: string, s: RunSubmit) => call<RunResult>('POST', `/api/runs/${encodeURIComponent(id)}`, s),
-  leaderboard: (columns: number, country: string | null, insigniaOnly: boolean) => {
-    const q = new URLSearchParams({ columns: String(columns) })
-    if (country) q.set('country', country)
-    if (insigniaOnly) q.set('insignia', '1')
+  leaderboard: (b: { columns: number; country: string | null; mode: LabelMode | null; clean: boolean; sort: BoardSort }) => {
+    const q = new URLSearchParams({ columns: String(b.columns) })
+    if (b.country) q.set('country', b.country)
+    if (b.mode) q.set('mode', b.mode)
+    if (b.clean) q.set('clean', '1')
+    if (b.sort !== 'time') q.set('sort', b.sort)
     return call<Leaderboard>('GET', `/api/leaderboard?${q}`)
   },
 

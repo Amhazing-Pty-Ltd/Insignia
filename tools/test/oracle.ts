@@ -16,7 +16,10 @@ export function solveDeal(seed: number, columns: number) {
 /** The right option id for a question, worked out from the badge as a learner would. */
 export function answerFor(view: QuestionView): string {
   const spec = JSON.stringify(view.spec)
-  const rank = RANKS.find((r) => r.service === view.service && JSON.stringify(r.insignia) === spec)
+  // Two ranks can wear the same badge (one of them outside the deck), so where
+  // the question names the rank, the name settles which one it is.
+  const wearers = RANKS.filter((r) => r.service === view.service && JSON.stringify(r.insignia) === spec)
+  const rank = wearers.find((r) => view.name === `${r.name} (${r.abbr})`) ?? wearers.find((r) => deckValue(r.id) > 0) ?? wearers[0]
   if (!rank) throw new Error('no rank wears that badge')
   if (view.kind === 'identify') return rank.id
   // The deck-level test (the only one that shows the rank's name) pairs ranks
@@ -28,6 +31,6 @@ export function answerFor(view: QuestionView): string {
 }
 
 // The drive mirrors the game to know which card to click for each action.
-export { newGame } from '../../src/game/engine'
+export { isMistake, newGame, pickedUp } from '../../src/game/engine'
 export { apply } from '../../src/game/replay'
 export { SERVICE_INFO } from '../../src/data/ranks'

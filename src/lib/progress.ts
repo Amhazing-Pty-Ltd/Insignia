@@ -36,6 +36,8 @@ export interface SavedGame {
   /** Set when the server dealt this game (a ranked game). */
   runId?: string | null
   hints?: number
+  /** Moves tried and refused. Undo never takes one back. */
+  mistakes?: number
   /** The most assisted card mode used during the game. */
   assist?: LabelMode
   /** The deck the game was dealt from (DECK_VERSION); absent means the first deck. */
@@ -71,6 +73,10 @@ export interface Stats {
   won: number
   bestSeconds: number | null
   bestMoves: number | null
+  /** Wins with no hints and no mistakes. */
+  cleanWins: number
+  /** Mistakes a game over the last ten finished games that counted them, or null before any. */
+  recentMistakes: number | null
 }
 
 export function useStats(): Stats {
@@ -81,6 +87,11 @@ export function useStats(): Stats {
     won: wins.length,
     bestSeconds: wins.length ? Math.min(...wins.map((r) => r.seconds)) : null,
     bestMoves: wins.length ? Math.min(...wins.map((r) => r.moves)) : null,
+    cleanWins: wins.filter((r) => r.mistakes === 0 && r.hints === 0).length,
+    recentMistakes: (() => {
+      const counted = rows.filter((r) => typeof r.mistakes === 'number').sort((a, b) => a.endedAt.localeCompare(b.endedAt)).slice(-10)
+      return counted.length ? counted.reduce((n, r) => n + r.mistakes!, 0) / counted.length : null
+    })(),
   }
 }
 

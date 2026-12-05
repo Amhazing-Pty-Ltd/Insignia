@@ -46,6 +46,7 @@ export const label = (card: CardDef): string => E.label(E.card(card.id))
 export const pickedUp = (state: GameState, from: Source): string[] => E.pickedUp(st(state), from)
 export const isWon = (state: GameState): boolean => E.isWon(st(state))
 export const canMove = (state: GameState, from: Source, to: Target): Verdict => E.canMove(st(state), from, to)
+export const isMistake = (state: GameState, from: Source, to: Target): boolean => E.isMistake(st(state), from, to)
 export const move = (state: GameState, from: Source, to: Target): GameState | null => out(E.move(st(state), from, to))
 export const draw = (state: GameState): GameState | null => out(E.draw(st(state)))
 export const legalTargets = (state: GameState, from: Source): Target[] => E.legalTargets(st(state), from) as Target[]

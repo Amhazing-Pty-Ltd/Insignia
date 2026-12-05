@@ -5,6 +5,12 @@
 // same pure engine and accepts the win only if every action is legal and the
 // last one leaves every card home. The engine never trusts the client's
 // state, only its moves.
+//
+// A log also carries the player's mistakes ({ t: 'x' }: a move tried and
+// refused). Each one must really have been refused at that point, so nobody
+// is charged a mistake they did not make and a log cannot be padded with
+// them. The client chooses what it sends, so a log can leave mistakes out:
+// the count is a floor, never proof of a clean game.
 
 import type { Engine } from './engine'
 import type { Action, GameState, Source, Target } from './types'
@@ -13,10 +19,12 @@ import type { Action, GameState, Source, Target } from './types'
 export const MAX_ACTIONS = 4000
 
 export function apply(engine: Engine, state: GameState, action: Action): GameState | null {
-  return action.t === 'd' ? engine.draw(state) : engine.move(state, action.from, action.to)
+  if (action.t === 'd') return engine.draw(state)
+  if (action.t === 'x') return engine.isMistake(state, action.from, action.to) ? state : null
+  return engine.move(state, action.from, action.to)
 }
 
-export type ReplayResult = { ok: true; state: GameState; won: boolean } | { ok: false; at: number; reason: string }
+export type ReplayResult = { ok: true; state: GameState; won: boolean; mistakes: number } | { ok: false; at: number; reason: string }
 
 /** Deal the seed and play the log. Any illegal or malformed action stops the replay. */
 export function replay(engine: Engine, seed: number, columns: number, log: unknown): ReplayResult {
@@ -24,14 +32,18 @@ export function replay(engine: Engine, seed: number, columns: number, log: unkno
   if (log.length > MAX_ACTIONS) return { ok: false, at: -1, reason: 'The move log is too long.' }
   const suits = new Set(engine.deck.suits.map((s) => s.id))
   let state = engine.newGame(seed, columns)
+  let mistakes = 0
   for (let i = 0; i < log.length; i++) {
     const action = parseAction(log[i], suits)
     if (!action) return { ok: false, at: i, reason: 'A move in the log is malformed.' }
     const next = apply(engine, state, action)
-    if (!next) return { ok: false, at: i, reason: 'A move in the log is not legal.' }
+    if (!next) {
+      return { ok: false, at: i, reason: action.t === 'x' ? 'A mistake in the log was a legal move.' : 'A move in the log is not legal.' }
+    }
+    if (action.t === 'x') mistakes++
     state = next
   }
-  return { ok: true, state, won: engine.isWon(state) }
+  return { ok: true, state, won: engine.isWon(state), mistakes }
 }
 
 const int = (v: unknown, max: number): v is number => Number.isInteger(v) && (v as number) >= 0 && (v as number) <= max
@@ -58,8 +70,8 @@ export function parseAction(v: unknown, suits: Set<string>): Action | null {
   if (!v || typeof v !== 'object') return null
   const a = v as Record<string, unknown>
   if (a.t === 'd') return { t: 'd' }
-  if (a.t !== 'm') return null
+  if (a.t !== 'm' && a.t !== 'x') return null
   const from = parseSource(a.from, suits)
   const to = parseTarget(a.to, suits)
-  return from && to ? { t: 'm', from, to } : null
+  return from && to ? { t: a.t, from, to } : null
 }

@@ -45,6 +45,9 @@ export interface GameRecord {
   won: boolean
   moves: number
   seconds: number
+  /** Moves tried and refused; absent on games from before v0.2. */
+  mistakes?: number
+  hints?: number
   /** ISO timestamp. */
   endedAt: string
 }

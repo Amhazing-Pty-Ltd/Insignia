@@ -15,6 +15,7 @@ import {
   draw,
   explainNoMove,
   hint as findHint,
+  isMistake,
   isWon,
   label,
   legalTargets,
@@ -97,12 +98,13 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
   const [log, setLog] = useState<Action[]>(saved.current?.log ?? [])
   const [runId, setRunId] = useState<string | null>(saved.current?.runId ?? null)
   const [hints, setHints] = useState(saved.current?.hints ?? 0)
+  const [mistakes, setMistakes] = useState(saved.current?.mistakes ?? 0)
   const [assist, setAssist] = useState<LabelMode>(saved.current?.assist ?? labelMode)
   const [history, setHistory] = useState<Past[]>([])
   const [selected, setSelected] = useState<Source | null>(null)
   const [highlight, setHighlight] = useState<Highlight>({})
   const [message, setMessage] = useState<Message>(saved.current ? { text: 'Welcome back. Your game is where you left it.', tone: 'info' } : WELCOME)
-  const [wonAt, setWonAt] = useState<{ moves: number; seconds: number } | null>(null)
+  const [wonAt, setWonAt] = useState<{ moves: number; seconds: number; mistakes: number; hints: number } | null>(null)
   const [submission, setSubmission] = useState<Submission>({ status: 'none' })
   const [dealing, setDealing] = useState(false)
   const dealingRef = useRef(false)
@@ -133,8 +135,8 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
 
   // Save the game in progress.
   useEffect(() => {
-    saveGame(won ? null : { state, seconds, log, runId, hints, assist })
-  }, [state, seconds, won, log, runId, hints, assist])
+    saveGame(won ? null : { state, seconds, log, runId, hints, mistakes, assist })
+  }, [state, seconds, won, log, runId, hints, mistakes, assist])
 
   const sendWin = useCallback((pending: PendingWin, later: boolean) => {
     savePendingWin(pending)
@@ -176,13 +178,13 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       setHighlight({})
       if (msg) setMessage(msg)
       if (isWon(next)) {
-        setWonAt({ moves: next.moves, seconds })
-        recordGame({ seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, endedAt: new Date().toISOString() })
+        setWonAt({ moves: next.moves, seconds, mistakes, hints })
+        recordGame({ seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
         setMessage({ text: 'Every rank is home. Well done.', tone: 'good' })
-        if (runId) sendWin({ runId, submit: { log: nextLog, labelMode: assist, hints } }, false)
+        if (runId) sendWin({ runId, submit: { log: nextLog, labelMode: assist, hints, mistakes } }, false)
       }
     },
-    [state, log, seconds, labelMode, runId, assist, hints, sendWin],
+    [state, log, seconds, labelMode, runId, assist, hints, mistakes, sendWin],
   )
 
   const select = useCallback(
@@ -208,6 +210,11 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     (from: Source, to: Target) => {
       const verdict = canMove(state, from, to)
       if (!verdict.ok) {
+        // A refused move is a mistake: counted, and logged so the server can check it.
+        if (isMistake(state, from, to)) {
+          setMistakes((n) => n + 1)
+          setLog((l) => [...l, { t: 'x', from, to }])
+        }
         setMessage({ text: verdict.reason, tone: 'warn' })
         setSelected(null)
         setHighlight({})
@@ -316,6 +323,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
       setLog([])
       setRunId(id)
       setHints(0)
+      setMistakes(0)
       setAssist(labelMode)
       setHistory([])
       setSelected(null)
@@ -331,7 +339,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     (cols: Columns = columns) => {
       if (dealingRef.current) return
       if (!won && state.moves > 0) {
-        recordGame({ seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, endedAt: new Date().toISOString() })
+        recordGame({ seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
       }
       if (!rankedRef.current) {
         deal(randomSeed(), cols, null, WELCOME)
@@ -352,7 +360,7 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
           setDealing(false)
         })
     },
-    [columns, won, state, labelMode, seconds, deal],
+    [columns, won, state, labelMode, seconds, mistakes, hints, deal],
   )
 
   const finishable = canAutoFinish(state)
@@ -381,6 +389,8 @@ export function useGame(columns: Columns, labelMode: LabelMode, ranked: boolean)
     runId,
     dealing,
     submission,
+    mistakes,
+    hints,
     canUndo: history.length > 0 && !won,
     finishable,
     tapCard,

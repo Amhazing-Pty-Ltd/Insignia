@@ -67,6 +67,8 @@ export interface RunSubmit {
   log: Action[]
   labelMode: LabelMode
   hints: number
+  /** Mistakes made, including any an undo removed from the log (the log's own are checked). */
+  mistakes?: number
 }
 
 export interface RunResult {
@@ -77,6 +79,8 @@ export interface RunResult {
   personalBest: boolean
   /** Faster than hands can move (a script): recorded, but kept off the leaderboards. */
   tooFast: boolean
+  mistakes: number
+  hints: number
 }
 
 export interface LeaderRow {
@@ -86,15 +90,25 @@ export interface LeaderRow {
   ms: number
   moves: number
   labelMode: LabelMode
+  /** Null for wins recorded before mistakes were counted. */
+  mistakes: number | null
+  hints: number
   at: number
   me: boolean
 }
 
-/** GET /api/leaderboard?columns=6&country=AU&insignia=1 */
+/** What a leaderboard ranks on. Ties go to the faster, then the earlier, win. */
+export type BoardSort = 'time' | 'moves' | 'mistakes'
+
+/** GET /api/leaderboard?columns=6&country=AU&mode=insignia&clean=1&sort=moves */
 export interface Leaderboard {
   columns: number
   country: string | null
-  insigniaOnly: boolean
+  /** Only games whose most helpful card mode was this one; null for every mode. */
+  mode: LabelMode | null
+  sort: BoardSort
+  /** Only wins with no hints and no mistakes recorded. */
+  clean: boolean
   rows: LeaderRow[]
   /** The signed-in player's own row when it is not in `rows`. */
   mine: LeaderRow | null

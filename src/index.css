@@ -671,6 +671,18 @@ body {
   min-inline-size: 0;
 }
 
+.board-mode-filter {
+  flex: 1 1 170px;
+  min-inline-size: 0;
+}
+
+.board-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--mantine-spacing-sm);
+}
+
 .board-table {
   font-variant-numeric: tabular-nums;
 }

@@ -194,6 +194,17 @@ export function createEngine(deck: Deck, rules: Rules = STANDARD_RULES) {
     return { ok: true }
   }
 
+  /**
+   * A mistake: a real attempt (there is a face-up card to pick up) at a move the
+   * rules refuse. Dropping a card back where it came from is a change of mind,
+   * not a mistake.
+   */
+  function isMistake(state: GameState, from: Source, to: Target): boolean {
+    if (pickedUp(state, from).length === 0) return false
+    if (from.pile === 'tableau' && to.pile === 'tableau' && from.col === to.col) return false
+    return !canMove(state, from, to).ok
+  }
+
   function move(state: GameState, from: Source, to: Target): GameState | null {
     if (!canMove(state, from, to).ok) return null
     const cards = pickedUp(state, from)
@@ -390,6 +401,7 @@ export function createEngine(deck: Deck, rules: Rules = STANDARD_RULES) {
     pickedUp,
     isWon,
     canMove,
+    isMistake,
     move,
     draw,
     legalTargets,

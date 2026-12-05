@@ -54,6 +54,10 @@ export function HowToPlay(): ReactElement {
           The leaderboards split by deal size, and you can filter by country or by games played entirely from the badges.
         </List.Item>
         <List.Item>
+          A mistake is a move the rules refuse. Each one is counted, and undo does not take it back; putting a card down is not a
+          mistake. The Clean wins board shows wins with no hints and no mistakes.
+        </List.Item>
+        <List.Item>
           The rank test asks 20 timed questions. Score 18 or more for a certificate of rank equivalency you can print and share.
         </List.Item>
       </List>

@@ -9,7 +9,7 @@ export { MAX_ACTIONS }
 export type { ReplayResult }
 
 /** One player action: turn the stock, or move cards from a source to a target. */
-export type Action = { t: 'd' } | { t: 'm'; from: Source; to: Target }
+export type Action = { t: 'd' } | { t: 'm'; from: Source; to: Target } | { t: 'x'; from: Source; to: Target }
 
 const SUITS = new Set(AU_ENGINE.deck.suits.map((s) => s.id))
 

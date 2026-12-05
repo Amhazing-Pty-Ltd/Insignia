@@ -1,16 +1,28 @@
-// The international leaderboard: each player's best verified time on a deal
-// size, filtered by country and by games played entirely from the badges.
+// The international leaderboard: each player's best verified win on a deal
+// size, filtered by country, by games played entirely from the badges, and by
+// clean wins (no hints, no mistakes recorded).
 
 import { Alert, Button, Group, Loader, SegmentedControl, Select, Switch, Table, Text } from '@mantine/core'
 import { useEffect, useState, type ReactElement } from 'react'
-import type { LeaderRow, Leaderboard } from '../../shared/api'
+import type { BoardSort, LeaderRow, Leaderboard } from '../../shared/api'
 import { flag } from '../../shared/people'
-import { COLUMN_OPTIONS, LABEL_MODES, type Columns } from '../../shared/schema'
+import { COLUMN_OPTIONS, LABEL_MODES, type Columns, type LabelMode } from '../../shared/schema'
 import { useAccount } from '../lib/account'
 import { api, clock } from '../lib/api'
 import { COUNTRY_OPTIONS, countryName } from '../lib/countries'
 
 const MODE_LABEL = Object.fromEntries(LABEL_MODES.map((m) => [m.value, m.label])) as Record<string, string>
+
+const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`
+
+/** The line under a player's name: the card mode and the hints. */
+const detail = (row: LeaderRow): string => `${MODE_LABEL[row.labelMode]} · ${plural(row.hints, 'hint')}`
+
+const SORTS: { value: BoardSort; label: string }[] = [
+  { value: 'time', label: 'Time' },
+  { value: 'moves', label: 'Moves' },
+  { value: 'mistakes', label: 'Mistakes' },
+]
 
 function Row({ row }: { row: LeaderRow }): ReactElement {
   return (
@@ -26,10 +38,12 @@ function Row({ row }: { row: LeaderRow }): ReactElement {
           {row.name}
           {row.me && <span className="board-you"> (you)</span>}
         </span>
-        <span className="board-mode">{MODE_LABEL[row.labelMode]}</span>
+        <span className="board-mode">{detail(row)}</span>
       </Table.Td>
       <Table.Td className="board-num">{clock(row.ms)}</Table.Td>
       <Table.Td className="board-num">{row.moves}</Table.Td>
+      {/* A dash for wins recorded before mistakes were counted. */}
+      <Table.Td className="board-num">{row.mistakes ?? '–'}</Table.Td>
     </Table.Tr>
   )
 }
@@ -38,7 +52,9 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
   const account = useAccount()
   const [columns, setColumns] = useState<Columns>(defaultColumns)
   const [country, setCountry] = useState<string | null>(null)
-  const [insigniaOnly, setInsigniaOnly] = useState(false)
+  const [mode, setMode] = useState<LabelMode | null>(null)
+  const [clean, setClean] = useState(false)
+  const [sort, setSort] = useState<BoardSort>('time')
   const [board, setBoard] = useState<Leaderboard | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
@@ -47,7 +63,7 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
     let live = true
     setLoading(true)
     api
-      .leaderboard(columns, country, insigniaOnly)
+      .leaderboard({ columns, country, mode, clean, sort })
       .then((b) => {
         if (!live) return
         setBoard(b)
@@ -58,7 +74,7 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
     return () => {
       live = false
     }
-  }, [columns, country, insigniaOnly, account.me])
+  }, [columns, country, mode, clean, sort, account.me])
 
   const signedOut = account.ready && !account.me && account.health?.accounts
   const noProfile = account.me && !account.me.profile
@@ -66,7 +82,7 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
   return (
     <div className="board">
       <Text size="sm" mb="sm">
-        Each player's fastest verified win. The server deals every ranked game, times it from the deal, and replays the moves before a
+        Each player's best verified win. The server deals every ranked game, times it from the deal, and replays the moves before a
         time goes up.
       </Text>
       {signedOut && (
@@ -109,8 +125,30 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
           nothingFoundMessage="No country by that name"
           className="board-country"
         />
-        <Switch label="Insignia only games" checked={insigniaOnly} onChange={(e) => setInsigniaOnly(e.currentTarget.checked)} />
+        <Select
+          aria-label="Card mode"
+          placeholder="Every card mode"
+          data={LABEL_MODES.map((m) => ({ value: m.value, label: `${m.label} games` }))}
+          value={mode}
+          onChange={(v) => setMode(v as LabelMode | null)}
+          clearable
+          allowDeselect
+          className="board-mode-filter"
+        />
+        <Switch label="Clean wins" checked={clean} onChange={(e) => setClean(e.currentTarget.checked)} />
       </Group>
+      <div className="board-sort">
+        <Text size="sm" component="span" aria-hidden>
+          Sort by
+        </Text>
+        <SegmentedControl aria-label="Sort by" size="xs" value={sort} onChange={(v) => setSort(v as BoardSort)} data={SORTS} />
+      </div>
+      {clean && (
+        <Text size="xs" c="dimmed" mb="sm">
+          Clean wins: no hints and no mistakes recorded. The server checks every mistake it is sent, but it cannot see one an app
+          leaves out, so a clean win is taken on trust.
+        </Text>
+      )}
       {error ? (
         <Alert color="red" variant="light">
           {error}
@@ -130,8 +168,15 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
               <Table.Tr>
                 <Table.Th className="board-pos">#</Table.Th>
                 <Table.Th>Player</Table.Th>
-                <Table.Th className="board-num">Time</Table.Th>
-                <Table.Th className="board-num">Moves</Table.Th>
+                <Table.Th className="board-num" aria-sort={sort === 'time' ? 'ascending' : undefined}>
+                  Time
+                </Table.Th>
+                <Table.Th className="board-num" aria-sort={sort === 'moves' ? 'ascending' : undefined}>
+                  Moves
+                </Table.Th>
+                <Table.Th className="board-num" aria-sort={sort === 'mistakes' ? 'ascending' : undefined}>
+                  Mistakes
+                </Table.Th>
               </Table.Tr>
             </Table.Thead>
             <Table.Tbody>
@@ -141,7 +186,7 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
               {board.mine && (
                 <>
                   <Table.Tr aria-hidden>
-                    <Table.Td colSpan={4} className="board-gap">
+                    <Table.Td colSpan={5} className="board-gap">
                       ⋯
                     </Table.Td>
                   </Table.Tr>
@@ -153,7 +198,9 @@ export function LeaderboardPanel({ defaultColumns, onAccount }: { defaultColumns
         )
       )}
       <Text size="xs" c="dimmed" mt="sm">
-        Shown under the most helpful card mode used during the game. Wins faster than hands can move are kept off the board.
+        Each player's best game for the chosen order; ties go to the faster win. Under each name: the most helpful card mode used
+        and the hints taken. A dash means the win came before mistakes were counted. Wins faster than hands can move are kept off
+        the board.
       </Text>
     </div>
   )

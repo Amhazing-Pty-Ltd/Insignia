@@ -267,7 +267,10 @@ export default function App(): ReactElement {
       <Modal opened={!!game.wonAt} onClose={game.dismissWin} title="Every rank is home" centered>
         {game.wonAt && (
           <Text mb="md">
-            You sorted all {DECK.length} ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}.
+            You sorted all {DECK.length} ranks in {game.wonAt.moves} moves and {clock(game.wonAt.seconds)}, with{' '}
+            {game.wonAt.mistakes === 0 ? 'no mistakes' : `${game.wonAt.mistakes} mistake${game.wonAt.mistakes === 1 ? '' : 's'}`} and{' '}
+            {game.wonAt.hints === 0 ? 'no hints' : `${game.wonAt.hints} hint${game.wonAt.hints === 1 ? '' : 's'}`}.
+            {game.wonAt.mistakes === 0 && game.wonAt.hints === 0 ? ' A clean win.' : ''}
           </Text>
         )}
         <RankedOutcome

@@ -145,6 +145,13 @@ advice.)
 
 ## Mistakes as a metric
 
+**Built 20261205** (on `dev`): `{ t: 'x' }` in the log, `engine.isMistake`,
+replay-checked, migration 0003 (`run.mistakes` only: the nation, deck and
+rules columns move to the migration that ships `/au`, so each column lands
+with the code that writes it), the clean-wins board, and leaderboard sorting
+by time, moves or mistakes with a card-mode filter (Harry, 20261205). Still
+to come: naming the pairs a player keeps confusing and the weighted test.
+
 Harry's ask (20261205): results should count the mistakes a player makes.
 In a game built to teach rank, a mistake is the most useful number there is.
 

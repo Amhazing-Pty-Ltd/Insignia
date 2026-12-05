@@ -5,7 +5,32 @@ All notable changes to Insignia. Format:
 
 ## [Unreleased]
 
+### Deploy steps (pending)
+
+- **Before the next ff:** apply migration 0003 (`run.mistakes` and the
+  clean-board index) to production:
+  `npx wrangler d1 migrations apply insignia --remote --env production`.
+  It is safe under the code now in production, which neither reads nor
+  writes the column. Applied to `insignia-dev` on 20261205.
+
 ### Added
+
+- Mistakes count. A mistake is a move the rules refuse (putting a card down
+  is not one, and undo does not take one back). The win dialog says how many
+  mistakes and hints a game took, Settings shows clean wins and mistakes a
+  game over the last ten, and ranked games send them to the server. The log
+  carries each mistake (`{ t: 'x' }`) and the server's replay checks every
+  one really was refused, so nobody is charged a mistake they did not make;
+  it keeps the higher of that count and the app's own (an undo takes the
+  moves after it, mistakes included, out of the log).
+- The leaderboard sorts by time, moves or mistakes (each player's best game
+  for that order, ties to the faster win), filters by card mode (Training,
+  Standard or Insignia only, replacing the "Insignia only games" switch), and
+  has a Clean wins board: no hints and no mistakes, with a note that the
+  server can check the mistakes it is sent but not see one left out. A
+  Mistakes column sits beside Time and Moves; wins from before the count
+  show a dash and never qualify as clean. The v0.1 `insignia=1` query still
+  works.
 
 - The solitaire engine is now generic (`engine/`): it takes any deck of two
   or more suits valued Ace to King, explains moves in the deck's own words,
@@ -20,6 +45,10 @@ All notable changes to Insignia. Format:
   and a unit test keeps it equal to `package.json`; it moves only on a cut.
 
 ### Fixed
+
+- The end-to-end drive's answer key picked the first rank wearing a badge,
+  which is not always the deck's rank when two share one; at the deck level
+  it now matches the rank by its name.
 
 - A picked-up card can be put down: tap the bare table or press Escape. Before,
   the only way to change your mind was to try another move, which could count

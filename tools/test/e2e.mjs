@@ -28,7 +28,7 @@ mkdirSync(OUT, { recursive: true })
 // The drive knows the answers the way a player would: from the game's own rules and rank data.
 const bundle = join(tmpdir(), `insignia-oracle-${process.pid}.mjs`)
 await build({ entryPoints: ['tools/test/oracle.ts'], bundle: true, format: 'esm', platform: 'node', outfile: bundle, logLevel: 'error' })
-const { solveDeal, answerFor, newGame, apply, SERVICE_INFO } = await import(bundle)
+const { solveDeal, answerFor, newGame, apply, isMistake, pickedUp, SERVICE_INFO } = await import(bundle)
 
 let failures = 0
 function check(ok, what) {
@@ -132,6 +132,27 @@ try {
     await page.waitForTimeout(270)
   }
 
+  // A mistake through the real UI: pick up a face-up column card and drop it on
+  // another column's top card where the rules refuse it.
+  async function makeMistake(state) {
+    for (let a = 0; a < state.tableau.length; a++) {
+      const col = state.tableau[a]
+      if (!col.length) continue
+      const from = { pile: 'tableau', col: a, index: col.length - 1 }
+      if (!pickedUp(state, from).length) continue
+      for (let b = 0; b < state.tableau.length; b++) {
+        const to = { pile: 'tableau', col: b }
+        if (b === a || !state.tableau[b].length || !isMistake(state, from, to)) continue
+        await clickCard(col[col.length - 1].id)
+        await clickTarget(state, to)
+        await page.waitForTimeout(270)
+        return true
+      }
+    }
+    return false
+  }
+  let mistakesMade = 0
+
   // Armed before the first move, so it must outlast the whole game: about 300 ms a move, up to a few hundred moves.
   const submitted = page.waitForResponse((r) => r.url().includes(`/api/runs/${run.id}`), { timeout: 240_000 })
   submitted.catch(() => {}) // a stalled drive is reported where it is awaited, not as an unhandled rejection
@@ -140,10 +161,14 @@ try {
     await play(state, log[i])
     const next = apply(state, log[i])
     if (i === 10) {
-      // Undo a move and play it again: the log sent to the server must follow the undo.
+      // A mistake, then undo the move before it and play that move again: the
+      // log sent to the server follows the undo (losing the mistake), and the
+      // mistake still counts.
+      if (await makeMistake(next)) mistakesMade++
       await page.getByRole('button', { name: 'Undo', exact: true }).click()
       await play(state, log[i])
     }
+    if (i === 20 && (await makeMistake(next))) mistakesMade++
     state = next
     const moves = Number((await page.locator('.score span').first().innerText()).match(/\d+/)[0])
     if (moves !== state.moves) {
@@ -153,6 +178,8 @@ try {
   }
   const verdict = await submitted
   check(verdict.status() === 200, `the server accepted the win (${verdict.status()})`)
+  const outcome = await verdict.json()
+  check(mistakesMade === 2 && outcome.mistakes === 2, `the server recorded both mistakes, the undone one included (made ${mistakesMade}, recorded ${outcome.mistakes})`)
   await dialog('Every rank is home').waitFor()
   await page.getByText('Verified', { exact: true }).waitFor()
   await settle()
@@ -166,6 +193,29 @@ try {
   const row = page.getByRole('table', { name: 'Leaderboard' }).getByRole('row').filter({ hasText: 'Edith E2E' })
   check((await row.count()) === 1, 'the leaderboard lists the player')
   check((await row.getAttribute('aria-current')) === 'true', 'and marks them as you')
+  check((await row.getByRole('cell').last().innerText()).trim() === '2', 'and shows their mistakes beside the time')
+  for (const by of ['Moves', 'Mistakes', 'Time']) {
+    await page.getByRole('radiogroup', { name: 'Sort by' }).getByText(by, { exact: true }).click()
+    await page.waitForTimeout(400)
+    check((await row.count()) === 1 && (await page.locator('th[aria-sort="ascending"]').innerText()).trim() === by, `sorting by ${by.toLowerCase()} keeps the player and marks the column`)
+  }
+  const modeFilter = page.getByLabel('Card mode', { exact: true }).first()
+  await modeFilter.click()
+  await page.getByRole('option', { name: 'Insignia only games', exact: true }).click()
+  await page.getByText('No ranked wins on this board yet.').waitFor()
+  await modeFilter.click()
+  await page.getByRole('option', { name: 'Training games', exact: true }).click()
+  await row.waitFor()
+  check(true, 'the card-mode filter shows a Training win under Training and not under Insignia only')
+  await shot('4b-leaderboard-filters')
+  await modeFilter.click()
+  await page.getByRole('option', { name: 'Training games', exact: true }).click() // deselect: every mode
+  await row.waitFor()
+  await page.getByRole('switch', { name: 'Clean wins', exact: true }).click()
+  await page.getByText('No ranked wins on this board yet.').waitFor()
+  check(true, 'a win with mistakes stays off the clean-wins board')
+  await page.getByRole('switch', { name: 'Clean wins', exact: true }).click()
+  await row.waitFor()
   await shot('4-leaderboard')
   await page.getByLabel('Country', { exact: true }).first().fill('New Zea')
   await page.getByRole('option', { name: /New Zealand$/ }).click()

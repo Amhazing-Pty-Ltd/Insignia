@@ -114,5 +114,9 @@ export type Hint =
   | { kind: 'draw'; why: string }
   | { kind: 'none'; why: string }
 
-/** One player action: turn the stock, or move cards from a source to a target. */
-export type Action = { t: 'd' } | { t: 'm'; from: Source; to: Target }
+/**
+ * One player action: turn the stock, move cards from a source to a target, or
+ * a mistake: a move the player tried and the engine refused. A mistake changes
+ * nothing on the table; the replay checks that it really was refused.
+ */
+export type Action = { t: 'd' } | { t: 'm'; from: Source; to: Target } | { t: 'x'; from: Source; to: Target }

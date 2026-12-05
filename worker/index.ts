@@ -5,7 +5,7 @@
 //   /api/auth/*                 Better Auth (Google; email+password only in local dev)
 //   /api/me, /api/profile       the signed-in player and what they show the world
 //   /api/runs                   ranked deals, and wins checked by replaying the moves
-//   /api/leaderboard            public best times by deal size, country and card mode
+//   /api/leaderboard            public best times by deal size, country, card mode, and clean wins
 //   /api/tests                  the rank equivalency test, one timed question at a time
 //   /certificate/<token>        a certificate's public page
 //
@@ -15,7 +15,7 @@
 import { Hono, type Context } from 'hono'
 import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
-import type { AnswerResult, BestTime, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
+import type { AnswerResult, BestTime, BoardSort, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
 import type { LabelMode } from '../shared/schema'
 import { replay } from '../src/game/replay'
@@ -31,6 +31,7 @@ const app = new Hono<{ Bindings: Env; Variables: { user: User } }>()
 
 const COLUMNS = [5, 6, 7]
 const LABEL_MODES: LabelMode[] = ['full', 'abbr', 'insignia']
+const BOARD_SORTS: BoardSort[] = ['time', 'moves', 'mistakes']
 const BOARD_SIZE = 50
 /** Seconds of network allowance on top of each question's visible time. */
 const GRACE_SECONDS = 5
@@ -154,35 +155,74 @@ app.post('/api/runs', async (c) => {
   return c.json(run)
 })
 
-/** The leaderboard's best-per-player query and its parameters. */
-function boardQuery(columns: number, country: string | null, insigniaOnly: boolean): { sql: string; params: unknown[] } {
+/** What a board can be filtered and sorted by (GET /api/leaderboard). */
+interface BoardFilter {
+  columns: number
+  country: string | null
+  /** Only games whose most helpful card mode was this one. */
+  mode: LabelMode | null
+  clean: boolean
+  sort: BoardSort
+}
+
+/** The run column each sort ranks on; ties go to the faster, then the earlier, win. */
+const SORT_KEY: Record<BoardSort, string> = { time: 'r.duration_ms', moves: 'r.moves', mistakes: 'r.mistakes' }
+
+/**
+ * The leaderboard's best-per-player query and its parameters: each player's
+ * best run under the sort (k), tie-broken by time and then by when it was won.
+ */
+function boardQuery(f: BoardFilter): { sql: string; params: unknown[] } {
   const where = ["r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
-  const params: unknown[] = [columns]
-  if (country) {
+  const params: unknown[] = [f.columns]
+  if (f.country) {
     where.push('p.country = ?')
-    params.push(country)
+    params.push(f.country)
   }
-  if (insigniaOnly) where.push("r.label_mode = 'insignia'")
-  // SQLite returns the other columns from the row that holds the MIN.
-  const sql = `SELECT r.user_id AS user_id, p.display_name AS name, p.country AS country, MIN(r.duration_ms) AS ms,
-      r.moves AS moves, r.label_mode AS label_mode, r.finished_at AS at
-    FROM run r JOIN profile p ON p.user_id = r.user_id
-    WHERE ${where.join(' AND ')} GROUP BY r.user_id`
+  if (f.mode) {
+    where.push('r.label_mode = ?')
+    params.push(f.mode)
+  }
+  // Clean: no hints and no mistakes recorded. Wins from before mistakes were
+  // counted (mistakes is null) never qualify, and never rank on mistakes.
+  if (f.clean) where.push('r.hints = 0', 'r.mistakes = 0')
+  if (f.sort === 'mistakes') where.push('r.mistakes IS NOT NULL')
+  const key = SORT_KEY[f.sort]
+  const sql = `SELECT user_id, name, country, k, ms, moves, label_mode, mistakes, hints, at FROM (
+      SELECT r.user_id AS user_id, p.display_name AS name, p.country AS country, ${key} AS k, r.duration_ms AS ms,
+        r.moves AS moves, r.label_mode AS label_mode, r.mistakes AS mistakes, r.hints AS hints, r.finished_at AS at,
+        ROW_NUMBER() OVER (PARTITION BY r.user_id ORDER BY ${key}, r.duration_ms, r.finished_at) AS rn
+      FROM run r JOIN profile p ON p.user_id = r.user_id
+      WHERE ${where.join(' AND ')}
+    ) WHERE rn = 1`
   return { sql, params }
 }
 
-type BoardRow = { user_id: string; name: string; country: string | null; ms: number; moves: number; label_mode: LabelMode; at: number; position?: number }
-
-function toLeaderRow(r: BoardRow, position: number, me: string | null): LeaderRow {
-  return { position, name: r.name, country: r.country, ms: r.ms, moves: r.moves, labelMode: r.label_mode, at: r.at, me: r.user_id === me }
+type BoardRow = {
+  user_id: string
+  name: string
+  country: string | null
+  ms: number
+  moves: number
+  label_mode: LabelMode
+  mistakes: number | null
+  hints: number | null
+  at: number
+  /** The sort key. */
+  k: number
+  position?: number
 }
 
-async function positionOf(db: D1Database, userId: string, columns: number, country: string | null, insigniaOnly: boolean): Promise<BoardRow | null> {
-  const { sql, params } = boardQuery(columns, country, insigniaOnly)
+function toLeaderRow(r: BoardRow, position: number, me: string | null): LeaderRow {
+  return { position, name: r.name, country: r.country, ms: r.ms, moves: r.moves, labelMode: r.label_mode, mistakes: r.mistakes, hints: r.hints ?? 0, at: r.at, me: r.user_id === me }
+}
+
+async function positionOf(db: D1Database, userId: string, f: BoardFilter): Promise<BoardRow | null> {
+  const { sql, params } = boardQuery(f)
   return db
     .prepare(
       `WITH best AS (${sql})
-       SELECT b.*, (SELECT COUNT(*) FROM best o WHERE o.ms < b.ms OR (o.ms = b.ms AND o.at < b.at)) + 1 AS position
+       SELECT b.*, (SELECT COUNT(*) FROM best o WHERE o.k < b.k OR (o.k = b.k AND (o.ms < b.ms OR (o.ms = b.ms AND o.at < b.at)))) + 1 AS position
        FROM best b WHERE b.user_id = ?`,
     )
     .bind(...params, userId)
@@ -204,6 +244,11 @@ app.post('/api/runs/:id', async (c) => {
   const result = replay(run.seed, run.columns, b.log)
   if (!result.ok) return c.json({ error: `The game could not be checked: ${result.reason}` }, 422)
   if (!result.won) return c.json({ error: 'That game is not finished.' }, 422)
+  // The log's mistakes are checked by the replay. The player may claim more
+  // (an undo removes the moves after it from the log, mistakes included), and
+  // a claim can only cost them, so the higher number stands.
+  const claimed = Number.isInteger(b.mistakes) && (b.mistakes as number) >= 0 ? Math.min(b.mistakes as number, 100000) : 0
+  const mistakes = Math.max(result.mistakes, claimed)
   const t = Date.now()
   const ms = t - run.issued_at
   const tooFast = ms < result.state.moves * MIN_MS_PER_MOVE
@@ -212,13 +257,21 @@ app.post('/api/runs/:id', async (c) => {
     .bind(user.id, run.columns)
     .first<{ ms: number | null }>()
   const update = await db
-    .prepare("UPDATE run SET status = 'won', finished_at = ?, duration_ms = ?, moves = ?, hints = ?, label_mode = ?, too_fast = ? WHERE id = ? AND status = 'open'")
-    .bind(t, ms, result.state.moves, hints, labelMode, tooFast ? 1 : 0, c.req.param('id'))
+    .prepare("UPDATE run SET status = 'won', finished_at = ?, duration_ms = ?, moves = ?, hints = ?, mistakes = ?, label_mode = ?, too_fast = ? WHERE id = ? AND status = 'open'")
+    .bind(t, ms, result.state.moves, hints, mistakes, labelMode, tooFast ? 1 : 0, c.req.param('id'))
     .run()
   if (update.meta.changes !== 1) return c.json({ error: 'That game has already been recorded.' }, 409)
-  if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true })
-  const mine = await positionOf(db, user.id, run.columns, null, false)
-  return c.json<RunResult>({ ms, moves: result.state.moves, position: mine?.position ?? null, personalBest: prev?.ms == null || ms < prev.ms, tooFast: false })
+  if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true, mistakes, hints })
+  const mine = await positionOf(db, user.id, { columns: run.columns, country: null, mode: null, clean: false, sort: 'time' })
+  return c.json<RunResult>({
+    ms,
+    moves: result.state.moves,
+    position: mine?.position ?? null,
+    personalBest: prev?.ms == null || ms < prev.ms,
+    tooFast: false,
+    mistakes,
+    hints,
+  })
 })
 
 app.get('/api/leaderboard', async (c) => {
@@ -226,18 +279,22 @@ app.get('/api/leaderboard', async (c) => {
   const columns = Number(c.req.query('columns') ?? 6)
   if (!COLUMNS.includes(columns)) return c.json({ error: 'Choose 5, 6 or 7 columns.' }, 400)
   const country = isCountry(c.req.query('country')) ? c.req.query('country')! : null
-  const insigniaOnly = c.req.query('insignia') === '1'
+  const modeParam = c.req.query('mode') ?? (c.req.query('insignia') === '1' ? 'insignia' : null) // insignia=1: the v0.1 app
+  const mode = LABEL_MODES.includes(modeParam as LabelMode) ? (modeParam as LabelMode) : null
+  const clean = c.req.query('clean') === '1'
+  const sort: BoardSort = BOARD_SORTS.includes(c.req.query('sort') as BoardSort) ? (c.req.query('sort') as BoardSort) : 'time'
+  const filter: BoardFilter = { columns, country, mode, clean, sort }
   const db = c.env.DB
   const me = (await sessionUser(c))?.id ?? null
-  const { sql, params } = boardQuery(columns, country, insigniaOnly)
-  const rows = (await db.prepare(`${sql} ORDER BY ms, at LIMIT ${BOARD_SIZE}`).bind(...params).all<BoardRow>()).results
+  const { sql, params } = boardQuery(filter)
+  const rows = (await db.prepare(`${sql} ORDER BY k, ms, at LIMIT ${BOARD_SIZE}`).bind(...params).all<BoardRow>()).results
   let mine: LeaderRow | null = null
   if (me && !rows.some((r) => r.user_id === me)) {
-    const row = await positionOf(db, me, columns, country, insigniaOnly)
+    const row = await positionOf(db, me, filter)
     if (row) mine = toLeaderRow(row, row.position!, me)
   }
   c.header('Cache-Control', 'no-store')
-  return c.json<Leaderboard>({ columns, country, insigniaOnly, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
+  return c.json<Leaderboard>({ columns, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
 })
 
 // ── The rank equivalency test ────────────────────────────────────────────

@@ -75,6 +75,8 @@ export function SettingsPanel({ onNewGame }: { onNewGame: (cols: Columns) => voi
           {stats.played === 0
             ? 'No games finished yet.'
             : `Won ${stats.won} of ${stats.played}${stats.bestSeconds !== null ? `. Fastest win ${clock(stats.bestSeconds)}, fewest moves ${stats.bestMoves}.` : '.'}`}
+          {stats.cleanWins > 0 && ` Clean wins (no hints, no mistakes): ${stats.cleanWins}.`}
+          {stats.recentMistakes !== null && ` Mistakes over your last ten games: ${stats.recentMistakes.toFixed(1)} a game.`}
         </Text>
         <Text size="xs" c="dimmed" mt={4}>
           Every game on this device, ranked or not. Verified ranked wins are in Ranked play, under Account.
