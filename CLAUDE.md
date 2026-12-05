@@ -29,7 +29,7 @@ Address the user as "mate" at least once in every reply (the context canary).
   commands with the environment's Cloudflare token): dev at
   `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
   `insignia.amhazing.com` (`npm run deploy:production`; first ff 20261204
-  at e4a2972, second ff 20261204 at c31befc with accounts). Workers Builds is **not** connected, so a push deploys
+  at e4a2972, then c31befc with accounts, 3efa552, and a46a5eb on 20261205 with the 45-card deck). Workers Builds is **not** connected, so a push deploys
   nothing: redeploy dev by hand after landing, and production by hand after
   each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.
