@@ -6,6 +6,7 @@ import type { RunSubmit } from '../../shared/api'
 import { DEFAULT_SETTINGS, isNation, LEVELS, PLAYS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type Settings } from '../../shared/schema'
 import { DECK_VERSION } from '../data/deck'
 import type { GameState } from '../game/engine'
+import type { Difficulty } from '../../engine/solver'
 import type { Action } from '../game/replay'
 import { store } from '../store/store'
 import { currentNation } from './nation'
@@ -106,6 +107,8 @@ export interface SavedGame {
   deck?: number
   /** What the game was dealt with; absent on games from before the new game screen (tri-service, standard rules). */
   setup?: GameSetup
+  /** The solver's rating of the deal; absent or null when it was not proved winnable. */
+  difficulty?: Difficulty | null
 }
 
 export function loadSavedGame(): SavedGame | null {

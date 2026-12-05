@@ -1,5 +1,6 @@
 // The Worker's API, as the app and the Worker both see it.
 
+import type { Difficulty } from '../engine/solver'
 import type { Action } from '../src/game/replay'
 import type { Level, LevelInfo, QuestionView } from '../src/quiz/quiz'
 import type { LabelMode, Nation, Play } from './schema'
@@ -67,6 +68,8 @@ export interface RunIssued {
   deck: number
   /** Tri-service or one service. */
   play: Play
+  /** How hard the solver rated the deal; null when no deal in the tries was proved winnable. */
+  difficulty: Difficulty | null
 }
 
 /** POST /api/runs/:id → submit a win. */

@@ -1,0 +1,82 @@
+// Winnable deals and solver hints for the app. The search runs in a Web
+// Worker (solver.worker.ts); where there is none, it runs here instead.
+
+import { pickWinnableDeal, solve, type DealPick, type SolveResult } from '../../engine/solver'
+import type { Difficulty } from '../../engine/solver'
+import type { GameSetup } from '../../shared/schema'
+import { gameEngine, type GameState } from './engine'
+import { randomSeed } from './rng'
+import type { SolverRequest } from './solver.worker'
+
+type WithoutId<T> = T extends unknown ? Omit<T, 'id'> : never
+type Body = WithoutId<SolverRequest>
+
+let worker: Worker | null | undefined
+let nextId = 1
+const waiting = new Map<number, (result: unknown) => void>()
+
+function getWorker(): Worker | null {
+  if (worker !== undefined) return worker
+  try {
+    worker = new Worker(new URL('./solver.worker.ts', import.meta.url), { type: 'module' })
+    worker.onmessage = (e: MessageEvent<{ id: number; result: unknown }>) => {
+      waiting.get(e.data.id)?.(e.data.result)
+      waiting.delete(e.data.id)
+    }
+  } catch {
+    worker = null
+  }
+  return worker
+}
+
+function inline(b: Body): unknown {
+  const engine = gameEngine(b.play, b.rules)
+  return b.kind === 'deal' ? pickWinnableDeal(engine, b.columns, randomSeed) : solve(engine, b.state)
+}
+
+function ask<T>(b: Body): Promise<T> {
+  const w = getWorker()
+  if (!w) return Promise.resolve(inline(b) as T)
+  const id = nextId++
+  return new Promise<T>((resolve) => {
+    waiting.set(id, (r) => resolve(r as T))
+    w.postMessage({ ...b, id })
+  })
+}
+
+/** A deal the solver has proved winnable, with its rating. */
+export const dealWinnable = (s: GameSetup): Promise<DealPick> => ask({ kind: 'deal', play: s.play, rules: s.rules, columns: s.columns })
+
+/** Search for a winning line from a position in play. */
+export const solveFrom = (s: GameSetup, state: GameState): Promise<SolveResult> => ask({ kind: 'solve', play: s.play, rules: s.rules, state })
+
+/**
+ * Deals proved winnable under the standard rules, for the first game on a
+ * device, which has to be on the table before the worker could answer.
+ * Keyed by tri-service or one service, and columns; solver.test.ts checks
+ * every one. A single-service deck shuffles to the same places whichever
+ * service it is, so one list serves all three.
+ */
+export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
+  tri5: [[7002, 'easy'], [7003, 'easy'], [7005, 'medium'], [7006, 'easy'], [7008, 'medium'], [7010, 'medium']],
+  tri6: [[7011, 'easy'], [7012, 'easy'], [7013, 'hard'], [7015, 'hard'], [7017, 'medium'], [7018, 'medium']],
+  tri7: [[7022, 'easy'], [7024, 'hard'], [7025, 'hard'], [7031, 'medium'], [7032, 'hard'], [7037, 'medium']],
+  tri8: [[7041, 'medium'], [7042, 'medium'], [7048, 'medium'], [7051, 'hard'], [7066, 'medium'], [7068, 'easy']],
+  one5: [[7070, 'easy'], [7071, 'easy'], [7072, 'easy'], [7073, 'medium'], [7074, 'medium'], [7075, 'easy']],
+  one6: [[7076, 'easy'], [7077, 'easy'], [7082, 'easy'], [7083, 'easy'], [7084, 'hard'], [7086, 'medium']],
+  one7: [[7088, 'easy'], [7089, 'easy'], [7090, 'hard'], [7092, 'medium'], [7093, 'easy'], [7096, 'medium']],
+  one8: [[7097, 'medium'], [7100, 'medium'], [7101, 'easy'], [7102, 'hard'], [7104, 'medium'], [7120, 'medium']],
+}
+
+/**
+ * The first deal: one from the proved list when there is one for the setup.
+ * A deal winnable under the standard rules is winnable when any card may fill
+ * an empty column too (that only adds moves), so Recruit uses the list as
+ * well, but its rating is only kept under the standard rules.
+ */
+export function firstDeal(s: GameSetup): { seed: number; difficulty: Difficulty | null } {
+  const list = FIRST_DEALS[`${s.play === 'tri' ? 'tri' : 'one'}${s.columns}`]
+  if (!list || s.rules.draw !== 1 || s.rules.redeals !== null) return { seed: randomSeed(), difficulty: null }
+  const [seed, difficulty] = list[Math.floor(Math.random() * list.length)]
+  return { seed, difficulty: s.rules.emptyColumn === 'top' ? difficulty : null }
+}

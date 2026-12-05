@@ -6,9 +6,10 @@ import type { RunResult } from '../../shared/api'
 import { isRankable, isStandardRules, levelLabelOf, playName, rankedColumns, STANDARD_HOUSE_RULES, type GameSetup, type LabelMode } from '../../shared/schema'
 import { api, ApiError, clock } from '../lib/api'
 import { loadPendingWin, loadSavedGame, recordGame, saveGame, savePendingWin, setLabelMode, setSetup, type PendingWin } from '../lib/progress'
-import { gameEngine, type GameState, type Source, type Target } from './engine'
+import { gameEngine, type GameState, type Hint, type Source, type Target } from './engine'
 import type { Action } from './replay'
-import { randomSeed } from './rng'
+import { dealWinnable, firstDeal, solveFrom } from './dealer'
+import type { Difficulty, DealPick } from '../../engine/solver'
 
 export type Tone = 'info' | 'good' | 'warn'
 export interface Message {
@@ -66,6 +67,15 @@ function targetFor(src: Source): Target | null {
   return null
 }
 
+/** What the deal message says about how the deal was chosen. */
+function dealNote(pick: Pick<DealPick, 'outcome' | 'difficulty'>): string {
+  if (pick.outcome !== 'won') return 'No deal was proved winnable in time, so this one may not come out.'
+  return pick.difficulty ? `A winnable deal, rated ${pick.difficulty}.` : 'A winnable deal.'
+}
+
+/** Exactly this position, columns in place: a solver line is only good for the position it was found from. */
+const exactKey = (s: GameState): string => JSON.stringify([s.tableau, s.stock, s.waste, s.foundations, s.passes])
+
 /** What a game record keeps of its setup. */
 function recordSetup(s: GameSetup): { play: GameSetup['play']; level: GameSetup['level']; houseRules?: boolean } {
   return isStandardRules(s.rules) ? { play: s.play, level: s.level } : { play: s.play, level: s.level, houseRules: true }
@@ -97,9 +107,17 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
     return s.setup ?? { play: 'tri', level: 0, columns: s.state.tableau.length, labelMode, rules: STANDARD_HOUSE_RULES }
   })
   const engine = gameEngine(setup.play, setup.rules)
-  const { autoFinishMove, autoTarget, canAutoFinish, canMove, draw, explainNoMove, isMistake, isWon, legalTargets, move, pickedUp } = engine
+  const { autoFinishMove, autoTarget, canAutoFinish, canMove, draw, explainNoMove, isMistake, isWon, legalTargets, move, pickedUp, productiveMoves } = engine
   const findHint = engine.hint
-  const [state, setState] = useState<GameState>(() => saved.current?.state ?? engine.newGame(randomSeed(), setup.columns))
+  // The first deal on a device comes from a list of proved deals, as the
+  // solver worker could not answer before the table is drawn.
+  const first = useRef(saved.current ? null : firstDeal(setup))
+  const [state, setState] = useState<GameState>(() => saved.current?.state ?? engine.newGame(first.current!.seed, setup.columns))
+  const [difficulty, setDifficulty] = useState<Difficulty | null>(saved.current ? (saved.current.difficulty ?? null) : first.current!.difficulty)
+  /** The solver's winning line, position by position, while the player follows it. */
+  const plan = useRef<{ keys: string[]; path: Action[] } | null>(null)
+  const stateRef = useRef(state)
+  stateRef.current = state
   const [seconds, setSeconds] = useState(saved.current?.seconds ?? 0)
   const [log, setLog] = useState<Action[]>(saved.current?.log ?? [])
   const [runId, setRunId] = useState<string | null>(saved.current?.runId ?? null)
@@ -144,8 +162,8 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
 
   // Save the game in progress.
   useEffect(() => {
-    saveGame(won ? null : { state, seconds, log, runId, hints, mistakes, assist, setup })
-  }, [state, seconds, won, log, runId, hints, mistakes, assist, setup])
+    saveGame(won ? null : { state, seconds, log, runId, hints, mistakes, assist, setup, difficulty })
+  }, [state, seconds, won, log, runId, hints, mistakes, assist, setup, difficulty])
 
   const sendWin = useCallback((pending: PendingWin, later: boolean) => {
     savePendingWin(pending)
@@ -188,12 +206,12 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
       if (msg) setMessage(msg)
       if (isWon(next)) {
         setWonAt({ moves: next.moves, seconds, mistakes, hints })
-        recordGame({ ...recordSetup(setup), seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
+        recordGame({ ...recordSetup(setup), ...(difficulty ? { difficulty } : {}), seed: next.seed, columns: next.tableau.length, labelMode, won: true, moves: next.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
         setMessage({ text: 'Every rank is home. Well done.', tone: 'good' })
         if (runId) sendWin({ runId, submit: { log: nextLog, labelMode: assist, hints, mistakes } }, false)
       }
     },
-    [state, log, seconds, labelMode, runId, assist, hints, mistakes, sendWin, setup, isWon],
+    [state, log, seconds, labelMode, runId, assist, hints, mistakes, sendWin, setup, isWon, difficulty],
   )
 
   const select = useCallback(
@@ -334,24 +352,81 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
     setMessage({ text: 'Undone.', tone: 'info' })
   }, [history, won, busy])
 
-  const showHint = useCallback(() => {
-    if (busy) return
-    const h = findHint(state)
-    setHints((n) => n + 1)
+  const present = useCallback((h: Hint) => {
     setSelected(null)
     if (h.kind === 'move') setHighlight({ from: h.from, to: [h.to] })
     else setHighlight({})
     setMessage({ text: h.why, tone: h.kind === 'none' ? 'warn' : 'info' })
-  }, [state, busy, findHint])
+  }, [])
+
+  /** A step of a winning line, in words: the engine's own words where it has them. */
+  const explain = useCallback(
+    (s: GameState, a: Action): Hint | null => {
+      if (a.t === 'd') {
+        if (!draw(s)) return null
+        return { kind: 'draw', why: s.stock.length ? 'Turn over a card from the stock.' : 'Turn the waste over and go through the stock again.' }
+      }
+      if (a.t !== 'm' || !canMove(s, a.from, a.to).ok) return null
+      const known = productiveMoves(s).find((m) => JSON.stringify([m.from, m.to]) === JSON.stringify([a.from, a.to]))
+      if (known) return { kind: 'move', from: a.from, to: a.to, why: known.why }
+      const name = engine.label(engine.card(pickedUp(s, a.from)[0]))
+      let why = `Put the ${name} on its pile.`
+      if (a.to.pile === 'tableau') {
+        const pile = s.tableau[a.to.col]
+        why = pile.length ? `Move the ${name} onto the ${engine.label(engine.card(pile[pile.length - 1].id))}: it keeps a winning line open.` : `Move the ${name} to the empty column: it keeps a winning line open.`
+      }
+      return { kind: 'move', from: a.from, to: a.to, why }
+    },
+    [canMove, draw, engine, pickedUp, productiveMoves],
+  )
+
+  // A hint is the next step of a line the solver has proved wins. The line is
+  // kept, so a player who follows it gets the next step at once; anything else
+  // asks the solver again from where the game now is.
+  const showHint = useCallback(() => {
+    if (busy) return
+    setHints((n) => n + 1)
+    const k = exactKey(state)
+    const p = plan.current
+    const i = p ? p.keys.indexOf(k) : -1
+    const step = p && i >= 0 ? explain(state, p.path[i]) : null
+    if (step) return present(step)
+    setSelected(null)
+    setHighlight({})
+    setMessage({ text: 'Looking for a winning line…', tone: 'info' })
+    const asked = state
+    solveFrom(setup, state).then((r) => {
+      if (stateRef.current !== asked) return
+      if (r.outcome === 'won' && r.path.length) {
+        const keys: string[] = []
+        let s: GameState | null = asked
+        for (const a of r.path) {
+          if (!s) break
+          keys.push(exactKey(s))
+          s = a.t === 'd' ? draw(s) : a.t === 'm' ? move(s, a.from, a.to) : null
+        }
+        plan.current = { keys, path: r.path }
+        const first = explain(asked, r.path[0])
+        if (first) return present(first)
+      }
+      if (r.outcome === 'lost') {
+        return present({ kind: 'none', why: 'No winning line can be found from here. Undo a few moves, or deal again.' })
+      }
+      // The search ran out of time: fall back to the plain hint.
+      present(findHint(asked))
+    })
+  }, [state, busy, setup, explain, present, findHint, draw, move])
 
   const deal = useCallback(
-    (s: GameSetup, seed: number, cols: number, id: string | null, msg: Message) => {
+    (s: GameSetup, seed: number, cols: number, id: string | null, msg: Message, rated: Difficulty | null) => {
       // The level sets the card labels. Marking them as already seen keeps the
       // label-change effect from treating the deal as a mid-game switch.
       firstMode.current = s.labelMode
       if (s.labelMode !== labelMode) setLabelMode(s.labelMode)
       setGameSetup(s)
       setState(gameEngine(s.play, s.rules).newGame(seed, cols))
+      setDifficulty(rated)
+      plan.current = null
       setSeconds(0)
       setLog([])
       setRunId(id)
@@ -375,24 +450,26 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
       const s = chosen ?? nextSetup
       if (chosen) setSetup(chosen)
       if (!won && state.moves > 0) {
-        recordGame({ ...recordSetup(setup), seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
+        recordGame({ ...recordSetup(setup), ...(difficulty ? { difficulty } : {}), seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
       }
       const cols = s.columns
-      const welcome: Message = { text: `${levelLabelOf(s)}. ${WELCOME.text}`, tone: 'info' }
-      if (!rankedRef.current || !isRankable(s)) {
-        deal(s, randomSeed(), cols, null, rankedRef.current ? { text: `${levelLabelOf(s)}: practice, not ranked (${practiceWhy(s)}). ${WELCOME.text}`, tone: 'info' } : welcome)
-        return
-      }
       dealingRef.current = true
       setDealing(true)
-      setMessage({ text: 'Dealing a ranked game…', tone: 'info' })
-      api
-        .issueRun(cols, s.play)
-        .then((run) => deal(s, run.seed, run.columns, run.id, RANKED_WELCOME))
-        .catch((e: unknown) => {
-          const why = e instanceof ApiError ? e.message : 'The server did not answer.'
-          deal(s, randomSeed(), cols, null, { text: `${why} This game is practice and will not go on the leaderboard.`, tone: 'warn' })
-        })
+      // Practice deals are picked on the device: one the solver proves winnable.
+      const practice = (lead: string, tone: Tone = 'info') =>
+        dealWinnable(s).then((pick) => deal(s, pick.seed, cols, null, { text: `${lead} ${dealNote(pick)} ${WELCOME.text}`, tone }, pick.difficulty))
+      let dealt: Promise<void>
+      if (!rankedRef.current || !isRankable(s)) {
+        setMessage({ text: 'Dealing…', tone: 'info' })
+        dealt = practice(rankedRef.current ? `${levelLabelOf(s)}: practice, not ranked (${practiceWhy(s)}).` : `${levelLabelOf(s)}.`)
+      } else {
+        setMessage({ text: 'Dealing a ranked game…', tone: 'info' })
+        dealt = api
+          .issueRun(cols, s.play)
+          .then((run) => deal(s, run.seed, run.columns, run.id, { text: `${dealNote({ outcome: run.difficulty ? 'won' : 'unknown', difficulty: run.difficulty })} ${RANKED_WELCOME.text}`, tone: 'info' }, run.difficulty))
+          .catch((e: unknown) => practice(`${e instanceof ApiError ? e.message : 'The server did not answer.'} This game is practice and will not go on the leaderboard.`, 'warn'))
+      }
+      dealt
         .finally(() => {
           dealingRef.current = false
           setDealing(false)
@@ -436,6 +513,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
     wonAt,
     runId,
     dealing,
+    difficulty,
     submission,
     mistakes,
     hints,

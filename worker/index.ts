@@ -20,6 +20,9 @@ import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/peo
 import { isNation, isPlay, playName, rankedColumns, type LabelMode, type Nation, type Play } from '../shared/schema'
 import { DECK_VERSION } from '../src/data/deck'
 import { replay } from '../src/game/replay'
+import { gameEngine } from '../src/game/engine'
+import { pickWinnableDeal } from '../engine/solver'
+import { STANDARD_RULES } from '../engine/types'
 import { LEVELS, explain, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
 import { accountsReady, createAuth, googleReady } from './auth'
 import { CERTIFICATE_HEADERS, renderCertificate, renderNotFound, type CertificateRow } from './certificate'
@@ -164,7 +167,10 @@ app.post('/api/runs', async (c) => {
   const recent = (await db.prepare('SELECT COUNT(*) AS n FROM run WHERE user_id = ? AND issued_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
   if (recent >= 500) return c.json({ error: 'That is a lot of deals for one day. Ranked games will be back tomorrow.' }, 429)
   const nation = nationOf(b.nation)
-  const run: RunIssued = { id: randomToken(12), seed: randomSeed(), columns, nation, deck: DECKS[nation], play }
+  // Only deals the solver has proved winnable (about 150 ms of CPU, two or
+  // three tries at seven columns). The rating goes with it for the player.
+  const pick = pickWinnableDeal(gameEngine(play, STANDARD_RULES), columns, randomSeed, { tries: 20 })
+  const run: RunIssued = { id: randomToken(12), seed: pick.seed, columns, nation, deck: DECKS[nation], play, difficulty: pick.difficulty }
   await db
     .prepare('INSERT INTO run (id, user_id, seed, columns, issued_at, nation, deck, rules, play) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
     .bind(run.id, user.id, run.seed, columns, t, nation, run.deck, RANKED_RULES, play)

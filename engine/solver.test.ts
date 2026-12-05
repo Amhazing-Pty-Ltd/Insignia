@@ -1,0 +1,76 @@
+// The solver on a deck that is not Insignia's. The Australian deals the app
+// relies on (the first-deal list) are checked in src/game/dealer.test.ts.
+
+import { describe, expect, it } from 'vitest'
+import { createEngine } from './engine'
+import { replay } from './replay'
+import { greedyWins, pickWinnableDeal, rateDeal, solve } from './solver'
+import type { Deck, GameState } from './types'
+
+function toyDeck(suits = 4, top = 10): Deck {
+  const ids = ['red', 'blue', 'green', 'gold'].slice(0, suits)
+  return {
+    id: 'toy',
+    version: 1,
+    suits: ids.map((id, i) => ({ id, name: `The ${id} team`, short: id, colour: '#888', group: suits === 4 ? (i % 2 ? 'b' : 'a') : undefined })),
+    cards: ids.flatMap((suit) => Array.from({ length: top }, (_, i) => ({ id: `${suit}-${i + 1}`, suit, value: i + 1, name: `Level ${i + 1}` }))),
+    topValue: top,
+    words: { pile: 'team pile', suit: 'team', suits: 'teams', unit: 'level', top: 'captain', topReason: 'nobody ranks above them, so they need', bottom: 'lowest level', promote: 'Send' },
+  }
+}
+
+describe('solve', () => {
+  const engine = createEngine(toyDeck())
+
+  it('finds lines that replay to a win', () => {
+    let wins = 0
+    for (let seed = 1; seed <= 15; seed++) {
+      const r = solve(engine, engine.newGame(seed, 6))
+      if (r.outcome !== 'won') continue
+      wins++
+      const played = replay(engine, seed, 6, r.path)
+      expect(played.ok && engine.isWon(played.state)).toBe(true)
+    }
+    expect(wins).toBeGreaterThan(5)
+  })
+
+  it('says lost when every line has been tried', () => {
+    const e = createEngine(toyDeck(1, 2))
+    // The top card sits on the only column with the 1 under it, and there is
+    // no empty column for it to go to.
+    const s: GameState = { seed: 0, stock: [], waste: [], passes: 0, moves: 0, foundations: { red: [] }, tableau: [[{ id: 'red-1', up: false }, { id: 'red-2', up: true }]] }
+    expect(solve(e, s)).toMatchObject({ outcome: 'lost', path: [] })
+  })
+
+  it('stops at its budget and says unknown', () => {
+    const r = solve(engine, engine.newGame(3, 8), 5)
+    expect(r.nodes).toBeLessThanOrEqual(5)
+    expect(r.outcome).not.toBe('lost')
+  })
+
+  it('rates deals the greedy hints win as easy', () => {
+    expect(rateDeal(true, 50_000)).toBe('easy')
+    expect(rateDeal(false, 300)).toBe('medium')
+    expect(rateDeal(false, 4_000)).toBe('hard')
+  })
+})
+
+describe('pickWinnableDeal', () => {
+  const engine = createEngine(toyDeck())
+
+  it('deals one the solver proves, rated, with greedy agreeing on easy ones', () => {
+    let seed = 100
+    for (let i = 0; i < 5; i++) {
+      const p = pickWinnableDeal(engine, 6, () => seed++)
+      expect(p.outcome).toBe('won')
+      expect(solve(engine, engine.newGame(p.seed, 6)).outcome).toBe('won')
+      expect(p.difficulty === 'easy').toBe(greedyWins(engine, engine.newGame(p.seed, 6)))
+    }
+  })
+
+  it('stops when the clock says so', () => {
+    let seed = 1
+    const p = pickWinnableDeal(engine, 6, () => seed++, { budget: 1, until: () => true })
+    expect(p).toMatchObject({ outcome: 'unknown', tries: 1 })
+  })
+})

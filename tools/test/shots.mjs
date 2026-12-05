@@ -139,6 +139,8 @@ try {
 
     // Hint highlights something (a move or the stock).
     await page.getByRole('button', { name: 'Hint', exact: true }).click()
+    // The solver looks for a winning line first (in a worker), then the hint shows.
+    await page.waitForFunction(() => { const t = document.querySelector('[role="status"]')?.textContent ?? ''; return t.trim() && !t.includes('Looking for a winning line') })
     const msg = await page.getByRole('status').innerText()
     check(msg.trim().length > 0, `${view.name}: hint explains itself ("${msg.trim().slice(0, 60)}")`)
     // The message is a toast at the foot of the screen, not a bar under the header.
@@ -277,6 +279,9 @@ try {
       await dlg.getByRole('radio', { name: 'Standard', exact: true }).click()
       await dlg.getByRole('button', { name: 'Deal', exact: true }).click()
       await dlg.waitFor({ state: 'detached' })
+      // The deal comes from the solver worker: one it has proved winnable, and rated.
+      await page.waitForFunction(() => /A winnable deal, rated (easy|medium|hard)\./.test(document.querySelector('[role="status"]')?.textContent ?? ''), null, { timeout: 10_000 })
+      check(true, `${view.name}: the new deal is one the solver proved winnable, rated`)
       await page.waitForTimeout(700)
       const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
       const cols = await page.locator('.slot.column').count()
