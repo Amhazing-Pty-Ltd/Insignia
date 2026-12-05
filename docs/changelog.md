@@ -21,6 +21,17 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **Winnable deals and solver hints** (Harry, 20261206). A solver
+  (`engine/solver.ts`) searches each deal before it is dealt, and only deals
+  it can prove winnable go on the table: practice deals are picked on the
+  device in a Web Worker, ranked deals by the server. Each deal is rated
+  easy (the plain hints win it), medium or hard, and the rating shows in the
+  deal message, the menu, the win dialog and the game record. The Hint
+  button now gives the next step of a line the solver has proved wins, so
+  following the hints plays a game through; when the search runs out of time
+  it falls back to the plain hint. A device's first deal comes from a list
+  of proved deals, as the worker cannot answer before the table is drawn.
+
 - **Navy, Army and Air Force leaderboards** (Harry, 20261206). Single-service
   games at Trained to Elite are now ranked, each service on its own boards at
   6, 7 and 8 columns (one more than tri-service, as the levels deal). The

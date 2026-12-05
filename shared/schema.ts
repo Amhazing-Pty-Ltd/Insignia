@@ -146,6 +146,8 @@ export interface GameRecord {
   level?: Level
   /** Draw three, pass limits or any card into an empty column were on. */
   houseRules?: boolean
+  /** The solver's rating of the deal, when it was proved winnable; absent on games from before the solver. */
+  difficulty?: 'easy' | 'medium' | 'hard'
   /** ISO timestamp. */
   endedAt: string
 }

@@ -196,6 +196,51 @@ phone and 35 px on a 320 px one, under the 40 px the table otherwise keeps as
 a minimum. The layout gives the minimum up before it lets a card fall off the
 edge (`src/ui/layout.ts`).
 
+## Winnable deals and difficulty (20261206, Harry's ask)
+
+Every deal is searched before it is dealt, and only deals the solver proves
+winnable go on the table (`engine/solver.ts`). The search is depth first,
+remembers every position it has seen, sends a card home whenever nothing
+could still need it on the table, and stops after a budget of 5,000
+positions. Its legality checks answer yes or no without the engine's
+explanations, which made it about 50 times faster than the first version.
+
+Budget against deals proved winnable, 30 deals of seven tri-service columns:
+
+| Budget | Proved | Time (avg / worst) |
+|---|---|---|
+| 1,000 | 13 | 11 ms / 22 ms |
+| 5,000 | 14 | 58 ms / 128 ms |
+| 20,000 | 17 | 191 ms / 539 ms |
+
+The unproved deals are mostly not lost, only unproved, so a deal that does
+not solve is rerolled. Dealing 40 games per setup (laptop, Node):
+
+| Setup | Easy | Medium | Hard | Tries (avg / worst) | Time (avg / worst) |
+|---|---|---|---|---|---|
+| Recruit, 5 | 31 | 9 | 0 | 1.0 / 1 | 25 / 62 ms |
+| Tri, 5 | 24 | 10 | 6 | 1.4 / 4 | 59 / 208 ms |
+| Tri, 6 | 17 | 16 | 7 | 1.8 / 5 | 100 / 338 ms |
+| Tri, 7 | 4 | 29 | 7 | 2.3 / 15 | 153 ms / 1.3 s |
+| Navy, 8 | 13 | 23 | 4 | 3.8 / 18 | 400 ms / 2.2 s |
+| Tri, 6, draw three | 0 | 20 | 20 | 2.8 / 11 | 194 / 902 ms |
+| Tri, 6, one pass | none proved in 30 tries | | | | 2.6 s |
+
+The rating: **easy** when following the plain hints wins the deal, **medium**
+when the solver needed at most 1,000 positions, otherwise **hard**. On the
+phone the search runs in a Web Worker and gives up after three seconds,
+dealing the last deal tried with a note that it may not come out; the server
+tries up to 20 seeds (about 150 ms of CPU at seven columns).
+
+**One pass through the stock is close to unwinnable.** A five-column deal
+leaves 39 of the 54 cards in the stock; with one pass the solver proved none
+of 20 deals winnable even at 20,000 positions, against 9 with three passes
+and 19 with no limit. It stays in Custom as a challenge, with the warning
+deal message.
+
+Hints use the same search from the position in play: the next step of a
+winning line, kept while the player follows it.
+
 ## Learning design
 
 - **Label modes** fade the help: Training shows names, codes, card values and

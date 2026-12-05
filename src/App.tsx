@@ -146,7 +146,7 @@ export default function App(): ReactElement {
   )
 
   const menuItems = [
-    { label: 'New game', hint: `Now: ${levelLabelOf(game.setup)}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
+    { label: 'New game', hint: `Now: ${levelLabelOf(game.setup)}${game.difficulty ? `, ${game.difficulty} deal` : ''}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
     ...(offerFinish ? [{ label: 'Finish', hint: 'Send every rank home', icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
     { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
@@ -274,6 +274,7 @@ export default function App(): ReactElement {
             {game.wonAt.mistakes === 0 ? 'no mistakes' : `${game.wonAt.mistakes} mistake${game.wonAt.mistakes === 1 ? '' : 's'}`} and{' '}
             {game.wonAt.hints === 0 ? 'no hints' : `${game.wonAt.hints} hint${game.wonAt.hints === 1 ? '' : 's'}`}.
             {game.wonAt.mistakes === 0 && game.wonAt.hints === 0 ? ' A clean win.' : ''}
+            {game.difficulty ? ` The solver rated this deal ${game.difficulty}.` : ''}
           </Text>
         )}
         <RankedOutcome
