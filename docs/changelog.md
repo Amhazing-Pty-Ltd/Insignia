@@ -21,6 +21,16 @@ All notable changes to Insignia. Format:
 
 ### Added
 
+- **Leaderboards by level** (Harry, 20261206): boards are Trained, Standard,
+  Veteran and Elite, for tri-service and each service, in place of deal
+  sizes. A win goes on the hardest level its deal and card labels reach, so
+  switching Training labels on in a Veteran game puts the win on Trained,
+  and seven columns from the badges alone is Elite. Worked out from the
+  columns and labels already recorded: no migration, and every past win
+  lands on its board. The card-mode filter is gone (the level says it);
+  the account lists bests by level. The API takes `level=2..5`, and still
+  answers an older app's `columns=` with the matching level.
+
 - **Deal again** (Harry, 20261206): the top of the New game window offers
   the last game again in one tap, above the choices. The level descriptions
   no longer name a column count, which was wrong for single-service games

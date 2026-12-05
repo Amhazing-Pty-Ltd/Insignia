@@ -218,7 +218,7 @@ try {
   await dialog('Every rank is home').waitFor()
   await page.getByText('Verified', { exact: true }).waitFor()
   await settle()
-  check(await page.getByText(/number 1 on the 6-column tri-service leaderboard/).isVisible(), 'the win dialog shows the verified place')
+  check(await page.getByText(/number 1 on the Standard tri-service leaderboard/).isVisible(), 'the win dialog shows the verified place on the level board')
   await shot('3-ranked-win')
 
   // ── The leaderboard ──
@@ -234,18 +234,17 @@ try {
     await page.waitForTimeout(400)
     check((await row.count()) === 1 && (await page.locator('th[aria-sort="ascending"]').innerText()).trim() === by, `sorting by ${by.toLowerCase()} keeps the player and marks the column`)
   }
-  const modeFilter = page.getByLabel('Card mode', { exact: true }).first()
-  await modeFilter.click()
-  await page.getByRole('option', { name: 'Insignia only games', exact: true }).click()
-  await page.getByText('No ranked wins on this board yet.').waitFor()
-  await modeFilter.click()
-  await page.getByRole('option', { name: 'Standard games', exact: true }).click()
+  // Boards by level: six columns from abbreviations is a Standard win, on that board alone.
+  const levels = page.getByRole('radiogroup', { name: 'Level' })
+  check(await levels.getByRole('radio', { name: 'Standard', exact: true }).isChecked(), 'the leaderboard opens at the level being played')
+  for (const other of ['Trained', 'Veteran', 'Elite']) {
+    await levels.getByText(other, { exact: true }).click()
+    await page.getByText('No ranked wins on this board yet.').waitFor()
+  }
+  await shot('4b-leaderboard-level')
+  await levels.getByText('Standard', { exact: true }).click()
   await row.waitFor()
-  check(true, 'the card-mode filter shows a Standard win under Standard and not under Insignia only')
-  await shot('4b-leaderboard-filters')
-  await modeFilter.click()
-  await page.getByRole('option', { name: 'Standard games', exact: true }).click() // deselect: every mode
-  await row.waitFor()
+  check(true, 'the Standard win is on the Standard board and no other level')
   await page.getByRole('switch', { name: 'Clean wins', exact: true }).click()
   await page.getByText('No ranked wins on this board yet.').waitFor()
   check(true, 'a win with mistakes stays off the clean-wins board')
@@ -344,13 +343,15 @@ try {
     await page.waitForTimeout(navyWin.moves * 250 + 500)
     const result = await (await req.post(`${BASE}/api/runs/${navyRun.id}`, { data: { log: navyWin.log, labelMode: 'abbr', hints: 0, mistakes: 0 } })).json()
     check(result.position === 1 && !result.tooFast, `the Navy win is checked by replay on the Navy deck (position ${result.position})`)
-    const navyBoard = await (await fetch(`${BASE}/api/leaderboard?nation=au&play=navy&columns=7`)).json()
-    const triBoard = await (await fetch(`${BASE}/api/leaderboard?nation=au&columns=7`)).json()
-    check(navyBoard.play === 'navy' && listed(navyBoard) && !listed(triBoard), 'it is on the Navy 7-column board and not the tri-service one')
+    // Seven Navy columns read from abbreviations: Standard (a single-service deal has one more column).
+    const navyBoard = await (await fetch(`${BASE}/api/leaderboard?nation=au&play=navy&level=3`)).json()
+    const triBoard = await (await fetch(`${BASE}/api/leaderboard?nation=au&level=3`)).json()
+    const triRow = triBoard.rows.find((r) => r.name === 'Edith E2E')
+    check(result.level === 3 && navyBoard.level === 3 && listed(navyBoard) && triRow && triRow.ms !== result.ms, 'it is on the Navy Standard board, and the tri-service Standard board still holds the tri-service win')
     await menuItem('Leaderboard')
     await dialog('Leaderboard').waitFor()
     await dialog('Leaderboard').getByRole('radiogroup', { name: 'Services' }).getByText('Navy', { exact: true }).click()
-    await dialog('Leaderboard').getByRole('radiogroup', { name: 'Deal' }).getByText('7 columns', { exact: true }).click()
+    await dialog('Leaderboard').getByRole('radiogroup', { name: 'Level' }).getByText('Standard', { exact: true }).click()
     await page.getByRole('table', { name: 'Leaderboard' }).getByRole('row').filter({ hasText: 'Edith E2E' }).waitFor()
     check(true, 'the leaderboard window shows the Navy board')
     await settle()
@@ -365,7 +366,7 @@ try {
   await page.getByText('Verified record').waitFor()
   await settle()
   check(await page.getByRole('link', { name: 'Rank equivalency: deck ranks' }).isVisible(), 'the account lists the certificate')
-  check(await page.getByText(/^2 ranked wins\. Best: 6 columns: .*, Navy 7 columns: /).isVisible(), 'the account shows the verified record, tri-service first, then Navy')
+  check(await page.getByText(/^2 ranked wins\. Best: Standard: .*, Navy Standard: /).isVisible(), 'the account shows the verified record by level, tri-service first, then Navy')
   const certRow = page.locator('.cert-row').first()
   const [rowBox, copyBox] = [await certRow.boundingBox(), await certRow.getByRole('button', { name: /^Copy link/ }).boundingBox()]
   check(rowBox.x + rowBox.width - (copyBox.x + copyBox.width) < 2, 'the copy button sits at the end of the certificate row')

@@ -17,7 +17,8 @@ import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
 import type { AnswerResult, BestTime, BoardSort, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
-import { isNation, isPlay, playName, rankedColumns, type LabelMode, type Nation, type Play } from '../shared/schema'
+import { boardLevel, isBoardLevel, isNation, isPlay, levelName, playName, rankedColumns, type BoardLevel, type LabelMode, type Nation, type Play } from '../shared/schema'
+import { BOARD_LEVEL_SQL } from './boards'
 import { DECK_VERSION } from '../src/data/deck'
 import { replay } from '../src/game/replay'
 import { gameEngine } from '../src/game/engine'
@@ -117,7 +118,11 @@ app.get('/api/me', async (c) => {
     db.prepare('SELECT display_name, country, on_leaderboard FROM profile WHERE user_id = ?').bind(user.id),
     db.prepare("SELECT COUNT(*) AS won FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0").bind(user.id),
     db
-      .prepare("SELECT play, columns, MIN(duration_ms) AS ms, moves FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND status = 'won' AND too_fast = 0 GROUP BY play, columns ORDER BY play = 'tri' DESC, play, columns")
+      .prepare(
+        `SELECT r.play AS play, ${BOARD_LEVEL_SQL} AS level, r.columns AS columns, MIN(r.duration_ms) AS ms, r.moves AS moves FROM run r
+         WHERE r.user_id = ? AND r.nation = ? AND r.deck = ? AND r.status = 'won' AND r.too_fast = 0
+         GROUP BY r.play, level ORDER BY r.play = 'tri' DESC, r.play, level`,
+      )
       .bind(user.id, nation, DECKS[nation]),
     db.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE user_id = ? ORDER BY issued_at DESC').bind(user.id),
   ])
@@ -185,7 +190,8 @@ interface BoardFilter {
   deck: number
   /** Tri-service or one service: each has its own boards. */
   play: Play
-  columns: number
+  /** The level's board (BOARD_LEVEL_SQL). */
+  level: BoardLevel
   country: string | null
   /** Only games whose most helpful card mode was this one. */
   mode: LabelMode | null
@@ -201,8 +207,8 @@ const SORT_KEY: Record<BoardSort, string> = { time: 'r.duration_ms', moves: 'r.m
  * best run under the sort (k), tie-broken by time and then by when it was won.
  */
 function boardQuery(f: BoardFilter): { sql: string; params: unknown[] } {
-  const where = ['r.nation = ?', 'r.deck = ?', 'r.play = ?', "r.rules = 'standard'", "r.status = 'won'", 'r.too_fast = 0', 'r.columns = ?', 'p.on_leaderboard = 1']
-  const params: unknown[] = [f.nation, f.deck, f.play, f.columns]
+  const where = ['r.nation = ?', 'r.deck = ?', 'r.play = ?', "r.rules = 'standard'", "r.status = 'won'", 'r.too_fast = 0', `${BOARD_LEVEL_SQL} = ?`, 'p.on_leaderboard = 1']
+  const params: unknown[] = [f.nation, f.deck, f.play, f.level]
   if (f.country) {
     where.push('p.country = ?')
     params.push(f.country)
@@ -284,18 +290,21 @@ app.post('/api/runs/:id', async (c) => {
   const t = Date.now()
   const ms = t - run.issued_at
   const tooFast = ms < result.state.moves * MIN_MS_PER_MOVE
+  // The board is the hardest level the deal and the labels used reach.
+  const level = boardLevel(play, run.columns, labelMode)
   const prev = await db
-    .prepare("SELECT MIN(duration_ms) AS ms FROM run WHERE user_id = ? AND nation = ? AND deck = ? AND play = ? AND columns = ? AND status = 'won' AND too_fast = 0")
-    .bind(user.id, nation, run.deck, play, run.columns)
+    .prepare(`SELECT MIN(r.duration_ms) AS ms FROM run r WHERE r.user_id = ? AND r.nation = ? AND r.deck = ? AND r.play = ? AND ${BOARD_LEVEL_SQL} = ? AND r.status = 'won' AND r.too_fast = 0`)
+    .bind(user.id, nation, run.deck, play, level)
     .first<{ ms: number | null }>()
   const update = await db
     .prepare("UPDATE run SET status = 'won', finished_at = ?, duration_ms = ?, moves = ?, hints = ?, mistakes = ?, label_mode = ?, too_fast = ? WHERE id = ? AND status = 'open'")
     .bind(t, ms, result.state.moves, hints, mistakes, labelMode, tooFast ? 1 : 0, c.req.param('id'))
     .run()
   if (update.meta.changes !== 1) return c.json({ error: 'That game has already been recorded.' }, 409)
-  if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true, mistakes, hints })
-  const mine = await positionOf(db, user.id, { nation, deck: run.deck, play, columns: run.columns, country: null, mode: null, clean: false, sort: 'time' })
+  if (tooFast) return c.json<RunResult>({ ms, moves: result.state.moves, position: null, personalBest: false, tooFast: true, mistakes, hints, level })
+  const mine = await positionOf(db, user.id, { nation, deck: run.deck, play, level, country: null, mode: null, clean: false, sort: 'time' })
   return c.json<RunResult>({
+    level,
     ms,
     moves: result.state.moves,
     position: mine?.position ?? null,
@@ -309,15 +318,19 @@ app.post('/api/runs/:id', async (c) => {
 app.get('/api/leaderboard', async (c) => {
   if (!c.env.DB) return notReady(c)
   const play = playOf(c.req.query('play'))
-  const columns = Number(c.req.query('columns') ?? rankedColumns(play)[1])
-  if (!rankedColumns(play).includes(columns)) return c.json({ error: sizesText(play).replace('Deal', 'Choose') }, 400)
+  // ?level=2..5. An app from before level boards asks by columns instead:
+  // its three sizes were Trained's, Standard's and Veteran's deals.
+  const byColumns = rankedColumns(play).indexOf(Number(c.req.query('columns'))) + 2
+  const asked = c.req.query('level') ?? (c.req.query('columns') ? String(byColumns) : '3')
+  const level: BoardLevel | null = isBoardLevel(Number(asked)) ? (Number(asked) as BoardLevel) : null
+  if (level === null) return c.json({ error: `Choose a level: ${[2, 3, 4, 5].map((l) => levelName(l as BoardLevel)).join(', ')}.` }, 400)
   const country = isCountry(c.req.query('country')) ? c.req.query('country')! : null
   const modeParam = c.req.query('mode') ?? (c.req.query('insignia') === '1' ? 'insignia' : null) // insignia=1: the v0.1 app
   const mode = LABEL_MODES.includes(modeParam as LabelMode) ? (modeParam as LabelMode) : null
   const clean = c.req.query('clean') === '1'
   const sort: BoardSort = BOARD_SORTS.includes(c.req.query('sort') as BoardSort) ? (c.req.query('sort') as BoardSort) : 'time'
   const nation = nationOf(c.req.query('nation'))
-  const filter: BoardFilter = { nation, deck: DECKS[nation], play, columns, country, mode, clean, sort }
+  const filter: BoardFilter = { nation, deck: DECKS[nation], play, level, country, mode, clean, sort }
   const db = c.env.DB
   const me = (await sessionUser(c))?.id ?? null
   const { sql, params } = boardQuery(filter)
@@ -328,7 +341,7 @@ app.get('/api/leaderboard', async (c) => {
     if (row) mine = toLeaderRow(row, row.position!, me)
   }
   c.header('Cache-Control', 'no-store')
-  return c.json<Leaderboard>({ nation, deck: DECKS[nation], play, columns, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
+  return c.json<Leaderboard>({ nation, deck: DECKS[nation], play, level, country, mode, clean, sort, rows: rows.map((r, i) => toLeaderRow(r, i + 1, me)), mine })
 })
 
 // ── The rank equivalency test ────────────────────────────────────────────

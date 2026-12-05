@@ -69,7 +69,7 @@ export function HowToPlay(): ReactElement {
           Force each have their own boards. Recruit and Custom house rules are practice.
         </List.Item>
         <List.Item>
-          The leaderboards split by deal size, and you can filter by country or by games played entirely from the badges.
+          The leaderboards split by level, Trained to Elite. A win goes on the hardest level its deal and card labels reach, so switching Training labels on in a Veteran game puts the win on Trained. You can filter by country and by clean wins.
         </List.Item>
         <List.Item>
           A mistake is a move the rules refuse. Each one is counted, and undo does not take it back; putting a card down is not a

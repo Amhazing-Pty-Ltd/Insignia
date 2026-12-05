@@ -3,7 +3,7 @@
 import type { Difficulty } from '../engine/solver'
 import type { Action } from '../src/game/replay'
 import type { Level, LevelInfo, QuestionView } from '../src/quiz/quiz'
-import type { LabelMode, Nation, Play } from './schema'
+import type { BoardLevel, LabelMode, Nation, Play } from './schema'
 
 export type { Action, Level, LevelInfo, QuestionView }
 
@@ -32,6 +32,8 @@ export interface Profile {
 export interface BestTime {
   /** Tri-service or one service; absent from servers before single-service boards. */
   play?: Play
+  /** The board; absent from servers before level boards, which listed by columns. */
+  level?: BoardLevel
   columns: number
   ms: number
   moves: number
@@ -82,9 +84,11 @@ export interface RunSubmit {
 }
 
 export interface RunResult {
+  /** The board the win went on: the hardest level its deal and labels reach. Absent from servers before level boards. */
+  level?: BoardLevel
   ms: number
   moves: number
-  /** Place on this deal size's all-country board, or null when not shown on boards. */
+  /** Place on the level's all-country board, or null when not shown on boards. */
   position: number | null
   personalBest: boolean
   /** Faster than hands can move (a script): recorded, but kept off the leaderboards. */
@@ -110,7 +114,7 @@ export interface LeaderRow {
 /** What a leaderboard ranks on. Ties go to the faster, then the earlier, win. */
 export type BoardSort = 'time' | 'moves' | 'mistakes'
 
-/** GET /api/leaderboard?columns=6&country=AU&mode=insignia&clean=1&sort=moves */
+/** GET /api/leaderboard?play=tri&level=3&country=AU&clean=1&sort=moves */
 export interface Leaderboard {
   /** One board per nation (Harry, 20261205). */
   nation: Nation
@@ -118,7 +122,7 @@ export interface Leaderboard {
   deck: number
   /** Tri-service or one service: each has its own boards. */
   play: Play
-  columns: number
+  level: BoardLevel
   country: string | null
   /** Only games whose most helpful card mode was this one; null for every mode. */
   mode: LabelMode | null

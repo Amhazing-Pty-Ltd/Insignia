@@ -104,6 +104,32 @@ export const rankedColumns = (play: Play): number[] => (play === 'tri' ? [5, 6, 
 export const isRankable = (s: Pick<GameSetup, 'play' | 'columns' | 'rules'>): boolean =>
   isStandardRules(s.rules) && rankedColumns(s.play).includes(s.columns)
 
+/** The levels with leaderboards: Trained to Elite (Recruit is practice). */
+export type BoardLevel = 2 | 3 | 4 | 5
+
+export const BOARD_LEVELS: BoardLevel[] = [2, 3, 4, 5]
+
+/**
+ * The board a ranked win goes on: the hardest level whose deal and card
+ * labels it matched or beat (Harry, 20261206: boards by level, not columns).
+ * Columns count from the tri-service deal, as a single-service game deals one
+ * more. Seven columns played with Training labels goes on Trained; six
+ * columns from the badges alone goes on Standard. Worker/boards.ts says the
+ * same in SQL, and a test holds the two together.
+ */
+export function boardLevel(play: Play, columns: number, labelMode: LabelMode): BoardLevel {
+  const c = columns - (play === 'tri' ? 0 : 1)
+  const reads = labelMode !== 'full'
+  if (c >= 7 && labelMode === 'insignia') return 5
+  if (c >= 7 && reads) return 4
+  if (c >= 6 && reads) return 3
+  return 2
+}
+
+export const levelName = (level: Level): string => (level === 0 ? 'Custom' : LEVELS.find((l) => l.value === level)!.name)
+
+export const isBoardLevel = (v: unknown): v is BoardLevel => BOARD_LEVELS.includes(v as BoardLevel)
+
 /** "Navy" or "tri-service", for sentences about a board. */
 export const playName = (play: Play): string => (play === 'tri' ? 'tri-service' : PLAYS.find((p) => p.value === play)!.label)
 
