@@ -48,7 +48,7 @@ try {
     // with accounts switched off, so the run needs no Worker; tools/test/e2e.mjs covers accounts.
     await ctx.route('**/api/**', (route) =>
       route.request().url().endsWith('/api/health')
-        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.1.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.3.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
         : route.fulfill({ status: 404, json: { error: 'Not found' } }),
     )
     const errors = []
