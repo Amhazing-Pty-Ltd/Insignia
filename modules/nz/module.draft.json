@@ -1,0 +1,44 @@
+{
+  "id": "nz",
+  "name": "New Zealand",
+  "title": "New Zealand Defence Force",
+  "path": "/nz",
+  "deckVersion": 1,
+  "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
+  "author": "Amhazing Pty Ltd",
+  "crown": "st-edward",
+  "about": {"tagline": "NZDF rank solitaire", "lang": "en-NZ", "zone": "Pacific/Auckland", "authority": "the New Zealand Defence Force", "authorityFull": "the New Zealand Defence Force or the Ministry of Defence", "intro": "Insignia is patience (solitaire) played with New Zealand Defence Force rank insignia. There are three suits, one for each service: the Royal New Zealand Navy, the New Zealand Army and the Royal New Zealand Air Force. Each suit runs from Ace to King, most junior rank in the deck to three-star, the highest rank the Defence Force holds."},
+  "suits": [
+    {"id": "rnzn", "name": "Royal New Zealand Navy", "short": "Navy", "colour": "#1b2f6b", "board": "navy", "boardText": "NEW ZEALAND"},
+    {"id": "nza", "name": "New Zealand Army", "short": "Army", "colour": "#c8102e", "board": "army", "boardText": "NEW ZEALAND"},
+    {"id": "rnzaf", "name": "Royal New Zealand Air Force", "short": "Air Force", "colour": "#3aa6dd", "board": "air", "boardFill": "#2b3a6b", "boardEdge": "#1a2445", "boardText": "NEW ZEALAND"}
+  ],
+  "codeOrder": ["OR-1", "OR-2", "OR-3", "OR-4", "OR-5", "OR-6", "OR-7", "OR-8", "OR-9", "OF(D)", "OF-1", "OF-2", "OF-3", "OF-4", "OF-5", "OF-6", "OF-7", "OF-8", "OF-9", "OF-10"],
+  "rows": [
+    {"rnzn": "rnzn-ort", "nza": "nza-pte", "rnzaf": "rnzaf-ac"},
+    {"rnzn": "rnzn-abr", "nza": "nza-lcpl", "rnzaf": "rnzaf-lac"},
+    {"rnzn": "rnzn-ldh", "nza": "nza-cpl", "rnzaf": "rnzaf-cpl"},
+    {"rnzn": "rnzn-po", "nza": "nza-sgt", "rnzaf": "rnzaf-sgt"},
+    {"rnzn": "rnzn-cpo", "nza": "nza-ssgt", "rnzaf": "rnzaf-fs"},
+    {"rnzn": "rnzn-wo", "nza": "nza-wo1", "rnzaf": "rnzaf-wo"},
+    {"rnzn": "rnzn-ens", "nza": "nza-2lt", "rnzaf": "rnzaf-pltoff"},
+    {"rnzn": "rnzn-slt", "nza": "nza-lt", "rnzaf": "rnzaf-fgoff"},
+    {"rnzn": "rnzn-lt", "nza": "nza-capt", "rnzaf": "rnzaf-fltlt"},
+    {"rnzn": "rnzn-ltcdr", "nza": "nza-maj", "rnzaf": "rnzaf-sqnldr"},
+    {"rnzn": "rnzn-cdr", "nza": "nza-ltcol", "rnzaf": "rnzaf-wgcdr"},
+    {"rnzn": "rnzn-capt", "nza": "nza-col", "rnzaf": "rnzaf-gpcapt"},
+    {"rnzn": "rnzn-cdre", "nza": "nza-brig", "rnzaf": "rnzaf-aircdre"},
+    {"rnzn": "rnzn-radm", "nza": "nza-majgen", "rnzaf": "rnzaf-avm"},
+    {"rnzn": "rnzn-vadm", "nza": "nza-ltgen", "rnzaf": "rnzaf-am"}
+  ],
+  "words": {
+    "pile": "service pile",
+    "suit": "service",
+    "suits": "services",
+    "unit": "rank",
+    "top": "three-star officer",
+    "topReason": "nobody outranks them, so they need",
+    "bottom": "most junior rank in the deck",
+    "promote": "Promote"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "us",
+  "name": "United States",
+  "title": "United States Armed Forces",
+  "path": "/us",
+  "deckVersion": 1,
+  "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
+  "author": "Amhazing Pty Ltd",
+  "about": {"tagline": "US military rank solitaire", "lang": "en-US", "zone": "America/New_York", "authority": "the Department of Defense", "authorityFull": "the Department of Defense or the United States Armed Forces", "intro": "Insignia is solitaire played with United States military rank insignia. There are four suits, one for each service: the Army, the Marine Corps, the Navy and the Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star."},
+  "suits": [
+    {"id": "usarmy", "name": "United States Army", "short": "Army", "colour": "#c59b27", "board": "army", "boardFill": "#4a4232", "boardEdge": "#2c271c", "boardText": "US ARMY"},
+    {"id": "usmc", "name": "United States Marine Corps", "short": "Marines", "colour": "#a6192e", "board": "army", "boardFill": "#3a4a2e", "boardEdge": "#222c1a", "boardText": "US MARINES"},
+    {"id": "usn", "name": "United States Navy", "short": "Navy", "colour": "#1b2f6b", "board": "navy", "boardText": "US NAVY"},
+    {"id": "usaf", "name": "United States Air Force", "short": "Air Force", "colour": "#4a9bd4", "board": "air", "boardFill": "#2a3a6e", "boardEdge": "#18224a", "boardText": "US AIR FORCE"}
+  ],
+  "codeOrder": ["E-1", "E-2", "E-3", "E-4", "E-5", "E-6", "E-7", "E-8", "E-9", "W-1", "W-2", "W-3", "W-4", "W-5", "O-1", "O-2", "O-3", "O-4", "O-5", "O-6", "O-7", "O-8", "O-9", "O-10"],
+  "rows": [
+    {"usarmy": "usarmy-pv2", "usmc": "usmc-pfc", "usn": "usn-sa", "usaf": "usaf-amn"},
+    {"usarmy": "usarmy-pfc", "usmc": "usmc-lcpl", "usn": "usn-sn", "usaf": "usaf-a1c"},
+    {"usarmy": "usarmy-spc", "usmc": "usmc-cpl", "usn": "usn-po3", "usaf": "usaf-sra"},
+    {"usarmy": "usarmy-sgt", "usmc": "usmc-sgt", "usn": "usn-po2", "usaf": "usaf-ssgt"},
+    {"usarmy": "usarmy-ssg", "usmc": "usmc-ssgt", "usn": "usn-po1", "usaf": "usaf-tsgt"},
+    {"usarmy": "usarmy-sfc", "usmc": "usmc-gysgt", "usn": "usn-cpo", "usaf": "usaf-msgt"},
+    {"usarmy": "usarmy-msg", "usmc": "usmc-msgt", "usn": "usn-scpo", "usaf": "usaf-smsgt"},
+    {"usarmy": "usarmy-sgm", "usmc": "usmc-sgtmaj", "usn": "usn-mcpo", "usaf": "usaf-cmsgt"},
+    {"usarmy": "usarmy-2lt", "usmc": "usmc-2lt", "usn": "usn-ens", "usaf": "usaf-2lt"},
+    {"usarmy": "usarmy-1lt", "usmc": "usmc-1lt", "usn": "usn-ltjg", "usaf": "usaf-1lt"},
+    {"usarmy": "usarmy-capt", "usmc": "usmc-capt", "usn": "usn-lt", "usaf": "usaf-capt"},
+    {"usarmy": "usarmy-maj", "usmc": "usmc-maj", "usn": "usn-lcdr", "usaf": "usaf-maj"},
+    {"usarmy": "usarmy-ltcol", "usmc": "usmc-ltcol", "usn": "usn-cdr", "usaf": "usaf-ltcol"},
+    {"usarmy": "usarmy-col", "usmc": "usmc-col", "usn": "usn-capt", "usaf": "usaf-col"},
+    {"usarmy": "usarmy-bg", "usmc": "usmc-bg", "usn": "usn-rdml", "usaf": "usaf-bg"},
+    {"usarmy": "usarmy-mg", "usmc": "usmc-mg", "usn": "usn-radm", "usaf": "usaf-mg"},
+    {"usarmy": "usarmy-ltg", "usmc": "usmc-ltg", "usn": "usn-vadm", "usaf": "usaf-ltg"},
+    {"usarmy": "usarmy-gen", "usmc": "usmc-gen", "usn": "usn-adm", "usaf": "usaf-gen"}
+  ],
+  "words": {
+    "pile": "service pile",
+    "suit": "service",
+    "suits": "services",
+    "unit": "rank",
+    "top": "four-star officer",
+    "topReason": "nobody outranks them, so they need",
+    "bottom": "most junior rank in the deck",
+    "promote": "Promote"
+  }
+}
