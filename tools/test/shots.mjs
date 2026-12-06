@@ -354,7 +354,18 @@ try {
       const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
       const cols = await page.locator('.slot.column').count()
       check(ids.length + (await stockLeft()) === 52 && cols === 7 && ids.every((id) => /^card-\d+-[shdc]$/.test(id)), `${view.name}: Playing cards deals 52 ordinary cards in 7 columns (${ids.length} + stock)`)
-      check((await page.locator('.face-plain').count()) === 7 && (await page.locator('.face-plain .face-abbr, .face-plain svg').count()) === 0, `${view.name}: the faces are plain cards, no rank boards`)
+      check((await page.locator('.face-plain').count()) === 7 && (await page.locator('.face-plain .face-abbr, .face-plain svg:not(.plain-art, .plain-art svg)').count()) === 0, `${view.name}: the faces are plain cards, no rank boards`)
+      // Ace to 10 carry as many pips as their value; Jack, Queen and King a framed court figure.
+      const art = await page.locator('[data-card]').evaluateAll((els) =>
+        els
+          .filter((e) => e.querySelector('.plain-art'))
+          .map((e) => {
+            const v = Number(e.getAttribute('data-card').split('-')[1])
+            const svg = e.querySelector('.plain-art')
+            return { v, ok: v > 10 ? svg.querySelectorAll(':scope > g > rect').length === 1 : svg.querySelectorAll(':scope > g').length === v }
+          }),
+      )
+      check(art.length === 7 && art.every((a) => a.ok), `${view.name}: Playing cards show the traditional pips or a court figure (${art.map((a) => a.v + (a.ok ? '' : '!')).join(', ')})`)
       const label = await page.locator('[data-card]').last().getAttribute('aria-label')
       check(/^(Ace|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Jack|Queen|King) of (Spades|Hearts|Diamonds|Clubs)/.test(label), `${view.name}: cards are named as playing cards ("${label}")`)
       await shot('10-playing-cards')

@@ -24,6 +24,13 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+### Changed
+
+- **Playing cards look like playing cards** (Harry, 20261206). Ace to 10
+  carry the traditional pip layout for their value, the lower pips turned
+  as on a real card, and the Jack, Queen and King are double-ended court
+  figures in the traditional red, gold and blue. Our own simple drawings.
+
 ## [0.4.0] — 2026-12-06
 
 The first nation after Australia. Insignia now plays the United Kingdom at

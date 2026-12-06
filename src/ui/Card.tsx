@@ -4,6 +4,7 @@ import { nationDeck, PIP_INFO, PLAIN_FACES, type AnyCard, type PlainCard } from 
 import { nationOfService } from '../../shared/nations'
 import { SERVICE_INFO } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
+import { PlainArt } from './PlainArt'
 
 /**
  * How much of a face-up card shows when another card covers it, as a fraction
@@ -31,13 +32,12 @@ export function peekFraction(mode: LabelMode, pips = false, plain = false): numb
  */
 /**
  * An ordinary playing card: the value and suit in the index band (always
- * shown: there is no rank to read), and a large suit, or a court card's
- * letter over its suit, below it.
+ * shown: there is no rank to read), and below it the traditional pips for
+ * Ace to 10 or a court figure for Jack, Queen and King (PlainArt).
  */
 function PlainFace({ card, compact, covered }: { card: PlainCard; compact: boolean; covered: boolean }): ReactElement {
   const pip = PIP_INFO[card.pip]
   const face = PLAIN_FACES[card.value - 1]
-  const court = card.value > 10
   return (
     <div className={`face face-plain${compact ? ' is-compact' : ''}${covered ? ' is-covered' : ''}`} style={{ '--svc': pip.colour } as CSSProperties}>
       <div className="face-index" style={{ color: pip.colour }}>
@@ -46,9 +46,8 @@ function PlainFace({ card, compact, covered }: { card: PlainCard; compact: boole
           {pip.symbol}
         </span>
       </div>
-      <div className="plain-body" style={{ color: pip.colour }} aria-hidden>
-        {court && <span className="plain-court">{face}</span>}
-        <span className={court ? 'plain-pip is-small' : 'plain-pip'}>{pip.symbol}</span>
+      <div className="plain-body" aria-hidden>
+        <PlainArt value={card.value} pip={card.pip} colour={pip.colour} />
       </div>
     </div>
   )
