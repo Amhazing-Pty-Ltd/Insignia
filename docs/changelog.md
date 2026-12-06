@@ -24,6 +24,30 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+### Added
+
+- **The Chile deck, at `/cl`** (Harry, 20261206: "Go with your
+  recommendations"). Three suits: the Armada de Chile, the Ejército de Chile
+  and the Fuerza Aérea de Chile, eighteen ranks each, from Marinero 1°, Cabo
+  and Cabo to Almirante, General de Ejército and General del Aire. Every row
+  is a row of the statute's pay tables (DFL 1 of 1997, arts. 170 and 171).
+  The first deck in another language: names on the cards are Spanish, as the
+  services write them, with English glosses in the rank guide's notes; the
+  app's own words stay English. Harry's rulings: the Ace coded OR-2; the
+  Brigadier/Comodoro row kept and noted as a title; three OF-1 rows; the
+  Kings are the four-stars; no cadets; Spanish Wikipedia's abbreviations;
+  suit ids `ach`, `ech`, `fach`; the Army's NCO badges as grey sleeve
+  patches. Research and sources in `modules/cl/research.md`. Seven new
+  drawings: star over lace (Armada gold, FACh silver), the Guardiamarina's
+  star and buttons, chevron stacks for every NCO, and the Ejército's braid,
+  plaited and scalloped generals' boards. Three suits, so Chile deals at
+  Australia's sizes (5, 6 and 7 columns; 6, 7 and 8 for one service), with
+  its own leaderboards, ranked deal pool (`worker/deal-pool.cl.json`), first
+  deals, rank test and certificate. The rank guide's All ranks view names
+  every card a code spans (Chile's OF-1 is cards 8, 9 and 10; the UK's
+  OF-1 had said "not in the deck"). With three countries, the Country (New game) and Nation (Settings)
+  choices stack on a phone.
+
 ### Changed
 
 - **The byline is "military rank solitaire"** (Harry, 20261206), for every

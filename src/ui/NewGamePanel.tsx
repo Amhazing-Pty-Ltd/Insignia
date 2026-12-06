@@ -81,6 +81,8 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
         </Title>
         <SegmentedControl
           fullWidth
+          // Three countries with their flags do not fit across a phone: stack them.
+          orientation={NATIONS.length > 2 && narrow ? 'vertical' : 'horizontal'}
           aria-label="Country"
           value={nation}
           onChange={(v) => goToNation(v as Nation)}

@@ -305,6 +305,31 @@ short silver bars either side.
 The Army's NCO badges are sleeve patches on grey cloth; drawn on the
 `army` board with `boardFill` grey (`#80868f`), they read the same.
 
+## As drawn (6 December 2026)
+
+Our own simplified vectors in `src/insignia/` (plain fills, no `<style>`,
+no ids), checked by eye against S3 and S6 in `shots/cl-sheet-all-ranks.png`
+and `shots/cl-sheet-cards.png`. Where they knowingly differ from the
+references:
+
+- **`star-lace`**: Armada gold stripes with the star high on the board, as
+  S3; FACh silver stripes edged black with the star just above them, as S6.
+  The gold is the house navy gold, brighter than the Armada's champagne.
+- **`star-buttons`**: the buttons are plain gilt rings, no device.
+- **`chevron-stack`**: the Armada's anchor is the app's existing simplified
+  fouled anchor, smaller than S3's. The FACh's NCO badges sit on the plain
+  FACh board, not S6's round-topped patch. The Army's Suboficial Mayor is
+  three chevrons on the grey patch, without S6's red-edged strap.
+- **`braid-board`**: blue and red zigzags, as S6 draws them (no white
+  stroke), two orange cords looped over the top and one up the centre.
+- **`plaited-board`**: the plait is a run of overlapping white loops in
+  gold cord, two columns offset, under a big loop round a **plain** gilt
+  button (see Emblems); tricolour chevrons show between the loops.
+- **`scalloped-board`**: S6 draws the generals' board as a horizontal
+  patch; ours stands upright with the stars in a column, and the gold
+  border stops above the foot so the full board can print EJÉRCITO.
+- **`star-bars`**: a tab with a star and two short bars a side, as S6.
+
 ## Emblems (triage, not legal advice)
 
 - Chile's national symbols (the flag, the coat of arms with condor and

@@ -1,4 +1,5 @@
 import { Anchor, SegmentedControl, Stack, Text, Title } from '@mantine/core'
+import { useMediaQuery } from '@mantine/hooks'
 import type { ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import { LABEL_MODES, NATIONS, ORIENTATIONS, type LabelMode, type Nation, type Orientation } from '../../shared/schema'
@@ -14,6 +15,7 @@ function clock(seconds: number): string {
 export function SettingsPanel(): ReactElement {
   const { labelMode, orientation, nation } = useSettings()
   const stats = useStats()
+  const narrow = useMediaQuery('(max-width: 30em)') ?? false
   const modeHelp = LABEL_MODES.find((m) => m.value === labelMode)?.help
   const orientHelp = ORIENTATIONS.find((o) => o.value === orientation)?.help
   return (
@@ -24,6 +26,8 @@ export function SettingsPanel(): ReactElement {
         </Title>
         <SegmentedControl
           fullWidth
+          // Three nations with their flags do not fit across a phone: stack them.
+          orientation={NATIONS.length > 2 && narrow ? 'vertical' : 'horizontal'}
           aria-label="Nation"
           value={nation}
           onChange={(v) => setNation(v as Nation)}

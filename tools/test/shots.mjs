@@ -447,9 +447,82 @@ try {
     await ctx.close()
   }
 
+  // Chile's deck at its own address: three suits of eighteen, so it deals like
+  // Australia (five columns at Trained). Spanish names, accents and ordinals.
+  for (const view of VIEWS.slice(0, 2)) {
+    const ctx = await browser.newContext({ ...view, locale: 'es-CL', deviceScaleFactor: 1 })
+    await ctx.route('**/api/**', (route) =>
+      route.request().url().endsWith('/api/health')
+        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.3.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        : route.fulfill({ status: 404, json: { error: 'Not found' } }),
+    )
+    const page = await ctx.newPage()
+    const errors = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
+    await page.goto(`${BASE}/cl`)
+    await page.waitForSelector('[data-card]')
+    check(new URL(page.url()).pathname === '/cl', `cl ${view.name}: /cl stays on the Chilean deck`)
+    const onTable = await page.locator('[data-card]').count()
+    const inStock = Number((await page.getByRole('button', { name: /^Stock, \d+ cards/ }).getAttribute('aria-label')).match(/\d+/)[0])
+    const cols = await page.locator('.slot.column').count()
+    check(onTable + inStock === 54 && cols === 5, `cl ${view.name}: 54 cards dealt in 5 columns (${onTable} + ${inStock}, ${cols} columns)`)
+    const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+    check(ids.every((id) => /^(ach|ech|fach)-\d+$/.test(id)), `cl ${view.name}: every card is a Chilean rank (${ids.slice(0, 3).join(', ')}…)`)
+    check(
+      (await page.getByText('Ejército', { exact: true }).count()) > 0,
+      `cl ${view.name}: the service piles are named in Spanish (Armada, Ejército, FACh)`,
+    )
+    await page.screenshot({ path: `${OUT}/cl-${view.name}-1-deal.png` })
+    await menuItem(page, 'New game')
+    const dlg = page.getByRole('dialog', { name: 'New game' })
+    await dlg.waitFor()
+    await page.waitForTimeout(350)
+    const services = await dlg.getByRole('radiogroup', { name: 'Services' }).innerText()
+    check(/Tri-service/.test(services) && /Armada/.test(services) && /Ejército/.test(services) && /FACh/.test(services), `cl ${view.name}: the new game screen offers tri-service and each service alone (${services.replace(/\s+/g, ' ')})`)
+    // Each choice must show in full: inside the dialog, inside the control (which clips what overflows it), and not cut itself.
+    const fitsIn = (name) =>
+      dlg.getByRole('radiogroup', { name }).evaluate((el) => {
+        const panel = el.closest('.mantine-Modal-body')?.getBoundingClientRect() ?? el.getBoundingClientRect()
+        const box = el.getBoundingClientRect()
+        return el.scrollWidth <= el.clientWidth + 1 && [...el.querySelectorAll('label')].every((l) => {
+          const r = l.getBoundingClientRect()
+          return r.left >= Math.max(panel.left, box.left) - 1 && r.right <= Math.min(panel.right, box.right) + 1 && l.scrollWidth <= l.clientWidth + 1
+        })
+      })
+    check(await fitsIn('Services'), `cl ${view.name}: every Services choice shows in full inside the dialog`)
+    const countries = await dlg.getByRole('radiogroup', { name: 'Country' }).innerText()
+    check(/Chile/.test(countries), `cl ${view.name}: Chile is a Country choice (${countries.replace(/\s+/g, ' ')})`)
+    check(await fitsIn('Country'), `cl ${view.name}: every Country choice shows in full inside the dialog`)
+    const hint = await dlg.getByText(/on the way/).innerText()
+    check(!/Chile/.test(hint) && /New Zealand/.test(hint), `cl ${view.name}: Chile is no longer "on the way" (${hint})`)
+    await page.screenshot({ path: `${OUT}/cl-${view.name}-2-new-game.png` })
+    await page.keyboard.press('Escape')
+    await dlg.waitFor({ state: 'detached' })
+    await menuItem(page, 'Rank guide')
+    const guide = page.getByRole('dialog', { name: 'Rank guide' })
+    await guide.waitFor()
+    await page.waitForTimeout(350)
+    await page.getByText('All ranks', { exact: true }).click()
+    await page.waitForTimeout(150)
+    for (const name of ['Teniente 1°', 'Capitán de Navío', 'General de Ejército', 'Comandante de Escuadrilla', 'Alférez']) {
+      check((await guide.getByText(name, { exact: true }).count()) > 0, `cl ${view.name}: the rank guide writes "${name}" with its accent or ordinal`)
+    }
+    // Chile's three OF-1 rows: the All ranks row for OF-1 names cards 8, 9 and 10, not "not in the deck".
+    const of1 = guide.getByRole('region', { name: 'OF-1' })
+    check((await of1.locator('.guide-card').allInnerTexts()).join(' ') === '8 9 10' && (await of1.locator('.guide-out').count()) === 0, `cl ${view.name}: the OF-1 row carries cards 8, 9 and 10`)
+    await page.getByText('Cards', { exact: true }).click()
+    await page.waitForTimeout(150)
+    check(await guideRowsOnOneLine(page), `cl ${view.name}: every row of the rank guide's Cards view fits on one line (three suits)`)
+    await page.screenshot({ path: `${OUT}/cl-${view.name}-3-guide-cards.png` })
+    await page.keyboard.press('Escape')
+    check(errors.length === 0, `cl ${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
+    await ctx.close()
+  }
+
   // Tall captures of the rank guide for checking every insignia by eye, for each nation.
   // The modal scrolls inside the viewport, so make the viewport taller than the guide.
-  for (const nation of ['au', 'uk']) {
+  for (const nation of ['au', 'uk', 'cl']) {
   const tag = nation === 'au' ? '' : `${nation}-`
   const ctx = await browser.newContext({ viewport: { width: 1100, height: 9000 }, locale: 'en-AU', deviceScaleFactor: 2 })
   const page = await ctx.newPage()
