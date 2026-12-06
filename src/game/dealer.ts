@@ -91,6 +91,13 @@ export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
   'cl-one6': [[192277618, 'easy'], [683989887, 'hard'], [698439179, 'hard'], [754818787, 'medium'], [1552843949, 'easy'], [1743065595, 'medium']],
   'cl-one7': [[179783224, 'hard'], [947134557, 'hard'], [1022706685, 'easy'], [1341582415, 'medium'], [1403234829, 'medium'], [1781132225, 'easy']],
   'cl-one8': [[880750573, 'medium'], [958535889, 'hard'], [990776819, 'hard'], [1251627913, 'medium'], [1638376105, 'easy'], [2106812544, 'easy']],
+  // New Zealand's, taken from its ranked pool (worker/deal-pool.nz.json): two of each rating.
+  'nz-tri5': [[428044927, 'hard'], [682638901, 'medium'], [843781297, 'hard'], [1621880228, 'easy'], [1725009615, 'medium'], [1863102043, 'easy']],
+  'nz-tri6': [[137333921, 'hard'], [539869285, 'hard'], [1082283100, 'easy'], [1114647964, 'medium'], [1171242849, 'easy'], [1526748314, 'medium']],
+  'nz-tri7': [[257570453, 'easy'], [987323231, 'hard'], [1093777071, 'easy'], [1203051095, 'hard'], [1778517640, 'medium'], [1976039701, 'medium']],
+  'nz-one6': [[460749706, 'medium'], [773388420, 'easy'], [801321685, 'easy'], [840887161, 'medium'], [1271846672, 'hard'], [2143106610, 'hard']],
+  'nz-one7': [[10390331, 'easy'], [339132238, 'hard'], [993914711, 'medium'], [1626240322, 'hard'], [1667261611, 'medium'], [1923631749, 'easy']],
+  'nz-one8': [[51129107, 'hard'], [372965166, 'medium'], [888456735, 'easy'], [1200312709, 'medium'], [1769439297, 'easy'], [1988454096, 'hard']],
 }
 
 /**

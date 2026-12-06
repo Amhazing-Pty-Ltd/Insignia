@@ -26,6 +26,7 @@ import { pickWinnableDeal } from '../engine/solver'
 import DEAL_POOL from './deal-pool.json'
 import DEAL_POOL_UK from './deal-pool.uk.json'
 import DEAL_POOL_CL from './deal-pool.cl.json'
+import DEAL_POOL_NZ from './deal-pool.nz.json'
 import { dealFromPool, type DealPool } from './pool'
 import { STANDARD_RULES } from '../engine/types'
 import { LEVELS, explain, isLevel, levelInfo, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
@@ -44,7 +45,7 @@ const BOARD_SIZE = 50
 /** The deck each nation deals now. A ranked win counts only on its own deck's boards. */
 const DECKS: Record<Nation, number> = { au: nationDeck('au').version, uk: nationDeck('uk').version, cl: nationDeck('cl').version, nz: nationDeck('nz').version }
 /** Each nation's pool of proved ranked deals (worker/pool.ts). */
-const POOLS: Partial<Record<Nation, DealPool>> = { au: DEAL_POOL as unknown as DealPool, uk: DEAL_POOL_UK as unknown as DealPool, cl: DEAL_POOL_CL as unknown as DealPool }
+const POOLS: Partial<Record<Nation, DealPool>> = { au: DEAL_POOL as unknown as DealPool, uk: DEAL_POOL_UK as unknown as DealPool, cl: DEAL_POOL_CL as unknown as DealPool, nz: DEAL_POOL_NZ as unknown as DealPool }
 /** The only rules a ranked game is played under (engine STANDARD_RULES). */
 const RANKED_RULES = 'standard'
 /** The nation a request names, or Australia (the v0.1 app names none). */

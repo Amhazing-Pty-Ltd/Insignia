@@ -7,6 +7,7 @@ import { gameEngine } from '../src/game/engine'
 import DEAL_POOL from './deal-pool.json'
 import DEAL_POOL_UK from './deal-pool.uk.json'
 import DEAL_POOL_CL from './deal-pool.cl.json'
+import DEAL_POOL_NZ from './deal-pool.nz.json'
 import { POOL_SIZE, dealFromPool, poolKey, type DealPool } from './pool'
 
 const pool = DEAL_POOL as unknown as DealPool
@@ -116,6 +117,43 @@ describe('Chile\'s ranked deal pool', () => {
         const start = engine.newGame(seed, c)
         const r = solve(engine, start, undefined, { quickOnly: true })
         expect(r.outcome, `cl ${poolKey(play, c)} seed ${seed}`).toBe('won')
+        expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
+      }
+    }
+  })
+})
+
+describe('New Zealand\'s ranked deal pool', () => {
+  const nz = DEAL_POOL_NZ as unknown as DealPool
+  const nzSetups = [...rankedColumns('tri', 'nz').map((c) => ['tri', c] as const), ...rankedColumns('rnzn', 'nz').map((c) => ['rnzn', c] as const)]
+
+  it('is New Zealand\'s, proved on its current deck: rebuild with POOL_NATION=nz npm run pool:build', () => {
+    expect(nz.nation).toBe('nz')
+    expect(nz.deck).toBe(nationDeck('nz').version)
+  })
+
+  it('deals at Australia\'s sizes: three suits (of fifteen)', () => {
+    expect(nzSetups.map(([play, c]) => poolKey(play, c))).toEqual(['tri5', 'tri6', 'tri7', 'one6', 'one7', 'one8'])
+  })
+
+  it('the Army and the Air Force share the Navy\'s single-service pools (their decks shuffle alike)', () => {
+    for (const c of rankedColumns('rnzn', 'nz')) {
+      const [seed] = nz.pools[poolKey('rnzn', c)][0]
+      const deal = (play: 'rnzn' | 'nza' | 'rnzaf') => gameEngine(play, STANDARD_RULES, 'nz').newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
+      for (const play of ['nza', 'rnzaf'] as const) expect(deal(play), play).toEqual(deal('rnzn'))
+    }
+  })
+
+  it('holds a full pool for every New Zealand ranked setup, and a sample solves at its rating', () => {
+    for (const [play, c] of nzSetups) {
+      const list = nz.pools[poolKey(play, c)]
+      expect(list, poolKey(play, c)).toHaveLength(POOL_SIZE)
+      expect(new Set(list.map(([s]) => s)).size).toBe(POOL_SIZE)
+      const engine = gameEngine(play, STANDARD_RULES, 'nz')
+      for (const [seed, d] of list.slice(0, 2)) {
+        const start = engine.newGame(seed, c)
+        const r = solve(engine, start, undefined, { quickOnly: true })
+        expect(r.outcome, `nz ${poolKey(play, c)} seed ${seed}`).toBe('won')
         expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
       }
     }
