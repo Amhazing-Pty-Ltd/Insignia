@@ -16,7 +16,7 @@ import type { Action, GameState, Source, Target } from './types'
 type Engine = ReturnType<typeof createEngine>
 
 export interface SolveResult {
-  /** won: a winning line was found; lost: every line the search generates was tried and none wins (not a proof: it skips foundation-to-column moves and forces safe home moves); unknown: the budget ran out first. */
+  /** won: a winning line was found; lost: every legal line was tried and none wins (a proof); unknown: the budget ran out first. */
   outcome: 'won' | 'lost' | 'unknown'
   /** The winning line from the position given, when won. */
   path: Action[]
@@ -47,7 +47,21 @@ export function positionKeyer(engine: Engine): (s: GameState) => string {
   }
 }
 
-export function solve(engine: Engine, start: GameState, budget = DEFAULT_BUDGET): SolveResult {
+/**
+ * Two passes. The first searches only the moves that usually win, with the
+ * old shortcuts, and finds most wins fast. If it finds none, the second tries
+ * every legal move, so a "lost" from it is a proof. Each pass has the budget;
+ * `nodes` counts both, so a deal only the second pass wins rates hard.
+ */
+export function solve(engine: Engine, start: GameState, budget = DEFAULT_BUDGET, opts: { quickOnly?: boolean } = {}): SolveResult {
+  const quick = search(engine, start, budget, false)
+  // quickOnly: a fast yes or "don't know" (its lost is not a proof), for picking deals.
+  if (quick.outcome === 'won' || opts.quickOnly) return quick.outcome === 'lost' ? { ...quick, outcome: 'unknown' } : quick
+  const full = search(engine, start, budget, true)
+  return { ...full, nodes: quick.nodes + full.nodes }
+}
+
+function search(engine: Engine, start: GameState, budget: number, complete: boolean): SolveResult {
   const { deck, rules } = engine
   const SUIT = new Map(deck.suits.map((s) => [s.id, s]))
   const groupOf = (suit: string) => SUIT.get(suit)!.group ?? suit
@@ -96,6 +110,9 @@ export function solve(engine: Engine, start: GameState, budget = DEFAULT_BUDGET)
     const exposing: Move[] = []
     const fromWaste: Move[] = []
     const other: Move[] = []
+    // Moves that rarely help, tried last: they keep the search complete, so
+    // "lost" is a proof, without slowing the lines that usually win.
+    const last: Move[] = []
     const tops: ({ pile: 'waste' } | { pile: 'tableau'; col: number; index: number })[] = []
     if (s.waste.length) tops.push({ pile: 'waste' })
     s.tableau.forEach((p, col) => p.length && tops.push({ pile: 'tableau', col, index: p.length - 1 }))
@@ -103,8 +120,10 @@ export function solve(engine: Engine, start: GameState, budget = DEFAULT_BUDGET)
       const id = from.pile === 'waste' ? s.waste[s.waste.length - 1] : s.tableau[from.col][from.index].id
       if (!fitsHome(s, id)) continue
       const to: Target = { pile: 'foundation', service: INFO.get(id)!.suit }
-      // A safe move home is never wrong: make it the only choice.
-      if (safeHome(s, id)) return [{ from, to }]
+      // A safe move home is never wrong, so it is the only choice. From the
+      // waste that holds only when every stock card stays reachable (draw one,
+      // no redeal limit): otherwise taking it shifts which cards turn up.
+      if (safeHome(s, id) && (!complete || from.pile === 'tableau' || (rules.draw === 1 && rules.redeals === null))) return [{ from, to }]
       home.push({ from, to })
     }
     s.tableau.forEach((p, col) => {
@@ -120,44 +139,68 @@ export function solve(engine: Engine, start: GameState, budget = DEFAULT_BUDGET)
             // A whole column into an empty one changes nothing.
             else if (!intoEmpty) exposing.push({ from, to })
           } else {
-            // Splitting a run only helps if the card it uncovers can go home.
+            // Splitting a run usually helps only if the card it uncovers can go home.
             if (fitsHome(s, p[index - 1].id)) other.push({ from, to })
+            else if (complete) last.push({ from, to })
           }
         }
       }
     })
     if (s.waste.length) for (const col of columnsFor(s, s.waste[s.waste.length - 1], -1)) fromWaste.push({ from: { pile: 'waste' }, to: { pile: 'tableau', col } })
     const turn: Move[] = s.stock.length || (s.waste.length && (rules.redeals === null || s.passes < rules.redeals)) ? [null] : []
-    return [...home, ...exposing, ...fromWaste, ...turn, ...other]
+    // A card back down from its pile, to take one from the waste or a column
+    // on it. A safe card is never needed on the table, so it stays home.
+    if (complete) for (const x of deck.suits) {
+      const f = s.foundations[x.id]
+      if (!f.length) continue
+      const id = f[f.length - 1]
+      if (safeHome(s, id)) continue
+      for (const col of columnsFor(s, id, -1)) last.push({ from: { pile: 'foundation', service: x.id }, to: { pile: 'tableau', col } })
+    }
+    return [...home, ...exposing, ...fromWaste, ...turn, ...other, ...last]
   }
 
+  // Depth first with an explicit stack: a line can run thousands of moves
+  // deep, more than the call stack allows.
+  type Frame = { state: GameState; options: Move[]; next: number }
   const path: Action[] = []
+  const stack: Frame[] = []
 
-  function search(s: GameState): boolean {
-    if (engine.isWon(s)) return true
-    if (nodes >= budget) {
-      exhausted = false
-      return false
-    }
-    const k = key(s)
+  /** Enter a position: false if it is already seen. */
+  function enter(state: GameState): boolean {
+    const k = key(state)
     if (seen.has(k)) return false
     seen.add(k)
     nodes++
-    for (const m of moves(s)) {
-      const next = m ? engine.move(s, m.from, m.to) : engine.draw(s)
+    stack.push({ state, options: moves(state), next: 0 })
+    return true
+  }
+
+  function run(start: GameState): boolean {
+    if (engine.isWon(start)) return true
+    enter(start)
+    while (stack.length) {
+      const top = stack[stack.length - 1]
+      if (top.next >= top.options.length) {
+        stack.pop()
+        path.pop()
+        continue
+      }
+      const m = top.options[top.next++]
+      const next = m ? engine.move(top.state, m.from, m.to) : engine.draw(top.state)
       if (!next) continue
       path.push(m ? { t: 'm', from: m.from, to: m.to } : { t: 'd' })
-      if (search(next)) return true
-      path.pop()
+      if (engine.isWon(next)) return true
       if (nodes >= budget) {
         exhausted = false
         return false
       }
+      if (!enter(next)) path.pop()
     }
     return false
   }
 
-  const won = search(start)
+  const won = run(start)
   return { outcome: won ? 'won' : exhausted ? 'lost' : 'unknown', path: won ? path : [], nodes }
 }
 
@@ -203,7 +246,8 @@ export function pickWinnableDeal(
     if (n > 1 && opts.until?.()) return { seed, outcome: 'unknown', difficulty: null, tries: n - 1 }
     seed = nextSeed()
     const start = engine.newGame(seed, columns)
-    const r = solve(engine, start, opts.budget)
+    // The quick pass only: a seed it cannot prove is skipped, not searched in full.
+    const r = solve(engine, start, opts.budget, { quickOnly: true })
     if (r.outcome === 'won') return { seed, outcome: 'won', difficulty: rateDeal(greedyWins(engine, start), r.nodes), tries: n }
   }
   return { seed, outcome: 'unknown', difficulty: null, tries }
