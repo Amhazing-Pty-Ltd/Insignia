@@ -110,6 +110,14 @@ function Outline({ service, spec, p }: { service: Service; spec: InsigniaSpec; p
   return <rect x={3} y={3} width={94} height={245} rx={4} fill={p.fill} stroke={p.edge} strokeWidth={3} />
 }
 
+/**
+ * The board name's font size: 15 for a short name (AUSTRALIA fits), smaller
+ * for a longer one so it fits across the board. A capital in this face and
+ * spacing runs up to about 0.71 em, measured in Chromium: NEW ZEALAND at 15
+ * was 116 units wide and ROYAL MARINES at 12 was 106, both cut off.
+ */
+const nameSize = (text: string): number => (text.length <= 9 ? 15 : Math.floor((92 / (text.length * 0.72)) * 10) / 10)
+
 function NationName({ p, text }: { p: Palette; text: string }): ReactElement {
   // In the strip variant the whole board is rotated, so the word reads along it.
   return (
@@ -119,7 +127,7 @@ function NationName({ p, text }: { p: Palette; text: string }): ReactElement {
       textAnchor="middle"
       fontFamily="'Arial Narrow', Arial, sans-serif"
       fontWeight={700}
-      fontSize={text.length > 11 ? 12 : 15}
+      fontSize={nameSize(text)}
       letterSpacing={0.5}
       fill={p.text}
       stroke={p.fill === BOARD.navyBoard.fill ? '#111' : 'none'}

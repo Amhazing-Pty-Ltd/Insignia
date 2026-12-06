@@ -342,8 +342,8 @@ export function Star5({ cx, cy, r, fill, stroke, facets }: { cx: number; cy: num
 export function NzArms({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
   const s = w / 100
   const zealandia = mono ? colour : '#f4f1ea'
-  const warrior = mono ? colour : '#9a6a3a'
-  const staff = mono ? colour : GOLD_DARK
+  const warrior = mono ? colour : '#c98a4b'
+  const staff = mono ? colour : GOLD
   const scroll = mono ? colour : GOLD
   return (
     <g transform={`translate(${cx - 50 * s} ${cy - 46 * s}) scale(${s})`}>

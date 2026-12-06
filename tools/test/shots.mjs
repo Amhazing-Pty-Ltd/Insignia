@@ -495,7 +495,7 @@ try {
     check(/Chile/.test(countries), `cl ${view.name}: Chile is a Country choice (${countries.replace(/\s+/g, ' ')})`)
     check(await fitsIn('Country'), `cl ${view.name}: every Country choice shows in full inside the dialog`)
     const hint = await dlg.getByText(/on the way/).innerText()
-    check(!/Chile/.test(hint) && /New Zealand/.test(hint), `cl ${view.name}: Chile is no longer "on the way" (${hint})`)
+    check(!/Chile/.test(hint) && /Canada/.test(hint), `cl ${view.name}: Chile is no longer "on the way" (${hint})`)
     await page.screenshot({ path: `${OUT}/cl-${view.name}-2-new-game.png` })
     await page.keyboard.press('Escape')
     await dlg.waitFor({ state: 'detached' })
@@ -520,9 +520,97 @@ try {
     await ctx.close()
   }
 
+  // New Zealand's deck at its own address: three suits of fifteen (45 cards),
+  // so it deals like Australia; the Kings are three-star, the crowns St Edward's.
+  for (const view of VIEWS.slice(0, 2)) {
+    const ctx = await browser.newContext({ ...view, locale: 'en-NZ', deviceScaleFactor: 1 })
+    await ctx.route('**/api/**', (route) =>
+      route.request().url().endsWith('/api/health')
+        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.3.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        : route.fulfill({ status: 404, json: { error: 'Not found' } }),
+    )
+    const page = await ctx.newPage()
+    const errors = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
+    await page.goto(`${BASE}/nz`)
+    await page.waitForSelector('[data-card]')
+    check(new URL(page.url()).pathname === '/nz', `nz ${view.name}: /nz stays on the New Zealand deck`)
+    const onTable = await page.locator('[data-card]').count()
+    const inStock = Number((await page.getByRole('button', { name: /^Stock, \d+ cards/ }).getAttribute('aria-label')).match(/\d+/)[0])
+    const cols = await page.locator('.slot.column').count()
+    check(onTable + inStock === 45 && cols === 5, `nz ${view.name}: 45 cards dealt in 5 columns (${onTable} + ${inStock}, ${cols} columns)`)
+    const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+    check(ids.every((id) => /^(rnzn|nza|rnzaf)-\d+$/.test(id)), `nz ${view.name}: every card is a New Zealand rank (${ids.slice(0, 3).join(', ')}…)`)
+    const values = ids.map((id) => Number(id.split('-').pop()))
+    check(values.every((v) => v >= 1 && v <= 15), `nz ${view.name}: card values run 1 to 15`)
+    await page.screenshot({ path: `${OUT}/nz-${view.name}-1-deal.png` })
+    await menuItem(page, 'New game')
+    const dlg = page.getByRole('dialog', { name: 'New game' })
+    await dlg.waitFor()
+    await page.waitForTimeout(350)
+    const services = await dlg.getByRole('radiogroup', { name: 'Services' }).innerText()
+    check(/Tri-service/.test(services) && /Navy/.test(services) && /Army/.test(services) && /Air Force/.test(services), `nz ${view.name}: the new game screen offers tri-service and each service alone (${services.replace(/\s+/g, ' ')})`)
+    const fitsIn = (name) =>
+      dlg.getByRole('radiogroup', { name }).evaluate((el) => {
+        const panel = el.closest('.mantine-Modal-body')?.getBoundingClientRect() ?? el.getBoundingClientRect()
+        const box = el.getBoundingClientRect()
+        return el.scrollWidth <= el.clientWidth + 1 && [...el.querySelectorAll('label')].every((l) => {
+          const r = l.getBoundingClientRect()
+          return r.left >= Math.max(panel.left, box.left) - 1 && r.right <= Math.min(panel.right, box.right) + 1 && l.scrollWidth <= l.clientWidth + 1
+        })
+      })
+    const countries = await dlg.getByRole('radiogroup', { name: 'Country' }).innerText()
+    check(/New Zealand/.test(countries), `nz ${view.name}: New Zealand is a Country choice (${countries.replace(/\s+/g, ' ')})`)
+    check(await fitsIn('Country'), `nz ${view.name}: every Country choice shows in full inside the dialog (four countries)`)
+    const hint = await dlg.getByText(/on the way/).innerText()
+    check(!/New Zealand/.test(hint) && /Canada/.test(hint), `nz ${view.name}: New Zealand is no longer "on the way" (${hint})`)
+    check(/Only a three-star officer fills an empty column/.test(await dlg.getByRole('radio', { name: 'Trained', exact: true }).innerText()), `nz ${view.name}: Trained's help says a three-star officer fills an empty column`)
+    await page.screenshot({ path: `${OUT}/nz-${view.name}-2-new-game.png` })
+    await dlg.getByRole('radio', { name: 'Custom', exact: true }).click()
+    await page.waitForTimeout(250)
+    const empty = await dlg.getByRole('radiogroup', { name: 'An empty column takes' }).innerText()
+    check(/A three-star only/.test(empty) && !/four-star/.test(empty), `nz ${view.name}: Custom offers "A three-star only" (${empty.replace(/\s+/g, ' ')})`)
+    await page.keyboard.press('Escape')
+    await dlg.waitFor({ state: 'detached' })
+    await menuItem(page, 'How to play')
+    const help = page.getByRole('dialog', { name: 'How to play' })
+    await help.waitFor()
+    const helpText = await help.innerText()
+    check(/Only a three-star officer \(Vice Admiral, Lieutenant General, Air Marshal\)/.test(helpText) && !/four-star|Air Chief Marshal/.test(helpText), `nz ${view.name}: How to play names the three-star Kings`)
+    await page.keyboard.press('Escape')
+    await help.waitFor({ state: 'detached' })
+    await menuItem(page, 'Rank guide')
+    const guide = page.getByRole('dialog', { name: 'Rank guide' })
+    await guide.waitFor()
+    await page.waitForTimeout(350)
+    check(/King \(three-star\)/.test(await guide.innerText()), `nz ${view.name}: the rank guide calls the King three-star`)
+    await page.getByText('All ranks', { exact: true }).click()
+    await page.waitForTimeout(150)
+    for (const name of ['Leading Aviator Classification', 'Warrant Officer Class One', 'Air Vice Marshal', 'Ensign']) {
+      check((await guide.getByText(name, { exact: true }).count()) > 0, `nz ${view.name}: the rank guide lists "${name}"`)
+    }
+    const of1 = guide.getByRole('region', { name: 'OF-1' })
+    check((await of1.locator('.guide-card').allInnerTexts()).join(' ') === '7 8' && (await of1.locator('.guide-out').count()) === 0, `nz ${view.name}: the OF-1 row carries cards 7 and 8`)
+    check((await guide.getByRole('region', { name: 'OR-8' }).locator('.guide-out').count()) === 1, `nz ${view.name}: OR-8 (Warrant Officer Class Two) is "not in the deck"`)
+    // Every crown is the St Edward's: its arches dip to the orb.
+    const crowns = await guide.locator('path').evaluateAll((els) => ({
+      edward: els.filter((e) => e.getAttribute('d')?.startsWith('M12,68 Q12,28 31,27')).length,
+      tudor: els.filter((e) => e.getAttribute('d') === 'M12,68 Q12,24 50,24 Q88,24 88,68').length,
+    }))
+    check(crowns.edward > 0 && crowns.tudor === 0, `nz ${view.name}: every crown in the guide is the St Edward's (${crowns.edward} St Edward's, ${crowns.tudor} Tudor)`)
+    await page.getByText('Cards', { exact: true }).click()
+    await page.waitForTimeout(150)
+    check(await guideRowsOnOneLine(page), `nz ${view.name}: every row of the rank guide's Cards view fits on one line (three suits)`)
+    await page.screenshot({ path: `${OUT}/nz-${view.name}-3-guide-cards.png` })
+    await page.keyboard.press('Escape')
+    check(errors.length === 0, `nz ${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
+    await ctx.close()
+  }
+
   // Small phones (360 px, a common Android width): every New game choice shows
   // in full for every nation, and How to play names the nation's own ranks.
-  for (const nation of ['au', 'uk', 'cl']) {
+  for (const nation of ['au', 'uk', 'cl', 'nz']) {
     const ctx = await browser.newContext({ viewport: { width: 360, height: 780 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 })
     await ctx.route('**/api/**', (route) =>
       route.request().url().endsWith('/api/health')
@@ -553,15 +641,15 @@ try {
     const howto = page.getByRole('dialog', { name: 'How to play' })
     await howto.waitFor()
     const text = await howto.innerText()
-    const own = { au: /A Navy Lieutenant can sit on an Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander\./, uk: /Royal Marines|Marines Major/, cl: /Armada Teniente 1° can sit on an Ejército Mayor/ }[nation]
-    const kings = { au: /\(Admiral, General, Air Chief Marshal\)/, uk: /\(Admiral, General, Air Chief Marshal\)/, cl: /\(Almirante, General de Ejército, General del Aire\)/ }[nation]
-    check(own.test(text) && kings.test(text) && (nation !== 'cl' || !/Squadron Leader|Air Chief Marshal/.test(text)), `${nation}: How to play names the nation's own ranks`)
+    const own = { au: /A Navy Lieutenant can sit on an Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander\./, uk: /Royal Marines|Marines Major/, cl: /Armada Teniente 1° can sit on an Ejército Mayor/, nz: /A Navy Lieutenant can sit on an Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander\./ }[nation]
+    const kings = { au: /\(Admiral, General, Air Chief Marshal\)/, uk: /\(Admiral, General, Air Chief Marshal\)/, cl: /\(Almirante, General de Ejército, General del Aire\)/, nz: /Only a three-star officer \(Vice Admiral, Lieutenant General, Air Marshal\)/ }[nation]
+    check(own.test(text) && kings.test(text) && (nation !== 'cl' || !/Squadron Leader|Air Chief Marshal/.test(text)) && (nation !== 'nz' || !/four-star|Air Chief Marshal/.test(text)), `${nation}: How to play names the nation's own ranks`)
     await ctx.close()
   }
 
   // Tall captures of the rank guide for checking every insignia by eye, for each nation.
   // The modal scrolls inside the viewport, so make the viewport taller than the guide.
-  for (const nation of ['au', 'uk', 'cl']) {
+  for (const nation of ['au', 'uk', 'cl', 'nz']) {
   const tag = nation === 'au' ? '' : `${nation}-`
   const ctx = await browser.newContext({ viewport: { width: 1100, height: 9000 }, locale: 'en-AU', deviceScaleFactor: 2 })
   const page = await ctx.newPage()
@@ -573,6 +661,11 @@ try {
   for (const view of ['All ranks', 'Cards']) {
     await page.getByText(view, { exact: true }).click()
     await page.waitForTimeout(400)
+    if (view === 'All ranks') {
+      // The name at the foot of each full board ("NEW ZEALAND") fits across it (board space is 100 wide, the cloth 94).
+      const wide = await page.locator('.guide svg[viewBox="0 0 100 250"] text').evaluateAll((ts) => [...new Set(ts.filter((t) => t.getComputedTextLength() > 92).map((t) => `${t.textContent} ${t.getComputedTextLength().toFixed(1)}`))])
+      check(wide.length === 0, `${nation} every board's name fits across its board${wide.length ? `: ${wide.join(', ')} too wide` : ''}`)
+    }
     const body = page.locator('.guide')
     await body.screenshot({ path: `${OUT}/${tag}sheet-${view.toLowerCase().replace(/\s+/g, '-')}.png` })
   }
