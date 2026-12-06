@@ -24,6 +24,29 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+### Changed
+
+- **Ranked deals come from a pool proved ahead of time** (Harry, 20261206).
+  `worker/deal-pool.json` holds 1,000 winnable deals for each ranked setup
+  (tri-service at 5 to 7 columns, one service at 6 to 8, the three services
+  sharing a pool), each with its rating, built by `npm run pool:build`. The
+  server picks one at random and runs no solver, so a ranked deal is
+  instant and costs no server CPU. The server still chooses the deal, times
+  it and replays the win. A pool built on another deck is ignored and the
+  solver picks live, as before. Rebuild the pool after any deck change; a
+  test fails until you do.
+
+### Fixed
+
+- **The solver's "lost" is now a proof.** It searches in two passes: the
+  old quick search first (so every deal, rating and first deal it proved
+  before is unchanged), then, if that finds nothing, every legal move,
+  including cards back down from their pile and safe cards left in the
+  waste under draw three. On toy decks an exhaustive check finds no deal it
+  calls lost that can be won (8 before). Hints prove more lines: 46 of 80
+  tri-service 7-column deals against 31. The search no longer recurses, so
+  long lines cannot overflow the stack.
+
 ## [0.3.0] — 2026-12-06
 
 The first cut. v0.1.0 was the starting number (20261205) and was never

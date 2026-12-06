@@ -72,7 +72,8 @@ MergeableStore so it can be added without a data migration).
 | `src/insignia/` | SVG insignia renderer (`Board`, full and sideways strip) |
 | `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
 | `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`, ranked play) and `gameEngine(play, rules)` for any setup |
-| `engine/solver.ts` | the solver: proves a deal winnable, rates it easy/medium/hard, finds the winning line hints follow |
+| `engine/solver.ts` | the solver: proves a deal winnable, rates it easy/medium/hard, finds the winning line hints follow; a quick pass, then a complete one, so "lost" is a proof |
+| `worker/pool.ts`, `worker/deal-pool.json` | ranked deals proved ahead of time (1,000 a setup); `npm run pool:build` (`tools/deal-pool/build.ts`) after any deck or solver change, or `worker/pool.test.ts` fails |
 | `src/game/dealer.ts`, `solver.worker.ts` | winnable deals and solver hints in a Web Worker; `FIRST_DEALS`, the proved first deals |
 | `src/game/golden.test.ts` | the determinism gate: 20 recorded AU games must play out byte-identically |
 | `src/game/useGame.ts` | game controller hook: undo, selection, timer, saving |
