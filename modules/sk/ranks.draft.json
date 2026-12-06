@@ -1,0 +1,519 @@
+{
+ "nation": "SK",
+ "id": "sk",
+ "name": "Slovakia",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Slovakia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Slovakia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.vhu.sk/oznacenie-vojenskych-hodnosti-prislusnikov-ozbrojenych-sil-slovenskej-republiky-od-112016/",
+     "title": "Označenie vojenských hodností príslušníkov Ozbrojených síl Slovenskej republiky od 1.1.2016"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General officer",
+     "link": "General officer",
+     "images": [
+      "Army-SVK-OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Army-SVK-OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor",
+     "link": "Generalmajor",
+     "images": [
+      "Army-SVK-OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Army-SVK-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Plukovník",
+     "link": "Plukovník",
+     "images": [
+      "Army-SVK-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Podplukovník",
+     "link": "Podplukovník",
+     "images": [
+      "Army-SVK-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Army-SVK-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Army-SVK-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Nadporuchik",
+     "link": "Nadporuchik",
+     "images": [
+      "Army-SVK-OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Poruchik",
+     "link": "Poruchik",
+     "images": [
+      "Army-SVK-OF-01b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Slovakia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Slovakia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.vhu.sk/oznacenie-vojenskych-hodnosti-prislusnikov-ozbrojenych-sil-slovenskej-republiky-od-112016/",
+     "title": "Označenie vojenských hodností príslušníkov Ozbrojených síl Slovenskej republiky od 1.1.2016"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Štábny nadrotmajster",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-08a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Nadrotmajster",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-08b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Rittmeister",
+     "link": "Rittmeister",
+     "images": [
+      "Army-SVK-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Rotný",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Čatár",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Desiatnik",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Slobodník",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Vojak 2. stupňa",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Vojak 1. stupňa",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Slovakia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Slovakia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Slovakia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Slovakia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Slovakia",
+     "link": "Military of Slovakia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Slovakia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Slovakia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.vhu.sk/oznacenie-vojenskych-hodnosti-prislusnikov-ozbrojenych-sil-slovenskej-republiky-od-112016/",
+     "title": "Označenie vojenských hodností príslušníkov Ozbrojených síl Slovenskej republiky od 1.1.2016"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Generál",
+     "link": null,
+     "images": [
+      "SVK-Air Force-OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generál&shy;poručík",
+     "link": null,
+     "images": [
+      "SVK-Air Force-OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generálmajor",
+     "link": null,
+     "images": [
+      "SVK-Air Force-OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigádny generál",
+     "link": null,
+     "images": [
+      "SVK-Air Force-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Plukovník",
+     "link": "Plukovník",
+     "images": [
+      "SVK-Air Force-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Podplukovník",
+     "link": "Podplukovník",
+     "images": [
+      "SVK-Air Force-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "SVK-Air Force-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapitán",
+     "link": null,
+     "images": [
+      "SVK-Air Force-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Nadporuchik",
+     "link": "Nadporuchik",
+     "images": [
+      "SVK-Air Force-OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Poruchik",
+     "link": "Poruchik",
+     "images": [
+      "SVK-Air Force-OF-01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Slovakia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Slovakia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.vhu.sk/oznacenie-vojenskych-hodnosti-prislusnikov-ozbrojenych-sil-slovenskej-republiky-od-112016/",
+     "title": "Označenie vojenských hodností príslušníkov Ozbrojených síl Slovenskej republiky od 1.1.2016"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Štábny nadrotmajster",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-08a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Nadrotmajster",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-08b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Rittmeister",
+     "link": "Rittmeister",
+     "images": [
+      "Army-SVK-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Rotný",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Čatár",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Desiatnik",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Slobodník",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Vojak 2. stupňa",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Vojak 1. stupňa",
+     "link": null,
+     "images": [
+      "Army-SVK-OR-01a.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

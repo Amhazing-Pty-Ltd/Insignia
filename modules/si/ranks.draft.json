@@ -1,0 +1,768 @@
+{
+ "nation": "SI",
+ "id": "si",
+ "name": "Slovenia",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Slovenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Slovenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.slovenskavojska.si/o-vojski/cini-in-razredi/",
+     "title": "Čini in razredi"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General officer",
+     "link": "General officer",
+     "images": [
+      "21-Slovenian Army-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "20-Slovenian Army-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generalmajor",
+     "link": "Generalmajor",
+     "images": [
+      "19-Slovenian Army-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "18-Slovenian Army-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "17-Slovenian Army-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "16-Slovenian Army-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "15-Slovenian Army-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Sotnik",
+     "link": "Sotnik",
+     "images": [
+      "14-Slovenian Army-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "13-Slovenian Army-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "12-Slovenian Army-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Slovenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Slovenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.slovenskavojska.si/o-vojski/cini-in-razredi/",
+     "title": "Čini in razredi"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Višji štabni praporščak",
+     "link": null,
+     "images": [
+      "11-Slovenian Army-SMAF.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Štabni praporščak",
+     "link": null,
+     "images": [
+      "10-Slovenian Army-CSM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Višji praporščak",
+     "link": null,
+     "images": [
+      "09-Slovenian Army-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Praporščak",
+     "link": null,
+     "images": [
+      "08-Slovenian Army-FSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Višji štabni vodnik",
+     "link": null,
+     "images": [
+      "07-Slovenian Army-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Štabni vodnik",
+     "link": null,
+     "images": [
+      "06-Slovenian Army-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Višji vodnik",
+     "link": null,
+     "images": [
+      "05-Slovenian Army-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vodnik",
+     "link": null,
+     "images": [
+      "04-Slovenian Army-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naddesetnik",
+     "link": null,
+     "images": [
+      "03-Slovenian Army-MCP.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Desetnik",
+     "link": null,
+     "images": [
+      "02-Slovenian Army-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Poddesetnik",
+     "link": null,
+     "images": [
+      "01-Slovenian Army-LCP.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Vojak",
+     "link": null,
+     "images": [
+      "00-Slovenian Army-PVT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Slovenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Slovenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.slovenskavojska.si/o-vojski/cini-in-razredi/",
+     "title": "Čini in razredi"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "Generic-Navy-13.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#Ship-of-the-line captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Slovenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Slovenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.slovenskavojska.si/o-vojski/cini-in-razredi/",
+     "title": "Čini in razredi"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Višji štabni praporščak",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-9c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Štabni praporščak",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Višji praporščak",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Praporščak",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Višji štabni vodnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Štabni vodnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Višji vodnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vodnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naddesetnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Desetnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Poddesetnik",
+     "link": null,
+     "images": [
+      "Slovenia-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Vojak",
+     "link": null,
+     "images": [
+      "Generic-Navy sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Slovenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Slovenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.slovenskavojska.si/o-vojski/cini-in-razredi/",
+     "title": "Čini in razredi"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "21-Slovenian Air Force-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "20-Slovenian Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generalmajor",
+     "link": "Generalmajor",
+     "images": [
+      "19-Slovenian Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "18-Slovenian Air Force-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "17-Slovenian Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "16-Slovenian Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "15-Slovenian Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Sotnik",
+     "link": "Sotnik",
+     "images": [
+      "14-Slovenian Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "13-Slovenian Air Force-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "12-Slovenian Air Force-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Slovenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Slovenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.slovenskavojska.si/o-vojski/cini-in-razredi/",
+     "title": "Čini in razredi"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Višji štabni praporščak",
+     "link": null,
+     "images": [
+      "11-Slovenian Air Force-SMAF.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Štabni praporščak",
+     "link": null,
+     "images": [
+      "10-Slovenian Air Force-CSM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Višji praporščak",
+     "link": null,
+     "images": [
+      "09-Slovenian Air Force-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Praporščak",
+     "link": null,
+     "images": [
+      "08-Slovenian Air Force-FSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Višji štabni vodnik",
+     "link": null,
+     "images": [
+      "07-Slovenian Air Force-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Štabni vodnik",
+     "link": null,
+     "images": [
+      "06-Slovenian Air Force-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Višji vodnik",
+     "link": null,
+     "images": [
+      "05-Slovenian Air Force-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vodnik",
+     "link": null,
+     "images": [
+      "04-Slovenian Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naddesetnik",
+     "link": null,
+     "images": [
+      "03-Slovenian Air Force-MCP.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Desetnik",
+     "link": null,
+     "images": [
+      "02-Slovenian Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Poddesetnik",
+     "link": null,
+     "images": [
+      "01-Slovenian Air Force-LCP.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Vojak",
+     "link": null,
+     "images": [
+      "00-Slovenian Air Force-PVT.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

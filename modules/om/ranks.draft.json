@@ -1,0 +1,983 @@
+{
+ "nation": "OM",
+ "id": "om",
+ "name": "Oman",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Oman",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Oman",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.gov.om/AppAssets/assets/img/Ranks.png",
+     "title": "The Military Ranks and Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "18.RAO-FM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "17.RAO-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "16.RAO-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "15.RAO-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "14.RAO-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "13.RAO-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "12.RAO-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "11.RAO-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "10.RAO-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "09.RAO-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "08.RAO-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Oman",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Oman",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.gov.om/AppAssets/assets/img/Ranks.png",
+     "title": "The Military Ranks and Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وکیل کتیبة / Wakil katiba",
+     "link": null,
+     "images": [
+      "07.RAO-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وکیل / Wakil",
+     "link": null,
+     "images": [
+      "06.RAO-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقیب اول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "05.RAO-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03.RAO-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عریف / Earif",
+     "link": null,
+     "images": [
+      "02.RAO-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "نائب عریف / Nayib earif",
+     "link": null,
+     "images": [
+      "01.RAO-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Royal Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Oman (Royal Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Oman_(Royal_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "13.RAO-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "12.RAO-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "11.RAO-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "10.RAO-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "09.RAO-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "08.RAO-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Royal Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Oman (Royal Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Oman_(Royal_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وکیل کتیبة / Wakil katiba",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وکیل / Wakil",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقیب اول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03.RAO-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عریف / Earif",
+     "link": null,
+     "images": [
+      "02.RAO-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "نائب عریف / Nayib earif",
+     "link": null,
+     "images": [
+      "01.RAO-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(SSF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Oman (SSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Oman_(SSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(SSF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Oman (SSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Oman_(SSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وکیل کتیبة / Wakil katiba",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وکیل / Wakil",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقیب اول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عریف / Earif",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "نائب عریف / Nayib earif",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Oman",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Oman",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.gov.om/AppAssets/assets/img/Ranks.png",
+     "title": "The Military Ranks and Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "18.RNO-FADM (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "17.RNO-ADM (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "16.RNO-VADM (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "15.RNO-RADM (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "Oman-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "Oman-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Oman-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "Oman-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "Oman-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "Oman-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "Oman-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Oman",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Oman",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.gov.om/AppAssets/assets/img/Ranks.png",
+     "title": "The Military Ranks and Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "06.RAO-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "05.RAO-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "04.RNO-CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "03.RNO-PO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "02.RNO-LSM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "نائب عريف / Nayib earif",
+     "link": null,
+     "images": [
+      "01.RNO-ASM.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Oman",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Oman",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.gov.om/AppAssets/assets/img/Ranks.png",
+     "title": "The Military Ranks and Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "18.RAFO-FM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "17.RAFO-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "16.RAFO-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "15.RAFO-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "14.RAFO-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "13.RAFO-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "12.RAFO-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "11.RAFO-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "10.RAFO-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "09.RAFO-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "08.RAFO-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Oman",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Oman",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.gov.om/AppAssets/assets/img/Ranks.png",
+     "title": "The Military Ranks and Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وکیل کتیبة / Wakil katiba",
+     "link": null,
+     "images": [
+      "07.RAFO-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وکیل / Wakil",
+     "link": null,
+     "images": [
+      "06.RAFO-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقیب اول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "05.RAFO-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03.RAFO-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عریف / Earif",
+     "link": null,
+     "images": [
+      "02.RAFO-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "نائب عریف / Nayib earif",
+     "link": null,
+     "images": [
+      "01.RAFO-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

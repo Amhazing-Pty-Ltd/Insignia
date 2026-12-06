@@ -1,0 +1,892 @@
+{
+ "nation": "MX",
+ "id": "mx",
+ "name": "Mexico",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Mexico",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Mexico",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.sedena.gob.mx/pdf/MGUDEFAM_2019.pdf",
+     "title": "Manual gráfico para el uso de Uniformes, Divisas y Equipo del Ejército y F.A.M."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Secretariat of National Defense (Mexico)",
+     "link": "Secretariat of National Defense (Mexico)",
+     "images": [
+      "Mexico army OF9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Mexico army OF8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Brigadier general#Mexico",
+     "link": "Brigadier general",
+     "images": [
+      "Mexico army OF7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general#Mexico",
+     "link": "Brigadier general",
+     "images": [
+      "Mexico army OF6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Mexico army OF5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Mexico army OF4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Mexico army OF3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Senior captain",
+     "link": "Senior captain",
+     "images": [
+      "Mexico army OF2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Mexico army OF2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Mexico army OF1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Mexico army OF1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Mexico",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Mexico",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.sedena.gob.mx/pdf/MGUDEFAM_2019.pdf",
+     "title": "Manual gráfico para el uso de Uniformes, Divisas y Equipo del Ejército y F.A.M."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Mexico-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Mexico-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Mexico-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Mexico-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Federal Police)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Mexico (Federal Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Mexico_(Federal_Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gob.mx/policiafederal/articulos/promocion-de-grados-2016",
+     "title": "Promoción de Grados 2016"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Commissioner general / Comisionado General",
+     "link": null,
+     "images": [
+      "Rango Comisionado General PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Commissary general / Comisario General",
+     "link": null,
+     "images": [
+      "Rango Comisario General PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Chief commissary / Comisario Jefe",
+     "link": null,
+     "images": [
+      "Rango Comisario Jefe PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commissary / Comisario",
+     "link": null,
+     "images": [
+      "Rango Comisario PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Inspector general / Inspector General",
+     "link": null,
+     "images": [
+      "Rango Inspector General PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Chief inspector / Inspector Jefe",
+     "link": null,
+     "images": [
+      "Rango Inspector Jefe PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Inspector / Inspector",
+     "link": null,
+     "images": [
+      "Rango Inspector PF.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Subinspector / Subinspector",
+     "link": null,
+     "images": [
+      "Mexico-Police-Subinspector.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Officer / Oficial",
+     "link": null,
+     "images": [
+      "Mexico-Police-Oficial.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Subofficer / Suboficial",
+     "link": null,
+     "images": [
+      "Mexico-Police-Suboficial.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Federal Police)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Mexico (Federal Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Mexico_(Federal_Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gob.mx/policiafederal/articulos/promocion-de-grados-2016",
+     "title": "Promoción de Grados 2016"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sergeant / Policía Primero",
+     "link": null,
+     "images": [
+      "Mexico-Police-Sargento Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Senior Constable / Policía Segundo",
+     "link": null,
+     "images": [
+      "Mexico-Police-Sargento Segundo.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Leading Constable / Policía Tercero",
+     "link": null,
+     "images": [
+      "Mexico-Police-Cabo.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Constable / Policía",
+     "link": null,
+     "images": [
+      "Mexico-Police-Policía.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Mexico (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Mexico_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo120948.html",
+     "title": "LEY DE LA GUARDIA NACIONAL: Nueva Ley publicada en el Diario Oficial de la Federación el 27 de mayo de 2019"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Comisario General",
+     "link": null,
+     "images": [
+      "Rango Comisario General GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Comisario Jefe",
+     "link": null,
+     "images": [
+      "Rango Comisario Jefe GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Comisario",
+     "link": null,
+     "images": [
+      "Rango Comisario GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Inspector General",
+     "link": null,
+     "images": [
+      "Rango Inspector General GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Inspector Jefe",
+     "link": null,
+     "images": [
+      "Rango Inspector Jefe GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Inspector",
+     "link": null,
+     "images": [
+      "Rango Inspector GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Subinspector Primero",
+     "link": null,
+     "images": [
+      "Rango Primer Subinspector GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Subinspector Segundo",
+     "link": null,
+     "images": [
+      "Rango Segundo Subinspector GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Oficial",
+     "link": null,
+     "images": [
+      "Rango Oficial GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Suboficial",
+     "link": null,
+     "images": [
+      "Rango Suboficial GN.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Mexico (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Mexico_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo120948.html",
+     "title": "LEY DE LA GUARDIA NACIONAL: Nueva Ley publicada en el Diario Oficial de la Federación el 27 de mayo de 2019"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Agente Mayor",
+     "link": null,
+     "images": [
+      "Rango Agente Mayor GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Agente",
+     "link": null,
+     "images": [
+      "Rango Agente GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Subagente",
+     "link": null,
+     "images": [
+      "Rango Subagente GN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Guardia Nacional",
+     "link": null,
+     "images": [
+      "Rango Guardia Nacional GN.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Mexico",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Mexico",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.semar.gob.mx/juridico/leyes_reglamentos/REG_UNIFORMES_2006.pdf",
+     "title": "Reglamento De Uniformes, Condecoraciones, Divisas Y Distintivos De Laarmada De México"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Secretariat of the Navy",
+     "link": "Secretariat of the Navy",
+     "images": [
+      "Mexico-Navy-OF9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Mexico-Navy-OF8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Mexico-Navy-OF7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Mexico-Navy-OF6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Gardes de la Marine",
+     "link": "Gardes de la Marine",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Mexico",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Mexico",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.semar.gob.mx/juridico/leyes_reglamentos/REG_UNIFORMES_2006.pdf",
+     "title": "Reglamento De Uniformes, Condecoraciones, Divisas Y Distintivos De Laarmada De México"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Second master",
+     "link": "Second master",
+     "images": [
+      "Mexico-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Tercer maestre",
+     "link": null,
+     "images": [
+      "Mexico-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Mexico-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Mexico-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Mexico",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Mexico",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.sedena.gob.mx/pdf/MGUDEFAM_2019.pdf",
+     "title": "Manual gráfico para el uso de Uniformes, Divisas y Equipo del Ejército y F.A.M."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Mexico army OF8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "General de ala",
+     "link": null,
+     "images": [
+      "Mexico army OF7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "General de grupo",
+     "link": null,
+     "images": [
+      "Mexico army OF6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Mexico-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Mexico-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Mexico-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Senior captain",
+     "link": "Senior captain",
+     "images": [
+      "Mexico-AirForce-OF-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Mexico-AirForce-OF-2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Mexico-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Mexico-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Mexico",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Mexico",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.sedena.gob.mx/pdf/MGUDEFAM_2019.pdf",
+     "title": "Manual gráfico para el uso de Uniformes, Divisas y Equipo del Ejército y F.A.M."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Mexico-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Mexico-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Mexico-AirForce-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Mexico-AirForce-OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1098 @@
+{
+ "nation": "CL",
+ "id": "cl",
+ "name": "Chile",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Chile",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Chile",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.ejercito.cl/grados-y-distintivos.php",
+     "title": "Distintivos de grados"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Chile-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Chile-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Chile-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "SS.OO.8.EJER.BRIGADIER.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "SS.OO.7.EJER.CORONEL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "SS.OO.6.EJER.TENIENTE CORONEL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "SS.OO.5.EJER.MAYOR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "SS.OO.4.EJER.CAPITÁN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "SS.OO.3.EJER.TENIENTE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "SS.OO.2.EJER.SUBTENIENTE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "SS.OO.1.EJER.ALFÉREZ.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Chile",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Chile",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.ejercito.cl/grados-y-distintivos.php",
+     "title": "Distintivos de grados"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "PCP.EJER.SUBOFICIAL MAYOR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial",
+     "link": null,
+     "images": [
+      "PCP.EJER.SUBOFICIAL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "PCP.EJER.SARGENTO 1°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "PCP.EJER.SARGENTO 2°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "PCP.EJER.CABO 1°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Second corporal",
+     "link": "Second corporal",
+     "images": [
+      "PCP.EJER.CABO 2°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "PCP.EJER.CABO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado de tropa profesional",
+     "link": null,
+     "images": [
+      "Soldado de Tropa Trofesional Ejército de Chile.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Carabineros)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Chile (Carabineros)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Chile_(Carabineros)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General director",
+     "link": null,
+     "images": [
+      "Chile-Carabiniers-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "General inspector",
+     "link": null,
+     "images": [
+      "Chile-Carabiniers-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "General",
+     "link": "General",
+     "images": [
+      "Chile-Carabiniers-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "SS.OO.6.CARAB.CORONEL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant Colonel",
+     "link": "Lieutenant Colonel",
+     "images": [
+      "SS.OO.5.CARAB.TENIENTE CORONEL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "SS.OO.4.CARAB.MAYOR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain",
+     "link": "Captain",
+     "images": [
+      "SS.OO.3.CARAB.CAPITÁN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "SS.OO.2.CARAB.TENIENTE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[2nd Lieutenant",
+     "link": "2nd Lieutenant",
+     "images": [
+      "SS.OO.1.CARAB.SUBTENIENTE.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Carabineros)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Chile (Carabineros)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Chile_(Carabineros)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "PNI.7.CARAB.BLUSA.SOM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial",
+     "link": null,
+     "images": [
+      "PNI.6.CARAB.BLUSA.SOF.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "PNI.5.CARAB.BLUSA.SG1..svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "PNI.4.CARAB.BLUSA.SG2..svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "PNI.3.CARAB.BLUSA.CBO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "PNI.2.CARAB.BLUSA.CBO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Carabinero",
+     "link": null,
+     "images": [
+      "PNI.1.CARAB.BLUSON.CARABINERO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Carabinero alumno",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Chile (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Chile_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Director nacional",
+     "link": null,
+     "images": [
+      "SS.OO.1.GEND.DIRECTOR GENERAL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Subdirector operativo",
+     "link": null,
+     "images": [
+      "SS.OO.1.GEND.SUBDIRECTOR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "SS.OO.2.GEND.CORONEL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant Colonel",
+     "link": "Lieutenant Colonel",
+     "images": [
+      "SS.OO.3.GEND.TENIENTE CORONEL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "SS.OO.4.GEND.MAYOR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "SS.OO.5.GEND.CAPITÁN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "SS.OO.6.GEND.TENIENTE 1°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "SS.OO.7.GEND.TENIENTE 2°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "SS.OO.8.GEND.SUBTENIENTE.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Chile (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Chile_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Presilla Suboficial Mayor de Gendarmeria.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial",
+     "link": null,
+     "images": [
+      "Presilla Suboficial de Gendarmeria.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Pentágono Sargento 1° de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "Pentágono Sargento 2° de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Pentágono Cabo 1° de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "Pentágono Cabo 2° de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "Pentágono Cabo de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gendarme primero",
+     "link": null,
+     "images": [
+      "Pentágono Gendarme 1° de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gendarme segundo",
+     "link": null,
+     "images": [
+      "Pentágono Gendarme 2° de Gendarmería.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Gendarme",
+     "link": null,
+     "images": [
+      "Distintivo de grado de Gendarme de Gendarmería de Chile.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Gendarme alumno",
+     "link": null,
+     "images": [
+      "Presilla de Gendarme Alumno Gendarmería de Chile.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Chile",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Chile",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.armada.cl/armada/nuestra-armada/los-grados-jerarquicos-de-la-armada/2017-08-29/095559.html",
+     "title": "Los grados jerárquicos de la Armada"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Generic-Navy-(star)-O11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Generic-Navy-(star)-O10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Generic-Navy-(star)-O9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Generic-Navy-(star)-O8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-(star)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-(star)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-(star)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Chile-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Chile-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Generic-Navy-(star)-O0.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Guardiamarina",
+     "link": "Guardiamarina",
+     "images": [
+      "Chile-Navy-OF-(D).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Chile",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Chile",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.armada.cl/armada/nuestra-armada/los-grados-jerarquicos-de-la-armada/2017-08-29/095559.html",
+     "title": "Los grados jerárquicos de la Armada"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "GM.1.SUBOFICIAL MAYOR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial",
+     "link": null,
+     "images": [
+      "GM.2.SUBOFICIAL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "GM.3.SARGENTO 1°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "GM.4.SARGENTO 2°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "GM.5.CABO 1°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Second corporal",
+     "link": "Second corporal",
+     "images": [
+      "GM.6.CABO 2°.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "GM.7.MARINEROrev.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marinero segundo",
+     "link": null,
+     "images": [
+      "GM.8.Grumete.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Chile",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Chile",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.fach.cl/institu.htm",
+     "title": "Grados"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General de aire",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "General de aviación",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "General de brigada aérea",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Comodoro",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Coronel de aviación",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Comandante de grupo",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Comandante de escuadrilla",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitán de bandada",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Teniente",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Subteniente",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Chile-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Chile",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Chile",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.fach.cl/institu.htm",
+     "title": "Grados"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Chile-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial",
+     "link": null,
+     "images": [
+      "PCP.2 - B.SOF.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "PCP.3 - B.SG1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "PCP.4 - SG2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "PCP.5 - CB1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "PCP.6 - CB2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "PCP.7 - CBO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldado de tropa profesional",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Alumno",
+     "link": null,
+     "images": [
+      "FACh Alumno (brazo).png"
+     ]
+    }
+   ]
+  }
+ ]
+}

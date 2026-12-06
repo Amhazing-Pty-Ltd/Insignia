@@ -1,0 +1,566 @@
+{
+ "nation": "LR",
+ "id": "lr",
+ "name": "Liberia",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Liberia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Liberia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vertic.org/media/National%20Legislation/Liberia/LR_Defense%20Act%20of%202008.pdf",
+     "title": "Defense Act of 2008"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Liberia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general",
+     "images": [
+      "Liberia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Liberia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (land)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Liberia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Liberia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vertic.org/media/National%20Legislation/Liberia/LR_Defense%20Act%20of%202008.pdf",
+     "title": "Defense Act of 2008"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Command sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "US Army E-9 SMA (1966–1979).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "Army-USA-OR-09c-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Army-USA-OR-07-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Army-USA-OR-06-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Army-USA-OR-05-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-USA-OR-04a-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Private first class",
+     "link": "Private first class",
+     "images": [
+      "Army-USA-OR-03-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Private",
+     "link": "Private (rank)",
+     "images": [
+      "Army-USA-OR-02-2015.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Private",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Liberia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Liberia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vertic.org/media/National%20Legislation/Liberia/LR_Defense%20Act%20of%202008.pdf",
+     "title": "Defense Act of 2008"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (naval)",
+     "images": [
+      "11-Nicaragua Navy-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander",
+     "images": [
+      "10-Nicaragua Navy-CDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "09-Nicaragua Navy-LCDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "08-Nicaragua Navy-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant (junior grade)",
+     "link": "Lieutenant (junior grade)",
+     "images": [
+      "07-Nicaragua Navy-LTJG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "06-Nicaragua Navy-ENS.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Liberia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Liberia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vertic.org/media/National%20Legislation/Liberia/LR_Defense%20Act%20of%202008.pdf",
+     "title": "Defense Act of 2008"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master chief petty officer",
+     "link": "Master chief petty officer",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Petty officer first class",
+     "link": "Petty officer first class",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Petty officer second class",
+     "link": "Petty officer second class",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Petty officer third class",
+     "link": "Petty officer third class",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Seaman",
+     "link": "Seaman (rank)",
+     "images": [
+      "Liberia-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Seaman recruit",
+     "link": "Seaman recruit",
+     "images": [
+      "Liberia-Navy-OR-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Liberia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Liberia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vertic.org/media/National%20Legislation/Liberia/LR_Defense%20Act%20of%202008.pdf",
+     "title": "Defense Act of 2008"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (armed forces)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Liberia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Liberia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vertic.org/media/National%20Legislation/Liberia/LR_Defense%20Act%20of%202008.pdf",
+     "title": "Defense Act of 2008"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Technical sergeant",
+     "link": "Technical sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Senior airman/woman",
+     "link": "Senior airman",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Airman/woman first class",
+     "link": "Airman first class",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Airman/woman",
+     "link": "Airman",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Airman/woman basic",
+     "link": "Airman basic",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

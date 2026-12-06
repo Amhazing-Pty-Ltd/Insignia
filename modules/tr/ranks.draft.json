@@ -1,0 +1,1023 @@
+{
+ "nation": "TR",
+ "id": "tr",
+ "name": "Türkiye",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Turkey",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Turkey",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.kkk.tsk.tr/rutbeler.aspx",
+     "title": "Kara Kuvvetleri Komutanlığı Rütbe ve İşaretleri"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Mareşal (Turkey)",
+     "link": "Mareşal (Turkey)",
+     "images": [
+      "Turkey-army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Turkey-army-OF-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "Turkey-army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Turkey-army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Turkey-army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Albay",
+     "link": null,
+     "images": [
+      "Turkey-army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Yarbay",
+     "link": null,
+     "images": [
+      "Turkey-army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Binbashi",
+     "link": "Binbashi",
+     "images": [
+      "Turkey-army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Yüzbaşı",
+     "link": null,
+     "images": [
+      "Turkey-army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Üsteğmen",
+     "link": null,
+     "images": [
+      "Turkey-army-OF-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Teğmen",
+     "link": null,
+     "images": [
+      "Turkey-army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Asteğmen",
+     "link": null,
+     "images": [
+      "Turkey-army-OF-0.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Turkey",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Turkey",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.kkk.tsk.tr/rutbeler.aspx",
+     "title": "Kara Kuvvetleri Komutanlığı Rütbe ve İşaretleri"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Astsubay kıdemli başçavuş",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-07-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Astsubay başçavuş",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-07-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Astsubay kıdemli üstçavuş",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Astsubay üstçavuş",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-07a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay kıdemli çavuş",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-06a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay çavuş",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-06b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay astçavuş",
+     "link": null,
+     "images": [
+      "Astsubay Astçavuş (Yedek Astsubay) 2020.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Uzman çavuş",
+     "link": null,
+     "images": [
+      "TR-Army-OR5a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Çavuş",
+     "link": "Çavuş",
+     "images": [
+      "Army-TUR-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Uzman onbaşı",
+     "link": null,
+     "images": [
+      "TR-Army-OR4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Onbaşı",
+     "link": null,
+     "images": [
+      "Army-TUR-OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Er",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Turkey",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Turkey",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.dzkk.tsk.tr/Genel/icerik/rutbe-ve-sinif-isaretleri",
+     "title": "RÜTBE VE SINIF İŞARETLERİ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Admiral of the fleet (Turkey)",
+     "link": "Admiral of the fleet (Turkey)",
+     "images": [
+      "Turkey-Navy-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Oramiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Koramiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Tümamiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Tuğamiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Albay",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Yarbay",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Binbaşı",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Yüzbaşı",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Üsteğmen",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Teğmen",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Asteğmen",
+     "link": null,
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Turkey",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Turkey",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.dzkk.tsk.tr/Genel/icerik/rutbe-ve-sinif-isaretleri",
+     "title": "RÜTBE VE SINIF İŞARETLERİ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Astsubay kıdemli başçavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Astsubay başçavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Astsubay kıdemli üstçavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-07a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Astsubay üstçavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-07b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay kıdemli çavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-06a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay çavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-06b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay astçavuş",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-06c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Uzman çavuş",
+     "link": null,
+     "images": [
+      "TR-Armed Forces-OR5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Çavuş",
+     "link": "Çavuş",
+     "images": [
+      "Navy-TUR-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Uzman onbaşı",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Onbaşı",
+     "link": null,
+     "images": [
+      "Navy-TUR-OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Er",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Turkey (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Turkey_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://en.sg.gov.tr/ranks",
+     "title": "Military Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Koramiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-8.svg",
+      "Turkey-Navy-OF-8 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Tümamiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-7.svg",
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Tuğamiral",
+     "link": null,
+     "images": [
+      "Turkey-Navy-OF-6.svg",
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Albay",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Yarbay",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Binbaşı",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Yüzbaşı",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Üsteğmen",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Teğmen",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Turkey (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Turkey_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://en.sg.gov.tr/ranks",
+     "title": "Military Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OR-9"
+     ],
+     "name": "Astsubay kıdemli başçavuş",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-7",
+      "OR-6"
+     ],
+     "name": "Astsubay başçavuş",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Astsubay kıdemli üstçavuş",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Astsubay üstçavuş",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay kıdemli çavuş",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Astsubay çavuş",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Uzman [[Tchaoush",
+     "link": "Tchaoush",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Uzman onbaşı",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2"
+     ],
+     "name": "Er",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Turkey",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Turkey",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.hvkk.tsk.tr/Custom/Hvkk/108",
+     "title": "Rütbeleri"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Mareşal (Turkey)",
+     "link": "Mareşal (Turkey)",
+     "images": [
+      "Turkey-army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Orgeneral",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Korgeneral",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Tümgeneral",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Tuğgeneral",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Albay",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Yarbay",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Binbaşı",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Yüzbaşı",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Üsteğmen",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Teğmen",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Asteğmen",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OF-(D).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Turkey",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Turkey",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.hvkk.tsk.tr/Custom/Hvkk/108",
+     "title": "Rütbeleri"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Astsubay kıdemli başçavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Astsubay başçavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Astsubay kıdemli üstçavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-7b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Astsubay üstçavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-7a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay kıdemli çavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay çavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Astsubay astçavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-6b-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Uzman çavuş",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Çavuş",
+     "link": "Çavuş",
+     "images": [
+      "Turkey-air-force-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Uzman onbaşı",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Onbaşı",
+     "link": null,
+     "images": [
+      "Turkey-air-force-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Er",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "nation": "MV",
+ "id": "mv",
+ "name": "Maldives",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Maldives",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Maldives",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mndf.gov.mv/mndf/ranks",
+     "title": "ރޭންކް ސްޓްރަކްޗަރ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ޖެނެރަލް / [[General officer",
+     "link": "General officer",
+     "images": [
+      "Maldives Army OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ލެފްޓިނަންޓް ޖެނެރަލް / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Maldives Army OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "މޭޖަރ ޖެނެރަލް / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Maldives Army OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ބްރިގޭޑިއަރ ޖެނެރަލް / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Maldives Army OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ކާނަލް / [[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Maldives Army OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ލެފްޓިނަންޓް ކާނަލް / [[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Maldives Army OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "މޭޖަރ / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Maldives Army OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ކެޕްޓަން / [[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Maldives Army OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ފަސްޓް ލެފްޓިނަންޓް / [[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Maldives Army OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ލެފްޓިނަންޓް / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Maldives Army OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Maldives",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Maldives",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mndf.gov.mv/mndf/ranks",
+     "title": "ރޭންކް ސްޓްރަކްޗަރ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ސާރޖަންޓް މޭޖަރ އޮފް އެމްއެންޑީއެފް / Saarjant meyjar of emendeeef",
+     "link": null,
+     "images": [
+      "Maldives-Army-OR-9c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ކޮމާންޑް ސާރޖަންޓް މޭޖަރ / [[Command sergeant major",
+     "link": "Command sergeant major",
+     "images": [
+      "Maldives-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ސާރޖަންޓް މޭޖަރ / [[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Maldives-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ފަސްޓް ސާރޖަންޓް / [[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Maldives-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ސާރޖަންޓް ފަސްޓް ކްލާސް / [[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Maldives-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ސްޓާފް ސާރޖަންޓް / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Maldives-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ސާރޖަންޓް / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Maldives-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ކޯޕްރަލް / [[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Maldives-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ލާންސް ކޯޕްރަލް / [[Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Maldives-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ޕްރައިވެޓް / [[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Maldives",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Maldives",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mndf.gov.mv/mndf/ranks",
+     "title": "ރޭންކް ސްޓްރަކްޗަރ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ބްރިގޭޑިއަރ ޖެނެރަލް / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Maldives Coast Guard OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ކާނަލް / [[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Maldives-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ލެފްޓިނަންޓް ކާނަލް / [[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Maldives-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "މޭޖަރ / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Maldives-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ކެޕްޓަން / [[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Maldives-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ފަސްޓް ލެފްޓިނަންޓް / [[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Maldives-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ލެފްޓިނަންޓް / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Maldives-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Maldives",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Maldives",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mndf.gov.mv/mndf/ranks",
+     "title": "ރޭންކް ސްޓްރަކްޗަރ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ކޮމާންޑް ސާރޖަންޓް މޭޖަރ / [[Command sergeant major",
+     "link": "Command sergeant major",
+     "images": [
+      "Maldives-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ސާރޖަންޓް މޭޖަރ / [[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Maldives-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ފަސްޓް ސާރޖަންޓް / [[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Maldives-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ސާރޖަންޓް ފަސްޓް ކްލާސް / [[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Maldives-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ސްޓާފް ސާރޖަންޓް / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Maldives-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ސާރޖަންޓް / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Maldives-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ކޯޕްރަލް / [[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Maldives-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ލާންސް ކޯޕްރަލް / [[Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Maldives-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ޕްރައިވެޓް / [[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Maldives",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Maldives",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mndf.gov.mv/mndf/ranks",
+     "title": "ރޭންކް ސްޓްރަކްޗަރ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ބްރިގޭޑިއަރ ޖެނެރަލް / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Maldives Army OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ކާނަލް / [[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Maldives Army OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ލެފްޓިނަންޓް ކާނަލް / [[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Maldives Army OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "މޭޖަރ / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Maldives Army OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ކެޕްޓަން / [[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Maldives Army OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ފަސްޓް ލެފްޓިނަންޓް / [[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Maldives Army OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ލެފްޓިނަންޓް / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Maldives Army OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Maldives",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Maldives",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mndf.gov.mv/mndf/ranks",
+     "title": "ރޭންކް ސްޓްރަކްޗަރ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ސާރޖަންޓް މޭޖަރ އޮފް އެމްއެންޑީއެފް / Saarjant meyjar of emendeeef",
+     "link": null,
+     "images": [
+      "Maldives-Army-OR-9c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ކޮމާންޑް ސާރޖަންޓް މޭޖަރ / [[Command sergeant major",
+     "link": "Command sergeant major",
+     "images": [
+      "Maldives-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ސާރޖަންޓް މޭޖަރ / [[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Maldives-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ފަސްޓް ސާރޖަންޓް / [[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Maldives-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ސާރޖަންޓް ފަސްޓް ކްލާސް / [[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Maldives-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ސްޓާފް ސާރޖަންޓް / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Maldives-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ސާރޖަންޓް / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Maldives-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ކޯޕްރަލް / [[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Maldives-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ލާންސް ކޯޕްރަލް / [[Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Maldives-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ޕްރައިވެޓް / [[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

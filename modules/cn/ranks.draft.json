@@ -1,0 +1,1746 @@
+{
+ "nation": "CN",
+ "id": "cn",
+ "name": "China",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/People's Republic of China",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/People's_Republic_of_China",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.cn/education/2017-08/07/content_4788037_8.htm",
+     "title": "我军建军九十年军衔制度沿革"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/People's Republic of China",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/People's_Republic_of_China",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.cn/education/2017-08/07/content_4788037_8.htm",
+     "title": "我军建军九十年军衔制度沿革"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "一级军士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "二级军士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "三级军士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "四级军士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "上士 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "中士 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "下士 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "上等兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "列兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Armed Police)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/People's Republic of China (Armed Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/People's_Republic_of_China_(Armed_Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "武警上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "CAPF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "武警中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "CAPF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "武警少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "CAPF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "武警大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "CAPF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "武警上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "CAPF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "武警中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "CAPF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "武警少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "CAPF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "武警上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "CAPF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "武警中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "CAPF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "武警少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "CAPF-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Armed Police)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/People's Republic of China (Armed Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/People's_Republic_of_China_(Armed_Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "武警一级警士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "武警二级警士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "武警三级警士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "武警四级警士长 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "武警上士 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "武警中士 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "武警下士 / [[Shi (rank)#People's Liberation Army",
+     "link": "Shi (rank)",
+     "images": [
+      "CAPF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "武警上等兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "CAPF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "武警列兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "CAPF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/People's Republic of China",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/People's_Republic_of_China",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.cn/education/2017-08/07/content_4788037_8.htm",
+     "title": "我军建军九十年军衔制度沿革"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "海军上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLANF-Sleeve-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "海军中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLANF-Sleeve-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "海军少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLANF-Sleeve-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "海军大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLANF-Sleeve-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "海军上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLANF-Sleeve-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "海军中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLANF-Sleeve-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "海军少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLANF-Sleeve-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "海军上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLANF-Sleeve-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "海军中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLANF-Sleeve-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "海军少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLANF-Sleeve-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/People's Republic of China",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/People's_Republic_of_China",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.cn/education/2017-08/07/content_4788037_8.htm",
+     "title": "我军建军九十年军衔制度沿革"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "海军一级军士长 / Hǎijūn yījí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLANF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "海军二级军士长 / Hǎijūn èrjí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLANF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "海军三级军士长 / Hǎijūn sānjí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLANF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "海军四级军士长 / Hǎijūn sìjí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLANF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "海军上士 / Hǎijūn shàngshì",
+     "link": null,
+     "images": [
+      "PLANF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "海军中士 / Hǎijūn zhōngshì",
+     "link": null,
+     "images": [
+      "PLANF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "海军下士 / Hǎijūn xiàshì",
+     "link": null,
+     "images": [
+      "PLANF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "海军上等兵 / Hǎijūn shàngděngbīng",
+     "link": null,
+     "images": [
+      "PLANF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "海军列兵 / Hǎijūn lièbīng",
+     "link": null,
+     "images": [
+      "PLANF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/People's Republic of China",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/People's_Republic_of_China",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.cn/education/2017-08/07/content_4788037_8.htm",
+     "title": "我军建军九十年军衔制度沿革"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "空军上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAAF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "空军中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAAF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "空军少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAAF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "空军大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAAF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "空军上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAAF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "空军中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAAF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "空军少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAAF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "空军上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAAF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "空军中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAAF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "空军少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAAF-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/People's Republic of China",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/People's_Republic_of_China",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.cn/education/2017-08/07/content_4788037_8.htm",
+     "title": "我军建军九十年军衔制度沿革"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "空军一级军士长 / Kōngjūn yījí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLAAF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "空军二级军士长 / Kōngjūn èrjí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLAAF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "空军三级军士长 / Kōngjūn sānjí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLAAF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "空军四级军士长 / Kōngjūn sìjí jūnshìzhǎng",
+     "link": null,
+     "images": [
+      "PLAAF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "空军上士 / Kōngjūn shàngshì",
+     "link": null,
+     "images": [
+      "PLAAF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "空军中士 / Kōngjūn zhōngshì",
+     "link": null,
+     "images": [
+      "PLAAF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "空军下士 / Kōngjūn xiàshì",
+     "link": null,
+     "images": [
+      "PLAAF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "空军上等兵 / Kōngjūn shàngděngbīng",
+     "link": null,
+     "images": [
+      "PLAAF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "空军列兵 / Kōngjūn lièbīng",
+     "link": null,
+     "images": [
+      "PLAAF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLAASF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/People's Republic of China (PLAASF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/People's_Republic_of_China_(PLAASF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLAASF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/People's Republic of China (PLAASF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/People's_Republic_of_China_(PLAASF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "一级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "二级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "三级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "四级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "上士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "中士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "下士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "上等兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "列兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLACF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/People's Republic of China (PLACF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/People's_Republic_of_China_(PLACF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLACF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/People's Republic of China (PLACF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/People's_Republic_of_China_(PLACF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "一级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "二级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "三级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "四级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "上士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "中士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "下士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "上等兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "列兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLARF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/People's Republic of China (PLARF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/People's_Republic_of_China_(PLARF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0711-2LT.png"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "学员 / [[Xue yuan",
+     "link": "Xue yuan",
+     "images": [
+      "PLAGF-0710-CDT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLARF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/People's Republic of China (PLARF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/People's_Republic_of_China_(PLARF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master sergeant class one / 一级军士长 / yījí jūnshìzhǎng",
+     "link": "Master sergeant",
+     "images": [
+      "PLAGF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master sergeant class two / 二级军士长 / èrjí jūnshìzhǎng",
+     "link": "Master sergeant",
+     "images": [
+      "PLAGF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master sergeant class three / 三级军士长 / sānjí jūnshìzhǎng",
+     "link": "Master sergeant",
+     "images": [
+      "PLAGF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Master sergeant class four / 四级军士长 / sìjí jūnshìzhǎng",
+     "link": "Master sergeant",
+     "images": [
+      "PLAGF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sergeant first class / 上士 / shàngshì",
+     "link": "Sergeant first class",
+     "images": [
+      "PLAGF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant / 中士 / zhōngshì",
+     "link": "Sergeant",
+     "images": [
+      "PLAGF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal / 下士 / xiàshì",
+     "link": "Corporal",
+     "images": [
+      "PLAGF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Private first class / 上等兵 / shàngděngbīng",
+     "link": "Private first class",
+     "images": [
+      "PLAGF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Private / 列兵 / lièbīng",
+     "link": "Private (rank)",
+     "images": [
+      "PLAGF-0701-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLASSF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/People's Republic of China (PLASSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/People's_Republic_of_China_(PLASSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "上将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0720-GEN.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "中将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0719-LTG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "少将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "PLAGF-0718-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "大校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0717-SNC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "上校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0716-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "中校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0715-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "少校 / [[Xiao (rank)",
+     "link": "Xiao (rank)",
+     "images": [
+      "PLAGF-0714-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "上尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0713-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "中尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0712-1LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "少尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "PLAGF-0711-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(PLASSF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/People's Republic of China (PLASSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/People's_Republic_of_China_(PLASSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "一级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0709-1CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "二级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0708-2CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "三级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0707-3CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "四级军士长 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0706-4CSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "上士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0705-SSG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "中士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0704-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "下士 / [[Shi (rank)",
+     "link": "Shi (rank)",
+     "images": [
+      "PLAGF-0703-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "上等兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0702-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "列兵 / [[Bing (rank)",
+     "link": "Bing (rank)",
+     "images": [
+      "PLAGF-0701-PVT.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

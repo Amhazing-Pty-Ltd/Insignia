@@ -1,0 +1,2226 @@
+{
+ "nation": "US",
+ "id": "us",
+ "name": "United States",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/United States",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/United_States",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.army.mil/ranks/",
+     "title": "U.S. Army Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "General of the Army",
+     "link": "General of the Army (United States)",
+     "images": [
+      "US Army O11 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General (United States)",
+     "images": [
+      "US Army O10 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general",
+     "link": "Lieutenant general (United States)",
+     "images": [
+      "US Army O9 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general (United States)",
+     "images": [
+      "US Army O8 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier general",
+     "link": "Brigadier general (United States)",
+     "images": [
+      "US Army O7 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (United States)",
+     "images": [
+      "US Army O6 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel (United States)",
+     "images": [
+      "US Army O5 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (United States)",
+     "images": [
+      "US Army O4 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-3)",
+     "images": [
+      "US Army O3 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "US Army O2 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "US Army O1 (Army greens).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/United States",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/United_States",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.army.mil/ranks/",
+     "title": "U.S. Army Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Command sergeant major",
+     "link": "Command sergeant major",
+     "images": [
+      "Army-USA-OR-09b (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Army-USA-OR-09c (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Army-USA-OR-08a (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "Army-USA-OR-08b (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Army-USA-OR-07 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Army-USA-OR-06 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Army-USA-OR-05 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-USA-OR-04a (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Specialist",
+     "link": "Specialist (rank)",
+     "images": [
+      "Army-USA-OR-04b (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Private first class",
+     "link": "Private first class",
+     "images": [
+      "Army-USA-OR-03 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Private",
+     "link": "Private (rank)",
+     "images": [
+      "Army-USA-OR-02 (Army greens).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Private",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Fleet admiral",
+     "link": "Fleet admiral (United States)",
+     "images": [
+      "US Navy O11 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral (United States)",
+     "images": [
+      "US Navy O10 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral (United States)",
+     "images": [
+      "US Navy O9 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "US Navy O8 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Rear admiral / (lower half)",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "US Navy O7 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-6)",
+     "images": [
+      "Generic-Navy-(star v2)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander (United States)",
+     "images": [
+      "Generic-Navy-(star v2)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander (United States)",
+     "images": [
+      "Generic-Navy-(star v2)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "Generic-Navy-(star v2)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / (junior grade)",
+     "link": "Lieutenant (junior grade)",
+     "images": [
+      "Generic-Navy-(star v2)-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "Generic-Navy-(star v2)-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/United States",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/United_States",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Fleet/Force master chief petty officer",
+     "link": "Command master chief petty officer",
+     "images": [
+      "FMCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Command master chief petty officer",
+     "link": "Command master chief petty officer",
+     "images": [
+      "CMCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master chief petty officer",
+     "link": "Master chief petty officer",
+     "images": [
+      "MCPO GC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Command senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "CMDCS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "SCPO GC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief petty officer",
+     "link": "Chief petty officer (United States)",
+     "images": [
+      "CPO GC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Petty officer first class",
+     "link": "Petty officer first class",
+     "images": [
+      "BM1 NOGC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Petty officer second class",
+     "link": "Petty officer second class",
+     "images": [
+      "BM2 NOGC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Petty officer third class",
+     "link": "Petty officer third class",
+     "images": [
+      "BM3 NOGC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Seaman",
+     "link": "Seaman (rank)",
+     "images": [
+      "E3 SM USN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Seaman apprentice",
+     "link": "Seaman apprentice",
+     "images": [
+      "E2 SM USN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Seaman recruit",
+     "link": "Seaman recruit",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(NOAA)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States (NOAA)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States_(NOAA)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral (United States)",
+     "images": [
+      "US NOAA O9 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "US NOAA O8 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Rear admiral / (lower half)",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "US NOAA O7 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-6)",
+     "images": [
+      "US NOAA O6 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander (United States)",
+     "images": [
+      "US NOAA O5 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander (United States)",
+     "images": [
+      "US NOAA O4 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "US NOAA O3 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / (junior grade)",
+     "link": "Lieutenant (junior grade)",
+     "images": [
+      "US NOAA O2 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "US NOAA O1 insignia.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(PHSCC)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States (PHSCC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States_(PHSCC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral (United States)",
+     "images": [
+      "US PHS O10 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral (United States)",
+     "images": [
+      "US PHS O9 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "US PHS O8 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Rear admiral / (lower half)",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "US PHS O7 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-6)",
+     "images": [
+      "US PHS O6 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander (United States)",
+     "images": [
+      "US PHS O5 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander (United States)",
+     "images": [
+      "US PHS O4 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "US PHS O3 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / (junior grade)",
+     "link": "Lieutenant (junior grade)",
+     "images": [
+      "US PHS O2 insignia.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "US PHS O1 insignia.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(USCG)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States (USCG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States_(USCG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral (United States)",
+     "images": [
+      "USCG O-10 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral (United States)",
+     "images": [
+      "USCG O-9 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "USCG O-8 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Rear admiral / (lower half)",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "USCG O-7 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-6)",
+     "images": [
+      "US-CoastGuard-O6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander (United States)",
+     "images": [
+      "US-CoastGuard-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander (United States)",
+     "images": [
+      "US-CoastGuard-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "US-CoastGuard-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / (junior grade)",
+     "link": "Lieutenant (junior grade)",
+     "images": [
+      "US-CoastGuard-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "US-CoastGuard-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(USCG)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/United States (USCG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/United_States_(USCG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Area command master chief petty officer",
+     "link": "Command master chief petty officer",
+     "images": [
+      "USCG MCPOCG (reserve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Command master chief petty officer",
+     "link": "Command master chief petty officer",
+     "images": [
+      "USCG CMC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master chief petty officer",
+     "link": "Master chief petty officer",
+     "images": [
+      "USCG MCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "USCG SCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "USCG CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Petty officer first class",
+     "link": "Petty officer first class",
+     "images": [
+      "USCG PO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Petty officer second class",
+     "link": "Petty officer second class",
+     "images": [
+      "USCG PO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Petty officer third class",
+     "link": "Petty officer third class",
+     "images": [
+      "USCG PO3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Seaman",
+     "link": "Seaman (rank)",
+     "images": [
+      "USCG SM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Seaman apprentice",
+     "link": "Seaman apprentice",
+     "images": [
+      "USCG SA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Seaman recruit",
+     "link": "Seaman recruit",
+     "images": [
+      "USCG SR.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(USCGA)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States (USCGA)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States_(USCGA)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Elected positions",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "National Commodore (NACO)",
+     "link": null,
+     "images": [
+      "A9e-NACO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Vice National Commodore (VNACO) / Deputy National Commodore (DNACO)",
+     "link": null,
+     "images": [
+      "A8e-ARCO-NAVCO.png",
+      "A8a-NCOS.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "District Commodore (DCO)",
+     "link": null,
+     "images": [
+      "A7e-DCO.png",
+      "A7a-NADCO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "District Chief of Staff (DCOS) / District Captain (DCAPT)",
+     "link": null,
+     "images": [
+      "A6e-DC-Left.png",
+      "A6a-DC-Left.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Division Commander (DCDR)",
+     "link": null,
+     "images": [
+      "A5e-DCP.png",
+      "A5a-DDO-DVC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Division Vice Commander (VCDR)",
+     "link": null,
+     "images": [
+      "A4e-VCP.png",
+      "A4a-DSO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Flotilla Commander (FC)",
+     "link": null,
+     "images": [
+      "A3e-FC.png",
+      "A3a-ADSO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Vice Flotilla Commander (VFC)",
+     "link": null,
+     "images": [
+      "A2e-VFC.png",
+      "A2a-SO.png"
+     ]
+    },
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Appointed positions",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Deputy National Commodore (DNACO)",
+     "link": null,
+     "images": [
+      "A8e-ARCO-NAVCO.png",
+      "A8a-NCOS.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Assistant National Commodore (ANACO)",
+     "link": null,
+     "images": [
+      "A7e-DCO.png",
+      "A7a-NADCO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Deputy Assistant National Commodore (ANACOd) / Director (DIR) / NACO Admin Assistant (N-A)",
+     "link": null,
+     "images": [
+      "A6e-DC-Left.png",
+      "A6a-DC-Left.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "District Directorate Chief (DDC) / Auxiliary Sector Coordinator (ASC) / Deputy Director (DIRd) / Division Chief (DVC) / NACO Aide (N-D)",
+     "link": null,
+     "images": [
+      "A5e-DCP.png",
+      "A5a-DDO-DVC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "District Staff Officer (DSO) / DCO Admin Assistant (D-AA) / Branch Chief (BC)",
+     "link": null,
+     "images": [
+      "A4e-VCP.png",
+      "A4a-DSO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Assistant District Staff Officer (ADSO) / DCO Aide (D-AD) / Branch Assistant (BA) / Academy Admissions Partner",
+     "link": null,
+     "images": [
+      "A3e-FC.png",
+      "A3a-ADSO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Division Staff Officer (SO)",
+     "link": null,
+     "images": [
+      "A2e-VFC.png",
+      "A2a-SO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Flotilla Staff Officer (FSO) / Detachment Leader (DL)",
+     "link": null,
+     "images": [
+      "A1a-FSO.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(USMC)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States (USMC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States_(USMC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.marines.mil/Ranks/",
+     "title": "Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General (United States)",
+     "images": [
+      "US Marine 10 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general",
+     "link": "Lieutenant general (United States)",
+     "images": [
+      "US Marine O9 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general (United States)",
+     "images": [
+      "US Marine O8 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier general",
+     "link": "Brigadier general (United States)",
+     "images": [
+      "US Marine O7 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (United States)",
+     "images": [
+      "US Marine O6 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel (United States)",
+     "images": [
+      "US Marine O5 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (United States)",
+     "images": [
+      "US Marine O4 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-3)",
+     "images": [
+      "US Marine O3 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "US Marine O2 shoulderboard vertical.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "US Marine O1 shoulderboard vertical.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(USMC)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/United States (USMC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/United_States_(USMC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.marines.mil/Ranks/",
+     "title": "Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "USMC-E9-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master gunnery sergeant",
+     "link": "Master gunnery sergeant",
+     "images": [
+      "USMC-E9-MGyS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "USMC-E8-1SG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "USMC-E8-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Gunnery sergeant",
+     "link": "Gunnery sergeant",
+     "images": [
+      "USMC-E7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "USMC-E6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "USMC-E5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "USMC corporal (E-4).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "USMC-E3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Private first class",
+     "link": "Private first class",
+     "images": [
+      "USMC-E2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Private",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "Coast Guard",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/United States Coast Guard",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/United_States_Coast_Guard",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral (United States)",
+     "images": [
+      "USCG O-10 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral (United States)",
+     "images": [
+      "USCG O-9 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "USCG O-8 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Rear admiral / (lower half)",
+     "link": "Rear admiral (United States)",
+     "images": [
+      "USCG O-7 vertical shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-6)",
+     "images": [
+      "US-CoastGuard-O6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander (United States)",
+     "images": [
+      "US-CoastGuard-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander (United States)",
+     "images": [
+      "US-CoastGuard-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "US-CoastGuard-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / (junior grade)",
+     "link": "Lieutenant (junior grade)",
+     "images": [
+      "US-CoastGuard-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "US-CoastGuard-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/United States",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/United_States",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "General of the Air Force",
+     "link": "General of the Air Force",
+     "images": [
+      "US Air Force O11 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General (United States)",
+     "images": [
+      "US Air Force O10 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general",
+     "link": "Lieutenant general (United States)",
+     "images": [
+      "US Air Force O9 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general (United States)",
+     "images": [
+      "US Air Force O8 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier general",
+     "link": "Brigadier general (United States)",
+     "images": [
+      "US Air Force O7 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (United States)",
+     "images": [
+      "US Air Force O6 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel (United States)",
+     "images": [
+      "US Air Force O5 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (United States)",
+     "images": [
+      "US Air Force O4 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-3)",
+     "images": [
+      "US Air Force O3 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "US Air Force O2 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "US Air Force O1 shoulderboard.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/United States",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/United_States",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Command chief master sergeant",
+     "link": "Command chief master sergeant",
+     "images": [
+      "E9c USAF CCMS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "E9b USAF 1STSGT3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "E9a USAF CMSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "E8b USAF 1STSGT2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior master sergeant",
+     "link": "Senior master sergeant",
+     "images": [
+      "E8a USAF SMSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "E7b USAF 1STSGT1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "E7a USAF MSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Technical sergeant",
+     "link": "Technical sergeant",
+     "images": [
+      "E6 USAF TSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "E5 USAF SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Senior airman",
+     "link": "Senior airman",
+     "images": [
+      "E4 USAF SAM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Airman first class",
+     "link": "Airman first class",
+     "images": [
+      "E3 USAF AM1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Airman",
+     "link": "Airman",
+     "images": [
+      "E2 USAF AM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Airman basic",
+     "link": "Airman basic",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Civil Air Patrol)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/United States (Civil Air Patrol)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/United_States_(Civil_Air_Patrol)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general (United States)",
+     "images": [
+      "CAP O8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier general",
+     "link": "Brigadier general (United States)",
+     "images": [
+      "CAP O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (United States)",
+     "images": [
+      "CAP O6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel (United States)",
+     "images": [
+      "CAP O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (United States)",
+     "images": [
+      "CAP O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-3)",
+     "images": [
+      "CAP O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "CAP O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "CAP O1.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Senior flight officer",
+     "link": "Flight officer",
+     "images": [
+      "CAP-OF-D3.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Technical flight officer",
+     "link": "Flight officer",
+     "images": [
+      "CAP-OF-D2.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Flight officer",
+     "link": "Flight officer",
+     "images": [
+      "CAP-OF-D1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Civil Air Patrol)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/United States (Civil Air Patrol)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/United_States_(Civil_Air_Patrol)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.cap.news/cap-nco-corps-we-take-care-of-people/",
+     "title": "CAP NCO Corps: 'We Take Care of People'"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "National Command Chief of the Civil Air Patrol",
+     "link": "National Command Chief of the Civil Air Patrol",
+     "images": [
+      "Civil Air Patrol National Command Chief Insignia.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "CAP-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior master sergeant",
+     "link": "Senior master sergeant",
+     "images": [
+      "CAP-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "CAP-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Technical sergeant",
+     "link": "Technical sergeant",
+     "images": [
+      "CAP-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "CAP-OR-5.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(USSF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/United States (USSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/United_States_(USSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defense.gov/Resources/Insignia/",
+     "title": "U.S. Military Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General (United States)",
+     "images": [
+      "US Space-force O10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general",
+     "link": "Lieutenant general (United States)",
+     "images": [
+      "US Space-force O9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general (United States)",
+     "images": [
+      "US Space-force O8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier general",
+     "link": "Brigadier general (United States)",
+     "images": [
+      "US Space-force O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (United States)",
+     "images": [
+      "US Space-force O6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel (United States)",
+     "images": [
+      "US Space-force O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (United States)",
+     "images": [
+      "US Space-force O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (United States O-3)",
+     "images": [
+      "US Space-force O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "US Space-force O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "US Space-force O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(USSF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/United States (USSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/United_States_(USSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.airforcemag.com/space-force-reveals-insignia-for-enlisted-ranks/",
+     "title": "Space Force Reveals Insignia for Enlisted Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "USSF CMSgt Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior master sergeant",
+     "link": "Senior master sergeant",
+     "images": [
+      "USSF SMSgt Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "USSF MSgt Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Technical sergeant",
+     "link": "Technical sergeant",
+     "images": [
+      "USSF TSgt Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Seargent",
+     "images": [
+      "USSF Sgt Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Specialist 4",
+     "link": "Specialist (rank)",
+     "images": [
+      "USSF Specialist 4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Specialist 3",
+     "link": "Specialist (rank)",
+     "images": [
+      "USSF Specialist 3 Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Specialist 2",
+     "link": "Specialist (rank)",
+     "images": [
+      "USSF Specialist 2 Flat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Specialist 1",
+     "link": "Specialist (rank)",
+     "images": [
+      "USSF Specialist 1 Flat.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

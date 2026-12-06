@@ -1,0 +1,668 @@
+{
+ "nation": "GA",
+ "id": "ga",
+ "name": "Gabon",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Gabon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Gabon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://defense-nationale.gouv.ga/930-ministere/1164-insignes-et-galons-des-forces-de-defense/1196-nos-galons/",
+     "title": "Nos Galons"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "23.GLF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "22.GLF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "21.GLF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "20.GLF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "18.GLF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": "Lieutenant-colonel",
+     "images": [
+      "16.GLF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "14.GLF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "12.GLF-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant#Army rank",
+     "link": "Lieutenant",
+     "images": [
+      "10.GLF-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Gabon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Gabon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://defense-nationale.gouv.ga/930-ministere/1164-insignes-et-galons-des-forces-de-defense/1196-nos-galons/",
+     "title": "Nos Galons"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "08.GLF-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "07.GLF-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "06.GLF-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "05.GLF-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "04.GLF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "03.GLF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "02.GLF-LCPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "01.GLF-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "00.GLF-PVT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Gabon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Gabon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral#France",
+     "link": "Admiral",
+     "images": [
+      "23.GN-ADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Squadron vice-admiral",
+     "link": "Squadron vice-admiral",
+     "images": [
+      "22.GN-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice_admiral#France",
+     "link": "Vice_admiral",
+     "images": [
+      "21.GN-RADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral#French speaking countries",
+     "link": "Counter admiral",
+     "images": [
+      "20.GN-CMDRE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#France",
+     "link": "Captain (naval)",
+     "images": [
+      "18.GN-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "16.GN-CMDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "14.GN-LTCM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "12.GN-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)#France and Canada",
+     "link": "Ensign (rank)",
+     "images": [
+      "10.GN-SLT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)#France and Canada",
+     "link": "Ensign (rank)",
+     "images": [
+      "09.GN-ENS.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Gabon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Gabon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "08.GN-MCPOFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "07.GN-MCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "06.GN-SCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "05.GN-CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second master",
+     "link": "Second master",
+     "images": [
+      "04.GN-PO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Quartermaster#Navy use classe}}",
+     "link": "Quartermaster",
+     "images": [
+      "03.GN-PO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Quartermaster#Navy use classe}}",
+     "link": "Quartermaster",
+     "images": [
+      "02.GN-PO3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Matelot brevet",
+     "link": null,
+     "images": [
+      "01.GN-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "00.GN-SMN.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Gabon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Gabon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://defense-nationale.gouv.ga/930-ministere/1164-insignes-et-galons-des-forces-de-defense/1196-nos-galons/",
+     "title": "Nos Galons"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "23.GAF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "22.GAF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "21.GAF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "20.GAF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "18.GAF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": "Lieutenant-colonel",
+     "images": [
+      "16.GAF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "14.GAF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "12.GAF-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant#Army rank",
+     "link": "Lieutenant",
+     "images": [
+      "10.GAF-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Gabon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Gabon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://defense-nationale.gouv.ga/930-ministere/1164-insignes-et-galons-des-forces-de-defense/1196-nos-galons/",
+     "title": "Nos Galons"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "08.GAF-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "07.GAF-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "06.GAF-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "05.GAF-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "04.GAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "03.GAF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "02.GAF-LCPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "01.GAF-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "00.GAF-PVT.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

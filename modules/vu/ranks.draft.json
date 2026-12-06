@@ -1,0 +1,601 @@
+{
+ "nation": "VU",
+ "id": "vu",
+ "name": "Vanuatu",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Vanuatu",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Vanuatu",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general / Bigfala Jenerol",
+     "link": "Major general",
+     "images": [
+      "Vanuatu Mobile Force OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Vanuatu Mobile Force OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel / Kolonel",
+     "link": "Colonel",
+     "images": [
+      "Vanuatu Mobile Force OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel / Lietnen Kolonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Vanuatu Mobile Force OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major / Bigfala",
+     "link": "Major (rank)",
+     "images": [
+      "Vanuatu Mobile Force OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain / Kapten",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Vanuatu Mobile Force OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First lieutenant / Fas Lietnen",
+     "link": "First lieutenant",
+     "images": [
+      "Vanuatu Mobile Force OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant / Seken Lietnen",
+     "link": "Second lieutenant",
+     "images": [
+      "Vanuatu Mobile Force OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Vanuatu",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Vanuatu",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer class 1",
+     "link": "Warrant officer",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant officer class 2",
+     "link": "Warrant officer",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Vanuatu Mobile Force OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Vanuatu Mobile Force OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Vanuatu Mobile Force OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Vanuatu Mobile Force OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Constable",
+     "link": "Constable",
+     "images": [
+      "Vanuatu Mobile Force OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Recruit",
+     "link": "Army recruit",
+     "images": [
+      "Vanuatu Police OR-0.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Staf Sajen",
+     "link": null,
+     "images": [
+      "Vanuatu Mobile Force OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sajen",
+     "link": null,
+     "images": [
+      "Vanuatu Mobile Force OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Kofol",
+     "link": null,
+     "images": [
+      "Vanuatu Mobile Force OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Polis",
+     "link": null,
+     "images": [
+      "Vanuatu Mobile Force OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Rikrut",
+     "link": null,
+     "images": [
+      "Vanuatu Police OR-0.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Old)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Vanuatu (Old)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Vanuatu_(Old)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major General",
+     "link": "Major general",
+     "images": [
+      "Vanuatu MF OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Vanuatu MF OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Vanuatu MF OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant Colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Vanuatu MF OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (rank)",
+     "images": [
+      "Vanuatu MF OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Vanuatu MF OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "1st Lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Vanuatu MF OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Vanuatu MF OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Officer Cadet",
+     "link": "Officer cadet",
+     "images": [
+      "Vanuatu MF OF-(D).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Old)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Vanuatu (Old)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Vanuatu_(Old)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer class 1",
+     "link": "Warrant officer class 1",
+     "images": [
+      "Vanuatu MF OR-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant officer class 2",
+     "link": "Warrant officer class 2",
+     "images": [
+      "Vanuatu MF OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Vanuatu MF OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Vanuatu MF OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Vanuatu MF OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Vanuatu MF OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Private / (or equivalent)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Vanuatu",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Vanuatu",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander / Komanda",
+     "link": "Commander",
+     "images": [
+      "Vanuatu Police Maritime Wing OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander / Lietnen Komanda",
+     "link": "Lieutenant commander",
+     "images": [
+      "Vanuatu Police Maritime Wing OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant / Lietnen",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "Vanuatu Police Maritime Wing OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sub lieutenant / Sab-Lietnen",
+     "link": "Sub lieutenant",
+     "images": [
+      "Vanuatu Police Maritime Wing OF-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Vanuatu",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Vanuatu",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Senior sergeant / Long sajen",
+     "link": "Senior sergeant",
+     "images": [
+      "Vanuatu Police Maritime Wing OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant / Sajen",
+     "link": "Sergeant",
+     "images": [
+      "Vanuatu Police Maritime Wing OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal / Kofol",
+     "link": "Corporal",
+     "images": [
+      "Vanuatu Police Maritime Wing OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Constable / Polis",
+     "link": "Constable",
+     "images": [
+      "Vanuatu Police Maritime Wing OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Recruit / Rikrut",
+     "link": null,
+     "images": [
+      "Vanuatu Police OR-0.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Vanuatu",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Vanuatu",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No air force",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Vanuatu",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Vanuatu",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Vanuatu",
+     "link": "Military of Vanuatu",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No air force",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

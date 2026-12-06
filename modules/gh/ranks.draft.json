@@ -1,0 +1,593 @@
+{
+ "nation": "GH",
+ "id": "gh",
+ "name": "Ghana",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Ghana",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Ghana",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Field marshal",
+     "link": "Field marshal",
+     "images": [
+      "17-Ghana Army-CIC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General",
+     "images": [
+      "16-Ghana Army-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "15-Ghana Army-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general",
+     "link": "Major general",
+     "images": [
+      "14-Ghana Army-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "13-Ghana Army-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "12-Ghana Army-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "11-Ghana Army-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (rank)",
+     "images": [
+      "10-Ghana Army-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (armed forces)",
+     "images": [
+      "09-Ghana Army-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "08-Ghana Army-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "07-Ghana Army-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Ghana",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Ghana",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer class 1",
+     "link": "Warrant officer",
+     "images": [
+      "Ghana-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant officer class 2",
+     "link": "Warrant officer",
+     "images": [
+      "Ghana-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Ghana-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Ghana-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Ghana-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Ghana-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Private / (or equivalent)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Ghana",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Ghana",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://navyonline.mil.gh/careers/officers/ranks-and-insignia",
+     "title": "Officer Ranks and Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "15-Ghana Navy-ADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "14-Ghana Navy-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral",
+     "images": [
+      "13-Ghana Navy-RADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commodore",
+     "link": "Commodore (rank)",
+     "images": [
+      "12-Ghana Navy-CDRE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (naval)",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sub lieutenant",
+     "link": "Sub lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Ghana",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Ghana",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://navyonline.mil.gh/careers/ratings-rates/ranks",
+     "title": "Ratings/Rates Ranks and Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "04.Ghana Navy-CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Petty officer first class",
+     "link": "Petty officer first class",
+     "images": [
+      "03.Ghana Navy-PO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Petty officer second class",
+     "link": "Petty officer second class",
+     "images": [
+      "02.Ghana Navy-PO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "01.Ghana Navy-LSM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Able seaman",
+     "link": "Able seaman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Ordinary seaman",
+     "link": "Ordinary seaman",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Ghana",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Ghana",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://gafonline.mil.gh/airforce/index.php/subhome/rank-structure",
+     "title": "Rank Structure"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Air chief marshal",
+     "link": "Air chief marshal",
+     "images": [
+      "16.Ghana Air Force-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Air marshal",
+     "link": "Air marshal",
+     "images": [
+      "15.Ghana Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Air vice-marshal",
+     "link": "Air vice-marshal",
+     "images": [
+      "14.Ghana Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Air commodore",
+     "link": "Air commodore",
+     "images": [
+      "13.Ghana Air Force-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Group captain",
+     "link": "Group captain",
+     "images": [
+      "12.Ghana Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Wing commander",
+     "link": "Wing commander (rank)",
+     "images": [
+      "11.Ghana Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Squadron leader",
+     "link": "Squadron leader",
+     "images": [
+      "10.Ghana Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Flight lieutenant",
+     "link": "Flight lieutenant",
+     "images": [
+      "09.Ghana Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Flying officer",
+     "link": "Flying officer",
+     "images": [
+      "08.Ghana Air Force-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Pilot officer",
+     "link": "Pilot officer",
+     "images": [
+      "07.Ghana Air Force-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Ghana",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Ghana",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://gafonline.mil.gh/airforce/index.php/subhome/rank-structure",
+     "title": "Rank Structure"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer class I",
+     "link": "Warrant officer",
+     "images": [
+      "06.Ghana Air Force-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant officer class II",
+     "link": "Warrant officer",
+     "images": [
+      "05.Ghana Air Force-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Flight sergeant",
+     "link": "Flight sergeant",
+     "images": [
+      "04.Ghana Air Force-FSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "03.Ghana Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "02.Ghana Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Leading aircraftsman",
+     "link": "Leading aircraftsman",
+     "images": [
+      "01.Ghana Air Force-LACM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Aircraftsman",
+     "link": "Aircraftsman",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

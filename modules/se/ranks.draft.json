@@ -1,0 +1,2276 @@
+{
+ "nation": "SE",
+ "id": "se",
+ "name": "Sweden",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Sweden)",
+     "link": "General (Sweden)",
+     "images": [
+      "Sweden-Army-OF-9 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generallöjtnant",
+     "link": "Generallöjtnant",
+     "images": [
+      "Sweden-Army-OF-8 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor (Sweden)",
+     "link": "Generalmajor (Sweden)",
+     "images": [
+      "Sweden-Army-OF-7 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadgeneral",
+     "link": "Brigadgeneral",
+     "images": [
+      "Sweden-Army-OF-6 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Överste",
+     "link": "Överste",
+     "images": [
+      "Sweden-Army-OF-5 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Överstelöjtnant",
+     "link": "Överstelöjtnant",
+     "images": [
+      "Sweden-Army-OF-4 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Sweden)",
+     "link": "Major (Sweden)",
+     "images": [
+      "Sweden-Army-OF-3 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapten",
+     "link": "Kapten",
+     "images": [
+      "Sweden-Army-OF-2 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Löjtnant",
+     "link": "Löjtnant",
+     "images": [
+      "Sweden-Army-OF-1b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fänrik",
+     "link": "Fänrik",
+     "images": [
+      "Sweden-Army-OF-1a (M1987).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Sweden)",
+     "link": "General (Sweden)",
+     "images": [
+      "Sweden-Army-OF-9 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generallöjtnant",
+     "link": "Generallöjtnant",
+     "images": [
+      "Sweden-Army-OF-8 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor (Sweden)",
+     "link": "Generalmajor (Sweden)",
+     "images": [
+      "Sweden-Army-OF-7 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadgeneral",
+     "link": "Brigadgeneral",
+     "images": [
+      "Sweden-Army-OF-6 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Överste",
+     "link": "Överste",
+     "images": [
+      "Sweden-Army-OF-5 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Överstelöjtnant",
+     "link": "Överstelöjtnant",
+     "images": [
+      "Sweden-Army-OF-4 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Sweden)",
+     "link": "Major (Sweden)",
+     "images": [
+      "Sweden-Army-OF-3 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapten",
+     "link": "Kapten",
+     "images": [
+      "Sweden-Army-OF-2 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Löjtnant",
+     "link": "Löjtnant",
+     "images": [
+      "Sweden-Army-OF-1b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fänrik",
+     "link": "Fänrik",
+     "images": [
+      "Sweden-Army-OF-1a (M1987).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Regementsförvaltare",
+     "link": "Regementsförvaltare",
+     "images": [
+      "Sweden-Army-OR-9 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Sweden-Army-OR-8 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Sweden-Army-OR-7B (M1987).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Sweden-Army-OR-7 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Sweden-Army-OR-6b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Sweden-Army-OR-6a (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Sweden-Army-OR-5b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Sweden-Army-OR-5a (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korpral",
+     "link": "Korpral",
+     "images": [
+      "Sweden-Army-OR-4 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vicekorpral",
+     "link": "Vicekorpral",
+     "images": [
+      "Sweden-Army-OR-3 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-2b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-2a (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-1c (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-1b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-1a (M1987).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Regementsförvaltare",
+     "link": "Regementsförvaltare",
+     "images": [
+      "Sweden-Army-OR-9 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Sweden-Army-OR-8 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Sweden-Army-OR-7B (M1987).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Sweden-Army-OR-7 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Sweden-Army-OR-6b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Sweden-Army-OR-6a (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Sweden-Army-OR-5b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Sweden-Army-OR-5a (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korpral",
+     "link": "Korpral",
+     "images": [
+      "Sweden-Army-OR-4 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vicekorpral",
+     "link": "Vicekorpral",
+     "images": [
+      "Sweden-Army-OR-3 (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-2b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-2a (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-1c (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-1b (M1987).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Sweden-Army-OR-1a (M1987).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral (Sweden)",
+     "link": "Admiral (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral (Sweden)",
+     "link": "Vice admiral (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Rear admiral (Sweden)",
+     "link": "Rear admiral (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Flottiljamiral",
+     "link": "Flottiljamiral",
+     "images": [
+      "Sweden-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kommendör",
+     "link": "Kommendör",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Kommendörkapten",
+     "link": "Kommendörkapten",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Örlogskapten",
+     "link": "Örlogskapten",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapten#Navy",
+     "link": "Kapten",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Löjtnant#Navy",
+     "link": "Löjtnant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Fänrik#Navy",
+     "link": "Fänrik",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral (Sweden)",
+     "link": "Admiral (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral (Sweden)",
+     "link": "Vice admiral (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Rear admiral (Sweden)",
+     "link": "Rear admiral (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Flottiljamiral",
+     "link": "Flottiljamiral",
+     "images": [
+      "Sweden-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kommendör",
+     "link": "Kommendör",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Kommendörkapten",
+     "link": "Kommendörkapten",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Örlogskapten",
+     "link": "Örlogskapten",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapten#Navy",
+     "link": "Kapten",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Löjtnant#Navy",
+     "link": "Löjtnant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Fänrik#Navy",
+     "link": "Fänrik",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Flottiljförvaltare",
+     "link": "Flottiljförvaltare",
+     "images": [
+      "Sweden-Navy-OR-9 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Sweden-Navy-OR-8 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Sweden-Navy-OR-7b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Sweden-Navy-OR-7a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Sweden-Navy-OR-6b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Sweden-Navy-OR-6a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Sweden-Navy-OR-5b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Sweden-Navy-OR-5a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korpral",
+     "link": "Korpral",
+     "images": [
+      "Sweden-Navy-OR-4 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vicekorpral",
+     "link": "Vicekorpral",
+     "images": [
+      "Sweden-Navy-OR-3 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 4",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-2b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 3",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-2a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 2",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-1c (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 1",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-1b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-1a (2019).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Flottiljförvaltare",
+     "link": "Flottiljförvaltare",
+     "images": [
+      "Sweden-Navy-OR-9 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Sweden-Navy-OR-8 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Sweden-Navy-OR-7b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Sweden-Navy-OR-7a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Sweden-Navy-OR-6b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Sweden-Navy-OR-6a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Sweden-Navy-OR-5b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Sweden-Navy-OR-5a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korpral",
+     "link": "Korpral",
+     "images": [
+      "Sweden-Navy-OR-4 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vicekorpral",
+     "link": "Vicekorpral",
+     "images": [
+      "Sweden-Navy-OR-3 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 4",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-2b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 3",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-2a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 2",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-1c (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 1",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-1b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Sweden-Navy-OR-1a (2019).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Amphibious Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Sweden (Amphibious Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Sweden_(Amphibious_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Sweden)",
+     "link": "General (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-9.svg",
+      "Sweden-Navy-OF-9 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generallöjtnant",
+     "link": "Generallöjtnant",
+     "images": [
+      "Sweden-Navy-OF-8.svg",
+      "Sweden-Navy-OF-8 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor (Sweden)",
+     "link": "Generalmajor (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-7.svg",
+      "Sweden-Navy-OF-7 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadgeneral",
+     "link": "Brigadgeneral",
+     "images": [
+      "Sweden-Navy-OF-6.svg",
+      "Sweden-Navy-OF-6 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Överste",
+     "link": "Överste",
+     "images": [
+      "Sweden-Navy-OF-5 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Överstelöjtnant",
+     "link": "Överstelöjtnant",
+     "images": [
+      "Sweden-Navy-OF-4 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Sweden)",
+     "link": "Major (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-3 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapten",
+     "link": "Kapten",
+     "images": [
+      "Sweden-Navy-OF-2 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Löjtnant",
+     "link": "Löjtnant",
+     "images": [
+      "Sweden-Navy-OF-1b (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fänrik",
+     "link": "Fänrik",
+     "images": [
+      "Sweden-Navy-OF-1a (Amphibious).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Amphibious Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Sweden (Amphibious Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Sweden_(Amphibious_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Sweden)",
+     "link": "General (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-9.svg",
+      "Sweden-Navy-OF-9 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generallöjtnant",
+     "link": "Generallöjtnant",
+     "images": [
+      "Sweden-Navy-OF-8.svg",
+      "Sweden-Navy-OF-8 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor (Sweden)",
+     "link": "Generalmajor (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-7.svg",
+      "Sweden-Navy-OF-7 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadgeneral",
+     "link": "Brigadgeneral",
+     "images": [
+      "Sweden-Navy-OF-6.svg",
+      "Sweden-Navy-OF-6 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Överste",
+     "link": "Överste",
+     "images": [
+      "Sweden-Navy-OF-5 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Överstelöjtnant",
+     "link": "Överstelöjtnant",
+     "images": [
+      "Sweden-Navy-OF-4 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Sweden)",
+     "link": "Major (Sweden)",
+     "images": [
+      "Sweden-Navy-OF-3 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapten",
+     "link": "Kapten",
+     "images": [
+      "Sweden-Navy-OF-2 (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Löjtnant",
+     "link": "Löjtnant",
+     "images": [
+      "Sweden-Navy-OF-1b (Amphibious).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fänrik",
+     "link": "Fänrik",
+     "images": [
+      "Sweden-Navy-OF-1a (Amphibious).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Amphibious Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Sweden (Amphibious Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Sweden_(Amphibious_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Regementsförvaltare",
+     "link": "Regementsförvaltare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-7b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-7a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-6b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-6a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-5b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-5a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Lance Corporal",
+     "link": "Lance Corporal",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 4",
+     "link": null,
+     "images": [
+      "Swedish Amphibious Corps OR-2d.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 3",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-2c.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 2",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-2b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 1",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-2a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Amphibious Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Sweden (Amphibious Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Sweden_(Amphibious_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Regementsförvaltare",
+     "link": "Regementsförvaltare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-7b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-7a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-6b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-6a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-5b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-5a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Lance Corporal",
+     "link": "Lance Corporal",
+     "images": [
+      "Swedish_Amphibious_Corps_OR-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 4",
+     "link": null,
+     "images": [
+      "Swedish Amphibious Corps OR-2d.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 3",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-2c.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 2",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-2b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 1",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-2a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Swedish_Amphibious_Corps_OR-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Sweden)",
+     "link": "General (Sweden)",
+     "images": [
+      "Sweden-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generallöjtnant",
+     "link": "Generallöjtnant",
+     "images": [
+      "Sweden-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor (Sweden)",
+     "link": "Generalmajor (Sweden)",
+     "images": [
+      "Sweden-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadgeneral",
+     "link": "Brigadgeneral",
+     "images": [
+      "Sweden-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Överste",
+     "link": "Överste",
+     "images": [
+      "OF-5 Överste FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Överstelöjtnant",
+     "link": "Överstelöjtnant",
+     "images": [
+      "OF-4 Överstelöjtnant FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Sweden)",
+     "link": "Major (Sweden)",
+     "images": [
+      "OF-3 Major FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapten",
+     "link": "Kapten",
+     "images": [
+      "OF-2 Kapten FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Löjtnant",
+     "link": "Löjtnant",
+     "images": [
+      "OF-1 Löjtnant FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fänrik",
+     "link": "Fänrik",
+     "images": [
+      "OF-1 Fänrik FV hylsa.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Sweden)",
+     "link": "General (Sweden)",
+     "images": [
+      "Sweden-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generallöjtnant",
+     "link": "Generallöjtnant",
+     "images": [
+      "Sweden-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor (Sweden)",
+     "link": "Generalmajor (Sweden)",
+     "images": [
+      "Sweden-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadgeneral",
+     "link": "Brigadgeneral",
+     "images": [
+      "Sweden-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Överste",
+     "link": "Överste",
+     "images": [
+      "OF-5 Överste FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Överstelöjtnant",
+     "link": "Överstelöjtnant",
+     "images": [
+      "OF-4 Överstelöjtnant FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Sweden)",
+     "link": "Major (Sweden)",
+     "images": [
+      "OF-3 Major FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapten",
+     "link": "Kapten",
+     "images": [
+      "OF-2 Kapten FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Löjtnant",
+     "link": "Löjtnant",
+     "images": [
+      "OF-1 Löjtnant FV hylsa.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fänrik",
+     "link": "Fänrik",
+     "images": [
+      "OF-1 Fänrik FV hylsa.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Flottiljförvaltare",
+     "link": "Flottiljförvaltare",
+     "images": [
+      "Sweden-AirForce-OR-9 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Sweden-AirForce-OR-8 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Sweden-AirForce-OR-7b (2024).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Sweden-AirForce-OR-7 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Sweden-AirForce-OR-6b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Sweden-AirForce-OR-6a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Sweden-AirForce-OR-5b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Sweden-AirForce-OR-5a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korpral",
+     "link": "Korpral",
+     "images": [
+      "Sweden-AirForce-OR-4 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vicekorpral",
+     "link": "Vicekorpral",
+     "images": [
+      "Sweden-AirForce-OR-3 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 4",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-2b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 3",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-2a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 2",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-1c (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 1",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-1b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-1a (2019).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Sweden",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Sweden",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvarsmakten.se/siteassets/2-om-forsvarsmakten/dokument/publikationer/aff-gradbeteckningar.pdf",
+     "title": "Försvarsmaktens Gradbeteckningar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Flottiljförvaltare",
+     "link": "Flottiljförvaltare",
+     "images": [
+      "Sweden-AirForce-OR-9 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Förvaltare",
+     "link": "Förvaltare",
+     "images": [
+      "Sweden-AirForce-OR-8 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Överfanjunkare",
+     "link": "Överfanjunkare",
+     "images": [
+      "Sweden-AirForce-OR-7b (2024).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Fanjunkare",
+     "link": "Fanjunkare",
+     "images": [
+      "Sweden-AirForce-OR-7 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Översergeant",
+     "link": "Översergeant",
+     "images": [
+      "Sweden-AirForce-OR-6b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant (Sweden and Finland)",
+     "link": "Sergeant (Sweden and Finland)",
+     "images": [
+      "Sweden-AirForce-OR-6a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Överfurir",
+     "link": "Överfurir",
+     "images": [
+      "Sweden-AirForce-OR-5b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furir",
+     "link": "Furir",
+     "images": [
+      "Sweden-AirForce-OR-5a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korpral",
+     "link": "Korpral",
+     "images": [
+      "Sweden-AirForce-OR-4 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vicekorpral",
+     "link": "Vicekorpral",
+     "images": [
+      "Sweden-AirForce-OR-3 (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 4",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-2b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 3",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-2a (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 2",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-1c (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Menig 1",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-1b (2019).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Sweden-AirForce-OR-1a (2019).svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

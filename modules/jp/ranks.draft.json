@@ -1,0 +1,648 @@
+{
+ "nation": "JP",
+ "id": "jp",
+ "name": "Japan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Japan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Japan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.go.jp/j/profile/mod_sdf/class/",
+     "title": "自衛官の階級"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "幕僚長および統合作戦司令官たる陸将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JGSDF General insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "陸将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JGSDF Lieutenant General insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "陸将補 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JGSDF Major General insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "1等陸佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "JGSDF Colonel insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "2等陸佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "JGSDF Lieutenant Colonel insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "3等陸佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "JGSDF Major insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "1等陸尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JGSDF Captain insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "2等陸尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JGSDF First Lieutenant insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "3等陸尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JGSDF Second Lieutenant insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "准陸尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JGSDF Warrant Officer insignia (b)(dark purple).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Japan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Japan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.go.jp/j/profile/mod_sdf/class/",
+     "title": "自衛官の階級"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "陸曹長 / Rikusōchō",
+     "link": null,
+     "images": [
+      "JGSDF Sergeant Major insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1等陸曹 / Ittō rikusō",
+     "link": null,
+     "images": [
+      "JGSDF Master Sergeant insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "2等陸曹 / Nitō rikusō",
+     "link": null,
+     "images": [
+      "JGSDF Sergeant First Class insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "3等陸曹 / Santō rikusō",
+     "link": null,
+     "images": [
+      "JGSDF Sergeant insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "陸士長 / [[Shi (rank)#Japan",
+     "link": "Shi (rank)",
+     "images": [
+      "JGSDF Leading Private insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "1等陸士 / [[Shi (rank)#Japan",
+     "link": "Shi (rank)",
+     "images": [
+      "JGSDF Private First Class insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "2等陸士 / [[Shi (rank)#Japan",
+     "link": "Shi (rank)",
+     "images": [
+      "JGSDF Private insignia (b)(dark purple).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "自衛官候補生 / Jieikan kōhosei",
+     "link": null,
+     "images": [
+      "JGSDF self defence official cadet insignia (b)(dark purple).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Japan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Japan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.go.jp/j/profile/mod_sdf/class/",
+     "title": "自衛官の階級"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "幕僚長および統合作戦司令官たる海将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JMSDF Admiral insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "海将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JMSDF Vice Admiral insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "海将補 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JMSDF Rear Admiral insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "1等海佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "Japan-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "2等海佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "Japan-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "3等海佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "Japan-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "1等海尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "Japan-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "2等海尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "Japan-Navy-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "3等海尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "Japan-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "准海尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "Japan-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Japan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Japan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.go.jp/j/profile/mod_sdf/class/",
+     "title": "自衛官の階級"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "海曹長 / Kaisōchō",
+     "link": null,
+     "images": [
+      "JMSDF Chief Petty Officer insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1等海曹 / Ittō kaisō",
+     "link": null,
+     "images": [
+      "JMSDF Petty Officer 1st Class insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "2等海曹 / Nitō kaisō",
+     "link": null,
+     "images": [
+      "JMSDF Petty Officer 2nd Class insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "3等海曹 / Santō kaisō",
+     "link": null,
+     "images": [
+      "JMSDF Petty Officer 3rd Class insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "海士長 / Kaishichō",
+     "link": null,
+     "images": [
+      "JMSDF Leading Seaman insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "1等海士 / [[Shi (rank)#Japan",
+     "link": "Shi (rank)",
+     "images": [
+      "JMSDF Seaman insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "2等海士 / [[Shi (rank)#Japan",
+     "link": "Shi (rank)",
+     "images": [
+      "JMSDF Seaman Apprentice insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "自衛官候補生 / Jieikan kōhosei",
+     "link": null,
+     "images": [
+      "JMSDF self defence official cadet insignia (b).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Japan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Japan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.go.jp/j/profile/mod_sdf/class/",
+     "title": "自衛官の階級"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "幕僚長および統合作戦司令官たる空将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JASDF General insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "空将 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JASDF Lieutenant General insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "空将補 / [[Jiang (rank)",
+     "link": "Jiang (rank)",
+     "images": [
+      "JASDF Major General insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "1等空佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "JASDF Colonel insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "2等空佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "JASDF Lieutenant Colonel insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "3等空佐 / [[Sa (rank)",
+     "link": "Sa (rank)",
+     "images": [
+      "JASDF Major insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "1等空尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JASDF Captain insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "2等空尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JASDF First Lieutenant insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "3等空尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JASDF Second Lieutenant insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "准空尉 / [[Wei (rank)",
+     "link": "Wei (rank)",
+     "images": [
+      "JASDF Warrant Officer insignia (b).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Japan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Japan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mod.go.jp/j/profile/mod_sdf/class/",
+     "title": "自衛官の階級"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "空曹長 / Kūsōchō",
+     "link": null,
+     "images": [
+      "JASDF Senior Master Sergeant insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1等空曹 / Ittō kūsō",
+     "link": null,
+     "images": [
+      "JASDF Master Sergeant insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "2等空曹 / Nitō kūsō",
+     "link": null,
+     "images": [
+      "JASDF Technical Sergeant insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "3等空曹 / Santō kūsō",
+     "link": null,
+     "images": [
+      "JASDF Staff Sergeant insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "空士長 / Kūshichō",
+     "link": null,
+     "images": [
+      "JASDF Airman 1st Class insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "1等空士 / Ittō kūshi",
+     "link": null,
+     "images": [
+      "JASDF Airman 2nd Class insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "2等空士 / Nitō kūshi",
+     "link": null,
+     "images": [
+      "JASDF Airman 3rd Class insignia (b).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "自衛官候補生 / Jieikan kōhosei",
+     "link": null,
+     "images": [
+      "JASDF self defence official cadet insignia (b).svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

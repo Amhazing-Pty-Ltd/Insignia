@@ -1,0 +1,550 @@
+{
+ "nation": "YE",
+ "id": "ye",
+ "name": "Yemen",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Yemen",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Yemen",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "Yemen-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Yemen-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "Yemen-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Yemen-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "Yemen-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "Yemen-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Yemen-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "Yemen-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "Yemen-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "Yemen-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم ثان / [[Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "Yemen-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Yemen",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Yemen",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد أول / Musaeid 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد ثان / Musaeid than",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Musaeid",
+     "link": null,
+     "images": [
+      "Yemen-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "Yemen-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Yemen-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "Yemen-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": [
+      "Yemen-Army-OR-3.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Yemen",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Yemen",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "12.YN-CDRE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "11.YN-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "10.YN-CMDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "09.YN-LTCM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "08.YN-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "07.YN-LTJG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم ثان / [[Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "06.YN-ENS.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Yemen",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Yemen",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "05.YN-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Petty officer first class",
+     "link": "Petty officer first class",
+     "images": [
+      "04.YN-PO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Petty officer second class",
+     "link": "Petty officer second class",
+     "images": [
+      "03.YN-PO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Petty officer third class",
+     "link": "Petty officer third class",
+     "images": [
+      "02.YN-PO3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Seaman",
+     "link": "Seaman (rank)",
+     "images": [
+      "01.YN-SM.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Yemen",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Yemen",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "16.YAF-AM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "15.YAF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "14.YAF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "13.YAF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "12.YAF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "11.YAF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "10.YAF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "09.YAF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "08.YAF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "07.YAF-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم ثان / [[Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "06.YAF-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Yemen",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Yemen",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "05.YAF-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Flight sergeant",
+     "link": "Flight sergeant",
+     "images": [
+      "04.YAF-TSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "03.YAF-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Senior Airman",
+     "link": "Senior Airman",
+     "images": [
+      "02.YAF-SAM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Airman First Class",
+     "link": "Airman First Class",
+     "images": [
+      "01.YAF-AFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Airman / جندي",
+     "link": "Airman",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

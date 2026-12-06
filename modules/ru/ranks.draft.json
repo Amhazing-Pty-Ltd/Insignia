@@ -1,0 +1,1558 @@
+{
+ "nation": "RU",
+ "id": "ru",
+ "name": "Russia",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Russia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Russia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://rg.ru/2010/03/12/forma-dok.html",
+     "title": "Указ Президента Российской Федерации от 11 марта 2010 года № 293 \"О военной форме одежды, знаках различия военнослужащих и ведомственных знаках отличия\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Маршал Российской Федерации / [[Marshal of the Russian Federation",
+     "link": "Marshal of the Russian Federation",
+     "images": [
+      "Russia-Army-OF-10-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал армии / [[Army general (Russia)",
+     "link": "Army general (Russia)",
+     "images": [
+      "Russia-Army-OF-9-2013.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-полковник / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Russia-Army-OF-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Russia-Army-OF-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генерал-майор / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Russia-Army-OF-6-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Russia-Army-OF-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Russia-Army-OF-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Russia-Army-OF-3-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kапитан / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Russia-Army-OF-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Army-OF-1c-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Army-OF-1b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Mладший лейтенант / [[Junior lieutenant#Russia",
+     "link": "Junior lieutenant",
+     "images": [
+      "Russia-Army-OF-1a-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Russia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Russia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://rg.ru/2010/03/12/forma-dok.html",
+     "title": "Указ Президента Российской Федерации от 11 марта 2010 года № 293 \"О военной форме одежды, знаках различия военнослужащих и ведомственных знаках отличия\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ста́рший пра́порщик / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Russia-Army-OR-9b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Пра́порщик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Russia-Army-OR-9a-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина́ / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Russia-Army-OR-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ста́рший сержа́нт / [[Senior sergeant#Russia",
+     "link": "Senior sergeant",
+     "images": [
+      "Russia-Army-OR-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Army-OR-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Мла́дший сержа́нт / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "Russia-Army-OR-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефре́йтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Russia-Army-OR-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Рядово́й / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Russia-Army-OR-1-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Airborne Forces)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Russia (Airborne Forces)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Russia_(Airborne_Forces)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генера́л а́рмии / [[Army general (Russia)",
+     "link": "Army general (Russia)",
+     "images": [
+      "Russia-Airborne-OF-9-2013.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генера́л-полко́вник / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Russia-Airborne-OF-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генера́л-лейтена́нт / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Russia-Airborne-OF-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генера́л-майо́р / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Russia-Airborne-OF-6-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полко́вник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Russia-Airborne-OF-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполко́вник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Russia-Airborne-OF-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майо́р / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Russia-Airborne-OF-3-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kапита́н / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Russia-Airborne-OF-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтена́нт / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Airborne-OF-1c-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Airborne-OF-1b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Mла́дший лейтена́нт / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Airborne-OF-1a-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Airborne Forces)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Russia (Airborne Forces)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Russia_(Airborne_Forces)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ста́рший пра́порщик / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Russia-Airforce-OR-9b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Пра́порщик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Russia-Airforce-OR-9a-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина́ / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Russia-Airforce-OR-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ста́рший сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Airforce-OR7-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Airforce-OR-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Мла́дший сержа́нт / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "Russia-Airforce-OR-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефре́йтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Russia-Airforce-OR-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Рядово́й / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Russia-Airforce-OR-1-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Russia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Russia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://publication.pravo.gov.ru/Document/View/0001202011170028?index=318&rangeSize=1",
+     "title": "Приказ Министра обороны Российской Федерации от 09.10.2020 № 525 (Зарегистрирован 16.11.2020 № 60927)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Адмирал флота / [[Admiral of the fleet (Russia)",
+     "link": "Admiral of the fleet (Russia)",
+     "images": [
+      "Russia-Navy-OF-9-2013.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Адмирал / [[Admiral (Russia)",
+     "link": "Admiral (Russia)",
+     "images": [
+      "Russia-Navy-OF-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Вице-адмирал / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Russia-Navy-OF-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Контр-адмирал / [[Counter admiral#Former USSR and Russia",
+     "link": "Counter admiral",
+     "images": [
+      "Russia-Navy-OF-6-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Капитан 1-го ранга / [[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "Russia-Navy-OF-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Капитан 2-го ранга / [[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "Russia-Navy-OF-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Капитан 3-го ранга / [[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "Russia-Navy-OF-3-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан-лейтенант / [[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Russia-Navy-OF-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Navy-OF-1c-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Navy-OF-1b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Младший лейтенант / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Russia-Navy-OF-1a-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Russia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Russia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://publication.pravo.gov.ru/Document/View/0001202011170028?index=318&rangeSize=1",
+     "title": "Приказ Министра обороны Российской Федерации от 09.10.2020 № 525 (Зарегистрирован 16.11.2020 № 60927)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший мичман / Starshy michman",
+     "link": "Starshy michman",
+     "images": [
+      "RAF N W2-StMichm 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Мичман / Michman",
+     "link": "Michman",
+     "images": [
+      "RAF N W1-Michm 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Главный корабельный старшина / [[Glavny starshina of the ship",
+     "link": "Glavny starshina of the ship",
+     "images": [
+      "RAF N R8-GlKorStarsh 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Главный старшина / Glavny starshina",
+     "link": "Glavny starshina",
+     "images": [
+      "RAF N R7-GlStarsh 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Старшина 1 статьи / [[Starshina 1st class",
+     "link": "Starshina 1st class",
+     "images": [
+      "RAF N R6-Starsh1st 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старшина 2 статьи / [[Starshina 2nd class",
+     "link": "Starshina 2nd class",
+     "images": [
+      "RAF N R4-Starsh2st 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Старший матрос / [[Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "RAF N R2-StMatros 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Матрос / [[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "RAF N R1-Matros 2010–.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Russia (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Russia_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Адмирал / [[Admiral (Russia)",
+     "link": "Admiral (Russia)",
+     "images": [
+      "Russia-Navy-OF-8-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Вице-адмирал / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Russia-Navy-OF-7-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Контр-адмирал / [[Counter admiral#Russia and other former communist countries",
+     "link": "Counter admiral",
+     "images": [
+      "Russia-Navy-OF-6-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Капитан / Captain 1st rank ranga}}",
+     "link": "Captain 1st rank",
+     "images": [
+      "Russia-Navy-OF-5-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Капитан / Captain 2nd rank ranga}}",
+     "link": "Captain 2nd rank",
+     "images": [
+      "Russia-Navy-OF-4-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Капитан / Captain 3rd rank ranga}}",
+     "link": "Captain 3rd rank",
+     "images": [
+      "Russia-Navy-OF-3-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан-лейтенант / [[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Russia-Navy-OF-2-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Navy-OF-1c-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Navy-OF-1b-2010 collected.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Младший лейтенант / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Russia-Navy-OF-1a-2010 collected.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Russia (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Russia_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший мичман / Starshy michman",
+     "link": "Starshy michman",
+     "images": [
+      "RAF N W2-StMichm 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Мичман / Michman",
+     "link": "Michman",
+     "images": [
+      "RAF N W1-Michm 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Главный корабельный старшина / [[Glavny starshina of the ship",
+     "link": "Glavny starshina of the ship",
+     "images": [
+      "RAF N R8-GlKorStarsh 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Главный старшина / Glavny starshina",
+     "link": "Glavny starshina",
+     "images": [
+      "RAF N R7-GlStarsh 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Старшина 1 статьи / [[Starshina 1st class",
+     "link": "Starshina 1st class",
+     "images": [
+      "RAF N R6-Starsh1st 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старшина 2 статьи / [[Starshina 2nd class",
+     "link": "Starshina 2nd class",
+     "images": [
+      "RAF N R4-Starsh2st 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Старший матрос / [[Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "RAF N R2-StMatros 2010–.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Матрос / [[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "RAF N R1-Matros 2010–.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Russia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Russia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://rg.ru/2010/03/12/forma-dok.html",
+     "title": "Указ Президента Российской Федерации от 11 марта 2010 года № 293 \"О военной форме одежды, знаках различия военнослужащих и ведомственных знаках отличия\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генера́л а́рмии / [[Army general (Russia)",
+     "link": "Army general (Russia)",
+     "images": [
+      "Russia-Airforce-OF-9-2013.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генера́л-полко́вник / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Russia-Airforce-OF-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генера́л-лейтена́нт / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Russia-Airforce-OF-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генера́л-майо́р / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Russia-Airforce-OF-6-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полко́вник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Russia-Airforce-OF-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполко́вник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Russia-Airforce-OF-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майо́р / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Russia-Airforce-OF-3-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kапита́н / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Russia-Airforce-OF-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтена́нт / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Airforce-OF-1c-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Airforce-OF-1b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Mла́дший лейтена́нт / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Airforce-OF-1a-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Russia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Russia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://rg.ru/2010/03/12/forma-dok.html",
+     "title": "Указ Президента Российской Федерации от 11 марта 2010 года № 293 \"О военной форме одежды, знаках различия военнослужащих и ведомственных знаках отличия\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ста́рший пра́порщик / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Russia-Airforce-OR-9b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Пра́порщик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Russia-Airforce-OR-9a-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина́ / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Russia-Airforce-OR-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ста́рший сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Airforce-OR7-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Airforce-OR-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Мла́дший сержа́нт / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "Russia-Airforce-OR-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефре́йтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Russia-Airforce-OR-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Рядово́й / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Russia-Airforce-OR-1-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Aerospace Defence Forces)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Russia (Aerospace Defence Forces)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Russia_(Aerospace_Defence_Forces)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генера́л а́рмии / [[Army general (Russia)",
+     "link": "Army general (Russia)",
+     "images": [
+      "Russia-Airborne-OF-9-2013.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генера́л-полко́вник / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Russia-Airborne-OF-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генера́л-лейтена́нт / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Russia-Airborne-OF-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генера́л-майо́р / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Russia-Airborne-OF-6-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полко́вник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Russia-Airborne-OF-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполко́вник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Russia-Airborne-OF-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майо́р / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Russia-Airborne-OF-3-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kапита́н / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Russia-Airborne-OF-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтена́нт / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Airborne-OF-1c-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Airborne-OF-1b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Mла́дший лейтена́нт / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Airborne-OF-1a-2010.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Курсант / Kursant",
+     "link": "Kursant",
+     "images": [
+      "Russia-Airforce-OF-(D)-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Aerospace Defence Forces)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Russia (Aerospace Defence Forces)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Russia_(Aerospace_Defence_Forces)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ста́рший пра́порщик / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Russia-Airborne-OR-9b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Пра́порщик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Russia-Airborne-OR-9a-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина́ / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Russia-Airforce-OR-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ста́рший сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Airforce-OR7-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Airforce-OR-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Мла́дший сержа́нт / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "Russia-Airforce-OR-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефре́йтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Russia-Airforce-OR-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Рядово́й / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Russia-Airforce-OR-1-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Strategic Rocket Forces)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Russia (Strategic Rocket Forces)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Russia_(Strategic_Rocket_Forces)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Маршал Российской Федерации / [[Marshal of the Russian Federation",
+     "link": "Marshal of the Russian Federation",
+     "images": [
+      "Russia-Army-OF-10-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал армии / [[Army general (Russia)",
+     "link": "Army general (Russia)",
+     "images": [
+      "Russia-Army-OF-9-2013.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-полковник / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Russia-Army-OF-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Russia-Army-OF-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генерал-майор / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Russia-Army-OF-6-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Russia-Army-OF-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Russia-Army-OF-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Russia-Army-OF-3-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kапитан / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Russia-Army-OF-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Army-OF-1c-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Army-OF-1b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Mладший лейтенант / [[Junior lieutenant#Russia",
+     "link": "Junior lieutenant",
+     "images": [
+      "Russia-Army-OF-1a-2010.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Strategic Rocket Forces)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Russia (Strategic Rocket Forces)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Russia_(Strategic_Rocket_Forces)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ста́рший пра́порщик / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Russia-Army-OR-9b-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Пра́порщик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Russia-Army-OR-9a-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина́ / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Russia-Army-OR-8-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ста́рший сержа́нт / [[Senior sergeant#Russia",
+     "link": "Senior sergeant",
+     "images": [
+      "Russia-Army-OR-7-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержа́нт / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Army-OR-5-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Мла́дший сержа́нт / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "Russia-Army-OR-4-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефре́йтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Russia-Army-OR-2-2010.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Рядово́й / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Russia-Army-OR-1-2010.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

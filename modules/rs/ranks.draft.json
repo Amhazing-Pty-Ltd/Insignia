@@ -1,0 +1,708 @@
+{
+ "nation": "RS",
+ "id": "rs",
+ "name": "Serbia",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Serbia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Serbia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vs.rs/sr_cyr/o-vojsci/obelezja-i-oznake/cinovi-u-vojsci-srbije",
+     "title": "ЧИНОВИ У ВОЈСЦИ СРБИЈЕ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / General",
+     "link": "General",
+     "images": [
+      "18-Serbian Army-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потпуковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "17-Serbian Army-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "16-Serbian Army-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригадни генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "15-Serbian Army-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Пуковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "14-Serbian Army-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потпуковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "13-Serbian Army-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "12-Serbian Army-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан прве класе / [[Senior captain",
+     "link": "Senior captain",
+     "images": [
+      "11a-Serbian Army-CPTFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "11-Serbian Army-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "10-Serbian Army-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / [[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "09-Serbian Army-SLT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Serbia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Serbia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vs.rs/sr_cyr/o-vojsci/obelezja-i-oznake/cinovi-u-vojsci-srbije",
+     "title": "ЧИНОВИ У ВОЈСЦИ СРБИЈЕ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Заставник I класе / Zastavnik I klase",
+     "link": null,
+     "images": [
+      "08-Serbian Army-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Заставник / Zastavnik",
+     "link": null,
+     "images": [
+      "07-Serbian Army-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старији Водник I класе / Stariji Vodnik I klase",
+     "link": null,
+     "images": [
+      "06-Serbian Army-SSFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Старији Водник / Stariji Vodnik",
+     "link": null,
+     "images": [
+      "05-Serbian Army-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "04-Serbian Army-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Млађи водник / Mlađi vodnik",
+     "link": null,
+     "images": [
+      "03-Serbian Army-JSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "02-Serbian Army-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "01-Serbian Army-P1C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": [
+      "00-Serbian Army-PVT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Serbia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Serbia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vs.rs/sr_cyr/o-vojsci/obelezja-i-oznake/cinovi-u-vojsci-srbije",
+     "title": "ЧИНОВИ У ВОЈСЦИ СРБИЈЕ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Адмирал / Admiral",
+     "link": "Admiral",
+     "images": [
+      "18-Serbian Navy-ADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Вицеадмирал / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "17-Serbian Navy-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Контраадмирал / [[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "16-Serbian Navy-RADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Комодор / [[Commander",
+     "link": "Commander",
+     "images": [
+      "15-Serbian Navy-CDRE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Капетан бојног брода / [[Captain (naval)#Ship-of-the-line captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-(star)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Капетан фрегате / [[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Serbia-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Капетан корвете / [[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-(star)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Поручник бојног брода / [[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-(star)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Поручник фрегате / [[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-(star)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник корвете / [[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-(star)-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / [[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "Generic-Navy-(star)-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Serbia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Serbia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vs.rs/sr_cyr/o-vojsci/obelezja-i-oznake/cinovi-u-vojsci-srbije",
+     "title": "ЧИНОВИ У ВОЈСЦИ СРБИЈЕ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Заставник I класе / Zastavnik I klase",
+     "link": null,
+     "images": [
+      "08-Serbian Navy-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Заставник / Zastavnik",
+     "link": null,
+     "images": [
+      "07-Serbian Navy-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старији Водник I класе / Stariji Vodnik I klase",
+     "link": null,
+     "images": [
+      "06-Serbian Navy-SSFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Старији Водник / Stariji Vodnik",
+     "link": null,
+     "images": [
+      "05-Serbian Navy-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "04-Serbian Navy-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Млађи водник / Mlađi vodnik",
+     "link": null,
+     "images": [
+      "03-Serbian Navy-JSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "02-Serbian Navy-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "01-Serbian Navy-P1C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": [
+      "00-Serbian Navy-PVT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Serbia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Serbia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vs.rs/sr_cyr/o-vojsci/obelezja-i-oznake/cinovi-u-vojsci-srbije",
+     "title": "ЧИНОВИ У ВОЈСЦИ СРБИЈЕ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / General",
+     "link": "General",
+     "images": [
+      "18-Serbian Air Force-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потпуковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "17-Serbian Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "16-Serbian Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригадни генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "15-Serbian Air Force-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Пуковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "14-Serbian Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потпуковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "13-Serbian Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "12-Serbian Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан прве класе / [[Senior captain",
+     "link": "Senior captain",
+     "images": [
+      "11a-Serbian Air Force-CPTFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "11-Serbian Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "10-Serbian Air Force-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / [[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "09-Serbian Air Force-SLT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Serbia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Serbia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.vs.rs/sr_cyr/o-vojsci/obelezja-i-oznake/cinovi-u-vojsci-srbije",
+     "title": "ЧИНОВИ У ВОЈСЦИ СРБИЈЕ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Заставник I класе / Zastavnik I klase",
+     "link": null,
+     "images": [
+      "Zastavnik pk RV.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Заставник / Zastavnik",
+     "link": null,
+     "images": [
+      "Zastavnik RV.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старији Водник I класе / Stariji Vodnik I klase",
+     "link": null,
+     "images": [
+      "06-Serbian Air Force-SSFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Старији Водник / Stariji Vodnik",
+     "link": null,
+     "images": [
+      "05-Serbian Air Force-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "04-Serbian Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Млађи водник / Mlađi vodnik",
+     "link": null,
+     "images": [
+      "03-Serbian Air Force-JSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "02-Serbian Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "01-Serbian Air Force-P1C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": [
+      "00-Serbian Air Force-PVT.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

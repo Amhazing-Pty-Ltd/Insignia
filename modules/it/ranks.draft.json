@@ -1,0 +1,1514 @@
+{
+ "nation": "IT",
+ "id": "it",
+ "name": "Italy",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Italy",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Italy",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.esercito.difesa.it/root/equipaggiamenti/gradi_270906.pdf",
+     "title": "i gradi dell'Esercito Italiano - distintivi di incarico e funzionali"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General",
+     "link": "General",
+     "images": [
+      "IT-Army-OF9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "IT-Army-OF8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "IT-Army-OF7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "IT-Army-OF6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "IT-Army-OF5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "IT-Army-OF4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "IT-Army-OF3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Senior captain",
+     "link": "Senior captain",
+     "images": [
+      "IT-Army-OF2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Rank insignia of capitano of the Army of Italy (1973).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Rank insignia of tenete of the Army of Italy (1973).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Rank insignia of sottotenete of the Army of Italy (1973).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Italy",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Italy",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.esercito.difesa.it/root/equipaggiamenti/gradi_270906.pdf",
+     "title": "i gradi dell'Esercito Italiano - distintivi di incarico e funzionali"
+    },
+    {
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022;119~art7",
+     "title": "LEGGE 5 agosto 2022, n. 119"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OR-9"
+     ],
+     "name": "[[Luogotenente",
+     "link": "Luogotenente",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Luogotenente",
+     "link": "Luogotenente",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Marshal (Italy)",
+     "link": "Marshal (Italy)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sergente maggiore aiutante",
+     "link": null,
+     "images": [
+      "IT-Army-OR4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sergente maggiore capo",
+     "link": null,
+     "images": [
+      "IT-Army-OR2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8",
+      "OR-7",
+      "OR-6"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "IT-Army-OR2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "IT-Army-OR1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Corporal major",
+     "link": "Corporal major",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5",
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2"
+     ],
+     "name": "Soldato",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Carabinieri)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Italy (Carabinieri)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Italy_(Carabinieri)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Comandante generale dell'arma dei carabinieri",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vicecomandante generale dell'arma dei carabinieri",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generale di corpo d'armata",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generale di divisione",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Generale di brigata",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonnello",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Tenente colonnello",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Maggiore",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Primo capitano",
+     "link": null,
+     "images": [
+      "Rank insignia of primo capitano of the Arma dei Carabinieri.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitano",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Tenente",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sottotenente",
+     "link": null,
+     "images": [
+      "Carabinieri-OF-1b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Carabinieri)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Italy (Carabinieri)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Italy_(Carabinieri)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Appuntato scelto q.s.",
+     "link": null,
+     "images": [
+      "Carabinieri LGT CS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Appuntato scelto",
+     "link": null,
+     "images": [
+      "Carabinieri-OW-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Appuntato",
+     "link": null,
+     "images": [
+      "Carabinieri-OW-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Carabiniere scelto",
+     "link": null,
+     "images": [
+      "Carabinieri-OW-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Carabiniere",
+     "link": null,
+     "images": [
+      "Carabinieri-OW-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Primo luogotenente c.s. s.u.p.s",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Luogotenente s.u.p.s.",
+     "link": null,
+     "images": [
+      "Carabinieri LGT CS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Primo Maresciallo",
+     "link": null,
+     "images": [
+      "Carabinieri-OW-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maresciallo Capo",
+     "link": null,
+     "images": [
+      "Carabinieri-OW-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Maresciallo Ordinario",
+     "link": null,
+     "images": [
+      "Carabinieri-OR-9c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Maresciallo",
+     "link": null,
+     "images": [
+      "Carabinieri-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Brigadiere capo q.s.",
+     "link": null,
+     "images": [
+      "Carabinieri-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Brigadiere capo",
+     "link": null,
+     "images": [
+      "Carabinieri-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5",
+      "OR-4"
+     ],
+     "name": "Brigadiere",
+     "link": null,
+     "images": [
+      "Carabinieri-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4",
+      "OR-3",
+      "OR-2"
+     ],
+     "name": "Vicebrigadiere",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Guardia di Finanza)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Italy (Guardia di Finanza)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Italy_(Guardia_di_Finanza)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Generale di Corpo d'Armata Commandante generale della Guardia di Finanza",
+     "link": null,
+     "images": [
+      "Rank insignia of generale di corpo d'armata con incarichi speciali of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generale di Corpo d'Armata Commandante in seconda della Guardia di Finanza",
+     "link": null,
+     "images": [
+      "Rank insignia of generale di corpo d'armata comandante in seconda of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generale di Corpo d'Armata",
+     "link": null,
+     "images": [
+      "Rank insignia of generale di corpo d'armata of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generale di Divisione",
+     "link": null,
+     "images": [
+      "Rank insignia of generale di divisione of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Generale di Brigata",
+     "link": null,
+     "images": [
+      "Rank insignia of generale di brigata of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonnello",
+     "link": null,
+     "images": [
+      "Rank insignia of colonnello of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Tenente Colonnello",
+     "link": null,
+     "images": [
+      "Rank insignia of tenente colonnello of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Maggiore",
+     "link": null,
+     "images": [
+      "Rank insignia of maggiore of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Primo capitano",
+     "link": null,
+     "images": [
+      "Rank insignia of primo capitano of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitano",
+     "link": null,
+     "images": [
+      "Rank insignia of capitano of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Tenente",
+     "link": null,
+     "images": [
+      "Rank insignia of tenente of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sottotenente",
+     "link": null,
+     "images": [
+      "Rank insignia of sottotenente of the Guardia di Finanza.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Guardia di Finanza)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Italy (Guardia di Finanza)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Italy_(Guardia_di_Finanza)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Luogotenente s.u.p.s.",
+     "link": null,
+     "images": [
+      "Rank insignia of luogotenente of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maresciallo Aiutante s.u.p.s",
+     "link": null,
+     "images": [
+      "Rank insignia of maresciallo aiutante of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maresciallo Capo",
+     "link": null,
+     "images": [
+      "Rank insignia of maresciallo capo of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Maresciallo Ordinario",
+     "link": null,
+     "images": [
+      "Rank insignia of maresciallo ordinario of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Maresciallo",
+     "link": null,
+     "images": [
+      "Rank insignia of maresciallo of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Brigadiere Capo",
+     "link": null,
+     "images": [
+      "Rank insignia of brigadiere capo of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Brigadiere",
+     "link": null,
+     "images": [
+      "Rank insignia of brigadiere of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vice Brigadiere",
+     "link": null,
+     "images": [
+      "Rank insignia of vice brigadiere of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Appuntato scelto",
+     "link": null,
+     "images": [
+      "Rank insignia of appuntato scelto of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Appuntato",
+     "link": null,
+     "images": [
+      "Rank insignia of appuntato of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Finanziere scelto",
+     "link": null,
+     "images": [
+      "Rank insignia of finanziere scelto of the Guardia di Finanza.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Finanziere",
+     "link": null,
+     "images": [
+      "Rank insignia of finanziere of the Guardia di Finanza.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(State Forestry Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Italy (State Forestry Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Italy_(State_Forestry_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.normattiva.it//dispatcher?task=attoCompleto&service=213&datagu=2010-05-08&redaz=010G0089&parControllo=si&connote=false&aggiorn=si&datavalidita=20101010",
+     "title": "l'art. 1324 \"Attribuzione della qualifica di luogotenente ai marescialli aiutanti dell'Arma dei carabinieri\" del decreto legislativo 15 marzo 2010, n. 66 ovvero ''\"codice dell'ordinamento militare\"'' entrato in vigore il 9 ottobre 2010"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Dirigente generale",
+     "link": null,
+     "images": [
+      "Dirigente generale del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Dirigente superiore",
+     "link": null,
+     "images": [
+      "Dirigente superiore del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Primo dirigente",
+     "link": null,
+     "images": [
+      "Primo dirigente del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Vice questore aggiunto forestale",
+     "link": null,
+     "images": [
+      "Vice questore aggiunto del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commissario capo forestale",
+     "link": null,
+     "images": [
+      "Commissario capo del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Commissario forestale (direct entry trainee)",
+     "link": null,
+     "images": [
+      "Commissario ruolo direttivo ordinario del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Commissario forestale (internal recruitment trainee)",
+     "link": null,
+     "images": [
+      "Commissario ruolo direttivo speciale del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Vice commissario (internal recruitment trainee)",
+     "link": null,
+     "images": [
+      "Vice commissario del cfs.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(State Forestry Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Italy (State Forestry Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Italy_(State_Forestry_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.normattiva.it//dispatcher?task=attoCompleto&service=213&datagu=2010-05-08&redaz=010G0089&parControllo=si&connote=false&aggiorn=si&datavalidita=20101010",
+     "title": "l'art. 1324 \"Attribuzione della qualifica di luogotenente ai marescialli aiutanti dell'Arma dei carabinieri\" del decreto legislativo 15 marzo 2010, n. 66 ovvero ''\"codice dell'ordinamento militare\"'' entrato in vigore il 9 ottobre 2010"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ispettore superiore scelto",
+     "link": null,
+     "images": [
+      "Ispettore superiore scelto del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ispettore superiore",
+     "link": null,
+     "images": [
+      "Ispettore superiore del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ispettore capo",
+     "link": null,
+     "images": [
+      "Ispettore capo del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Ispettore",
+     "link": null,
+     "images": [
+      "Ispettore del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Vice ispettore",
+     "link": null,
+     "images": [
+      "Vice ispettore del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sovrintendente capo",
+     "link": null,
+     "images": [
+      "Sovrintendente capo del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sovrintendente",
+     "link": null,
+     "images": [
+      "Sovrintendente del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vice sovrintendente",
+     "link": null,
+     "images": [
+      "Vice sovrintendente del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Assistente capo",
+     "link": null,
+     "images": [
+      "Assistente capo del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Assistente",
+     "link": null,
+     "images": [
+      "Assistente del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Agente scelto",
+     "link": null,
+     "images": [
+      "Agente scelto del cfs.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Agente",
+     "link": null,
+     "images": [
+      "Agente del cfs.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Italy",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Italy",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.marina.difesa.it/noi-siamo-la-marina/persone/gradi/Pagine/UfficialiAmmiragli.aspx#",
+     "title": "Ufficiali Ammiragli"
+    },
+    {
+     "url": "https://www.marina.difesa.it/noi-siamo-la-marina/persone/gradi/Pagine/UfficialiSuperiori.aspx",
+     "title": "Ufficiali Superiori"
+    },
+    {
+     "url": "https://www.marina.difesa.it/noi-siamo-la-marina/persone/gradi/Pagine/UfficialiInferiori.aspx",
+     "title": "Ufficiali Inferiori"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Shoulder rank insignia of ammiraglio of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Squadron admiral#Italy",
+     "link": "Squadron admiral",
+     "images": [
+      "Shoulder rank insignia of ammiraglio di squadra of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional admiral",
+     "link": "Divisional admiral",
+     "images": [
+      "Shoulder rank insignia of ammiraglio di divisione of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Shoulder rank insignia of contrammiraglio of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Rank insignia of capitano di vascello of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Rank insignia of capitano di fregata of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Rank insignia of capitano di corvetta of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Rank insignia of tenente di vascello of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Rank insignia of sottotenente di vascello of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Gardes de la Marine",
+     "link": "Gardes de la Marine",
+     "images": [
+      "Rank insignia of guardiamarina of the Italian Navy.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Italy",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Italy",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.marina.difesa.it/noi-siamo-la-marina/persone/gradi/Pagine/SottufficialiMarescialli.aspx",
+     "title": "Sottufficiali"
+    },
+    {
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022;119~art7",
+     "title": "LEGGE 5 agosto 2022, n. 119"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OR-9"
+     ],
+     "name": "Primo luogotenente",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Luogotenente",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Primo maresciallo",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Secondo aiutante",
+     "link": null,
+     "images": [
+      "Rank insignia of sottocapo of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Secondo capo scelto",
+     "link": null,
+     "images": [
+      "Rank insignia of comune di prima classe of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8",
+      "OR-7",
+      "OR-6"
+     ],
+     "name": "Secondo capo",
+     "link": null,
+     "images": [
+      "Rank insignia of comune di prima classe of the Italian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergente",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Comune scelto",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5",
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "Comune di prima classe",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2"
+     ],
+     "name": "Comune di seconda classe",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Italy",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Italy",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.difesa.it/SGD-DNA/Staff/DG/PERSOMIL/Circolari/Documents/2012/050912OD4_edizione2012.pdf",
+     "title": "Regolamento sull'uniforme (OD-4)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Generale",
+     "link": null,
+     "images": [
+      "IT-Airforce-OF-10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generale di squadra aerea",
+     "link": "Generale di squadra aerea",
+     "images": [
+      "IT-Airforce-OF-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generale di divisione aerea",
+     "link": null,
+     "images": [
+      "IT-Airforce-OF-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Generale di brigata aerea",
+     "link": null,
+     "images": [
+      "IT-Airforce-OF-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonnello",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Tenente colonnello",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Maggiore",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Primo capitano",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitano",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Tenente",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sottotenente",
+     "link": null,
+     "images": [
+      "Italy-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Italy",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Italy",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.difesa.it/SGD-DNA/Staff/DG/PERSOMIL/Circolari/Documents/2012/050912OD4_edizione2012.pdf",
+     "title": "Regolamento sull'uniforme (OD-4)"
+    },
+    {
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022;119~art7",
+     "title": "LEGGE 5 agosto 2022, n. 119"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OR-9"
+     ],
+     "name": "Primo luogotenente",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Luogotenente",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Primo maresciallo",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sergente maggiore aiutante",
+     "link": null,
+     "images": [
+      "Rank insignia of primo aviere of the Italian Air Force.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sergente maggiore capo",
+     "link": null,
+     "images": [
+      "Rank insignia of aviere scelto of the Italian Air Force.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8",
+      "OR-7",
+      "OR-6"
+     ],
+     "name": "Sergente maggiore",
+     "link": null,
+     "images": [
+      "Rank insignia of aviere scelto of the Italian Air Force.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergente",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Primo aviere",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5",
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "Aviere scelto",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2"
+     ],
+     "name": "Aviere",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

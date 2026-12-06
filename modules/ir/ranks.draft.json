@@ -1,0 +1,2054 @@
+{
+ "nation": "IR",
+ "id": "ir",
+ "name": "Iran",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Iran",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Iran",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.washingtoninstitute.org/sites/default/files/pdf/PolicyFocus87.pdf",
+     "title": "Iran's Asymmetric Naval Warfare"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ارتشبد / Arteshbod",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سپهبد / Sepahbod",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرلشکر / Sarlashkar",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ / Sartip",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ دوم / [[Second brigadier general (Iran)",
+     "link": "Second brigadier general (Iran)",
+     "images": [
+      "Iran-Army-OF-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرهنگ / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "Iran-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سرهنگ دوم / Sarhang dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "سرگرد / Sargord",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "سروان / Sarvān",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان یکم / Sotvān yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان دوم / Sotvān dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم / Sotvān sevom",
+     "link": null,
+     "images": [
+      "Iran-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Iran",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Iran",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.washingtoninstitute.org/sites/default/files/pdf/PolicyFocus87.pdf",
+     "title": "Iran's Asymmetric Naval Warfare"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "استوار یکم / Ostovar yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "استوار دوم / Ostovar dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "گروهبان یکم / Goruhban yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "گروهبان دوم / Goruhban dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "گروهبان سوم / Goruhban sevom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "سرجوخه / Sarjukheh",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "سرباز یکم / Sarbaz yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "سرباز دوم / Sarbaz dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "سرباز / Sarbaz",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Iran (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Iran_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://qavanin.ir/Law/TreeText/?IDS=12101114911678420717&TextDate=1395/12/24&ApproveStateNo=&WithOpinion=true&SearchFilter=false&SearchText=&TopicFilter=0",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "سپهبد / Sepahbod",
+     "link": null,
+     "images": [
+      "19-Sepahbod - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "سرلشکر / Sarlashkar",
+     "link": null,
+     "images": [
+      "18-Sarlashgar - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سرتیپ / Sartip",
+     "link": null,
+     "images": [
+      "17-Sartip - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سرتیپ دوم / [[Second brigadier general (Iran)",
+     "link": "Second brigadier general (Iran)",
+     "images": [
+      "16-Sartip 2 - Naja.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرهنگ / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "15-Sarhang - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرهنگ دوم / Sarhang dovom",
+     "link": null,
+     "images": [
+      "14-Sarhang 2 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرگرد / Sargord",
+     "link": null,
+     "images": [
+      "13-Sargord - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سروان / Sarvān",
+     "link": null,
+     "images": [
+      "12-Sarvan - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ستوان یکم / Sotvān yekom",
+     "link": null,
+     "images": [
+      "11-Sotvan 1 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ستوان دوم / Sotvān dovom",
+     "link": null,
+     "images": [
+      "10-Sotvan 2 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم / Sotvān sevom",
+     "link": null,
+     "images": [
+      "9-Sotvan 3 - Naja.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Iran (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Iran_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "استوار یکم / Ostovar yekom",
+     "link": null,
+     "images": [
+      "8-Ostovar 1 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "استوار دوم / Ostovar dovom",
+     "link": null,
+     "images": [
+      "7-Ostovar 2 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "گروهبان یکم / Goruhban yekom",
+     "link": null,
+     "images": [
+      "6-Grouhban 1 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "گروهبان دوم / Goruhban dovom",
+     "link": null,
+     "images": [
+      "5-Grouhban 2 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "گروهبان سوم / Goruhban sevom",
+     "link": null,
+     "images": [
+      "4-Grouhban 3 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "سرجوخه / Sarjukheh",
+     "link": null,
+     "images": [
+      "3-Sarjukhe - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "سرباز یکم / Sarbaz yekom",
+     "link": null,
+     "images": [
+      "2-sarbaz 1 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "سرباز دوم / Sarbaz dovom",
+     "link": null,
+     "images": [
+      "1-sarbaz 1 - Naja.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "سرباز / Sarbaz",
+     "link": null,
+     "images": [
+      "0-Sarbaz 0 - Naja.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Revolutionary Guard Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Iran (Revolutionary Guard Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Iran_(Revolutionary_Guard_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.slideshare.net/CriticalThreats/irgc-rank-insignia-guide",
+     "title": "IRGC Rank Insignia Guide"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ارتشبد پاسدار / Arteshbod pasdar",
+     "link": null,
+     "images": [
+      "21- Arteshbod-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سپهبد پاسدار / Sepahbod pasdar",
+     "link": null,
+     "images": [
+      "20- Sepahbod-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرلشکر پاسدار / Sarlashkar pasdar",
+     "link": null,
+     "images": [
+      "19- Sarlashgar-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ پاسدار / Sartip pasdar",
+     "link": null,
+     "images": [
+      "18- Sartipp-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ دوم پاسدار / Sartip dovom pasdar",
+     "link": null,
+     "images": [
+      "17- Sartipp 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرهنگ پاسدار / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "16- Sarhang-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سرهنگ دوم پاسدار / Sarhang dovom pasdar",
+     "link": null,
+     "images": [
+      "15- Sarhang 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "سرگرد پاسدار / Sargord pasdar",
+     "link": null,
+     "images": [
+      "14- Sargord-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "سروان پاسدار / Sarwan pasdar",
+     "link": null,
+     "images": [
+      "13- Sarvan-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان یکم پاسدار / Sotwan yekom pasdar",
+     "link": null,
+     "images": [
+      "12- Sotvan 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان دوم پاسدار / Sotwan dovom pasdar",
+     "link": null,
+     "images": [
+      "11- Sotvan 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم پاسدار / Sotwan sevom pasdar",
+     "link": null,
+     "images": [
+      "10- Sotvan 3rd-IRGC.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Revolutionary Guard Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Iran (Revolutionary Guard Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Iran_(Revolutionary_Guard_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.slideshare.net/CriticalThreats/irgc-rank-insignia-guide",
+     "title": "IRGC Rank Insignia Guide"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "رزم‌دار یکم / Razmdar yekom pasdar",
+     "link": null,
+     "images": [
+      "9- Razmdar 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "رزم‌دار دوم / Razmdar dovom pasdar",
+     "link": null,
+     "images": [
+      "8- Razmdar 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رزم‌آور یکم / Razmavar yekom pasdar",
+     "link": null,
+     "images": [
+      "7- Razmavar 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "رزم‌آور دوم / Razmavar dovom pasdar",
+     "link": null,
+     "images": [
+      "6- Razmavar 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رزم‌آور سوم / Razmavar sevom pasdar",
+     "link": null,
+     "images": [
+      "5- Razmavar 3rd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "رزم‌یار / Razmyar pasdar",
+     "link": null,
+     "images": [
+      "4- Razmyar-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "سرباز یکم / Sarbaz yekom pasdar",
+     "link": null,
+     "images": [
+      "3- Sarbaz 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "سرباز دوم / Sarbaz dovom pasdar",
+     "link": null,
+     "images": [
+      "2- Sarbaz 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "سرباز / Sarbaz pasdar",
+     "link": null,
+     "images": [
+      "01- Sarbaz-IRGC.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Iran",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Iran",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.oni.navy.mil/Portals/12/Intel%20agencies/iran/Iran%20022217SP.pdf",
+     "title": "Iranian Naval Forces: A tale of two navies"
+    },
+    {
+     "url": "https://www.washingtoninstitute.org/sites/default/files/pdf/PolicyFocus87.pdf",
+     "title": "Iran's Asymmetric Naval Warfare"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "دریابد / Daryabod",
+     "link": null,
+     "images": [
+      "21-IRIN-ADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "دریاسالار / Daryasalar",
+     "link": null,
+     "images": [
+      "20-IRIN-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "دریابان / Daryaban",
+     "link": null,
+     "images": [
+      "19-IRIN-RADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "دریادار / Daryadar",
+     "link": null,
+     "images": [
+      "18-IRIN-CMD.svg",
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "دریادار دوم / Daryadar dovom",
+     "link": null,
+     "images": [
+      "17-IRIN-VCMD.svg",
+      "Generic-Navy-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ناخدا یکم / Nakhoda yekom",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ناخدا دوم / Nakhoda dovom",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ناخدا سوم / Nakhoda sevom",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ناوسروان / Navsarvan",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ناوبان یکم / Navban yekom",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ناوبان دوم / Navban dovom",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ناوبان سوم / Navban sevom",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.5.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Iran",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Iran",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.oni.navy.mil/Portals/12/Intel%20agencies/iran/Iran%20022217SP.pdf",
+     "title": "Iranian Naval Forces: A tale of two navies"
+    },
+    {
+     "url": "https://www.washingtoninstitute.org/sites/default/files/pdf/PolicyFocus87.pdf",
+     "title": "Iran's Asymmetric Naval Warfare"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ناواستوار یکم / Navostovar yekom",
+     "link": null,
+     "images": [
+      "9- ناواستوار یکم.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ناواستوار دوم / Navostovar dovom",
+     "link": null,
+     "images": [
+      "8- ناواستوار دوم.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "مهناوی یکم / Mahnavi yekom",
+     "link": null,
+     "images": [
+      "7- مهناوی يكم.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "مهناوی دوم / Mahnavi dovom",
+     "link": null,
+     "images": [
+      "6- مهناوی دوم.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "مهناوی سوم / Mahnavi sevom",
+     "link": null,
+     "images": [
+      "5- مهناوی سوم.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "سرناوی / Sarnavi",
+     "link": null,
+     "images": [
+      "4- Sar Navi.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ناوی یکم / Navi yekom",
+     "link": null,
+     "images": [
+      "3- Navi 1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ناوی دوم / Navi dovom",
+     "link": null,
+     "images": [
+      "2- Navi 2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ناوی / Navi",
+     "link": null,
+     "images": [
+      "01-IRIN-SR.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Revolutionary Guard Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Iran (Revolutionary Guard Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Iran_(Revolutionary_Guard_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.oni.navy.mil/Portals/12/Intel%20agencies/iran/Iran%20022217SP.pdf",
+     "title": "Iranian Naval Forces: A tale of two navies"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "دریابد پاسدار / Daryabod pasdar",
+     "link": null,
+     "images": [
+      "21- Arteshbod-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "دریاسالار پاسدار / Dryasalar pasdar",
+     "link": null,
+     "images": [
+      "20- Sepahbod-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "دریابان پاسدار / Daryaban pasdar",
+     "link": null,
+     "images": [
+      "19- Sarlashgar-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "دریادار پاسدار / Daryadar pasdar",
+     "link": null,
+     "images": [
+      "18- Sartipp-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "دریادار دوم پاسدار / Daryadar dome pasdar",
+     "link": null,
+     "images": [
+      "17- Sartipp 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ناوسالار یکم / Nakhuda yakam pasdar",
+     "link": null,
+     "images": [
+      "16- Sarhang-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ناوسالار دوم / Nakhuda dome pasdar",
+     "link": null,
+     "images": [
+      "15- Sarhang 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ناوسالار سوم / Nakhuda some pasdar",
+     "link": null,
+     "images": [
+      "14- Sargord-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ناوسروان پاسدار / Nausroan pasdar",
+     "link": null,
+     "images": [
+      "13- Sarvan-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ناوبان یکم پاسدار / Nauban yakam pasdar",
+     "link": null,
+     "images": [
+      "12- Sotvan 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ناوبان دوم پاسدار / Nauban dome pasdar",
+     "link": null,
+     "images": [
+      "11- Sotvan 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ناوبان سوم پاسدار / Nauban some pasdar",
+     "link": null,
+     "images": [
+      "10- Sotvan 3rd-IRGC.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Revolutionary Guard Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Iran (Revolutionary Guard Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Iran_(Revolutionary_Guard_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.oni.navy.mil/Portals/12/Intel%20agencies/iran/Iran%20022217SP.pdf",
+     "title": "Iranian Naval Forces: A tale of two navies"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ناودار یکم / Nawastwar yakam pasdar",
+     "link": null,
+     "images": [
+      "9- Razmdar 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ناودار دوم / Nawastwar dome pasdar",
+     "link": null,
+     "images": [
+      "8- Razmdar 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ناویار یکم / Mahnawi yakam pasdar",
+     "link": null,
+     "images": [
+      "7- Razmavar 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ناویار دوم / Mahnawi dome pasdar",
+     "link": null,
+     "images": [
+      "6- Razmavar 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ناویار سوم / Mahnawi some pasdar",
+     "link": null,
+     "images": [
+      "5- Razmavar 3rd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "سرناوی / Sernaoui pasdar",
+     "link": null,
+     "images": [
+      "4- Razmyar-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ناوی یکم / Nawi yakam pasdar",
+     "link": null,
+     "images": [
+      "3- Sarbaz 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ناوی دوم / Nawi dome pasdar",
+     "link": null,
+     "images": [
+      "2- Sarbaz 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ناوی / Nawi pasdar",
+     "link": null,
+     "images": [
+      "01- Sarbaz-IRGC.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Iran",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Iran",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ارتشبد / Arteshbod",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سپهبد / Sepahbod",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرلشکر / Sarlashkar",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ / Sartip",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ دوم / [[Second brigadier general (Iran)",
+     "link": "Second brigadier general (Iran)",
+     "images": [
+      "Iran-AirForce-OF-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرهنگ / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "Iran-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سرهنگ دوم / Sarhang dovom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "سرگرد / Sargord",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "سروان / Sarvān",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان یکم / Sotvān yekom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان دوم / Sotvān dovom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم / Sotvān sevom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Iran",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Iran",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "استوار یکم / Ostovar yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "استوار دوم / Ostovar dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "گروهبان یکم / Goruhban yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "گروهبان دوم / Goruhban dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "گروهبان سوم / Goruhban sevom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "سرجوخه / Sarjukheh",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "سرباز یکم / Sarbaz yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "سرباز دوم / Sarbaz dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "سرباز / Sarbaz",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Air Defense Force)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Iran (Air Defense Force)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Iran_(Air_Defense_Force)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ارتشبد / Arteshbod",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سپهبد / Sepahbod",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرلشکر / Sarlashkar",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ / Sartip",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ دوم / [[Second brigadier general (Iran)",
+     "link": "Second brigadier general (Iran)",
+     "images": [
+      "Iran-AirDefence-OF-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرهنگ / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "Iran-AirDefence-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سرهنگ دوم / Sarhang dovom",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "سرگرد / Sargord",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "سروان / Sarvān",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان یکم / Sotvān yekom",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان دوم / Sotvān dovom",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم / Sotvān sevom",
+     "link": null,
+     "images": [
+      "Iran-AirDefence-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Air Defense Force)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Iran (Air Defense Force)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Iran_(Air_Defense_Force)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "استوار یکم / Ostovar yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "استوار دوم / Ostovar dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "گروهبان یکم / Goruhban yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "گروهبان دوم / Goruhban dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "گروهبان سوم / Goruhban sevom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "سرجوخه / Sarjukheh",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "سرباز یکم / Sarbaz yekom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "سرباز دوم / Sarbaz dovom",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "سرباز / Sarbaz",
+     "link": null,
+     "images": [
+      "Iran-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Air Force)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Iran (Air Force)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Iran_(Air_Force)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ارتشبد / Arteshbod",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سپهبد / Sepahbod",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرلشکر / Sarlashkar",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ / Sartip",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ دوم / [[Second brigadier general (Iran)",
+     "link": "Second brigadier general (Iran)",
+     "images": [
+      "Iran-AirForce-OF-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرهنگ / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "Iran-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سرهنگ دوم / Sarhang dovom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "سرگرد / Sargord",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "سروان / Sarvān",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان یکم / Sotvān yekom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان دوم / Sotvān dovom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم / Sotvān sevom",
+     "link": null,
+     "images": [
+      "Iran-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Revolutionary Guard Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Iran (Revolutionary Guard Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Iran_(Revolutionary_Guard_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.slideshare.net/CriticalThreats/irgc-rank-insignia-guide",
+     "title": "IRGC Rank Insignia Guide"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ارتشبد پاسدار / Arteshbod pasdar",
+     "link": null,
+     "images": [
+      "21- Arteshbod-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "سپهبد پاسدار / Sepahbod pasdar",
+     "link": null,
+     "images": [
+      "20- Sepahbod-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "سرلشکر پاسدار / Sarlashkar pasdar",
+     "link": null,
+     "images": [
+      "19- Sarlashgar-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ پاسدار / Sartip pasdar",
+     "link": null,
+     "images": [
+      "18- Sartipp-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "سرتیپ دوم پاسدار / Sartip dovom pasdar",
+     "link": null,
+     "images": [
+      "17- Sartipp 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "سرهنگ پاسدار / [[Sarhang (rank)",
+     "link": "Sarhang (rank)",
+     "images": [
+      "16- Sarhang-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "سرهنگ دوم پاسدار / Sarhang dovom pasdar",
+     "link": null,
+     "images": [
+      "15- Sarhang 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "سرگرد پاسدار / Sargord pasdar",
+     "link": null,
+     "images": [
+      "14- Sargord-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "سروان پاسدار / Sarwan pasdar",
+     "link": null,
+     "images": [
+      "13- Sarvan-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان یکم پاسدار / Sotwan yekom pasdar",
+     "link": null,
+     "images": [
+      "12- Sotvan 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان دوم پاسدار / Sotwan dovom pasdar",
+     "link": null,
+     "images": [
+      "11- Sotvan 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ستوان سوم پاسدار / Sotwan sevom pasdar",
+     "link": null,
+     "images": [
+      "10- Sotvan 3rd-IRGC.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(Revolutionary Guard Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Iran (Revolutionary Guard Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Iran_(Revolutionary_Guard_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.slideshare.net/CriticalThreats/irgc-rank-insignia-guide",
+     "title": "IRGC Rank Insignia Guide"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "رزم‌دار یکم / Razmdar yekom pasdar",
+     "link": null,
+     "images": [
+      "9- Razmdar 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "رزم‌دار دوم / Razmdar dovom pasdar",
+     "link": null,
+     "images": [
+      "8- Razmdar 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رزم‌آور یکم / Razmavar yekom pasdar",
+     "link": null,
+     "images": [
+      "7- Razmavar 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "رزم‌آور دوم / Razmavar dovom pasdar",
+     "link": null,
+     "images": [
+      "6- Razmavar 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رزم‌آور سوم / Razmavar sevom pasdar",
+     "link": null,
+     "images": [
+      "5- Razmavar 3rd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "رزم‌یار / Razmyar pasdar",
+     "link": null,
+     "images": [
+      "4- Razmyar-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "سرباز یکم / Sarbaz yekom pasdar",
+     "link": null,
+     "images": [
+      "3- Sarbaz 1st-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "سرباز دوم / Sarbaz dovom pasdar",
+     "link": null,
+     "images": [
+      "2- Sarbaz 2nd-IRGC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "سرباز / Sarbaz pasdar",
+     "link": null,
+     "images": [
+      "01- Sarbaz-IRGC.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

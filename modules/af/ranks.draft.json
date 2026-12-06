@@ -1,0 +1,332 @@
+{
+ "nation": "AF",
+ "id": "af",
+ "name": "Afghanistan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Afghanistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Afghanistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مارشال / Marshal",
+     "link": "Marshal",
+     "images": [
+      "Islm-Emir-Afgn-Army-Marshal(Field Marshal).png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ستر جنرال / Setar jenral",
+     "link": null,
+     "images": [
+      "Islm-Emir-Afgn-Army-Setar Jenral(General).png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ډگرجنرال / Dagar jenral",
+     "link": null,
+     "images": [
+      "Islm-Emir-Afgn-Army-Dagar Jenral(LtGen).png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "تورن جنرال / Turan jenral",
+     "link": null,
+     "images": [
+      "Islm-Emir-Afgn-Army-Turan Jenral(MGen).png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "برید جنرال / Brid jenral",
+     "link": null,
+     "images": [
+      "Islm-Emir-Afgn-Army-Brid Jenral(BGen).png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ډگروال / Dagarwal",
+     "link": null,
+     "images": [
+      "Afgn-Army-Dagarwal(Colonel).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ډگرمن / Dagarman",
+     "link": null,
+     "images": [
+      "Afgn-Army-Dagarman(LtCol).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "جگرن / Jagran",
+     "link": null,
+     "images": [
+      "Afgn-Army-Jagran(Major).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "جگتورن / Jag turan",
+     "link": null,
+     "images": [
+      "Afgn-Army-Jag_Turan(SrCapt).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "تورن / Turan",
+     "link": null,
+     "images": [
+      "Afgn-Army-Turan(Capt).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "لمړی بريدمن / Lomri baridman",
+     "link": null,
+     "images": [
+      "Afgn-Army-Lomri Baridman(1stLt).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "دوهم بریدمن / Dvahomi baridman",
+     "link": null,
+     "images": [
+      "Afgn-Army-Dvahomi Baridman(2ndLt).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "دریم بریدمن / Dreyom baridman",
+     "link": null,
+     "images": [
+      "Afgn-Army-Dreyom Baridman(3rdLt).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Afghanistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Afghanistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "سرپرگمشر قدمدار / Serebergemser qadamdar",
+     "link": null,
+     "images": [
+      "ANA SFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "معاون سرپرگمشر قدمدار / Maawan serebergemser qadamdar",
+     "link": null,
+     "images": [
+      "ANA SSGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "سرپرگمشر / Serebergemser",
+     "link": null,
+     "images": [
+      "ANA SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "معاون سرپرگمشر / Maawan sarpargamshar",
+     "link": null,
+     "images": [
+      "ANA CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "پرگمشر / Pregmesher",
+     "link": null,
+     "images": [
+      "ANA PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jondi",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Afghanistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Afghanistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Afghanistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Afghanistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Afghanistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Afghanistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No rank structure",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Afghanistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Afghanistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No rank structure",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

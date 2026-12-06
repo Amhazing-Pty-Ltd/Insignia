@@ -1,0 +1,2468 @@
+{
+ "nation": "IN",
+ "id": "in",
+ "name": "India",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.indianarmy.nic.in/Site/FormTemplete/frmTempSimple.aspx?MnId=eONNmmCN+tNKI1W4lLePYA==&ParentID=07brfiSEictrT4pH/Ap2MDmEuFrOV7w+937sVMAJv7E=",
+     "title": "Indian Army Rank Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Field marshal / फील्ड मार्शल",
+     "link": "Field marshal (India)",
+     "images": [
+      "Field Marshal of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General / जनरल",
+     "link": "General (India)",
+     "images": [
+      "General of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant general / लेफ्टिनेंट जनरल",
+     "link": "Lieutenant general (India)",
+     "images": [
+      "Lieutenant General of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major general / मेजर जनरल",
+     "link": "Major general (India)",
+     "images": [
+      "Major General of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier / ब्रिगेडियर",
+     "link": "Brigadier (India)",
+     "images": [
+      "Brigadier of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel / कर्नल",
+     "link": "Colonel (India)",
+     "images": [
+      "Colonel of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel / लेफ्टिनेंट कर्नल",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Lieutenant Colonel of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major / मेजर",
+     "link": "Major (rank)",
+     "images": [
+      "Major of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain / कैप्टन",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Captain of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / लेफ्टिनेंट",
+     "link": "Lieutenant",
+     "images": [
+      "Lieutenant of the Indian Army.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.indianarmy.nic.in/Site/FormTemplete/frmTempSimple.aspx?MnId=eONNmmCN+tNKI1W4lLePYA==&ParentID=07brfiSEictrT4pH/Ap2MDmEuFrOV7w+937sVMAJv7E=",
+     "title": "Indian Army Rank Badges"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar-major / सूबेदार मेजर",
+     "link": "Subedar-major",
+     "images": [
+      "Subedar Major - Risaldar Major of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Subedar / सूबेदार",
+     "link": "Subedar",
+     "images": [
+      "Subedar - Risaldar of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Naib subedar / नायब सूबेदार",
+     "link": "Junior commissioned officer",
+     "images": [
+      "Naib Subedar - Naib Risaldar of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Havildar / हवलदार",
+     "link": "Havildar",
+     "images": [
+      "India-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naik / नायक",
+     "link": "Naik (military rank)",
+     "images": [
+      "India-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance naik / लांस नायक",
+     "link": "Lance naik",
+     "images": [
+      "India-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Sepoy / सिपाही",
+     "link": "Sepoy",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Assam Rifles)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (Assam Rifles)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(Assam_Rifles)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.assamrifles.gov.in/DOCS/POLICY%20ACTS/Assam%20Rifles%20Regulation%202016(1).pdf",
+     "title": "असम राइफल्स विनियमन 2016 - Assam Rifles Regulation 2016"
+    },
+    {
+     "url": "https://rajyasabha.nic.in/rsnew/Committee_site/Committee_File/ReportFile/15/107/214_2018_12_15.pdf",
+     "title": "Two Hundred Thirteenth Report - Security Situation in the North Eastern States of India"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OF-10"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9"
+     ],
+     "name": "Deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-9",
+      "OF-8"
+     ],
+     "name": "Commandant / -",
+     "link": "Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-8",
+      "OF-7"
+     ],
+     "name": "Second-in-command / -",
+     "link": "Second-in-command",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-7",
+      "OF-6"
+     ],
+     "name": "Deputy commandant / -",
+     "link": "Deputy Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-6",
+      "OF-5"
+     ],
+     "name": "Assistant commandant / -",
+     "link": "Assistant commandant",
+     "images": [
+      "Assam Rifles OF-7.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Assam Rifles)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (Assam Rifles)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(Assam_Rifles)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://rajyasabha.nic.in/rsnew/Committee_site/Committee_File/ReportFile/15/107/214_2018_12_15.pdf",
+     "title": "Two Hundred Thirteenth Report - Security Situation in the North Eastern States of India"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar majorसूबेदार मेजर",
+     "link": "Subedar major",
+     "images": [
+      "Assam Rifles OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Subedarसूबेदार",
+     "link": "Subedar",
+     "images": [
+      "Assam Rifles OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Naib subedarनायब सूबेदार",
+     "link": "Junior commissioned officer",
+     "images": [
+      "Assam Rifles OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Warrant officer-",
+     "link": "Warrant officer",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Havildarहवलदार",
+     "link": "Havildar",
+     "images": [
+      "Assam Rifles OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Rifleman-",
+     "link": "Rifleman",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(BRO)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (BRO)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(BRO)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Director general / महानिदेशक जनरल",
+     "link": "Lieutenant general (India)",
+     "images": [
+      "Lieutenant General of the Indian Army.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Additional director general / अतिरिक्त महानिदेशक जनरल",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OF-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Chief engineer / मुख्य अभियन्ता",
+     "link": "Chief engineer",
+     "images": [
+      "Border Roads Organisation OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Superintending engineer / अधीक्षण अभियंता",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4",
+      "OF-3"
+     ],
+     "name": "Executive engineer / कार्यकारी अभियंता",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Assistant executive engineer / सहायक कार्यकारी अभियंता",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Assistant engineer / सहायक अभियंता",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OF-1b.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(BRO)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (BRO)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(BRO)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://bro.gov.in/WriteReadData/linkimages/1518319455-Rank%20and%20Bad%2029%20Jan%202016.pdf",
+     "title": "Re-defining of Badges of Rank in Respect of GREF Subordinates"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Senior translation officer",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Junior engineer/ / Senior supervisor/ / Superintendent/ / Translation officer",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant superintendent",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-7b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Supervisor",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-7a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Radio mechanic",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-6b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Leading hand",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-6a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Special grade",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Grade-I",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Grade-II",
+     "link": null,
+     "images": [
+      "Border Roads Organisation OR-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Pioneer",
+     "link": "Pioneer (military)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(BSF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (BSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(BSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OF-10"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9"
+     ],
+     "name": "Deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-9",
+      "OF-8"
+     ],
+     "name": "Commandant / -",
+     "link": "Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-8",
+      "OF-7"
+     ],
+     "name": "Second-in-command / -",
+     "link": "Second-in-command",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-7",
+      "OF-6"
+     ],
+     "name": "Deputy commandant / -",
+     "link": "Deputy Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-6",
+      "OF-5"
+     ],
+     "name": "Assistant commandant / -",
+     "link": "Assistant commandant",
+     "images": [
+      "Inspector-General of Police.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(BSF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (BSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(BSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar major / सूबेदार मेजर",
+     "link": "Subedar major",
+     "images": [
+      "Central Armed Police Forces Subedar Major.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Inspector / निरीक्षक",
+     "link": "Inspector",
+     "images": [
+      "Police Inspector insignia.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sub-inspector / उप निरीक्षक",
+     "link": "Sub-inspector",
+     "images": [
+      "Police Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant sub-inspector / सहायक उप निरीक्षक",
+     "link": "Assistant sub-inspector of police",
+     "images": [
+      "Assistant Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Head constable / हवलदार",
+     "link": "Head constable",
+     "images": [
+      "Police Head Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Constable / कनिष्ठबल",
+     "link": "Constable",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(CISF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (CISF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(CISF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.facebook.com/official.CISFHQrs/posts/all-ranks-inclusive-annual-governing-body-meeting-to-discuss-welfare-related-iss/2235336726751579/",
+     "title": "All ranks inclusive annual governing body meeting"
+    },
+    {
+     "url": "https://www.cisf.gov.in/cisfeng/wp-content/uploads/2013/07/cisfact1.pdf",
+     "title": "The Central Industrial Security Force Act, 1968 (50 of 1968): (As Modified Vide Act No.14 of 1983, 20 of 1989, 40 of 1999 and 22 of 2009)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OF-10"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9"
+     ],
+     "name": "Deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-9",
+      "OF-8"
+     ],
+     "name": "Senior commandant / -",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-8",
+      "OF-7"
+     ],
+     "name": "Commandant / -",
+     "link": "Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-7",
+      "OF-6"
+     ],
+     "name": "Deputy commandant / -",
+     "link": "Deputy Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-6",
+      "OF-5"
+     ],
+     "name": "Assistant commandant / -",
+     "link": "Assistant commandant",
+     "images": [
+      "Inspector-General of Police.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(CISF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (CISF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(CISF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.facebook.com/official.CISFHQrs/posts/all-ranks-inclusive-annual-governing-body-meeting-to-discuss-welfare-related-iss/2235336726751579/",
+     "title": "All ranks inclusive annual governing body meeting"
+    },
+    {
+     "url": "https://www.cisf.gov.in/cisfeng/wp-content/uploads/2013/07/cisfact1.pdf",
+     "title": "The Central Industrial Security Force Act, 1968 (50 of 1968): (As Modified Vide Act No.14 of 1983, 20 of 1989, 40 of 1999 and 22 of 2009)"
+    },
+    {
+     "url": "https://hindi.news18.com/news/jobs/cisf-officers-ranks-stars-badges-organizational-structure-ips-paramilitary-forces-capf-nodakm-4158984.html",
+     "title": "The Central Industrial Security Force Rank Structure"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Inspector / निरीक्षक",
+     "link": "Inspector",
+     "images": [
+      "Police Inspector insignia.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sub inspector / उप निरीक्षक",
+     "link": "Sub inspector",
+     "images": [
+      "Police Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant sub-inspector / सहायक उप निरीक्षक",
+     "link": "Assistant sub-inspector of police",
+     "images": [
+      "Assistant Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Head constable / हवलदार",
+     "link": "Head constable",
+     "images": [
+      "Jamaica-Army-OR-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Constable / कनिष्ठबल",
+     "link": "Constable",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(CRPF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (CRPF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(CRPF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mha.gov.in/sites/default/files/crpf_rules1955_0.pdf",
+     "title": "The Central Reserve Police Force Rules/Regulations/Scheme,1955."
+    },
+    {
+     "url": "https://crpf.gov.in/career-prospects.htm",
+     "title": "Career Prospects"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode",
+      "OF-10"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9"
+     ],
+     "name": "Deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-9",
+      "OF-8"
+     ],
+     "name": "Commandant / -",
+     "link": "Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-8",
+      "OF-7"
+     ],
+     "name": "Second-in-command / -",
+     "link": "Second-in-command",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-7",
+      "OF-6"
+     ],
+     "name": "Deputy commandant / -",
+     "link": "Deputy Commandant",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-6",
+      "OF-5"
+     ],
+     "name": "Assistant commandant / -",
+     "link": "Assistant commandant",
+     "images": [
+      "Inspector-General of Police.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(CRPF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (CRPF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(CRPF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mha.gov.in/sites/default/files/crpf_rules1955_0.pdf",
+     "title": "The Central Reserve Police Force Rules/Regulations/Scheme,1955."
+    },
+    {
+     "url": "https://crpf.gov.in/career-prospects.htm",
+     "title": "Career Prospects"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar major / सूबेदार मेजर",
+     "link": "Subedar major",
+     "images": [
+      "CRP OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Inspector / निरीक्षक",
+     "link": "Inspector",
+     "images": [
+      "CRP OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sub-inspector / उप निरीक्षक",
+     "link": "Sub-inspector",
+     "images": [
+      "CRP OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant sub-inspector / सहायक उप निरीक्षक",
+     "link": "Assistant sub-inspector of police",
+     "images": [
+      "CRP OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Head constable / हवलदार",
+     "link": "Head constable",
+     "images": [
+      "Police Head Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Constable / कनिष्ठबल",
+     "link": "Constable",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(ITBP)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (ITBP)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(ITBP)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mha.gov.in/sites/default/files/2023-01/ITBP-Act1992_0%5B1%5D_1%5B1%5D.pdf",
+     "title": "The Indo-Tibetan Border Police Force Act, 1992"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Director-general / -",
+     "link": "Director-general",
+     "images": [
+      "Director-General of Police.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Additional director-general / -",
+     "link": "Additional Director General",
+     "images": [
+      "Director-General of Police.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": [
+      "Inspector-General of Police.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": [
+      "ITBP OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Additional deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": [
+      "ITBP OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Commandant / -",
+     "link": "Commandant",
+     "images": [
+      "ITBP OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Second-in-command / -",
+     "link": "Second-in-command",
+     "images": [
+      "ITBP OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Deputy commandant / -",
+     "link": "Deputy Commandant",
+     "images": [
+      "ITBP OF-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Assistant commandant / -",
+     "link": "Assistant commandant",
+     "images": [
+      "ITBP OF-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(ITBP)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (ITBP)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(ITBP)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mha.gov.in/sites/default/files/2023-01/ITBP-Act1992_0%5B1%5D_1%5B1%5D.pdf",
+     "title": "The Indo-Tibetan Border Police Force Act, 1992"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar majorसूबेदार मेजर",
+     "link": "Subedar major",
+     "images": [
+      "ITBP OR-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Subedar/Inspector / सूबेदार/निरीक्षक",
+     "link": "Subedar",
+     "images": [
+      "ITBP OR-8b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sub inspector / उप निरीक्षक",
+     "link": "Sub inspector",
+     "images": [
+      "ITBP OR-8a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Head constable / हवलदार",
+     "link": "Head constable",
+     "images": [
+      "Police Head Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naikनायक",
+     "link": "Naik (military rank)",
+     "images": [
+      "Senior Police Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance naikलांस नायक",
+     "link": "Lance naik",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Constable / कनिष्ठबल",
+     "link": "Constable",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(NSG)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (NSG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(NSG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://home.bih.nic.in/acts_rule/national_security_guard_act.pdf",
+     "title": "The National Security Guard Act, 1986 (47 of 1986)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Director general / -",
+     "link": "Director General of the National Security Guard",
+     "images": [
+      "NSG OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Additional director general / -",
+     "link": "Additional director general",
+     "images": [
+      "NSG OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": [
+      "NSG OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Deputy inspector general / -",
+     "link": "Deputy inspector general",
+     "images": [
+      "NSG OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Group commander / -",
+     "link": null,
+     "images": [
+      "NSG OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Second in command / -",
+     "link": null,
+     "images": [
+      "NSG OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Squadron commander / -",
+     "link": null,
+     "images": [
+      "NSG OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Team commander / -",
+     "link": null,
+     "images": [
+      "NSG OF-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(NSG)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (NSG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(NSG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://home.bih.nic.in/acts_rule/national_security_guard_act.pdf",
+     "title": "The National Security Guard Act, 1986 (47 of 1986)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar majorसूबेदार मेजर",
+     "link": "Subedar major",
+     "images": [
+      "NSG OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Assistant commander-1-",
+     "link": null,
+     "images": [
+      "NSG OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Assistant commander-2-",
+     "link": null,
+     "images": [
+      "NSG OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant commander-3-",
+     "link": null,
+     "images": [
+      "NSG OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Ranger grade I-",
+     "link": null,
+     "images": [
+      "NSG OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ranger grade II-",
+     "link": null,
+     "images": [
+      "NSG OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Combatised tradesmen-",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(RPF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (RPF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(RPF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Director general",
+     "link": "Director general",
+     "images": [
+      "CAPF Director-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Additional director general",
+     "link": "Additional Director General",
+     "images": [
+      "CAPF Director-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Inspector general/ / Principal chief security commissioner",
+     "link": "Inspector General",
+     "images": [
+      "CAPF Inspector-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Deputy inspector general/ / Chief security commissioner",
+     "link": "Deputy inspector general of police",
+     "images": [
+      "CAPF Deputy Inspector-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Senior commandant/ / Senior divisional security commissioner",
+     "link": "Commandant",
+     "images": [
+      "SSP State Police.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commandant/ / Divisional security commissioner",
+     "link": "Commandant",
+     "images": [
+      "SP State Police.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Assistant commandant/ / Assistant security commissioner",
+     "link": "Assistant Commandant",
+     "images": [
+      "Deupty Superintendent of Police.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(RPF)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (RPF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(RPF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Inspector / निरीक्षक",
+     "link": "Inspector",
+     "images": [
+      "Police Inspector insignia.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sub inspector / उप निरीक्षक",
+     "link": "Sub inspector",
+     "images": [
+      "Police Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant sub-inspector / सहायक उप निरीक्षक",
+     "link": "Assistant sub-inspector of police",
+     "images": [
+      "Assistant Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Head constable / हवलदार",
+     "link": "Head constable",
+     "images": [
+      "Police Head Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Constable / -",
+     "link": "Constable",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Sashastra Seema Bal)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (Sashastra Seema Bal)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(Sashastra_Seema_Bal)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mha.gov.in/sites/default/files/SSB-Rule2009_2.pdf",
+     "title": "Sashastra Seema Bal Rules, 2009"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Director-general / -",
+     "link": "Director-general",
+     "images": [
+      "CAPF Director-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Additional director-general / -",
+     "link": "Additional Director General",
+     "images": [
+      "CAPF Director-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Inspector general / -",
+     "link": "Inspector general",
+     "images": [
+      "CAPF Inspector-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Deputy inspector-general / -",
+     "link": "Deputy inspector general of police",
+     "images": [
+      "CAPF Deputy Inspector-General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Commandant / -",
+     "link": "Commandant",
+     "images": [
+      "SSP State Police.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Second-in-command / -",
+     "link": "Second-in-command",
+     "images": [
+      "SP State Police.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Deputy commandant / -",
+     "link": "Deputy Commandant",
+     "images": [
+      "Assistant Superintendent of Police.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Assistant commandant / -",
+     "link": "Assistant commandant",
+     "images": [
+      "Deupty Superintendent of Police.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Sashastra Seema Bal)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (Sashastra Seema Bal)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(Sashastra_Seema_Bal)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.mha.gov.in/sites/default/files/SSB-Rule2009_2.pdf",
+     "title": "Sashastra Seema Bal Rules, 2009"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar majorसूबेदार मेजर",
+     "link": "Subedar major",
+     "images": [
+      "Central Armed Police Forces Subedar Major.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Inspector / निरीक्षक",
+     "link": "Inspector",
+     "images": [
+      "Police Inspector insignia.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sub inspector / उप निरीक्षक",
+     "link": "Sub inspector",
+     "images": [
+      "Police Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Assistant sub-inspector / सहायक उप निरीक्षक",
+     "link": "Assistant sub-inspector of police",
+     "images": [
+      "Assistant Sub-Inspector.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Head constable / हवलदार",
+     "link": "Head constable",
+     "images": [
+      "Police Head Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naikनायक",
+     "link": "Naik (military rank)",
+     "images": [
+      "Senior Police Constable.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance naikलांस नायक",
+     "link": "Lance naik",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Constable / कनिष्ठबल",
+     "link": "Constable",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Special Frontier Force)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/India (Special Frontier Force)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/India_(Special_Frontier_Force)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "SFFBrigadier.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (India)",
+     "images": [
+      "SFFColonel.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "SFFLieutenantColonel.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (rank)",
+     "images": [
+      "SFFMajor.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (armed forces)",
+     "images": [
+      "SFFCaptain.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "First Lieutenant",
+     "link": "First Lieutenant",
+     "images": [
+      "SFFLieutenant.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second Lieutenant",
+     "link": "Second Lieutenant",
+     "images": [
+      "SFFSecondLieutenant.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Special Frontier Force)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/India (Special Frontier Force)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/India_(Special_Frontier_Force)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No insignia",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subedar Major",
+     "link": "Subedar Major",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Subedar",
+     "link": "Subedar",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Naib Subedar",
+     "link": "Junior commissioned officer",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Havildar",
+     "link": "Havildar",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Naik",
+     "link": "Naik (military rank)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance Naik",
+     "link": "Lance Naik",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Sepoy",
+     "link": "Sepoy",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/India",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/India",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.joinindiannavy.gov.in/en/about-us/ranks-insignia.html",
+     "title": "Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral / एडमिरल",
+     "link": "Admiral (India)",
+     "images": [
+      "Indian Navy Admiral rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral / वाइस एडमिरल",
+     "link": "Vice admiral (India)",
+     "images": [
+      "Indian Navy Vice Admiral rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral / रियर एडमिरल",
+     "link": "Rear admiral (India)",
+     "images": [
+      "Indian Navy Rear Admiral rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commodore / कमोडोर",
+     "link": "Commodore (India)",
+     "images": [
+      "Generic-Navy-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain / कैप्टन",
+     "link": "Captain (Indian Navy)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander / कमांडर",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander / लेफ़्टिनेंट कमांडर",
+     "link": "Lieutenant commander",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant / लेफ्टिनेंट",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sub-lieutenant / सब लेफ्टिनेंट",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Midshipman / मिडशिपमैन",
+     "link": "Midshipman",
+     "images": [
+      "British Royal Navy OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/India",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/India",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.joinindiannavy.gov.in/en/about-us/ranks-insignia.html",
+     "title": "Ranks & Insignia"
+    },
+    {
+     "url": "https://desanavy.files.wordpress.com/2016/03/nomenclature-of-ranks-in-indian-navy.pdf",
+     "title": "Forwarding Nomenclature of Ranks in Navy"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master chief petty officer I / मास्टर चीफ पेटी ऑफिसर फर्स्ट क्लास",
+     "link": "Master chief petty officer",
+     "images": [
+      "India-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master chief petty officer II / मास्टर चीफ पेटी ऑफिसर सेकेंड क्लास",
+     "link": "Master chief petty officer",
+     "images": [
+      "India-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief petty officer / चीफ पेटी ऑफिसर",
+     "link": "Chief petty officer",
+     "images": [
+      "India-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Petty officer / पेटी ऑफिसर",
+     "link": "Petty officer",
+     "images": [
+      "PO Indian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Leading Seaman / लीडिंग सीमैन",
+     "link": "Leading Seaman",
+     "images": [
+      "Leading Seaman Indian Navy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Seaman I / सीमैन फर्स्ट क्लास",
+     "link": "Ordinary seaman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Seaman II / सीमैन सेकंड क्लास",
+     "link": "Ordinary seaman",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/India (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/India_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Director general",
+     "link": "Director general",
+     "images": [
+      "Indian Coast Guard OF-8 Shoulder.svg",
+      "Generic-Navy-(star)-O10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Additional director general",
+     "link": "Additional director general",
+     "images": [
+      "Indian Coast Guard OF-8 Shoulder.svg",
+      "Generic-Navy-(star)-O10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Inspector general",
+     "link": "Inspector general",
+     "images": [
+      "Indian Coast Guard OF-7 Shoulder.svg",
+      "Generic-Navy-(star)-O9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Deputy inspector general / (3-year seniority)",
+     "link": "Deputy inspector general",
+     "images": [
+      "Generic-Navy-(star)-O8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Deputy inspector general",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commandant",
+     "link": "Commandant",
+     "images": [
+      "Generic-Navy-(star)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commandant / (Junior Grade)",
+     "link": null,
+     "images": [
+      "Germany-Navy-OF-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Deputy commandant",
+     "link": "Deputy Commandant",
+     "images": [
+      "Generic-Navy-(star)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Assistant commandant",
+     "link": "Assistant commandant",
+     "images": [
+      "Generic-Navy-(star)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Assistant commandant / (under probation)",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Assistant commandant / (after phase II)",
+     "link": null,
+     "images": [
+      "Indian Coast Guard OF-D.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/India (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/India_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Pradhan Adhikari / Pradhan Sahayak Engineer",
+     "link": "Master Chief Petty Officer",
+     "images": [
+      "Indian Coast Guard OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Uttam Adhikari / Uttam Sahayak Engineer",
+     "link": "Master Chief Petty Officer",
+     "images": [
+      "Indian Coast Guard OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Adhikari / Sahayak Engineer",
+     "link": "Chief Petty Officer",
+     "images": [
+      "India-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Pradhan Navik / Pradhan Yantrik",
+     "link": "Petty Officer",
+     "images": [
+      "Indian Coast Guard OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Uttam Navik / Uttam Yantrik",
+     "link": "Leading Seaman",
+     "images": [
+      "Indian Coast Guard OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Navik / Yantrik",
+     "link": "Ordinary seaman (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/India",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/India",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.careerairforce.nic.in/life_airforce/lifeair_cargraph_officers.html",
+     "title": "For Officers"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Marshal of the Indian Air Force / मार्शल ऑफ द इंडियन एयरफोर्स",
+     "link": "Marshal of the Indian Air Force",
+     "images": [
+      "Indian IAF OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Air chief marshal / एयर चीफ मार्शल",
+     "link": "Air chief marshal (India)",
+     "images": [
+      "Indian IAF OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Air marshal / एयर मार्शल",
+     "link": "Air marshal (India)",
+     "images": [
+      "Indian IAF OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Air vice marshal / एयर वाइस मार्शल",
+     "link": "Air vice marshal (India)",
+     "images": [
+      "Indian IAF OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Air commodore / एयर कमोडोर",
+     "link": "Air commodore (India)",
+     "images": [
+      "Indian IAF OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Group captain / ग्रुप कैप्टन",
+     "link": "Group captain (India)",
+     "images": [
+      "Indian IAF OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Wing commander / विंग कमांडर",
+     "link": "Wing commander (rank)",
+     "images": [
+      "Indian IAF OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Squadron leader / स्क्वाड्रन लीडर",
+     "link": "Squadron leader",
+     "images": [
+      "Indian IAF OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Flight lieutenant / फ्लाइट लैफ्टिनेंट",
+     "link": "Flight lieutenant",
+     "images": [
+      "Indian IAF OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Flying officer / फ्लाइंग अफसर",
+     "link": "Flying officer",
+     "images": [
+      "Indian IAF OF-1b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/India",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/India",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://careerairforce.nic.in/life_airforce/lifeair_cargraph_airmen.html",
+     "title": "For Airmen"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Master warrant officer / मास्टर वारंट अफसर",
+     "link": "Master warrant officer",
+     "images": [
+      "Indian IAF OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant officer / वारंट अफसर",
+     "link": "Warrant officer",
+     "images": [
+      "Indian IAF OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Junior warrant officer / जूनियर वारंट अफसर",
+     "link": "Warrant Officer",
+     "images": [
+      "Indian IAF OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant / सार्जेंट",
+     "link": "Sergeant",
+     "images": [
+      "India-AirForce-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal / कॉरपोरल",
+     "link": "Corporal",
+     "images": [
+      "India-AirForce-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Leading aircraftsman / लीडिंग एयरक्राफ्ट्समैन",
+     "link": "Leading aircraftsman",
+     "images": [
+      "India-AirForce-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Aircraftsman / एयरक्राफ्ट्समैन",
+     "link": "Aircraftsman",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

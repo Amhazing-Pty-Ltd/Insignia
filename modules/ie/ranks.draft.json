@@ -1,0 +1,1264 @@
+{
+ "nation": "IE",
+ "id": "ie",
+ "name": "Ireland",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Ireland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Ireland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.military.ie/fileadmin/user_upload/images/Info_Centre/Posters/rank_markings/Army_Rank_Markings_01.png",
+     "title": "Army Rank Markings"
+    },
+    {
+     "url": "http://www.irishmilitaryinsignia.com/flash/images/flash_index.html",
+     "title": "Rank Markings - Officers, Since 1971"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant-general",
+     "link": "Lieutenant general",
+     "images": [
+      "Ireland-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major-general",
+     "link": "Major general",
+     "images": [
+      "Ireland-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier-general",
+     "link": "Brigadier general",
+     "images": [
+      "Ireland-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Ireland-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Ireland-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commandant",
+     "link": "Commandant (rank)",
+     "images": [
+      "Ireland-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (land and air)",
+     "images": [
+      "Ireland-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Ireland-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second-Lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Ireland-Army-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Ghinearál",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lefteanant-ghinearál",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Maor-ghinearál",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Briogáidire-ghinearál",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Cornal",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lefteanant-chornal",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Ceannfort",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captaen",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lefteanant",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Dara-lefteanant",
+     "link": null,
+     "images": [
+      "Ireland-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Ireland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Ireland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.military.ie/fileadmin/user_upload/images/Info_Centre/Posters/rank_markings/Army_Rank_Markings_01.png",
+     "title": "Army Rank Markings"
+    },
+    {
+     "url": "http://www.irishmilitaryinsignia.com/flash/images/flash_index.html",
+     "title": "Rank Markings - Enlisted Personnel, 1963"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Ireland-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Regimental Quartermaster Sergeant",
+     "link": "Regimental Quartermaster Sergeant",
+     "images": [
+      "Ireland-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Company sergeant",
+     "link": "Company sergeant",
+     "images": [
+      "Ireland-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Company quartermaster sergeant",
+     "link": "Company quartermaster sergeant",
+     "images": [
+      "Ireland-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Ireland-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Ireland-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Private, 3 star",
+     "link": "Private (rank)",
+     "images": [
+      "Ireland-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Private, 2 star",
+     "link": "Private (rank)",
+     "images": [
+      "Ireland-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Recruit",
+     "link": "Recruit (rank)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maor-Sáirsint Cathláin/Reisimint",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Ceathrúsháirsint Cathláin/Reisimint",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sáirsint Complachta",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Ceathrúsháirsint Complachta",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sáirsint",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ceannaire",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Saighdiúir Singil, 3 Réalta",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Saighdiúir Singil, 2 Réalta",
+     "link": null,
+     "images": [
+      "Ireland-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Earcach",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Ireland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Ireland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.military.ie/fileadmin/user_upload/images/Info_Centre/Posters/rank_markings/NS_Rank_Markings.png",
+     "title": "Naval Service Rank Markings"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "Generic-Navy-(star)-O11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Generic-Navy-(star)-O10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear admiral",
+     "link": "Rear admiral",
+     "images": [
+      "Generic-Navy-(star)-O9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commodore",
+     "link": "Commodore (rank)",
+     "images": [
+      "Generic-Navy-(star)-O8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-(star)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-(star)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "Generic-Navy-(star)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "Generic-Navy-(star)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Generic-Navy-(star)-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign",
+     "link": "Ensign (rank)",
+     "images": [
+      "Generic-Navy-(star)-O1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Aimiréal",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Leas-aimiréal",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Seach-aimiréal",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ceannasóir",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captaen",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Ceannasaí",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lefteanant-cheannasaí",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lefteanant",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Fo-lefteanant",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Meirgire",
+     "link": null,
+     "images": [
+      "Generic-Navy-(star)-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Ireland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Ireland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.military.ie/media/41tech5v/epaulette-rranks-mod-2-recovered-02.png",
+     "title": "Enlisted ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Ireland-Navy-OR-9 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "Ireland-Navy-OR-8 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "Ireland-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Senior petty officer",
+     "link": "Senior petty officer",
+     "images": [
+      "Ireland-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Petty officer",
+     "link": "Petty officer",
+     "images": [
+      "Ireland-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "Ireland-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Able seaman",
+     "link": "Able seaman",
+     "images": [
+      "IE Navy Rank Insignia-AS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Ordinary seaman",
+     "link": "Ordinary seaman",
+     "images": [
+      "IE Navy Rank Insignia-OS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Seaman recruit",
+     "link": "Seaman recruit",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Oifigeach barántais",
+     "link": null,
+     "images": [
+      "Ireland-Navy-OR-9 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Ard-mhion-oifigeach sinsearach",
+     "link": null,
+     "images": [
+      "Ireland-Navy-OR-8 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ard-mhion-oifigeach",
+     "link": null,
+     "images": [
+      "Ireland-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Mion-oifigeach sinsearach",
+     "link": null,
+     "images": [
+      "Ireland-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Mion-oifigeach",
+     "link": null,
+     "images": [
+      "Ireland-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Mairnéalach ceannais",
+     "link": null,
+     "images": [
+      "Ireland-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Mairnéalach inniúil",
+     "link": null,
+     "images": [
+      "IE Navy Rank Insignia-AS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Mairnéalach",
+     "link": null,
+     "images": [
+      "IE Navy Rank Insignia-OS.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Earcach",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Ireland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Ireland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.military.ie/fileadmin/user_upload/images/Info_Centre/Posters/rank_markings/Air_Corps_Ranks_01.png",
+     "title": "Air Corps Rank Markings"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General officer",
+     "images": [
+      "Ireland-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant-general",
+     "link": "Lieutenant-general",
+     "images": [
+      "Ireland-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major-general",
+     "link": "Major-general",
+     "images": [
+      "Ireland-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier-general",
+     "link": "Brigadier-general",
+     "images": [
+      "Ireland-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Ireland-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": "Lieutenant-colonel",
+     "images": [
+      "Ireland-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commandant",
+     "link": "Commandant (rank)",
+     "images": [
+      "Ireland-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Ireland-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Ireland-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second-lieutenant",
+     "link": "Second-lieutenant",
+     "images": [
+      "Ireland-AirForce-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Ginearál",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lefteanant-ghinearál",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Maor-ghinearál",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Briogáidire-ghinearál",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Cornal",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lefteanant-chornal",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Ceannfort",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captaen",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lefteanant",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Dara-lefteanant",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Ireland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Ireland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.military.ie/media/41tech5v/epaulette-rranks-mod-2-recovered-02.png",
+     "title": "Enlisted ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Regimental sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Ireland-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Regimental quartermaster sergeant",
+     "link": "Regimental quartermaster sergeant",
+     "images": [
+      "Ireland-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Flight sergeant",
+     "link": "Flight sergeant",
+     "images": [
+      "Irish Air Corps OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Flight quartermaster sergeant",
+     "link": "Quartermaster sergeant",
+     "images": [
+      "Irish Air Corps OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Irish Air Corps OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Irish Air Corps OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Airman 3 star",
+     "link": "Airman",
+     "images": [
+      "Irish Air Corps OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Airman 2 star",
+     "link": "Airman",
+     "images": [
+      "Irish Air Corps OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Apprentice",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Recruit",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maor-sáirsint reisiminte",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Ceathrúsháirsint reisiminte",
+     "link": null,
+     "images": [
+      "Ireland-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sáirsint eitleoige",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Ceathrúsháirsint eitleoige",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sáirsint",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ceannaire",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Eitleoir, 3 réalta",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Eitleoir, 2 réalta",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Printíseach",
+     "link": null,
+     "images": [
+      "Irish Air Corps OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Earcach",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

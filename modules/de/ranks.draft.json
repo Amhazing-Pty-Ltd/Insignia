@@ -1,0 +1,976 @@
+{
+ "nation": "DE",
+ "id": "de",
+ "name": "Germany",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Germany",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Germany",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.bundeswehr.de/de/aktuelles/mediathek/dienstgradabzeichen-heer-69056",
+     "title": "Dienstgradabzeichen Heer"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Germany)",
+     "link": "General (Germany)",
+     "images": [
+      "HD H 64 General.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Generalleutnant",
+     "link": "Generalleutnant",
+     "images": [
+      "HD H 63 Generalleutnant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor",
+     "link": "Generalmajor",
+     "images": [
+      "HD H 62 Generalmajor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadegeneral",
+     "link": "Brigadegeneral",
+     "images": [
+      "HD H 61 Brigadegeneral.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Oberst",
+     "link": "Oberst",
+     "images": [
+      "HD H 53 Oberst i.G..svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Oberstleutnant",
+     "link": "Oberstleutnant",
+     "images": [
+      "HD H 52 Oberstleutnant HFla.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Germany)",
+     "link": "Major (Germany)",
+     "images": [
+      "HD H 51 Major FJg.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Stabshauptmann",
+     "link": "Stabshauptmann",
+     "images": [
+      "HD H 44 Stabshauptmann Art.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Hauptmann",
+     "link": "Hauptmann",
+     "images": [
+      "HD H 43 Hauptmann HAufkl.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Oberleutnant",
+     "link": "Oberleutnant",
+     "images": [
+      "HD H 42 Oberleutnant Pz.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Leutnant",
+     "link": "Leutnant",
+     "images": [
+      "HD H 41 Leutnant FschJg.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Germany",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Germany",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.bundeswehr.de/de/aktuelles/mediathek/dienstgradabzeichen-heer-69056",
+     "title": "Dienstgradabzeichen Heer"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Oberstabsfeldwebel",
+     "link": "Oberstabsfeldwebel",
+     "images": [
+      "HD H 35 Oberstabsfeldwebel HAufkl.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Stabsfeldwebel",
+     "link": "Stabsfeldwebel",
+     "images": [
+      "HD H 34 Stabsfeldwebel Fm.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Hauptfeldwebel (rank)",
+     "link": "Hauptfeldwebel (rank)",
+     "images": [
+      "HD H 33 Hauptfeldwebel ABCAbw.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Oberfeldwebel",
+     "link": "Oberfeldwebel",
+     "images": [
+      "HD H 32 Oberfeldwebel HFla.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Feldwebel",
+     "link": "Feldwebel",
+     "images": [
+      "HD H 31 Feldwebel Art.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Stabsunteroffizier",
+     "link": "Stabsunteroffizier",
+     "images": [
+      "HD H 22 Stabsunteroffizier Pz.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Unteroffizier",
+     "link": "Unteroffizier",
+     "images": [
+      "HD H 21 Unteroffizier PzGren.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Stabskorporal",
+     "link": "Stabskorporal",
+     "images": [
+      "HD H 15 Stabskorporal HFla.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korporal",
+     "link": "Korporal",
+     "images": [
+      "HD H 15 Korporal HFla L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Oberstabsgefreiter",
+     "link": "Oberstabsgefreiter",
+     "images": [
+      "HD H 16 Oberstabsgefreiter Fm L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Stabsgefreiter",
+     "link": "Stabsgefreiter",
+     "images": [
+      "HD H 15 Stabsgefreiter HFla L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Hauptgefreiter",
+     "link": "Hauptgefreiter",
+     "images": [
+      "HD H 14 Hauptgefreiter Art L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Obergefreiter",
+     "link": "Obergefreiter",
+     "images": [
+      "HD H 13 Obergefreiter HAufkl L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gefreiter",
+     "link": "Gefreiter",
+     "images": [
+      "HD H 12 Gefreiter Jg L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "HD H 11 Panzerschütze Pz L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Oberfähnrich",
+     "link": "Oberfähnrich",
+     "images": [
+      "HD H 33a Oberfähnrich HFlg.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Fähnrich",
+     "link": "Fähnrich",
+     "images": [
+      "HD H 31a Fähnrich Pi.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Fahnenjunker",
+     "link": "Fahnenjunker",
+     "images": [
+      "HD H 21a Fahnenjunker FJg.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Germany",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Germany",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.bundeswehr.de/de/aktuelles/mediathek/dienstgradabzeichen-marine-69062",
+     "title": "Dienstgradabzeichen Marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral (Germany)",
+     "link": "Admiral (Germany)",
+     "images": [
+      "Germany-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vizeadmiral",
+     "link": "Vizeadmiral",
+     "images": [
+      "Germany-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Konteradmiral",
+     "link": "Konteradmiral",
+     "images": [
+      "Germany-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Flottillenadmiral",
+     "link": "Flottillenadmiral",
+     "images": [
+      "Germany-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Kapitän zur See",
+     "link": "Kapitän zur See",
+     "images": [
+      "Generic-Navy-(star)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Fregattenkapitän",
+     "link": "Fregattenkapitän",
+     "images": [
+      "Generic-Navy-(star)-O6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Korvettenkapitän",
+     "link": "Korvettenkapitän",
+     "images": [
+      "Generic-Navy-(star)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Stabskapitänleutnant",
+     "link": "Stabskapitänleutnant",
+     "images": [
+      "Germany-Navy-OF-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitänleutnant",
+     "link": "Kapitänleutnant",
+     "images": [
+      "Generic-Navy-(star)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Oberleutnant zur See}}",
+     "link": "Oberleutnant zur See",
+     "images": [
+      "Generic-Navy-(star)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Leutnant zur See}}",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-(star)-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Germany",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Germany",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.bundeswehr.de/de/aktuelles/mediathek/dienstgradabzeichen-marine-69062",
+     "title": "Dienstgradabzeichen Marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Oberstabsbootsmann",
+     "link": "Oberstabsbootsmann",
+     "images": [
+      "Germany-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Stabsbootsmann",
+     "link": "Stabsbootsmann",
+     "images": [
+      "Germany-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Hauptbootsmann",
+     "link": "Hauptbootsmann",
+     "images": [
+      "Germany-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Oberbootsmann",
+     "link": "Oberbootsmann",
+     "images": [
+      "Germany-Navy-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Bootsmann",
+     "link": "Bootsmann",
+     "images": [
+      "Germany-Navy-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Obermaat",
+     "link": "Obermaat",
+     "images": [
+      "Germany-Navy-OR-5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Maat (rank)",
+     "link": "Maat (rank)",
+     "images": [
+      "Germany-Navy-OR-5a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Stabskorporal",
+     "link": "Stabskorporal",
+     "images": [
+      "Germany-Navy-OR-4d.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Korporal#Germany",
+     "link": "Korporal",
+     "images": [
+      "Germany-Navy-OR-4c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Oberstabsgefreiter",
+     "link": "Oberstabsgefreiter",
+     "images": [
+      "Germany-Navy-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Stabsgefreiter",
+     "link": "Stabsgefreiter",
+     "images": [
+      "Germany-Navy-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Hauptgefreiter",
+     "link": "Hauptgefreiter",
+     "images": [
+      "Germany-Navy-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Obergefreiter",
+     "link": "Obergefreiter",
+     "images": [
+      "Germany-Navy-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gefreiter",
+     "link": "Gefreiter",
+     "images": [
+      "Germany-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Oberfähnrich zur See",
+     "link": "Oberfähnrich zur See",
+     "images": [
+      "Generic-Navy-(star)-O0.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Fähnrich zur See",
+     "link": "Fähnrich zur See",
+     "images": [
+      "Germany-Navy-OR-6(D).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Seekadett",
+     "link": "Seekadett",
+     "images": [
+      "Germany-Navy-OR-5(D).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Germany",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Germany",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.bundeswehr.de/de/aktuelles/mediathek/dienstgradabzeichen-luftwaffe-69060",
+     "title": "Dienstgradabzeichen Luftwaffe"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Germany)",
+     "link": "General (Germany)",
+     "images": [
+      "LD B 64 General.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Generalleutnant",
+     "link": "Generalleutnant",
+     "images": [
+      "LD B 63 Generalleutnant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor",
+     "link": "Generalmajor",
+     "images": [
+      "LD B 62 Generalmajor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadegeneral",
+     "link": "Brigadegeneral",
+     "images": [
+      "LD B 61 Brigadegeneral.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Oberst",
+     "link": "Oberst",
+     "images": [
+      "LD B 53 Oberst.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Oberstleutnant",
+     "link": "Oberstleutnant",
+     "images": [
+      "LD B 52 Oberstleutnant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (Germany)",
+     "link": "Major (Germany)",
+     "images": [
+      "LD B 51 Major.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Stabshauptmann",
+     "link": "Stabshauptmann",
+     "images": [
+      "LD B 44 Stabshauptmann.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Hauptmann",
+     "link": "Hauptmann",
+     "images": [
+      "LD B 43 Hauptmann.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Oberleutnant",
+     "link": "Oberleutnant",
+     "images": [
+      "LD B 42 Oberleutnant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Leutnant",
+     "link": "Leutnant",
+     "images": [
+      "LD B 41 Leutnant.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Germany",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Germany",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.bundeswehr.de/de/aktuelles/mediathek/dienstgradabzeichen-luftwaffe-69060",
+     "title": "Dienstgradabzeichen Luftwaffe"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Oberstabsfeldwebel",
+     "link": "Oberstabsfeldwebel",
+     "images": [
+      "LD B 35 Oberstabsfeldwebel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Stabsfeldwebel",
+     "link": "Stabsfeldwebel",
+     "images": [
+      "LD B 34 Stabsfeldwebel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Hauptfeldwebel (rank)",
+     "link": "Hauptfeldwebel (rank)",
+     "images": [
+      "LD B 33 Hauptfeldwebel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Oberfeldwebel",
+     "link": "Oberfeldwebel",
+     "images": [
+      "LD B 32 Oberfeldwebel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Feldwebel",
+     "link": "Feldwebel",
+     "images": [
+      "LD B 31 Feldwebel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Stabsunteroffizier",
+     "link": "Stabsunteroffizier",
+     "images": [
+      "LD B 22 Stabsunteroffizier.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Unteroffizier",
+     "link": "Unteroffizier",
+     "images": [
+      "LD B 21 Unteroffizier.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Stabskorporal",
+     "link": "Stabskorporal",
+     "images": [
+      "LD B 18 Stabskorporal L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korporal",
+     "link": "Korporal",
+     "images": [
+      "LD B 17 Korporal L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Oberstabsgefreiter",
+     "link": "Oberstabsgefreiter",
+     "images": [
+      "LD B 16 Oberstabsgefreiter L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Stabsgefreiter",
+     "link": "Stabsgefreiter",
+     "images": [
+      "LD B 15 Stabsgefreiter L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Hauptgefreiter",
+     "link": "Hauptgefreiter",
+     "images": [
+      "LD B 14 Hauptgefreiter L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Obergefreiter",
+     "link": "Obergefreiter",
+     "images": [
+      "LD B 13 Obergefreiter L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gefreiter",
+     "link": "Gefreiter",
+     "images": [
+      "LD B 12 Gefreiter L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "LD B 11 Flieger L.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Oberfähnrich",
+     "link": "Oberfähnrich",
+     "images": [
+      "LD B 33a Oberfähnrich.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Fähnrich",
+     "link": "Fähnrich",
+     "images": [
+      "LD B 31a Fähnrich.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Fahnenjunker",
+     "link": "Fahnenjunker",
+     "images": [
+      "LD B 21a Fahnenjunker.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

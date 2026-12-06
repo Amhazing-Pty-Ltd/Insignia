@@ -1,0 +1,1605 @@
+{
+ "nation": "MK",
+ "id": "mk",
+ "name": "North Macedonia",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[General officer",
+     "link": "General officer",
+     "images": [
+      "North-Macedonia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потполковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "North-Macedonia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "North-Macedonia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "North-Macedonia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / Potporučnik",
+     "link": "Potporučnik",
+     "images": [
+      "North-Macedonia-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[General officer",
+     "link": "General officer",
+     "images": [
+      "North-Macedonia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потполковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "North-Macedonia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "North-Macedonia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "North-Macedonia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / Potporučnik",
+     "link": "Potporučnik",
+     "images": [
+      "North-Macedonia-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[General officer",
+     "link": "General officer",
+     "images": [
+      "North-Macedonia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потполковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "North-Macedonia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "North-Macedonia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "North-Macedonia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / Potporučnik",
+     "link": "Potporučnik",
+     "images": [
+      "North-Macedonia-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Главен наредник / Glaven narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Наредник / Narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Постар водник I класа / Postar vodnik I klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Постар водник / Postar vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник 1 класа / Vodnik 1 klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Помлад водник / Pomlad vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Главен наредник / Glaven narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Наредник / Narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Постар водник I класа / Postar vodnik I klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Постар водник / Postar vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник 1 класа / Vodnik 1 klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Помлад водник / Pomlad vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Главен наредник / Glaven narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Наредник / Narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Постар водник I класа / Postar vodnik I klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Постар водник / Postar vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник 1 класа / Vodnik 1 klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Помлад водник / Pomlad vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "North Macedonia",
+     "link": "Army of North Macedonia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "North Macedonia",
+     "link": "Army of North Macedonia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "North Macedonia",
+     "link": "Army of North Macedonia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "North Macedonia",
+     "link": "Army of North Macedonia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "North Macedonia",
+     "link": "Army of North Macedonia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "North Macedonia",
+     "link": "Army of North Macedonia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[General officer",
+     "link": "General officer",
+     "images": [
+      "North-Macedonia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потполковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "North-Macedonia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "North-Macedonia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "North-Macedonia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / Potporučnik",
+     "link": "Potporučnik",
+     "images": [
+      "North-Macedonia-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[General officer",
+     "link": "General officer",
+     "images": [
+      "North-Macedonia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потполковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "North-Macedonia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "North-Macedonia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "North-Macedonia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / Potporučnik",
+     "link": "Potporučnik",
+     "images": [
+      "North-Macedonia-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[General officer",
+     "link": "General officer",
+     "images": [
+      "North-Macedonia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-потполковник / [[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "North-Macedonia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-мајор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "North-Macedonia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "North-Macedonia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Потполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Мајор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капетан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "North-Macedonia-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Поручник / [[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "North-Macedonia-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Потпоручник / Potporučnik",
+     "link": "Potporučnik",
+     "images": [
+      "North-Macedonia-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Главен наредник / Glaven narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Наредник / Narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Постар водник I класа / Postar vodnik I klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Постар водник / Postar vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник 1 класа / Vodnik 1 klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Помлад водник / Pomlad vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Главен наредник / Glaven narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Наредник / Narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Постар водник I класа / Postar vodnik I klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Постар водник / Postar vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник 1 класа / Vodnik 1 klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Помлад водник / Pomlad vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/North Macedonia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/North_Macedonia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://dejure.mk/zakon/uredba-za-oznakite-za-uniformite-na-armijata-na-republika-severna-makedonija-1",
+     "title": "УРЕДБА ЗА ОЗНАКИТЕ ЗА УНИФОРМИТЕ НА АРМИЈАТА НА РЕПУБЛИКА СЕВЕРНА МАКЕДОНИЈА"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Главен наредник / Glaven narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Наредник / Narednik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Постар водник I класа / Postar vodnik I klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Постар водник / Postar vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Водник 1 класа / Vodnik 1 klasa",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Водник / Vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Помлад водник / Pomlad vodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Десетар / Desetar",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Разводник / Razvodnik",
+     "link": null,
+     "images": [
+      "North-Macedonia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Војник / Vojnik",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

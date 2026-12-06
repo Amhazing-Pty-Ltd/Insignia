@@ -1,0 +1,1206 @@
+{
+ "nation": "CA",
+ "id": "ca",
+ "name": "Canada",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Canada",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Canada",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/rank-appointment-insignia.html",
+     "title": "Ranks and appointment"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2022/02/caf-modernizes-military-ranks-french.html",
+     "title": "The Canadian Armed Forces modernizes military ranks in French"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General (Canada)",
+     "images": [
+      "Canadian Army OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant-general",
+     "link": "Lieutenant-general (Canada)",
+     "images": [
+      "Canadian Army OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major-general",
+     "link": "Major general",
+     "images": [
+      "Canadian Army OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier-general",
+     "link": "Brigadier general",
+     "images": [
+      "Canadian Army OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (Canada)",
+     "images": [
+      "Canadian Army OF-5 (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": "Lieutenant-colonel (Canada)",
+     "images": [
+      "Canadian Army OF-4 (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (Canada)",
+     "images": [
+      "Canadian Army OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (Canadian army and air force)",
+     "images": [
+      "Canadian Army OF-2 (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (Canada)",
+     "images": [
+      "Canadian Army OF-1b (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Canadian Army OF-1a (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Général(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant(e)-général(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major(e)-général(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier(ère)-général(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel(le)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-5 (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant(e)-colonel(le)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-4 (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitaine",
+     "link": null,
+     "images": [
+      "Canadian Army OF-2 (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-1b (2016-2017).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sous-lieutenant(e)",
+     "link": null,
+     "images": [
+      "Canadian Army OF-1a (2016-2017).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Canada",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Canada",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/rank-appointment-insignia.html",
+     "title": "Ranks and appointment"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2022/02/caf-modernizes-military-ranks-french.html",
+     "title": "The Canadian Armed Forces modernizes military ranks in French"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Canada-Army-OR-9a (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master warrant officer",
+     "link": "Master warrant officer",
+     "images": [
+      "Canada-Army-OR-8 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Canada-Army-OR-7 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Canada-Army-OR-5 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Canada-Army-OR-4 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Canada-Army-OR-3 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Private (trained)",
+     "link": "Private (rank)",
+     "images": [
+      "Canada-Army-OR-2 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Private (basic)",
+     "link": "Private (rank)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant(e)-chef",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-9a (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant(e)-maître",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-8 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Adjudant(e)",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-7 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergent(e)",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-5 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Caporal(e)-chef",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-4 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Caporal(e)",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-3 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldat(e) (formé(e))",
+     "link": null,
+     "images": [
+      "Canada-Army-OR-2 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat(e) (confirmé(e))",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Canada",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Canada",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/rank-appointment-insignia.html",
+     "title": "Ranks and appointment"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2022/02/caf-modernizes-military-ranks-french.html",
+     "title": "The Canadian Armed Forces modernizes military ranks in French"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral (Canada)",
+     "images": [
+      "Canadian RCN (shoulder) OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice-admiral",
+     "link": "Vice-Admiral",
+     "images": [
+      "Canadian RCN (shoulder) OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear-admiral",
+     "link": "Rear-Admiral",
+     "images": [
+      "Canadian RCN (shoulder) OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commodore",
+     "link": "Commodore (Canada)",
+     "images": [
+      "Canadian RCN (shoulder) OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain (N)",
+     "link": "Captain (Naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander",
+     "link": "Commander (Canada)",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant-commander",
+     "link": "Lieutenant-Commander (Canada)",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant (N)",
+     "link": "Lieutenant (Royal Canadian Navy)",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sub-lieutenant",
+     "link": "Sub Lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Acting sub-lieutenant",
+     "link": "Sub-Lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Amiral(e)",
+     "link": null,
+     "images": [
+      "Canadian RCN (shoulder) OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice-amiral(e)",
+     "link": null,
+     "images": [
+      "Canadian RCN (shoulder) OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Contre-amiral(e)",
+     "link": null,
+     "images": [
+      "Canadian RCN (shoulder) OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commodore",
+     "link": null,
+     "images": [
+      "Canadian RCN (shoulder) OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Capitaine de vaisseau",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Capitaine de frégate",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Capitaine de corvette",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant(e) de vaisseau",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Enseigne de vaisseau de 1",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Enseigne de vaisseau de 2",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Canada",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Canada",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/rank-appointment-insignia.html",
+     "title": "Ranks and appointment"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2022/02/caf-modernizes-military-ranks-french.html",
+     "title": "The Canadian Armed Forces modernizes military ranks in French"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief petty officer 1st class",
+     "link": "Chief petty officer, 1st class",
+     "images": [
+      "Canada-Navy-OR-9a (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Chief petty officer 2nd class",
+     "link": "Chief petty officer, 2nd class",
+     "images": [
+      "Canada-Navy-OR-8 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Petty officer 1st class",
+     "link": "Petty officer, 1st class",
+     "images": [
+      "Canada-Navy-OR-7 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Petty officer 2nd class",
+     "link": "Petty officer, 2nd class",
+     "images": [
+      "Canada-Navy-OR-5 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Master sailor",
+     "link": "Master sailor",
+     "images": [
+      "Canada-Navy-OR-4 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Sailor 1st class",
+     "link": "Sailor first class",
+     "images": [
+      "Canada-Navy-OR-3 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Sailor 2nd class",
+     "link": "Able seaman (rank)",
+     "images": [
+      "Canada-Navy-OR-2 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Sailor 3rd class",
+     "link": "Ordinary seaman (rank)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Premier(ère) maître de 1",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-9a (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Premier(ère) maître de 2",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-8 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Maître de 1",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-7 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Maître de 2",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-5 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Matelot-chef",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-4 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Matelot de 1",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-3 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Matelot de 2",
+     "link": null,
+     "images": [
+      "Canada-Navy-OR-2 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Matelot de 3",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Canada",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Canada",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/rank-appointment-insignia.html",
+     "title": "Ranks and appointment"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2022/02/caf-modernizes-military-ranks-french.html",
+     "title": "The Canadian Armed Forces modernizes military ranks in French"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": "General (Canada)",
+     "images": [
+      "Canadian RCAF (shoulder) OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant-general",
+     "link": "Lieutenant-general (Canada)",
+     "images": [
+      "Canadian RCAF (shoulder) OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major-general",
+     "link": "Major-General",
+     "images": [
+      "Canadian RCAF (shoulder) OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier-general",
+     "link": "Brigadier-General",
+     "images": [
+      "Canadian RCAF (shoulder) OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel (Canada)",
+     "images": [
+      "Canada-Airforce-OF-5 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": "Lieutenant-colonel (Canada)",
+     "images": [
+      "Canada-Airforce-OF-4 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": "Major (Canada)",
+     "images": [
+      "Canada-Airforce-OF-3 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain",
+     "link": "Captain (Canadian army and air force)",
+     "images": [
+      "Canada-Airforce-OF-2 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant (Canada)",
+     "images": [
+      "Canada-Airforce-OF-1b Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant",
+     "link": "Second Lieutenant (Canada)",
+     "images": [
+      "Canada-Airforce-OF-1a Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Général(e)",
+     "link": null,
+     "images": [
+      "Canadian RCAF (shoulder) OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant(e)-général(e)",
+     "link": null,
+     "images": [
+      "Canadian RCAF (shoulder) OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major(e)-général(e)",
+     "link": null,
+     "images": [
+      "Canadian RCAF (shoulder) OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier(ère)-général(e)",
+     "link": null,
+     "images": [
+      "Canadian RCAF (shoulder) OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel(le)",
+     "link": null,
+     "images": [
+      "Canada-Airforce-OF-5 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant(e)-colonel(le)",
+     "link": null,
+     "images": [
+      "Canada-Airforce-OF-4 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major(e)",
+     "link": null,
+     "images": [
+      "Canada-Airforce-OF-3 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitaine",
+     "link": null,
+     "images": [
+      "Canada-Airforce-OF-2 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant(e)",
+     "link": null,
+     "images": [
+      "Canada-Airforce-OF-1b Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sous-lieutenant(e)",
+     "link": null,
+     "images": [
+      "Canada-Airforce-OF-1a Sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Canada",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Canada",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.canada.ca/en/services/defence/caf/military-identity-system/rank-appointment-insignia.html",
+     "title": "Ranks and appointment"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2022/02/caf-modernizes-military-ranks-french.html",
+     "title": "The Canadian Armed Forces modernizes military ranks in French"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Canada-AirForce-OR-9a (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master warrant officer",
+     "link": "Master warrant officer",
+     "images": [
+      "Canada-AirForce-OR-8 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Canada-AirForce-OR-7 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Canada-AirForce-OR-5 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Canada-AirForce-OR-4 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Corporal",
+     "link": "Corporal",
+     "images": [
+      "Canada-AirForce-OR-3 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Aviator (trained)",
+     "link": "Aircraftman",
+     "images": [
+      "Canada-AirForce-OR-2 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Aviator (basic)",
+     "link": "Aircraftman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant(e)-chef",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-9a (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant(e)-maître",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-8 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Adjudant(e)",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-7 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergent(e)",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-5 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Caporal(e)-chef",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-4 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Caporal(e)",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-3 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Aviateur (formé)/ / Aviatrice (formée)",
+     "link": null,
+     "images": [
+      "Canada-AirForce-OR-2 (service).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Aviateur (confirmé)/ / Aviatrice (confirmée)",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

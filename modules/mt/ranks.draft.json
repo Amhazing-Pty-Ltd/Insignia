@@ -1,0 +1,356 @@
+{
+ "nation": "MT",
+ "id": "mt",
+ "name": "Malta",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Malta",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Malta",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://afm.gov.mt/rank-insignia/",
+     "title": "Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier / Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "14.Malta Army-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel / Kurunell",
+     "link": "Colonel",
+     "images": [
+      "13.Malta Army-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel / Logutenent kurunell",
+     "link": "Lieutenant colonel",
+     "images": [
+      "12.Malta Army-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major / Maġġur",
+     "link": "Major (rank)",
+     "images": [
+      "11.Malta Army-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain / Kaptan",
+     "link": "Captain (armed forces)",
+     "images": [
+      "10.Malta Army-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / Logutenent",
+     "link": "Lieutenant",
+     "images": [
+      "09.Malta Army-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant / Sekond logutenent",
+     "link": "Second lieutenant",
+     "images": [
+      "08.Malta Army-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Malta",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Malta",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://afm.gov.mt/rank-insignia/",
+     "title": "Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant Officer Class 1 / Uffiċjal tal-warrant tal-klassi 1",
+     "link": "Warrant Officer",
+     "images": [
+      "06.Malta Army-WO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant Officer Class 2 / Uffiċjal tal-warrant tal-klassi 2",
+     "link": "Warrant Officer",
+     "images": [
+      "05.Malta Army-WO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Staff Sergeant / Surġent tal-istaff",
+     "link": "Staff Sergeant",
+     "images": [
+      "04.Malta Army-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant / Surġent",
+     "link": "Sergeant",
+     "images": [
+      "03.Malta Army-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Bombardier / Bumbardier",
+     "link": "Corporal",
+     "images": [
+      "02.Malta Army-BDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance Bombardier / Bumbardier tal-lanċa",
+     "link": "Lance Corporal",
+     "images": [
+      "01.Malta Army-LBDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Gunner / Artillier",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Malta",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Malta",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://afm.gov.mt/rank-insignia/",
+     "title": "Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier / Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Malta-navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel / Kurunell",
+     "link": "Colonel",
+     "images": [
+      "Malta-navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant colonel / Logutenent kurunell",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Malta-navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major / Maġġur",
+     "link": "Major (rank)",
+     "images": [
+      "Malta-navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Captain / Kaptan",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Malta-navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant / Logutenent",
+     "link": "Lieutenant",
+     "images": [
+      "Malta-navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Second lieutenant / Sekond logutenent",
+     "link": "Second lieutenant",
+     "images": [
+      "Malta-navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Malta",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Malta",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://afm.gov.mt/rank-insignia/",
+     "title": "Rank Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant Officer Class 1 / Uffiċjal tal-warrant tal-klassi 1",
+     "link": "Warrant Officer",
+     "images": [
+      "Malta-navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Warrant Officer Class 2 / Uffiċjal tal-warrant tal-klassi 2",
+     "link": "Warrant Officer",
+     "images": [
+      "Malta-navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Staff Sergeant / Surġent tal-istaff",
+     "link": "Staff Sergeant",
+     "images": [
+      "Malta-navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant / Surġent",
+     "link": "Sergeant",
+     "images": [
+      "Malta-navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Bombardier / Bumbardier",
+     "link": "Corporal",
+     "images": [
+      "Malta-navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Lance Bombardier / Bumbardier tal-lanċa",
+     "link": "Lance Corporal",
+     "images": [
+      "Malta-navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Gunner / Artillier",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

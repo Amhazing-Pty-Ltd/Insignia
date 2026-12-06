@@ -1,0 +1,1556 @@
+{
+ "nation": "NL",
+ "id": "nl",
+ "name": "Netherlands",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Netherlands",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Netherlands",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Full general",
+     "link": "Full general",
+     "images": [
+      "Netherlands-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Netherlands-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Netherlands-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Netherlands-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Netherlands-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Netherlands-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Netherlands-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Netherlands-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Netherlands-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Netherlands-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Netherlands",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Netherlands",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Netherlands",
+     "link": "Adjutant",
+     "images": [
+      "Netherlands-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Netherlands-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Netherlands-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant/ / [[Wachtmeister",
+     "link": "Sergeant",
+     "images": [
+      "Netherlands-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal first class",
+     "link": "Corporal first class",
+     "images": [
+      "Netherlands-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Netherlands-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat/ / Huzaar/ / Kanonier der 1e klasse",
+     "link": null,
+     "images": [
+      "Netherlands-Army-OR-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat/ / Huzaar/ / Kanonier der 2e klasse",
+     "link": null,
+     "images": [
+      "Netherlands-Army-OR-2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldaat/ / Huzaar/ / Kanonier der 3e klasse",
+     "link": null,
+     "images": [
+      "Netherlands-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Marechaussee)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Netherlands (Marechaussee)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Netherlands_(Marechaussee)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Luitenant-generaal",
+     "link": null,
+     "images": [
+      "Nl-marechausee-luitenant generaal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generaal-majoor",
+     "link": null,
+     "images": [
+      "Nl-marechausee-generaal_majoor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigade-generaal",
+     "link": null,
+     "images": [
+      "Nl-marechausee-brigade generaal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kolonel",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-kolonel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Luitenant-kolonel",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-luitenant kolonel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Majoor",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-majoor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapitein",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-kapitein.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Eerste-luitenant",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-eerste luitenant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Tweede-luitenant",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-tweede luitenant.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Marechaussee)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Netherlands (Marechaussee)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Netherlands_(Marechaussee)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Netherlands",
+     "link": "Adjutant",
+     "images": [
+      "Nl-marechaussee-adjudant onderofficier.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Oberwachtmeister",
+     "link": "Oberwachtmeister",
+     "images": [
+      "Nl-marechaussee-opperwachtmeester.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Wachtmeester der 1e klasse",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-wachtmeester der 1e klasse.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Wachtmeister",
+     "link": "Wachtmeister",
+     "images": [
+      "Nl-marechaussee-wachtmeester.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Marechaussee der 1e klasse",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-marechaussee der 1e klasse.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Marechaussee der 2e klasse",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-marechaussee der 2e klasse.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Marechaussee der 3e klasse",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-marechaussee der 3e klasse.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marechaussee der 4e klasse",
+     "link": null,
+     "images": [
+      "Nl-marechaussee-marechaussee der 4e klasse.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VKC)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Netherlands (VKC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Netherlands_(VKC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kolonel",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Luitenant-kolonel",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Majoor",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapitein",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "1e Luitenant",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "2e Luitenant",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VKC)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Netherlands (VKC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Netherlands_(VKC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Staf adjudant onderofficier",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant onderofficer",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sergeant-majoor",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "Korporaal",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat 1ste klas",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat 2de klas",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldaat",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VKSM)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Netherlands (VKSM)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Netherlands_(VKSM)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kolonel",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Luitenant-kolonel",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Majoor",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapitein",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "1e Luitenant",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "2e Luitenant",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VKSM)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Netherlands (VKSM)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Netherlands_(VKSM)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Staf adjudant onderofficier",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant onderofficer",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sergeant-majoor",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "Korporaal",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat 1ste klas",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat 2de klas",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldaat",
+     "link": null,
+     "images": [
+      "Vrijwilligers Korps Curaçao OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Netherlands",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Netherlands",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    },
+    {
+     "url": "https://marineschepen.nl/algemeen/rangenenstanden.html",
+     "title": "Rangen en standen van de Koninklijke Marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Lieutenant admiral",
+     "link": "Lieutenant admiral",
+     "images": [
+      "Netherlands-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Netherlands-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Schout-bij-Nacht",
+     "link": "Schout-bij-Nacht",
+     "images": [
+      "Netherlands-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Netherlands-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#Captain at sea",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Captain lieutenant#Netherlands",
+     "link": "Captain lieutenant",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Leutnant zur See#Netherlands",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Leutnant zur See#Netherlands",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Leutnant zur See#Netherlands",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Leutnant zur See#Netherlands",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Netherlands",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Netherlands",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    },
+    {
+     "url": "https://marineschepen.nl/algemeen/rangenenstanden.html",
+     "title": "Rangen en standen van de Koninklijke Marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Netherlands",
+     "link": "Adjutant",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Netherlands-Navy-OR-7 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant/ / [[Bootsmann",
+     "link": "Sergeant",
+     "images": [
+      "Netherlands-Navy-OR-5 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "[[Korporal",
+     "link": "Korporal",
+     "images": [
+      "Netherlands-Navy-OR-3 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "Netherlands-Navy-OR-2b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Matroos der 2e klasse",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OR-2a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Matroos der 3e klasse",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(DCCG)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Netherlands (DCCG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Netherlands_(DCCG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Kapitein der 1ste klasse",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Kapitein",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Stuurman der 1ste klasse",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Stuurman",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(DCCG)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Netherlands (DCCG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Netherlands_(DCCG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "Opperschipper",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Schipper",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Bootsman",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "Kwartiermeester",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Vol matroos der 1e klasse",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Vol matroos",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Matroos",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Licht matroos",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Marines)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Netherlands (Marines)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Netherlands_(Marines)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    },
+    {
+     "url": "https://marineschepen.nl/algemeen/rangenenstanden.html",
+     "title": "Rangen en standen van de Koninklijke Marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Generaal",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Luitenant-generaal",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generaal-majoor",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigade-generaal",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kolonel",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Luitenant-kolonel",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Majoor",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kapitein",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "1e Luitenant",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "2e Luitenant",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Marines)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Netherlands (Marines)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Netherlands_(Marines)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    },
+    {
+     "url": "https://marineschepen.nl/algemeen/rangenenstanden.html",
+     "title": "Rangen en standen van de Koninklijke Marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Netherlands",
+     "link": "Adjutant",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Netherlands-Marines-OR-7 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Netherlands-Marines-OR-5 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Netherlands-Marines-OR-3 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Marinier der 1e klasse",
+     "link": null,
+     "images": [
+      "Netherlands-Marines-OR-2b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Marinier der 2e klasse",
+     "link": null,
+     "images": [
+      "Netherlands-Navy-OR-2a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marinier der 3e klasse",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Netherlands",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Netherlands",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Full general",
+     "link": "Full general",
+     "images": [
+      "Netherlands-AirForce-OF-9 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Netherlands-AirForce-OF-8 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Netherlands-AirForce-OF-7 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)#Air force ranks",
+     "link": "Commodore (rank)",
+     "images": [
+      "Netherlands-AirForce-OF-6 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Netherlands-AirForce-OF-5 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Netherlands-AirForce-OF-4 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Netherlands-AirForce-OF-3 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Netherlands-AirForce-OF-2 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Netherlands-AirForce-OF-1b (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Netherlands-AirForce-OF-1a (Sleeve).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Netherlands",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Netherlands",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.defensie.nl/binaries/defensie/documenten/brochures/2021/01/15/rangen-krijgsmacht/rangonderscheidingstekens.pdf",
+     "title": "De rangonderscheidingstekens van de krijgsmacht"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Netherlands",
+     "link": "Adjutant",
+     "images": [
+      "Netherlands-AirForce-OR-9 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Netherlands-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Netherlands-AirForce-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Netherlands-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal first class",
+     "link": "Corporal first class",
+     "images": [
+      "Netherlands-AirForce-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Netherlands-AirForce-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat der 1ste klasse",
+     "link": null,
+     "images": [
+      "Netherlands-AirForce-OR-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldaat der 2de klasse",
+     "link": null,
+     "images": [
+      "Netherlands-AirForce-OR-2a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldaat der 3de klasse",
+     "link": null,
+     "images": [
+      "Netherlands-AirForce-OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

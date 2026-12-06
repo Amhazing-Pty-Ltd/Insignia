@@ -1,0 +1,726 @@
+{
+ "nation": "KZ",
+ "id": "kz",
+ "name": "Kazakhstan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Kazakhstan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://adilet.zan.kz/kaz/docs/U1100000144",
+     "title": "Қазақстан Республикасының Қарулы Күштері, басқа да әскерлері мен әскери құралымдары әскери қызметшілерінің әскери киім нысаны және айырым белгілері туралы"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Жоғарғы Бас қолбасшының / [[President of Kazakhstan",
+     "link": "President of Kazakhstan",
+     "images": [
+      "Kazakhstan-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Армия генералы / [[Army general",
+     "link": "Army general",
+     "images": [
+      "20-RKGF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-полковник / [[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "19-RKGF-CG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "18-RKGF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "17-RKGF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "16-RKGF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "15-RKGF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "14-RKGF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "13-RKGF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Аға лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "12-RKGF-SELT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "11-RKGF-LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Kazakhstan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://adilet.zan.kz/kaz/docs/U1100000144",
+     "title": "Қазақстан Республикасының Қарулы Күштері, басқа да әскерлері мен әскери құралымдары әскери қызметшілерінің әскери киім нысаны және айырым белгілері туралы"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Шебер-сержант / [[Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "10-RKGF-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Штаб-сержант / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "09-RKGF-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Бірінші сыныпты сержант / [[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "08-RKGF-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Екінші сыныпты сержант / [[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "07-RKGF-S2C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Үшінші сыныпты сержант / [[Third sergeant",
+     "link": "Third sergeant",
+     "images": [
+      "06-RKGF-S3C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Аға сержант / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "05-RKGF-SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Cержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "04-RKGF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Кіші сержант / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "03-RKGF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефрейтор / [[Gefreiter",
+     "link": "Gefreiter",
+     "images": [
+      "02-RKGF-SPV.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Қатардағы жауынгер / [[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "01-RKGF-PV.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Kazakhstan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://adilet.zan.kz/kaz/docs/U1100000144",
+     "title": "Қазақстан Республикасының Қарулы Күштері, басқа да әскерлері мен әскери құралымдары әскери қызметшілерінің әскери киім нысаны және айырым белгілері туралы"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Жоғарғы Бас қолбасшының / [[President of Kazakhstan",
+     "link": "President of Kazakhstan",
+     "images": [
+      "Kazakhstan-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Адмирал / [[Admiral",
+     "link": "Admiral",
+     "images": [
+      "19-RKN-AD.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Вице-адмирал / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "18-RKN-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Контр-адмирал / [[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "17-RKN-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Бірінші дәрежелі капитан / [[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "16-RKN-CAPT1STRANK.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Екінші дәрежелі капитан / [[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "15-RKN-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Үшінші дәрежелі капитан / [[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "14-RKN-CAPT3RDRANK.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан-лейтенант / [[Captain lieutenant#Slavophone armed forces",
+     "link": "Captain lieutenant",
+     "images": [
+      "13-RKN-CAPTLT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Аға лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "12-RKN-SELT.svg",
+      "Russia-Navy-OF-1c-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "11-RKN-LT.svg",
+      "Russia-Navy-OF-1b-Sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Kazakhstan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://adilet.zan.kz/kaz/docs/U1100000144",
+     "title": "Қазақстан Республикасының Қарулы Күштері, басқа да әскерлері мен әскери құралымдары әскери қызметшілерінің әскери киім нысаны және айырым белгілері туралы"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Шебер-старшина / Şeber-starşïna",
+     "link": null,
+     "images": [
+      "10-RKN-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Штаб-старшина / Ştab-starşïna",
+     "link": null,
+     "images": [
+      "09-RKN-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Бірінші сыныпты старшина / Birinşi sınıptı starşïna",
+     "link": null,
+     "images": [
+      "08-RKN-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Eкінші сыныпты старшина / Ekinşi sınıptı starşïna",
+     "link": null,
+     "images": [
+      "07-RKN-S2C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Үшінші сыныпты старшина / Üşinşi sınıptı starşïna",
+     "link": null,
+     "images": [
+      "06-RKN-S3C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Бас старшина / [[Glavny starshina",
+     "link": "Glavny starshina",
+     "images": [
+      "05-RKN-SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Бірінші сатылы старшина / [[Starshina 1st class",
+     "link": "Starshina 1st class",
+     "images": [
+      "04-RKN-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Екінші сатылы старшина / [[Starshina 2nd class",
+     "link": "Starshina 2nd class",
+     "images": [
+      "03-RKN-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Аға матрос / [[Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "02-RKN-SPV.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Матрос / [[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "01-RKN-PV.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Kazakhstan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://adilet.zan.kz/kaz/docs/U1100000144",
+     "title": "Қазақстан Республикасының Қарулы Күштері, басқа да әскерлері мен әскери құралымдары әскери қызметшілерінің әскери киім нысаны және айырым белгілері туралы"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Жоғарғы Бас қолбасшының / Joğarğı Bas qolbasşınıñ",
+     "link": null,
+     "images": [
+      "Kazakhstan-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-полковник / General-polkovnïk",
+     "link": null,
+     "images": [
+      "19-RKAF-CG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-лейтенант / General-leytenant",
+     "link": null,
+     "images": [
+      "18-RKAF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генерал-майор / General-mayor",
+     "link": null,
+     "images": [
+      "17-RKAF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / Polkovnïk",
+     "link": null,
+     "images": [
+      "16-RKAF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / Podpolkovnïk",
+     "link": null,
+     "images": [
+      "15-RKAF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / Mayor",
+     "link": null,
+     "images": [
+      "14-RKAF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан / Kapïtan",
+     "link": null,
+     "images": [
+      "13-RKAF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Аға лейтенант / Ağa leytenant",
+     "link": null,
+     "images": [
+      "12-RKAF-SELT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / Leytenant",
+     "link": null,
+     "images": [
+      "11-RKAF-LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Kazakhstan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://adilet.zan.kz/kaz/docs/U1100000144",
+     "title": "Қазақстан Республикасының Қарулы Күштері, басқа да әскерлері мен әскери құралымдары әскери қызметшілерінің әскери киім нысаны және айырым белгілері туралы"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Шебер-сержант / Şeber-serjant",
+     "link": null,
+     "images": [
+      "10-RKAF-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Штаб-сержант / Ştab-serjant",
+     "link": null,
+     "images": [
+      "09-RKAF-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Бірінші сыныпты сержант / Birinşi sınıptı serjant",
+     "link": null,
+     "images": [
+      "08-RKAF-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Екінші сыныпты сержант / Ekinşi sınıptı serjant",
+     "link": null,
+     "images": [
+      "07-RKAF-S2C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Үшінші сыныпты сержант / Üşinşi sınıptı serjant",
+     "link": null,
+     "images": [
+      "06-RKAF-S3C.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Аға сержант / Ağa serjant",
+     "link": null,
+     "images": [
+      "05-RKAF-SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Cержант / Serjant",
+     "link": null,
+     "images": [
+      "04-RKAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Кіші сержант / Kişi serjant",
+     "link": null,
+     "images": [
+      "03-RKAF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефрейтор / Efreĭtor",
+     "link": null,
+     "images": [
+      "02-RKAF-SPV.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Қатардағы жауынгер / Qatardağı jawınger",
+     "link": null,
+     "images": [
+      "01-RKAF-PV.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}
