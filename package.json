@@ -1,7 +1,7 @@
 {
   "name": "insignia",
   "private": true,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Insignia: a solitaire training game for Australian Defence Force ranks",
   "type": "module",
   "scripts": {

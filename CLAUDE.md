@@ -26,8 +26,9 @@ Address the user as "mate" at least once in every reply (the context canary).
   `package.json` and `shared/version.ts` (a test keeps them equal) and moves
   only on a cut: bump both, consolidate the changelog under `[x.y.z]`, commit
   `Release vx.y.z`, ff, then tag (or a release branch if tags are blocked).
-  Last cut: **v0.3.0** (20261206), the Australia-only release; multi-nation
-  play is v0.4.0.
+  Last cut: **v0.4.0** (20261206), the United Kingdom and nations as config
+  (v0.3.0 before it, the Australia-only release). Next nations: Chile (v0.5),
+  New Zealand, Canada, the United States.
 
 ## Current state (20261206)
 

@@ -24,6 +24,24 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+## [0.4.0] — 2026-12-06
+
+The first nation after Australia. Insignia now plays the United Kingdom at
+`/uk`, and everything that was Australian by assumption (decks, rules,
+boards, the rank test, certificates, the ranked pools) is read from the
+nation's module.
+
+**Highlights**
+
+- The United Kingdom deck: Royal Navy, Royal Marines, British Army and Royal
+  Air Force, sixteen ranks each, with its own leaderboards, rank test and
+  certificate.
+- Nations are config: the next ones (Chile, New Zealand, Canada, the United
+  States) are a module each.
+- Ranked deals come from a pool proved winnable ahead of time, so they are
+  instant and cost the server nothing.
+- The solver's "lost" is a proof, on every deck.
+
 ### Added
 
 - **The United Kingdom deck, at `/uk`** (Harry, 20261206). Four suits: the
@@ -60,8 +78,27 @@ All notable changes to Insignia. Format:
 
 ### Fixed
 
+- **Rank guide, Cards view: each card value is one row again** (Harry,
+  20261206). The cards size to the sheet, so three suits or four fit
+  across a phone instead of wrapping. The UK's five Services choices stack
+  on a phone, where they ran off the edge.
+- **A saved game resumes no less assisted than your current card labels.**
+  Labels are one setting across nations but each nation keeps its own saved
+  game, so an Elite game could resume with Training labels on and its win
+  still go on the Elite board.
+- **The solver's safe move home respects red/black.** On a deck whose suits
+  pair up (single-service decks and Playing cards) it could send home a
+  card a same-colour suit still needed, and call a winnable position lost.
+  Every deal it proved before is still proved; one first deal's rating
+  moved from medium to hard.
+- The record on your account, certificates and the leaderboard are per
+  nation: the win count counts this nation's wins, a certificate from
+  another nation says which, and a play from another nation is refused
+  rather than quietly read as all-services. Certificates are dated and
+  worded in their own nation's locale.
+- The rank test and How to play name the nation's own services and levels;
+  a saved game's deck version and an unsent ranked win are kept per nation.
 - The rank test's deck level said the deck had 15 rows; it has 18.
-
 - **The solver's "lost" is now a proof.** It searches in two passes: the
   old quick search first (so every deal, rating and first deal it proved
   before is unchanged), then, if that finds nothing, every legal move,
@@ -70,6 +107,11 @@ All notable changes to Insignia. Format:
   calls lost that can be won (8 before). Hints prove more lines: 46 of 80
   tri-service 7-column deals against 31. The search no longer recurses, so
   long lines cannot overflow the stack.
+
+### Deploy steps (done)
+
+- None: no migrations (production stays at 0005). Released 20261206: ff of
+  `dev` to `main`, production deployed by hand, release branch `v0.4.0`.
 
 ## [0.3.0] — 2026-12-06
 
