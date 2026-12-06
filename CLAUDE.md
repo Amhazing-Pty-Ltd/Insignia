@@ -26,9 +26,10 @@ Address the user as "mate" at least once in every reply (the context canary).
   `package.json` and `shared/version.ts` (a test keeps them equal) and moves
   only on a cut: bump both, consolidate the changelog under `[x.y.z]`, commit
   `Release vx.y.z`, ff, then tag (or a release branch if tags are blocked).
-  Last cut: **v0.4.0** (20261206), the United Kingdom and nations as config
-  (v0.3.0 before it, the Australia-only release). Next nations: Chile (v0.5),
-  New Zealand, Canada, the United States.
+  Last cut: **v0.5.0** (20261206), the Chile deck (before it, v0.4.0: the United Kingdom and nations as config)
+  (v0.3.0 before it, the Australia-only release). Next nations: New Zealand
+  (v0.6), Canada (v0.7), the United States (v0.8); research and Harry's
+  rulings are on `feature/nation-research`.
 
 ## Current state (20261206)
 
@@ -36,7 +37,7 @@ Address the user as "mate" at least once in every reply (the context canary).
   commands with the environment's Cloudflare token): dev at
   `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
   `insignia.amhazing.com` (`npm run deploy:production`; first ff 20261204
-  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, 9c6eda2 with nation addresses, e19b3f4 with the AU module as config, e81e883 with nation/deck columns and per-nation stats, e5f815c with the four-suit table layout, 4fac836 on 20261206 with deck 3 and the new game screen, 3edcfed the same day with service and level boards, the solver, Deal again, the acting A and Playing cards, and 152601f the same day as the **v0.3.0 cut**, with History; the tag push is blocked, so `v0.3.0` is a release branch), then 20ec353 the same day with the complete solver, the ranked deal pool and the all-nations drafts, and 8ae96bf the same day as the **v0.4.0 cut** with the United Kingdom deck at `/uk`; release branch `v0.4.0`), then a17700b the same day with traditional Playing cards faces. Workers Builds is **not** connected, so a push deploys
+  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, 9c6eda2 with nation addresses, e19b3f4 with the AU module as config, e81e883 with nation/deck columns and per-nation stats, e5f815c with the four-suit table layout, 4fac836 on 20261206 with deck 3 and the new game screen, 3edcfed the same day with service and level boards, the solver, Deal again, the acting A and Playing cards, and 152601f the same day as the **v0.3.0 cut**, with History; the tag push is blocked, so `v0.3.0` is a release branch), then 20ec353 the same day with the complete solver, the ranked deal pool and the all-nations drafts, and 8ae96bf the same day as the **v0.4.0 cut** with the United Kingdom deck at `/uk`; release branch `v0.4.0`), then a17700b the same day with traditional Playing cards faces, then the **v0.5.0 cut** the same day with the Chile deck at `/cl` (release branch `v0.5.0`). Workers Builds is **not** connected, so a push deploys
   nothing: redeploy dev by hand after landing, and production by hand after
   each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.

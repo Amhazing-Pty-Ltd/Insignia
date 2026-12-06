@@ -24,6 +24,21 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+## [0.5.0] — 2026-12-06
+
+Chile joins Australia and the United Kingdom: the first deck in another
+language. Playing cards now look like playing cards.
+
+**Highlights**
+
+- The Chile deck at `/cl`: Armada, Ejército and Fuerza Aérea, eighteen ranks
+  each, in Spanish, with its own leaderboards, ranked deal pool, rank test
+  and certificate.
+- Seven new insignia drawings, among them the Ejército's braid, plaited and
+  scalloped boards.
+- Traditional pip layouts and court figures on the Playing cards.
+- The byline is "military rank solitaire", for every nation.
+
 ### Added
 
 - **The Chile deck, at `/cl`** (Harry, 20261206: "Go with your
@@ -57,6 +72,16 @@ All notable changes to Insignia. Format:
   carry the traditional pip layout for their value, the lower pips turned
   as on a real card, and the Jack, Queen and King are double-ended court
   figures in the traditional red, gold and blue. Our own simple drawings.
+
+### Fixed
+
+- How to play and the empty-column tip named Australia's ranks on every
+  deck; they now name the nation's own (Chile: "An Armada Teniente 1° can
+  sit on an Ejército Mayor…"). Pre-release sweep.
+- The four Services choices were cut off on a 360 px phone; they stack on
+  small screens, checked for every nation at 360 px.
+- The Suboficial Mayor's description no longer mentions a strap the drawing
+  does not show.
 
 ## [0.4.0] — 2026-12-06
 
