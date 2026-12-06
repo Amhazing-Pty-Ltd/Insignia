@@ -24,8 +24,30 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+### Added
+
+- **The United Kingdom deck, at `/uk`** (Harry, 20261206). Four suits: the
+  Royal Navy, the Royal Marines, the British Army and the Royal Air Force,
+  sixteen ranks each, from Able Rating, Marine, Private and Air Specialist
+  (Class 2) to Admiral, General and Air Chief Marshal. Harry's rulings: the
+  RAF's Flight Sergeant takes card 5 (the RAF has no OR-8) and Chief
+  Technician card 4; the Midshipman's row stays, shown as OF-1; no officer
+  cadet or senior-appointment rows. Research and sources in
+  `modules/uk/research.md`. New drawings: the Royal Arms (warrant officers),
+  the RAF propeller, and the naval WO2's crown in a wreath. Every UK game
+  has four suits, so its deals are 6, 7 and 8 columns, with their own
+  leaderboards, ranked deal pool (`worker/deal-pool.uk.json`), rank test and
+  certificate. The New game screen's Country switch now moves between the
+  decks.
+
 ### Changed
 
+- **Nations are config.** Each nation's services, rows and words come from
+  its module through `shared/nations.ts`; deal sizes, board levels, engines,
+  replay, the deal pools, the rank test and the certificate all take the
+  nation. Each nation remembers its own last setup and saved game. A
+  four-suit deal (any single service, or a nation with four services) deals
+  one more column. Australia's deck, golden games and pool are unchanged.
 - **Ranked deals come from a pool proved ahead of time** (Harry, 20261206).
   `worker/deal-pool.json` holds 1,000 winnable deals for each ranked setup
   (tri-service at 5 to 7 columns, one service at 6 to 8, the three services
@@ -37,6 +59,8 @@ All notable changes to Insignia. Format:
   test fails until you do.
 
 ### Fixed
+
+- The rank test's deck level said the deck had 15 rows; it has 18.
 
 - **The solver's "lost" is now a proof.** It searches in two passes: the
   old quick search first (so every deal, rating and first deal it proved

@@ -1,10 +1,11 @@
-# United Kingdom: rank research (draft for Harry's review)
+# United Kingdom: rank research
 
 Licence: CC BY-SA 4.0 (Amhazing Pty Ltd), like all research in this repo.
 
-Status: **draft, 6 December 2026.** No deck is drawn from this until Harry has
-reviewed the proposed rows and the open questions at the end
-(`docs/plan-nations-engine.md`, v0.4.0: "Research reviewed by Harry").
+Status: **reviewed by Harry, 6 December 2026.** He agreed every
+recommendation in the open questions below (rulings recorded at the end), and
+the deck in `module.json` and `ranks.json` is drawn from the table under
+"The deck".
 Everything was read on 5 December 2026. Items marked **[unconfirmed]** have
 no source read yet and must be checked before the deck ships.
 
@@ -137,7 +138,7 @@ no OF-10.
 The RAF has no OR-8. Junior Technician is being run out (no promotions since
 2005) and is left out.
 
-## Proposed deck: 16 rows a suit (64 cards)
+## The deck: 16 rows a suit (64 cards)
 
 Suits, in this order: Royal Navy, Royal Marines, British Army, Royal Air
 Force. Row 1 is the Ace.
@@ -147,8 +148,8 @@ Force. Row 1 is the Ace.
 | A | OR-2 | AB | Mne | Pte | AS2 |
 | 2 | OR-4 | LH | Cpl | Cpl | Cpl |
 | 3 | OR-6 | PO | Sgt | Sgt | Sgt |
-| 4 | OR-7 | CPO | CSgt | SSgt | FS |
-| 5 | OR-8 | WO2 | WO2 | WO2 | *(see question 1)* |
+| 4 | OR-7 | CPO | CSgt | SSgt | Chf Tech |
+| 5 | OR-8 | WO2 | WO2 | WO2 | FS (OR-7, ruling 1) |
 | 6 | OR-9 | WO1 | WO1 | WO1 | WO |
 | 7 | OF-1 (junior) | Mid | 2Lt | 2Lt | Plt Off |
 | 8 | OF-1 | SLt | Lt | Lt | Fg Off |
@@ -201,7 +202,7 @@ found. It is the crown Australia already draws, so the part exists.
   existing "not produced or endorsed by" line naming the MOD. Ask DIPR
   before the UK deck is ever sold.
 
-## Open questions for Harry
+## Questions put to Harry (all answered: see Rulings)
 
 1. **Card 5 for the RAF.** The RAF has no OR-8. Choices:
    (a) put Flight Sergeant on card 5 and Chief Technician on card 4 (both
@@ -226,3 +227,38 @@ found. It is the crown Australia already draws, so the part exists.
 6. **Abbreviations to confirm from the services' sites:** SLt or Sub Lt;
    LH (Leading Hand) or LR; Chf Tech; Air Chf Mshl.
 7. **Deal sizes:** 6, 7 and 8 columns for the UK (plan, decision 9).
+
+## Rulings (Harry, 6 December 2026)
+
+Harry agreed every recommendation above ("Agree and you check proceed"):
+
+1. **Card 5 for the RAF**: Flight Sergeant on card 5, Chief Technician on
+   card 4. Both are OR-7; the rank guide and Flight Sergeant's note say the
+   RAF has no OR-8 and Flight Sergeant is the nearest rank.
+2. **Midshipman**: the row stays, shown as OF-1 with a note that the MOD
+   codes it OF(D) and the Armed Forces Act sets it beside Second Lieutenant
+   and Pilot Officer.
+3. **No officer cadet row** in the first deck.
+4. **No senior-appointment row** in the first deck.
+5. **Air Specialist (Class 2)** is the RAF's Ace.
+6. **Abbreviations**: checked, as Harry asked. The services' own sites
+   (royalnavy.mod.uk, army.mod.uk, raf.mod.uk) answered the build
+   environment with 403 again, so these rest on S7, whose rank templates
+   cite those sites: **SLt** (not Sub Lt), **LH** for Leading Rating (from
+   the rate's old name, Leading Hand), **Chf Tech** and **Air Chf Mshl**.
+   Also confirmed from S7: Mid, RAdm, VAdm, Lt Cdr, Cdre, WO2, AS2, FS,
+   Plt Off, Fg Off, Air Mshl, AVM, Mne, CSgt. Still worth a look from a
+   normal browser on the services' sites before the deck is sold.
+7. **Deal sizes**: 6, 7 and 8 columns, as for any four-suit deck.
+
+## Insignia drawn
+
+Every badge is our own simplified drawing (`src/insignia`), as for
+Australia. Two parts are new for the UK: the **Royal Arms** (warrant
+officers: the crown, a quartered shield, and the lion and unicorn as plain
+silhouettes, with no motto, garter or charges) and the **RAF propeller**
+(two or three blades, ringed for the technician; four blades over Chief
+Technician's chevrons). The naval WO2's crown sits in a laurel wreath. The
+Royal Marines and the Army share the Army's board shapes; the Marines' board
+is drawn in dark blue to tell the suits apart.
+

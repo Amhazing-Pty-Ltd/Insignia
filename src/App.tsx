@@ -8,6 +8,7 @@ import { useGame, type Message, type Submission } from './game/useGame'
 import { useAccount } from './lib/account'
 import { clock as clockMs } from './lib/api'
 import { BUILD_SHA, BUILD_SHORT } from './lib/env'
+import { currentNation } from './lib/nation'
 import { useSettings } from './lib/progress'
 import { AccountPanel } from './ui/AccountPanel'
 import { HowToPlay } from './ui/HowToPlay'
@@ -69,7 +70,7 @@ function RankedOutcome({ submission, columns, play, onAccount }: { submission: S
           <Text size="sm">
             Official time {clockMs(r.ms)}, {r.moves} moves{r.personalBest ? ': a personal best' : ''}.{' '}
             {r.position !== null
-              ? `You are number ${r.position} on the ${r.level ? levelName(r.level) : `${columns}-column`} ${playName(play)} leaderboard.`
+              ? `You are number ${r.position} on the ${r.level ? levelName(r.level) : `${columns}-column`} ${playName(play, currentNation())} leaderboard.`
               : account.me?.profile
                 ? 'You have chosen not to appear on the leaderboards.'
                 : 'Choose a leaderboard name to appear on the boards.'}
@@ -151,7 +152,7 @@ export default function App(): ReactElement {
   )
 
   const menuItems = [
-    { label: 'New game', hint: `Now: ${levelLabelOf(game.setup)}${game.difficulty ? `, ${game.difficulty} deal` : ''}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
+    { label: 'New game', hint: `Now: ${levelLabelOf(game.setup, currentNation())}${game.difficulty ? `, ${game.difficulty} deal` : ''}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
     { label: 'Playing cards', hint: 'Classic patience with an ordinary deck', icon: <IconPlayCard size={20} />, run: () => game.startNew(CARDS_SETUP), disabled: game.dealing },
     ...(offerFinish ? [{ label: 'Finish', hint: `Send every ${unit} home`, icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
@@ -209,7 +210,7 @@ export default function App(): ReactElement {
             <img src="/amhazing-bulb.svg" alt="" width={40} height={40} />
             <div>
               <div className="brand-name">Insignia</div>
-              <div className="menu-sub">ADF rank solitaire</div>
+              <div className="menu-sub">{currentNation() === 'uk' ? 'British forces rank solitaire' : 'ADF rank solitaire'}</div>
             </div>
           </div>
           <Divider />

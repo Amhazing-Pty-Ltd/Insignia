@@ -1,5 +1,7 @@
 import AU from '../../modules/au/module.json'
 import AU_RANKS from '../../modules/au/ranks.json'
+import UK_RANKS from '../../modules/uk/ranks.json'
+import { MODULES, NATIONS, type Nation } from '../../shared/nations'
 import type { InsigniaSpec, Service } from '../insignia/spec'
 
 // Australian Defence Force ranks, Navy (RAN), Army and Air Force (RAAF).
@@ -31,28 +33,54 @@ export interface Rank {
   note?: string
 }
 
-export type RankCode =
+/** The ADF's own codes (Australia). */
+export type AuRankCode =
   | 'E-2' | 'E-3' | 'E-4' | 'E-5' | 'E-6' | 'E-7' | 'E-8' | 'E-9' | 'E-10'
   | 'O-0' | 'O-1' | 'O-2' | 'O-3' | 'O-4' | 'O-5' | 'O-6' | 'O-7' | 'O-8' | 'O-9' | 'O-10'
 
-/** Seniority order of the codes, lowest first, other ranks then officers. */
+/** NATO STANAG 2116 codes (the United Kingdom and later nations). */
+export type NatoRankCode =
+  | 'OR-1' | 'OR-2' | 'OR-3' | 'OR-4' | 'OR-5' | 'OR-6' | 'OR-7' | 'OR-8' | 'OR-9'
+  | 'OF(D)' | 'OF-1' | 'OF-2' | 'OF-3' | 'OF-4' | 'OF-5' | 'OF-6' | 'OF-7' | 'OF-8' | 'OF-9' | 'OF-10'
+
+/** A rank's code. Same code, same nation: equivalent rank. Codes never compare across nations. */
+export type RankCode = AuRankCode | NatoRankCode
+
+/** Seniority order of Australia's codes, lowest first, other ranks then officers. */
 export const CODE_ORDER = AU.codeOrder as RankCode[]
 
+/** A nation's seniority order of codes, lowest first. */
+export const codeOrderOf = (n: Nation): RankCode[] => MODULES[n].codeOrder as RankCode[]
+
+/** Australia's services. */
 export const SERVICES = AU.suits.map((s) => s.id) as Service[]
 
+/** Every nation's services, by id (service ids never repeat across nations). */
 export const SERVICE_INFO = Object.fromEntries(
-  AU.suits.map((s) => [s.id, { name: s.name, short: s.short, colour: s.colour }]),
+  NATIONS.flatMap((n) => MODULES[n.value].suits.map((s) => [s.id, { name: s.name, short: s.short, colour: s.colour }])),
 ) as Record<Service, { name: string; short: string; colour: string }>
 
-/** Every rank, the deck's and the rest (the rank guide's "all ranks"). JSON widens its literals, so the shape is checked by module.test.ts. */
-export const RANKS = AU_RANKS as unknown as Rank[]
+const BY_NATION: Record<Nation, Rank[]> = {
+  au: AU_RANKS as unknown as Rank[],
+  uk: UK_RANKS as unknown as Rank[],
+}
+
+/** Australia's ranks, the deck's and the rest. JSON widens its literals, so the shape is checked by module.test.ts. */
+export const RANKS = BY_NATION.au
+
+/** A nation's ranks, the deck's and the rest (the rank guide's "all ranks"). */
+export const ranksOf = (n: Nation): Rank[] => BY_NATION[n]
+
+/** Every nation's ranks. Rank ids are unique only within a nation. */
+export const ALL_RANKS: Rank[] = NATIONS.flatMap((n) => BY_NATION[n.value])
 
 export function rankFor(service: Service, code: RankCode): Rank | undefined {
-  return RANKS.find((r) => r.service === service && r.code === code)
+  return ALL_RANKS.find((r) => r.service === service && r.code === code)
 }
 
 export function codeLabel(code: RankCode): string {
   if (code === 'E-10') return 'E-10 (senior appointment)'
   if (code === 'O-0') return 'O-0 (officer in training)'
+  if (code === 'OF(D)') return 'OF(D) (officer in training)'
   return code
 }

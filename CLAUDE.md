@@ -67,8 +67,10 @@ MergeableStore so it can be added without a data migration).
 |---|---|
 | `shared/schema.ts` | settings, label modes, deal sizes, plays (tri or one service), levels, house rules, `GameSetup`, game record type |
 | `modules/au/` | the Australian module: `ranks.json`, `module.json` (suits, rows, words), `research.md` |
+| `modules/uk/` | the United Kingdom module (`/uk`): four suits, 16 rows, Harry's rulings in `research.md` |
+| `shared/nations.ts` | every nation's config from its module: services, board styles, `servicesOf`, `nationOfService` |
 | `src/data/ranks.ts` | reads `modules/au/ranks.json`: the `Rank` type, codes, services |
-| `src/data/deck.ts` | the 18 deck rows (from `module.json`), the 54 cards, `AU_DECK` (the engine's view of them), and the single-service decks (`deckFor(play)`, `PIPS`) |
+| `src/data/deck.ts` (`nationDeck(n)` for any nation) | the 18 deck rows (from `module.json`), the 54 cards, `AU_DECK` (the engine's view of them), and the single-service decks (`deckFor(play)`, `PIPS`) |
 | `src/insignia/` | SVG insignia renderer (`Board`, full and sideways strip) |
 | `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
 | `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`, ranked play) and `gameEngine(play, rules)` for any setup |
@@ -126,6 +128,11 @@ restarts its runtime when the port's holder dies, so stop it by PID
 
 ## Rank data rules
 
+- **Every nation is config, in `modules/<id>/`**, read through
+  `shared/nations.ts`. Service ids are unique across nations, so a card id
+  names its nation; rank ids are unique only within one. A four-suit deal
+  (any single service, or the UK's four services) deals one more column
+  (`extraColumns`).
 - **The Australian deck is config, in `modules/au/`**: `ranks.json` (every
   rank, its code, insignia spec and description), `module.json` (services,
   code order, the 18 deck rows, deck version, the engine's words) and
@@ -179,5 +186,10 @@ the upstream `npx modern-web-guidance@latest` CLI.
   `getByLabel(name, { exact: true }).first()`.
 - `vite preview` inherits `server.proxy`, so `/api/*` goes to port 8787 there
   too; with no Worker running the browser logs 502s.
+- **Never read `currentNation()` at module load.** The address is routed to
+  a nation after the modules import, so a top-level `const NATION =
+  currentNation()` is always Australia: `/uk` once dealt Australian cards.
+  Read it at render or inside the function.
+- Each nation has its own ranked pool (`worker/deal-pool.json`, `worker/deal-pool.<id>.json`): rebuild with `POOL_NATION=<id> npm run pool:build` after a deck change.
 - `/api/me` answers `null` with a 200 when signed out, so a visitor's console
   carries no red 401. The drive fails on any console error.

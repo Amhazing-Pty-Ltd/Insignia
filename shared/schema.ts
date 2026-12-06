@@ -1,4 +1,8 @@
 // Shared types and defaults for the on-device store (and, later, the Worker).
+
+import { MODULES, NATIONS, allServicesLabel, isNation, isService, nationOfService, servicesOf, suitConfig, type Nation, type Service } from './nations'
+
+export { NATIONS, isNation, servicesOf, type Nation, type Service }
 //
 // The TinyBase store holds:
 //   values  → settings and the game in progress
@@ -25,18 +29,38 @@ export const ORIENTATIONS: { value: Orientation; label: string; help: string }[]
 export type Columns = 5 | 6 | 7
 
 /**
- * What a game is played with: all three services, one service in four
- * playing-card suits, or an ordinary deck of playing cards ('cards', from the
- * menu: practice only, never ranked, and not one of PLAYS).
+ * What a game is played with: all the nation's services ('tri', whether three
+ * or four), one service in four playing-card suits (the service's id), or an
+ * ordinary deck of playing cards ('cards', from the menu: practice only, never
+ * ranked, and not one of a nation's plays).
  */
-export type Play = 'tri' | 'navy' | 'army' | 'raaf' | 'cards'
+export type Play = 'tri' | Service | 'cards'
 
-export const PLAYS: { value: Play; label: string; help: string }[] = [
-  { value: 'tri', label: 'Tri-service', help: 'Navy, Army and Air Force as the three suits. Stack each rank on the next one up from another service: the equivalence game.' },
-  { value: 'navy', label: 'Navy', help: 'Navy ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.' },
-  { value: 'army', label: 'Army', help: 'Army ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.' },
-  { value: 'raaf', label: 'Air Force', help: 'Air Force ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.' },
-]
+/** A nation's kinds of game: all its services, then each service alone. */
+export function playsFor(nation: Nation): { value: Play; label: string; help: string }[] {
+  const suits = MODULES[nation].suits
+  const names = suits.map((s) => s.short)
+  const list = `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
+  const count = suits.length === 3 ? 'three' : 'four'
+  return [
+    { value: 'tri', label: allServicesLabel(nation).label, help: `${list} as the ${count} suits. Stack each rank on the next one up from another service: the equivalence game.` },
+    ...suits.map((s) => ({ value: s.id as Play, label: s.short, help: `${s.short} ranks only, in spades, hearts, diamonds and clubs. Stack red on black: learn one service’s ladder.` })),
+  ]
+}
+
+/** Is this one of the nation's plays (never 'cards')? */
+export const isPlayOf = (nation: Nation, v: unknown): v is Play => v === 'tri' || (isService(v) && nationOfService(v) === nation)
+
+/**
+ * Columns a deal adds to its level's: four suits play much easier than three
+ * (docs/design.md), so a four-suit deal (any single service, or a nation with
+ * four services) deals one more.
+ */
+export function extraColumns(play: Play, nation: Nation): number {
+  if (play === 'cards') return 0
+  const suits = play === 'tri' ? servicesOf(nation).length : 4
+  return suits >= 4 ? 1 : 0
+}
 
 /** House rules, the engine's `Rules`. Only the standard set (draw 1, unlimited passes, King to an empty column) is ranked. */
 export interface HouseRules {
@@ -57,7 +81,7 @@ export interface LevelDef {
   value: Exclude<Level, 0>
   name: string
   help: string
-  /** Tri-service columns; a single-service deal adds one (four suits play easier, docs/design.md). */
+  /** Three-suit columns; a four-suit deal adds one (extraColumns, docs/design.md). */
   columns: number
   labelMode: LabelMode
   rules: HouseRules
@@ -87,12 +111,15 @@ export interface GameSetup {
 }
 
 /** The setup a level gives for a kind of game. */
-export function setupFor(play: Play, level: Exclude<Level, 0>): GameSetup {
+export function setupFor(play: Play, level: Exclude<Level, 0>, nation: Nation): GameSetup {
   const l = LEVELS.find((x) => x.value === level)!
-  return { play, level, columns: l.columns + (play === 'tri' ? 0 : 1), labelMode: l.labelMode, rules: { ...l.rules } }
+  return { play, level, columns: l.columns + extraColumns(play, nation), labelMode: l.labelMode, rules: { ...l.rules } }
 }
 
-export const DEFAULT_SETUP: GameSetup = setupFor('tri', 2)
+/** A nation's first setup: all its services at Trained. */
+export const defaultSetup = (nation: Nation): GameSetup => setupFor('tri', 2, nation)
+
+export const DEFAULT_SETUP: GameSetup = defaultSetup('au')
 
 /**
  * Classic patience with an ordinary deck (Harry, 20261206; the menu's
@@ -102,17 +129,15 @@ export const CARDS_SETUP: GameSetup = { play: 'cards', level: 0, columns: 7, lab
 
 export const DEFAULT_SETTINGS: Settings = { labelMode: 'full', orientation: 'vertical', nation: 'au', setup: DEFAULT_SETUP }
 
-export const isPlay = (v: unknown): v is Play => PLAYS.some((p) => p.value === v)
-
 /**
- * The deal sizes with leaderboards: Trained to Elite's columns. A single-service
+ * The deal sizes with leaderboards: Trained to Elite's columns. A four-suit
  * game deals one more column, so its boards are 6, 7 and 8.
  */
-export const rankedColumns = (play: Play): number[] => (play === 'tri' ? [5, 6, 7] : play === 'cards' ? [] : [6, 7, 8])
+export const rankedColumns = (play: Play, nation: Nation): number[] => (play === 'cards' ? [] : [5, 6, 7].map((c) => c + extraColumns(play, nation)))
 
 /** A ranked deal: the standard rules and a deal size with a board. Recruit and Custom house rules are practice. */
-export const isRankable = (s: Pick<GameSetup, 'play' | 'columns' | 'rules'>): boolean =>
-  isStandardRules(s.rules) && rankedColumns(s.play).includes(s.columns)
+export const isRankable = (s: Pick<GameSetup, 'play' | 'columns' | 'rules'>, nation: Nation): boolean =>
+  isStandardRules(s.rules) && rankedColumns(s.play, nation).includes(s.columns)
 
 /** The levels with leaderboards: Trained to Elite (Recruit is practice). */
 export type BoardLevel = 2 | 3 | 4 | 5
@@ -127,8 +152,8 @@ export const BOARD_LEVELS: BoardLevel[] = [2, 3, 4, 5]
  * columns from the badges alone goes on Standard. Worker/boards.ts says the
  * same in SQL, and a test holds the two together.
  */
-export function boardLevel(play: Play, columns: number, labelMode: LabelMode): BoardLevel {
-  const c = columns - (play === 'tri' ? 0 : 1)
+export function boardLevel(play: Play, columns: number, labelMode: LabelMode, nation: Nation): BoardLevel {
+  const c = columns - extraColumns(play, nation)
   const reads = labelMode !== 'full'
   if (c >= 7 && labelMode === 'insignia') return 5
   if (c >= 7 && reads) return 4
@@ -140,18 +165,9 @@ export const levelName = (level: Level): string => (level === 0 ? 'Custom' : LEV
 
 export const isBoardLevel = (v: unknown): v is BoardLevel => BOARD_LEVELS.includes(v as BoardLevel)
 
-/** "Navy" or "tri-service", for sentences about a board. */
-export const playName = (play: Play): string => (play === 'tri' ? 'tri-service' : play === 'cards' ? 'playing-card' : PLAYS.find((p) => p.value === play)!.label)
-
-/**
- * A nation's deck, at its own address (`/au`). Australia is the only one so
- * far; the United Kingdom and then Canada follow (docs/plan-nations-engine.md).
- */
-export type Nation = 'au'
-
-export const NATIONS: { value: Nation; label: string; flag: string }[] = [{ value: 'au', label: 'Australia', flag: 'AU' }]
-
-export const isNation = (v: unknown): v is Nation => NATIONS.some((n) => n.value === v)
+/** "Navy", "tri-service" or "four-service", for sentences about a board. */
+export const playName = (play: Play, nation: Nation): string =>
+  play === 'tri' ? allServicesLabel(nation).name : play === 'cards' ? 'playing-card' : suitConfig(play).short
 
 export interface Settings {
   /** The card labels in use; a new game sets them from its level, and Settings can change them mid-game. */
@@ -191,9 +207,8 @@ export interface GameRecord {
 export const STORE_DB_NAME = 'insignia'
 
 /** "Standard, tri-service" or "Custom, Navy": the level and what it is played with. */
-export function levelLabelOf(s: Pick<GameSetup, 'play' | 'level'>): string {
+export function levelLabelOf(s: Pick<GameSetup, 'play' | 'level'>, nation: Nation): string {
   if (s.play === 'cards') return 'Playing cards'
   const level = s.level === 0 ? 'Custom' : LEVELS.find((l) => l.value === s.level)!.name
-  const play = s.play === 'tri' ? 'tri-service' : PLAYS.find((p) => p.value === s.play)!.label
-  return `${level}, ${play}`
+  return `${level}, ${playName(s.play, nation)}`
 }

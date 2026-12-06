@@ -17,16 +17,17 @@ import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
 import type { AnswerResult, BestTime, BoardSort, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
-import { boardLevel, isBoardLevel, isNation, isPlay, levelName, playName, rankedColumns, type BoardLevel, type LabelMode, type Nation, type Play } from '../shared/schema'
+import { boardLevel, isBoardLevel, isNation, isPlayOf, levelName, playName, rankedColumns, type BoardLevel, type LabelMode, type Nation, type Play } from '../shared/schema'
 import { BOARD_LEVEL_SQL } from './boards'
-import { DECK_VERSION } from '../src/data/deck'
+import { nationDeck } from '../src/data/deck'
 import { replay } from '../src/game/replay'
 import { gameEngine } from '../src/game/engine'
 import { pickWinnableDeal } from '../engine/solver'
 import DEAL_POOL from './deal-pool.json'
+import DEAL_POOL_UK from './deal-pool.uk.json'
 import { dealFromPool, type DealPool } from './pool'
 import { STANDARD_RULES } from '../engine/types'
-import { LEVELS, explain, isLevel, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
+import { LEVELS, explain, isLevel, levelInfo, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
 import { accountsReady, createAuth, googleReady } from './auth'
 import { CERTIFICATE_HEADERS, renderCertificate, renderNotFound, type CertificateRow } from './certificate'
 import type { Env } from './env'
@@ -40,14 +41,17 @@ const LABEL_MODES: LabelMode[] = ['full', 'abbr', 'insignia']
 const BOARD_SORTS: BoardSort[] = ['time', 'moves', 'mistakes']
 const BOARD_SIZE = 50
 /** The deck each nation deals now. A ranked win counts only on its own deck's boards. */
-const DECKS: Record<Nation, number> = { au: DECK_VERSION }
+const DECKS: Record<Nation, number> = { au: nationDeck('au').version, uk: nationDeck('uk').version }
+/** Each nation's pool of proved ranked deals (worker/pool.ts). */
+const POOLS: Partial<Record<Nation, DealPool>> = { au: DEAL_POOL as unknown as DealPool, uk: DEAL_POOL_UK as unknown as DealPool }
 /** The only rules a ranked game is played under (engine STANDARD_RULES). */
 const RANKED_RULES = 'standard'
 /** The nation a request names, or Australia (the v0.1 app names none). */
 const nationOf = (v: unknown): Nation => (isNation(v) ? v : 'au')
-/** What a request plays with, or tri-service (the app before single-service boards names none). */
-const playOf = (v: unknown): Play => (isPlay(v) ? v : 'tri')
-const sizesText = (play: Play): string => `Deal ${rankedColumns(play).join(', ').replace(/, (\d+)$/, ' or $1')} columns for a ${playName(play)} ranked game.`
+/** What a request plays with in a nation, or all its services (the app before single-service boards names none). */
+const playOf = (v: unknown, nation: Nation): Play => (isPlayOf(nation, v) ? v : 'tri')
+const sizesText = (play: Play, nation: Nation): string =>
+  `Deal ${rankedColumns(play, nation).join(', ').replace(/, (\d+)$/, ' or $1')} columns for a ${playName(play, nation)} ranked game.`
 /** Seconds of network allowance on top of each question's visible time. */
 const GRACE_SECONDS = 5
 const DAY = 24 * 60 * 60 * 1000
@@ -167,19 +171,19 @@ app.post('/api/runs', async (c) => {
   const user = c.get('user')
   const b = await body(c)
   const columns = Number(b.columns)
-  const play = playOf(b.play)
-  if (!rankedColumns(play).includes(columns)) return c.json({ error: sizesText(play) }, 400)
+  const nation = nationOf(b.nation)
+  const play = playOf(b.play, nation)
+  if (!rankedColumns(play, nation).includes(columns)) return c.json({ error: sizesText(play, nation) }, 400)
   const db = c.env.DB!
   const t = Date.now()
   const recent = (await db.prepare('SELECT COUNT(*) AS n FROM run WHERE user_id = ? AND issued_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
   if (recent >= 500) return c.json({ error: 'That is a lot of deals for one day. Ranked games will be back tomorrow.' }, 429)
-  const nation = nationOf(b.nation)
   // Only deals the solver has proved winnable, from the pool proved ahead of
   // time (no solver here). A pool built on another deck is skipped, and the
   // solver picks one live, as it did before the pool.
   const pick =
-    dealFromPool(DEAL_POOL as unknown as DealPool, DECKS[nation], play, columns, () => crypto.getRandomValues(new Uint32Array(1))[0] / 2 ** 32) ??
-    pickWinnableDeal(gameEngine(play, STANDARD_RULES), columns, randomSeed, { tries: 20 })
+    dealFromPool(POOLS[nation], DECKS[nation], play, columns, () => crypto.getRandomValues(new Uint32Array(1))[0] / 2 ** 32) ??
+    pickWinnableDeal(gameEngine(play, STANDARD_RULES, nation), columns, randomSeed, { tries: 20 })
   const run: RunIssued = { id: randomToken(12), seed: pick.seed, columns, nation, deck: DECKS[nation], play, difficulty: pick.difficulty }
   await db
     .prepare('INSERT INTO run (id, user_id, seed, columns, issued_at, nation, deck, rules, play) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
@@ -280,11 +284,11 @@ app.post('/api/runs/:id', async (c) => {
   // A deal issued before a deck change cannot be replayed on the new deck.
   if (!isNation(run.nation) || run.deck !== DECKS[run.nation]) return c.json({ error: 'That deal was from an older deck. Start a new ranked game.' }, 409)
   const nation: Nation = run.nation
-  const play = playOf(run.play)
+  const play = playOf(run.play, nation)
   const b = await body(c)
   const labelMode = LABEL_MODES.includes(b.labelMode as LabelMode) ? (b.labelMode as LabelMode) : 'full'
   const hints = Number.isInteger(b.hints) && (b.hints as number) >= 0 ? Math.min(b.hints as number, 100000) : 0
-  const result = replay(run.seed, run.columns, b.log, play)
+  const result = replay(run.seed, run.columns, b.log, play, nation)
   if (!result.ok) return c.json({ error: `The game could not be checked: ${result.reason}` }, 422)
   if (!result.won) return c.json({ error: 'That game is not finished.' }, 422)
   // The log's mistakes are checked by the replay. The player may claim more
@@ -296,7 +300,7 @@ app.post('/api/runs/:id', async (c) => {
   const ms = t - run.issued_at
   const tooFast = ms < result.state.moves * MIN_MS_PER_MOVE
   // The board is the hardest level the deal and the labels used reach.
-  const level = boardLevel(play, run.columns, labelMode)
+  const level = boardLevel(play, run.columns, labelMode, nation)
   const prev = await db
     .prepare(`SELECT MIN(r.duration_ms) AS ms FROM run r WHERE r.user_id = ? AND r.nation = ? AND r.deck = ? AND r.play = ? AND ${BOARD_LEVEL_SQL} = ? AND r.status = 'won' AND r.too_fast = 0`)
     .bind(user.id, nation, run.deck, play, level)
@@ -322,10 +326,11 @@ app.post('/api/runs/:id', async (c) => {
 
 app.get('/api/leaderboard', async (c) => {
   if (!c.env.DB) return notReady(c)
-  const play = playOf(c.req.query('play'))
+  const nation = nationOf(c.req.query('nation'))
+  const play = playOf(c.req.query('play'), nation)
   // ?level=2..5. An app from before level boards asks by columns instead:
   // its three sizes were Trained's, Standard's and Veteran's deals.
-  const byColumns = rankedColumns(play).indexOf(Number(c.req.query('columns'))) + 2
+  const byColumns = rankedColumns(play, nation).indexOf(Number(c.req.query('columns'))) + 2
   const asked = c.req.query('level') ?? (c.req.query('columns') ? String(byColumns) : '3')
   const level: BoardLevel | null = isBoardLevel(Number(asked)) ? (Number(asked) as BoardLevel) : null
   if (level === null) return c.json({ error: `Choose a level: ${[2, 3, 4, 5].map((l) => levelName(l as BoardLevel)).join(', ')}.` }, 400)
@@ -334,7 +339,6 @@ app.get('/api/leaderboard', async (c) => {
   const mode = LABEL_MODES.includes(modeParam as LabelMode) ? (modeParam as LabelMode) : null
   const clean = c.req.query('clean') === '1'
   const sort: BoardSort = BOARD_SORTS.includes(c.req.query('sort') as BoardSort) ? (c.req.query('sort') as BoardSort) : 'time'
-  const nation = nationOf(c.req.query('nation'))
   const filter: BoardFilter = { nation, deck: DECKS[nation], play, level, country, mode, clean, sort }
   const db = c.env.DB
   const me = (await sessionUser(c))?.id ?? null
@@ -368,13 +372,14 @@ app.post('/api/tests', async (c) => {
   const t = Date.now()
   const recent = (await db.prepare('SELECT COUNT(*) AS n FROM rank_test WHERE user_id = ? AND started_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n
   if (recent >= 50) return c.json({ error: 'That is the most tests for one day. Try again tomorrow.' }, 429)
-  const keys = makeTest(level, randomSeed())
+  const nation = nationOf(b.nation)
+  const keys = makeTest(level, randomSeed(), nation)
   const id = randomToken(12)
   await db
     .prepare('INSERT INTO rank_test (id, user_id, level, questions, question_at, started_at, nation) VALUES (?, ?, ?, ?, ?, ?, ?)')
-    .bind(id, user.id, level, JSON.stringify(keys), t, t, nationOf(b.nation))
+    .bind(id, user.id, level, JSON.stringify(keys), t, t, nation)
     .run()
-  return c.json<TestStarted>({ id, info: LEVELS[level], question: viewOf(level, keys, 0) })
+  return c.json<TestStarted>({ id, info: levelInfo(level, nation), question: viewOf(level, keys, 0, nation) })
 })
 
 // The next question. Its clock starts now; asking again does not restart it.
@@ -385,7 +390,7 @@ app.post('/api/tests/:id/next', async (c) => {
   if (test.question_at == null) {
     await c.env.DB!.prepare('UPDATE rank_test SET question_at = ? WHERE id = ? AND question_at IS NULL').bind(Date.now(), c.req.param('id')).run()
   }
-  return c.json(viewOf(test.level, JSON.parse(test.questions) as QuestionKey[], test.current))
+  return c.json(viewOf(test.level, JSON.parse(test.questions) as QuestionKey[], test.current, nationOf(test.nation)))
 })
 
 app.post('/api/tests/:id/answer', async (c) => {
@@ -417,7 +422,7 @@ app.post('/api/tests/:id/answer', async (c) => {
     correct,
     late,
     answer: key.answer,
-    explanation: explain(key),
+    explanation: explain(key, nationOf(test.nation)),
     done,
     result: done ? { score, total: keys.length, pass: info.pass, passed: score >= info.pass } : null,
   })
@@ -453,7 +458,7 @@ app.get('/certificate/:token', async (c) => {
   const token = c.req.param('token')
   const row =
     c.env.DB && /^[A-Za-z0-9_-]{22}$/.test(token)
-      ? await c.env.DB.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE token = ?').bind(token).first<CertificateRow>()
+      ? await c.env.DB.prepare('SELECT token, level, name, score, total, issued_at, nation FROM certificate WHERE token = ?').bind(token).first<CertificateRow>()
       : null
   if (!row) return c.body(renderNotFound(), 404, CERTIFICATE_HEADERS)
   return c.body(renderCertificate(row, c.env.APP_URL), 200, CERTIFICATE_HEADERS)

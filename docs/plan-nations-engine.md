@@ -319,8 +319,11 @@ dev site before "ff".
 | **v0.2.0** Engine and Australia as a module | `engine/` extracted; AU moved into `modules/au/` as config files with its research; `Rules` with Standard only; `/au` URL and `/` redirect; device data keyed per nation; mistakes counted, logged and replayed, with the clean-wins board; migrations 0003 (`run.mistakes`, built 20261205) and 0004 (`run.nation`, `run.deck`, `run.rules`, `profile.nation`, `rank_test.nation`, `certificate.nation`, all defaulting to `au`, safe under v0.1 code); leaderboard filters on deck version (0004 and the deck filter built 20261205) | The 20 recorded AU games replay byte-identically; the conformance suite passes for AU; nothing visible changes except the URL and a Nation setting with one option |
 | **v0.3.0** Advanced rules | Draw three, pass limits, any card into an empty column; presets; fanned waste; unranked gating in the app and the Worker; win-rate table per preset. **Built 20261205 as the new game screen**: five levels (the presets) plus Custom (the switches), single-service games, the fanned waste and the win-rate tables (`docs/design.md`, "Levels"). Still to come: the classic deck | The Worker refuses a relaxed-rules win; shots photograph draw three on all three viewports |
 | **v0.4.0** United Kingdom | `modules/uk/` research, ranks, insignia, deck; `/uk`; per-nation leaderboard and rank test | Research reviewed by Harry; conformance suite and the rank sheets checked by eye |
-| **v0.5.0** Canada | `modules/ca/` likewise; Canadian Royal Crown part | As for the UK |
-| **v0.6.0** Community release | `modules/_template/`, `module:new` and `module:check`, `npm run init`, `docs/modules.md`, `docs/community-modules.md`, the "Share a module" issue form, the import-boundary test | A fresh clone builds and deploys a non-military toy deck from the docs alone, with no engine edits |
+| **v0.5.0** Chile | `modules/cl/` likewise; the first nation outside the Commonwealth (Spanish rank names, no crown) | As for the UK |
+| **v0.6.0** New Zealand | `modules/nz/` likewise | As for the UK |
+| **v0.7.0** Canada | `modules/ca/` likewise; Canadian Royal Crown part | As for the UK |
+| **v0.8.0** United States | `modules/us/` likewise | As for the UK |
+| **v0.9.0** Community release | `modules/_template/`, `module:new` and `module:check`, `npm run init`, `docs/modules.md`, `docs/community-modules.md`, the "Share a module" issue form, the import-boundary test | A fresh clone builds and deploys a non-military toy deck from the docs alone, with no engine edits |
 
 The UK goes before Canada: its structure and crown are closest to Australia's,
 so it tests the module contract with the fewest new insignia parts. Canada
@@ -336,7 +339,10 @@ then tests a shared rank vocabulary and a new crown.
    means a topic tag, a "Share a module" issue form, and
    `docs/community-modules.md` (see "Sharing a module back").
 3. ~~Order~~ **Decided (Harry, 20261205):** the UK first (v0.4), then Canada
-   (v0.5).
+   (v0.5). **Revised (Harry, 20261206):** the UK, then Chile, New Zealand,
+   Canada and the United States, in that order ("do Chile as next nation
+   after UK", "then New Zealand and Canada then USA"). The community release
+   moves after them.
 4. ~~Fourth services~~ **Decided (Harry, 20261205):** the UK deck includes the
    **Royal Marines** as a fourth suit. The engine must handle four suits from
    v0.2 (foundations, layout, the "another service" rule, colours), and the

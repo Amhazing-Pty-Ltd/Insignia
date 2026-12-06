@@ -1,7 +1,7 @@
 // What a rank's insignia is made of. The renderer (Insignia.tsx) draws our own
 // vector version from this spec; no official artwork is copied.
 
-export type Service = 'navy' | 'army' | 'raaf'
+export type { Service } from '../../shared/nations'
 
 /** Lace stripe widths: normal, thin, broad. Listed bottom to top. */
 export type Lace = 'n' | 't' | 'b'
@@ -12,10 +12,14 @@ export type InsigniaSpec =
   | { kind: 'army-officer'; pips: number; crown: boolean; swordBaton: boolean }
   /** Army Officer Cadet: a white band across the slide. */
   | { kind: 'army-cadet' }
-  /** Chevrons (Army gold, RAAF white), optionally with a crown above. */
-  | { kind: 'chevrons'; count: number; crown?: boolean }
-  /** A crown on its own (Army WO2). */
-  | { kind: 'crown' }
+  /** Chevrons (army boards gold, air boards white), with a crown or (RAF Chief Technician) a four-bladed propeller above. */
+  | { kind: 'chevrons'; count: number; crown?: boolean; propeller?: boolean }
+  /** A crown on its own (Army WO2), in a laurel wreath for the UK's naval WO2s. */
+  | { kind: 'crown'; wreath?: boolean }
+  /** The Royal Arms (UK warrant officers). Drawn in low detail (RoyalArms). */
+  | { kind: 'royal-arms' }
+  /** RAF aircraftmen: a propeller of two or three blades, ringed for the technician. */
+  | { kind: 'propeller'; blades: 2 | 3; ring?: boolean }
   /** Commonwealth Coat of Arms (warrant officers), wreathed for the senior appointments. Drawn in low detail (CoatOfArms). */
   | { kind: 'arms'; wreath: boolean }
   /** Navy Able Seaman: figure-of-eight knot. */

@@ -1,0 +1,44 @@
+{
+  "id": "uk",
+  "name": "United Kingdom",
+  "title": "British Armed Forces",
+  "path": "/uk",
+  "deckVersion": 1,
+  "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
+  "author": "Amhazing Pty Ltd",
+  "suits": [
+    {"id": "rn", "name": "Royal Navy", "short": "Navy", "colour": "#1b2f6b", "board": "navy", "boardText": "ROYAL NAVY"},
+    {"id": "rm", "name": "Royal Marines", "short": "Marines", "colour": "#2e6b3a", "board": "army", "boardFill": "#1f2a44", "boardEdge": "#111a2e", "boardText": "ROYAL MARINES"},
+    {"id": "ba", "name": "British Army", "short": "Army", "colour": "#b3262e", "board": "army", "boardText": "BRITISH ARMY"},
+    {"id": "raf", "name": "Royal Air Force", "short": "Air Force", "colour": "#4a9bd4", "board": "air", "boardFill": "#3a4a66", "boardEdge": "#232f45", "boardText": "RAF"}
+  ],
+  "codeOrder": ["OR-1", "OR-2", "OR-3", "OR-4", "OR-5", "OR-6", "OR-7", "OR-8", "OR-9", "OF-1", "OF-2", "OF-3", "OF-4", "OF-5", "OF-6", "OF-7", "OF-8", "OF-9", "OF-10"],
+  "rows": [
+    {"rn": "rn-ab", "rm": "rm-mne", "ba": "ba-pte", "raf": "raf-as2"},
+    {"rn": "rn-lh", "rm": "rm-cpl", "ba": "ba-cpl", "raf": "raf-cpl"},
+    {"rn": "rn-po", "rm": "rm-sgt", "ba": "ba-sgt", "raf": "raf-sgt"},
+    {"rn": "rn-cpo", "rm": "rm-csgt", "ba": "ba-ssgt", "raf": "raf-chftech"},
+    {"rn": "rn-wo2", "rm": "rm-wo2", "ba": "ba-wo2", "raf": "raf-fs"},
+    {"rn": "rn-wo1", "rm": "rm-wo1", "ba": "ba-wo1", "raf": "raf-wo"},
+    {"rn": "rn-mid", "rm": "rm-2lt", "ba": "ba-2lt", "raf": "raf-pltoff"},
+    {"rn": "rn-slt", "rm": "rm-lt", "ba": "ba-lt", "raf": "raf-fgoff"},
+    {"rn": "rn-lt", "rm": "rm-capt", "ba": "ba-capt", "raf": "raf-fltlt"},
+    {"rn": "rn-ltcdr", "rm": "rm-maj", "ba": "ba-maj", "raf": "raf-sqnldr"},
+    {"rn": "rn-cdr", "rm": "rm-ltcol", "ba": "ba-ltcol", "raf": "raf-wgcdr"},
+    {"rn": "rn-capt", "rm": "rm-col", "ba": "ba-col", "raf": "raf-gpcapt"},
+    {"rn": "rn-cdre", "rm": "rm-brig", "ba": "ba-brig", "raf": "raf-aircdre"},
+    {"rn": "rn-radm", "rm": "rm-majgen", "ba": "ba-majgen", "raf": "raf-avm"},
+    {"rn": "rn-vadm", "rm": "rm-ltgen", "ba": "ba-ltgen", "raf": "raf-airmshl"},
+    {"rn": "rn-adm", "rm": "rm-gen", "ba": "ba-gen", "raf": "raf-acm"}
+  ],
+  "words": {
+    "pile": "service pile",
+    "suit": "service",
+    "suits": "services",
+    "unit": "rank",
+    "top": "four-star officer",
+    "topReason": "nobody outranks them, so they need",
+    "bottom": "most junior rank in the deck",
+    "promote": "Promote"
+  }
+}

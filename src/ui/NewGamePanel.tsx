@@ -7,7 +7,8 @@ import { useState, type ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import {
   boardLevel,
-  DEFAULT_SETUP,
+  defaultSetup,
+  extraColumns,
   isRankable,
   levelName,
   levelLabelOf,
@@ -16,15 +17,16 @@ import {
   LABEL_MODES,
   LEVELS,
   NATIONS,
-  PLAYS,
+  playsFor,
   setupFor,
   type GameSetup,
   type HouseRules,
   type LabelMode,
   type Level,
+  type Nation,
   type Play,
 } from '../../shared/schema'
-import { currentNation } from '../lib/nation'
+import { currentNation, goToNation } from '../lib/nation'
 
 const PASSES: { value: string; label: string; redeals: number | null }[] = [
   { value: 'unlimited', label: 'Unlimited', redeals: null },
@@ -36,18 +38,19 @@ const passesValue = (r: HouseRules): string => PASSES.find((p) => p.redeals === 
 
 export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup; signedIn: boolean; onDeal: (setup: GameSetup) => void }): ReactElement {
   // From a game of Playing cards (the menu item), the choices start at a rank game.
-  const [setup, setSetup] = useState<GameSetup>(initial.play === 'cards' ? DEFAULT_SETUP : initial)
   const nation = currentNation()
+  const [setup, setSetup] = useState<GameSetup>(initial.play === 'cards' ? defaultSetup(nation) : initial)
+  const plays = playsFor(nation)
 
-  const choosePlay = (play: Play) => setSetup((s) => (s.level === 0 ? { ...s, play } : setupFor(play, s.level)))
+  const choosePlay = (play: Play) => setSetup((s) => (s.level === 0 ? { ...s, play } : setupFor(play, s.level, nation)))
   const chooseLevel = (level: Level) =>
     // Custom starts from the level that was chosen, so it is one tweak away from it.
-    setSetup((s) => (level === 0 ? { ...s, level: 0 } : setupFor(s.play, level)))
+    setSetup((s) => (level === 0 ? { ...s, level: 0 } : setupFor(s.play, level, nation)))
   const custom = (change: Partial<GameSetup>) => setSetup((s) => ({ ...s, ...change, level: 0 }))
   const rule = (change: Partial<HouseRules>) => setSetup((s) => ({ ...s, rules: { ...s.rules, ...change }, level: 0 }))
 
-  const playHelp = PLAYS.find((p) => p.value === setup.play)?.help
-  const rankable = isRankable(setup)
+  const playHelp = plays.find((p) => p.value === setup.play)?.help
+  const rankable = isRankable(setup, nation)
 
   return (
     <Stack gap="lg">
@@ -59,7 +62,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
               Same again
             </Text>
             <Text size="sm" c="dimmed">
-              {levelLabelOf(initial)}
+              {levelLabelOf(initial, nation)}
               {initial.level === 0 && initial.play !== 'cards' ? `, ${initial.columns} columns` : ''}
             </Text>
           </div>
@@ -78,10 +81,11 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
           fullWidth
           aria-label="Country"
           value={nation}
+          onChange={(v) => goToNation(v as Nation)}
           data={NATIONS.map((n) => ({ value: n.value, label: `${flag(n.flag)} ${n.label}` }))}
         />
         <Text size="sm" c="dimmed" mt={6}>
-          The United Kingdom and Canada are on the way.
+          Each country is its own deck, at its own address. Chile, New Zealand, Canada and the United States are on the way.
         </Text>
       </div>
 
@@ -94,7 +98,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
           aria-label="Services"
           value={setup.play}
           onChange={(v) => choosePlay(v as Play)}
-          data={PLAYS.map((p) => ({ value: p.value, label: p.label }))}
+          data={plays.map((p) => ({ value: p.value, label: p.label }))}
         />
         <Text size="sm" c="dimmed" mt={6}>
           {playHelp}
@@ -104,7 +108,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
       <Radio.Group value={String(setup.level)} onChange={(v) => chooseLevel(Number(v) as Level)} label={<Title order={4}>Level</Title>} aria-label="Level">
         <Stack gap={6} mt={6}>
           {LEVELS.map((l) => {
-            const cols = l.columns + (setup.play === 'tri' ? 0 : 1)
+            const cols = l.columns + extraColumns(setup.play, nation)
             return (
               <Radio.Card key={l.value} value={String(l.value)} className="level-card" p="sm" radius="md" aria-label={l.name}>
                 <Group wrap="nowrap" align="flex-start" gap="sm">
@@ -209,10 +213,10 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
         <Text size="sm" c="dimmed">
           {signedIn
             ? rankable
-              ? `Ranked: your win goes on the ${levelName(boardLevel(setup.play, setup.columns, setup.labelMode))} ${playName(setup.play)} leaderboard.`
+              ? `Ranked: your win goes on the ${levelName(boardLevel(setup.play, setup.columns, setup.labelMode, nation))} ${playName(setup.play, nation)} leaderboard.`
               : setup.level === 1
                 ? 'Practice: Recruit is not ranked.'
-                : `Practice: ranked games use the standard rules, and ${playName(setup.play)} boards are ${rankedColumns(setup.play).join(', ')} columns.`
+                : `Practice: ranked games use the standard rules, and ${playName(setup.play, nation)} boards are ${rankedColumns(setup.play, nation).join(', ')} columns.`
             : 'Practice. Sign in to put your wins on the leaderboards.'}
         </Text>
         <Button size="md" style={{ flex: 'none' }} onClick={() => onDeal(setup)}>

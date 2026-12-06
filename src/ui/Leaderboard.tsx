@@ -6,7 +6,8 @@ import { Alert, Button, Group, Loader, SegmentedControl, Select, Switch, Table, 
 import { useEffect, useState, type ReactElement } from 'react'
 import type { BoardSort, LeaderRow, Leaderboard } from '../../shared/api'
 import { flag } from '../../shared/people'
-import { BOARD_LEVELS, LABEL_MODES, LEVELS, PLAYS, type BoardLevel, type Play } from '../../shared/schema'
+import { BOARD_LEVELS, LABEL_MODES, LEVELS, playsFor, type BoardLevel, type Play } from '../../shared/schema'
+import { currentNation } from '../lib/nation'
 import { useAccount } from '../lib/account'
 import { api, clock } from '../lib/api'
 import { COUNTRY_OPTIONS, countryName } from '../lib/countries'
@@ -119,7 +120,7 @@ export function LeaderboardPanel({ defaultPlay, defaultLevel, onAccount }: { def
         mb="xs"
         value={play}
         onChange={(v) => setPlay(v as Play)}
-        data={PLAYS.map((p) => ({ value: p.value, label: p.label }))}
+        data={playsFor(currentNation()).map((p) => ({ value: p.value, label: p.label }))}
       />
       <SegmentedControl
         aria-label="Level"

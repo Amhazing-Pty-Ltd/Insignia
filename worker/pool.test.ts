@@ -2,14 +2,15 @@ import { describe, expect, it } from 'vitest'
 import { pickWinnableDeal, solve, greedyWins, rateDeal } from '../engine/solver'
 import { STANDARD_RULES } from '../engine/types'
 import { rankedColumns } from '../shared/schema'
-import { DECK_VERSION } from '../src/data/deck'
+import { DECK_VERSION, nationDeck } from '../src/data/deck'
 import { gameEngine } from '../src/game/engine'
 import DEAL_POOL from './deal-pool.json'
+import DEAL_POOL_UK from './deal-pool.uk.json'
 import { POOL_SIZE, dealFromPool, poolKey, type DealPool } from './pool'
 
 const pool = DEAL_POOL as unknown as DealPool
 const RATING = ['easy', 'medium', 'hard'] as const
-const setups = [...rankedColumns('tri').map((c) => ['tri', c] as const), ...rankedColumns('navy').map((c) => ['navy', c] as const)]
+const setups = [...rankedColumns('tri', 'au').map((c) => ['tri', c] as const), ...rankedColumns('navy', 'au').map((c) => ['navy', c] as const)]
 
 describe('the ranked deal pool', () => {
   it('is proved on the current deck: rebuild it (npm run pool:build) after a deck change', () => {
@@ -29,9 +30,9 @@ describe('the ranked deal pool', () => {
   })
 
   it('every service shares the single-service pools (their decks shuffle alike)', () => {
-    for (const c of rankedColumns('navy')) {
+    for (const c of rankedColumns('navy', 'au')) {
       const [seed] = pool.pools[poolKey('army', c)][0]
-      const deal = (play: 'navy' | 'army' | 'raaf') => gameEngine(play, STANDARD_RULES).newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
+      const deal = (play: 'navy' | 'army' | 'raaf') => gameEngine(play, STANDARD_RULES, 'au').newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
       expect(deal('army')).toEqual(deal('navy'))
       expect(deal('raaf')).toEqual(deal('navy'))
     }
@@ -39,11 +40,36 @@ describe('the ranked deal pool', () => {
 
   it('a sample of each pool solves, with the rating it was stored with', () => {
     for (const [play, c] of setups) {
-      const engine = gameEngine(play, STANDARD_RULES)
+      const engine = gameEngine(play, STANDARD_RULES, 'au')
       for (const [seed, d] of pool.pools[poolKey(play, c)].slice(0, 3)) {
         const start = engine.newGame(seed, c)
         const r = solve(engine, start, undefined, { quickOnly: true })
         expect(r.outcome, `${poolKey(play, c)} seed ${seed}`).toBe('won')
+        expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
+      }
+    }
+  })
+})
+
+describe('the UK ranked deal pool', () => {
+  const uk = DEAL_POOL_UK as unknown as DealPool
+  const ukSetups = [...rankedColumns('tri', 'uk').map((c) => ['tri', c] as const), ...rankedColumns('rn', 'uk').map((c) => ['rn', c] as const)]
+
+  it('is the UK\'s, proved on its current deck: rebuild with POOL_NATION=uk npm run pool:build', () => {
+    expect(uk.nation).toBe('uk')
+    expect(uk.deck).toBe(nationDeck('uk').version)
+  })
+
+  it('holds a full pool for every UK ranked setup, and a sample solves at its rating', () => {
+    for (const [play, c] of ukSetups) {
+      const list = uk.pools[poolKey(play, c)]
+      expect(list, poolKey(play, c)).toHaveLength(POOL_SIZE)
+      expect(new Set(list.map(([s]) => s)).size).toBe(POOL_SIZE)
+      const engine = gameEngine(play, STANDARD_RULES, 'uk')
+      for (const [seed, d] of list.slice(0, 2)) {
+        const start = engine.newGame(seed, c)
+        const r = solve(engine, start, undefined, { quickOnly: true })
+        expect(r.outcome, `uk ${poolKey(play, c)} seed ${seed}`).toBe('won')
         expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
       }
     }
@@ -65,7 +91,7 @@ describe('dealFromPool', () => {
   })
 
   it('pickWinnableDeal stays as the fallback and still proves its deal', () => {
-    const e = gameEngine('tri', STANDARD_RULES)
+    const e = gameEngine('tri', STANDARD_RULES, 'au')
     let n = 100
     expect(pickWinnableDeal(e, 6, () => n++).outcome).toBe('won')
   })

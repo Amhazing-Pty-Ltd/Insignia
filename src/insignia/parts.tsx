@@ -190,3 +190,46 @@ export function Knot({ cx, cy, h, colour, bg }: { cx: number; cy: number; h: num
     </g>
   )
 }
+
+/**
+ * The Royal Arms, the UK warrant officers' badge, in low detail: the crown,
+ * the shield in four quarters, and the lion and unicorn as plain silhouettes.
+ * No motto, no garter and no charges in the quarters, so it reads at card
+ * size; our own drawing, not the official artwork. Drawn in a 100 × 92 box.
+ */
+export function RoyalArms({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
+  const s = w / 100
+  const lion = mono ? colour : GOLD
+  const unicorn = mono ? colour : SILVER
+  const quarter = (red: boolean) => (mono ? 'none' : red ? RED : '#1f3f8f')
+  return (
+    <g transform={`translate(${cx - 50 * s} ${cy - 46 * s}) scale(${s})`}>
+      <Crown cx={50} cy={12} w={26} mono={mono ? colour : undefined} />
+      {/* lion, rampant, facing the shield */}
+      <path d="M31,30 Q27,24 22,26 Q17,27 18,33 Q14,36 17,40 Q20,41 21,46 Q14,52 15,62 L10,80 L18,80 L22,66 L26,80 L33,80 L30,62 Q34,56 34,48 Q35,40 31,30 Z" fill={lion} />
+      {/* unicorn, rampant, facing the shield, with its horn */}
+      <path d="M69,30 L76,16 L74,29 Q80,26 83,32 Q86,37 82,41 Q80,42 79,47 Q86,53 85,62 L90,80 L82,80 L78,66 L74,80 L67,80 L70,62 Q66,56 66,48 Q65,40 69,30 Z" fill={unicorn} />
+      {/* shield in four quarters */}
+      <path d="M34,26 H66 V56 Q66,72 50,79 Q34,72 34,56 Z" fill={mono ? 'none' : '#ffffff'} stroke={colour} strokeWidth={3} />
+      <path d="M35.5,27.5 H50 V51 H35.5 Z" fill={quarter(true)} />
+      <path d="M50,51 H64.5 V56 Q64.5,70 50,77 Z" fill={quarter(true)} />
+      <path d="M50,27.5 H64.5 V51 H50 Z" fill={quarter(false)} opacity={mono ? 0 : 1} />
+      <path d="M50,26 V78 M34,51 H66" stroke={colour} strokeWidth={1.8} />
+    </g>
+  )
+}
+
+/** An RAF aircraftman's propeller: two or three blades round a hub, ringed for the technician. Drawn round its centre. */
+export function Propeller({ cx, cy, r, blades, ring, colour }: { cx: number; cy: number; r: number; blades: number; ring?: boolean; colour: string }): ReactElement {
+  const blade = `M0,-${(r * 0.12).toFixed(2)} Q${(r * 0.55).toFixed(2)},-${(r * 0.22).toFixed(2)} ${r.toFixed(2)},0 Q${(r * 0.55).toFixed(2)},${(r * 0.22).toFixed(2)} 0,${(r * 0.12).toFixed(2)} Z`
+  const start = blades === 2 ? 0 : -90
+  return (
+    <g transform={`translate(${cx} ${cy})`} fill={colour}>
+      {Array.from({ length: blades }, (_, i) => (
+        <path key={i} d={blade} transform={`rotate(${start + (360 / blades) * i})`} />
+      ))}
+      <circle r={r * 0.16} />
+      {ring && <circle r={r * 1.12} fill="none" stroke={colour} strokeWidth={r * 0.1} />}
+    </g>
+  )
+}

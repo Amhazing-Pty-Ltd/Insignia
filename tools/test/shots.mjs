@@ -372,11 +372,49 @@ try {
     await ctx.close()
   }
 
-  // Tall captures of the rank guide for checking every insignia by eye.
+  // The United Kingdom's deck at its own address: four suits of sixteen, at
+  // Trained (six columns), on a phone and a desktop.
+  for (const view of VIEWS.slice(0, 2)) {
+    const ctx = await browser.newContext({ ...view, locale: 'en-GB', deviceScaleFactor: 1 })
+    await ctx.route('**/api/**', (route) =>
+      route.request().url().endsWith('/api/health')
+        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.3.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        : route.fulfill({ status: 404, json: { error: 'Not found' } }),
+    )
+    const page = await ctx.newPage()
+    const errors = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
+    await page.goto(`${BASE}/uk`)
+    await page.waitForSelector('[data-card]')
+    check(new URL(page.url()).pathname === '/uk', `uk ${view.name}: /uk stays on the UK deck`)
+    const onTable = await page.locator('[data-card]').count()
+    const inStock = Number((await page.getByRole('button', { name: /^Stock, \d+ cards/ }).getAttribute('aria-label')).match(/\d+/)[0])
+    const cols = await page.locator('.slot.column').count()
+    check(onTable + inStock === 64 && cols === 6, `uk ${view.name}: 64 cards dealt in 6 columns (${onTable} + ${inStock}, ${cols} columns)`)
+    const ids = await page.locator('[data-card]').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+    check(ids.every((id) => /^(rn|rm|ba|raf)-\d+$/.test(id)), `uk ${view.name}: every card is a UK rank (${ids.slice(0, 3).join(', ')}…)`)
+    await page.screenshot({ path: `${OUT}/uk-${view.name}-1-deal.png` })
+    await menuItem(page, 'New game')
+    const dlg = page.getByRole('dialog', { name: 'New game' })
+    await dlg.waitFor()
+    await page.waitForTimeout(350)
+    const services = await dlg.getByRole('radiogroup', { name: 'Services' }).innerText()
+    check(/All four services/.test(services) && /Royal Marines|Marines/.test(services), `uk ${view.name}: the new game screen offers all four services and each alone (${services.replace(/\s+/g, ' ')})`)
+    await page.screenshot({ path: `${OUT}/uk-${view.name}-2-new-game.png` })
+    await page.keyboard.press('Escape')
+    await dlg.waitFor({ state: 'detached' })
+    check(errors.length === 0, `uk ${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
+    await ctx.close()
+  }
+
+  // Tall captures of the rank guide for checking every insignia by eye, for each nation.
   // The modal scrolls inside the viewport, so make the viewport taller than the guide.
+  for (const nation of ['au', 'uk']) {
+  const tag = nation === 'au' ? '' : `${nation}-`
   const ctx = await browser.newContext({ viewport: { width: 1100, height: 9000 }, locale: 'en-AU', deviceScaleFactor: 2 })
   const page = await ctx.newPage()
-  await page.goto(BASE)
+  await page.goto(`${BASE}/${nation}`)
   await page.waitForSelector('[data-card]')
   await menuItem(page, 'Rank guide')
   const dialog = page.getByRole('dialog')
@@ -385,7 +423,7 @@ try {
     await page.getByText(view, { exact: true }).click()
     await page.waitForTimeout(400)
     const body = page.locator('.guide')
-    await body.screenshot({ path: `${OUT}/sheet-${view.toLowerCase().replace(/\s+/g, '-')}.png` })
+    await body.screenshot({ path: `${OUT}/${tag}sheet-${view.toLowerCase().replace(/\s+/g, '-')}.png` })
   }
 
   // Every badge on a COVERED card must end inside the part that still shows
@@ -416,7 +454,7 @@ try {
         },
         [cw, compact],
       )
-      check(cut.length === 0, `${orientation} boards stay visible on covered cards at ${cw}px${compact ? ' (compact)' : ''}${cut.length ? `: ${cut.slice(0, 4).join('; ')} cut off` : ''}`)
+      check(cut.length === 0, `${nation} ${orientation} boards stay visible on covered cards at ${cw}px${compact ? ' (compact)' : ''}${cut.length ? `: ${cut.slice(0, 4).join('; ')} cut off` : ''}`)
     }
   }
 
@@ -435,7 +473,7 @@ try {
       },
       [cw, compact],
     )
-    check(overflow.length === 0, `abbreviations fit at ${cw}px${compact ? ' (compact)' : ''}${overflow.length ? `: ${overflow.join(', ')} overflow` : ''}`)
+    check(overflow.length === 0, `${nation} abbreviations fit at ${cw}px${compact ? ' (compact)' : ''}${overflow.length ? `: ${overflow.join(', ')} overflow` : ''}`)
   }
 
   // The same sheet with the boards on their side.
@@ -449,9 +487,10 @@ try {
   await page.getByRole('dialog').waitFor()
   await page.getByText('Cards', { exact: true }).click()
   await page.waitForTimeout(400)
-  await page.locator('.guide').screenshot({ path: `${OUT}/sheet-cards-horizontal.png` })
+  await page.locator('.guide').screenshot({ path: `${OUT}/${tag}sheet-cards-horizontal.png` })
   await boardsFit('horizontal')
   await ctx.close()
+  }
 } finally {
   await browser.close()
 }

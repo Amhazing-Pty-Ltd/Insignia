@@ -8,7 +8,7 @@ import { levelLabelOf, type GameRecord, type Nation } from '../../shared/schema'
 export function kindOf(r: GameRecord): string {
   const play = r.play ?? 'tri'
   // Games from before levels carry only their columns; they read as Custom.
-  const label = levelLabelOf({ play, level: r.level ?? 0 })
+  const label = levelLabelOf({ play, level: r.level ?? 0 }, r.nation ?? 'au')
   return r.houseRules ? `${label} (house rules)` : label
 }
 
