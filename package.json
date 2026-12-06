@@ -17,7 +17,8 @@
     "deploy:production": "wrangler deploy --env production",
     "e2e": "node tools/test/e2e.mjs",
     "auth:schema": "node tools/gen-auth-schema.mjs",
-    "db:migrate:local": "wrangler d1 migrations apply insignia-dev --local"
+    "db:migrate:local": "wrangler d1 migrations apply insignia-dev --local",
+    "pool:build": "esbuild tools/deal-pool/build.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/deal-pool.mjs --log-level=warning && node node_modules/.cache/deal-pool.mjs"
   },
   "dependencies": {
     "@mantine/core": "9.8.3",

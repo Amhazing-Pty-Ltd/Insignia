@@ -44,8 +44,38 @@ describe('solve', () => {
 
   it('stops at its budget and says unknown', () => {
     const r = solve(engine, engine.newGame(3, 8), 5)
-    expect(r.nodes).toBeLessThanOrEqual(5)
+    // Two passes, each with the budget.
+    expect(r.nodes).toBeLessThanOrEqual(10)
     expect(r.outcome).not.toBe('lost')
+  })
+
+  // Deals the quick pass alone called lost, found by an exhaustive search in
+  // the v0.3.0 sweep: one needs a card back down from its pile, the other a
+  // safe card left in the waste under draw three.
+  it('wins deals that need a card back from its pile', () => {
+    const e = createEngine(toyDeck(2, 6))
+    for (const seed of [122, 141]) {
+      const r = solve(e, e.newGame(seed, 4), 200_000)
+      expect(r.outcome).toBe('won')
+      const played = replay(e, seed, 4, r.path)
+      expect(played.ok && e.isWon(played.state)).toBe(true)
+    }
+  })
+
+  it('wins deals where a safe card must stay in the waste (draw three, one redeal)', () => {
+    const e = createEngine(toyDeck(3, 6), { draw: 3, redeals: 1, emptyColumn: 'top' })
+    for (const seed of [174, 281]) {
+      const r = solve(e, e.newGame(seed, 4), 200_000)
+      expect(r.outcome).toBe('won')
+      const played = replay(e, seed, 4, r.path)
+      expect(played.ok && e.isWon(played.state)).toBe(true)
+    }
+  })
+
+  it('a quick-only search never claims lost', () => {
+    const e = createEngine(toyDeck(2, 6))
+    const r = solve(e, e.newGame(122, 4), 200_000, { quickOnly: true })
+    expect(r.outcome).toBe('unknown')
   })
 
   it('rates deals the greedy hints win as easy', () => {

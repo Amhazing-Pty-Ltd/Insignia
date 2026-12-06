@@ -21,7 +21,7 @@ Readers check this file **plus** any unconsolidated fragments.
   comment in `quiz.ts` overstates it); `/api/auth/*` has no default-deny
   allowlist in front of Better Auth (house rule); `POST /api/runs` allows
   500 solver-backed deals a user a day, a CPU cost to watch.
-- Solver completeness (v0.3.0 sweep): `moves()` never generates
+- (Fixed on feature/solver-pool) Solver completeness (v0.3.0 sweep): `moves()` never generates
   foundation-to-column moves and forces a safe home move as the only choice,
   so on toy decks a few deals it calls "lost" are winnable (5 of 141 at
   2 suits × 6; 3 of 28 under draw three with one redeal). Winnable deals are
