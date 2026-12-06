@@ -1,0 +1,47 @@
+{
+  "id": "ca",
+  "name": "Canada",
+  "title": "Canadian Armed Forces",
+  "path": "/ca",
+  "deckVersion": 1,
+  "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
+  "author": "Amhazing Pty Ltd",
+  "crown": "canadian",
+  "about": {"tagline": "Canadian Armed Forces rank solitaire", "lang": "en-CA", "zone": "America/Toronto", "authority": "the Department of National Defence", "authorityFull": "the Department of National Defence or the Canadian Armed Forces", "intro": "Insignia is patience (solitaire) played with Canadian Armed Forces rank insignia. There are three suits, one for each service: the Royal Canadian Navy, the Canadian Army and the Royal Canadian Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star."},
+  "suits": [
+    {"id": "rcn", "name": "Royal Canadian Navy", "short": "Navy", "colour": "#1b2f6b", "board": "navy"},
+    {"id": "cda", "name": "Canadian Army", "short": "Army", "colour": "#2e6b3a", "board": "army", "boardFill": "#1d4a30", "boardEdge": "#10301e"},
+    {"id": "rcaf", "name": "Royal Canadian Air Force", "short": "Air Force", "colour": "#4a9bd4", "board": "air", "boardFill": "#1c3a68", "boardEdge": "#0f2244", "laceLine": "#d4d8d2"}
+  ],
+  "codeOrder": ["OR-1", "OR-2", "OR-3", "OR-4", "OR-5", "OR-6", "OR-7", "OR-8", "OR-9", "OF(D)", "OF-1", "OF-2", "OF-3", "OF-4", "OF-5", "OF-6", "OF-7", "OF-8", "OF-9", "OF-10"],
+  "rows": [
+    {"rcn": "rcn-s2", "cda": "cda-pte", "rcaf": "rcaf-avr"},
+    {"rcn": "rcn-s1", "cda": "cda-cpl", "rcaf": "rcaf-cpl"},
+    {"rcn": "rcn-ms", "cda": "cda-mcpl", "rcaf": "rcaf-mcpl"},
+    {"rcn": "rcn-po2", "cda": "cda-sgt", "rcaf": "rcaf-sgt"},
+    {"rcn": "rcn-po1", "cda": "cda-wo", "rcaf": "rcaf-wo"},
+    {"rcn": "rcn-cpo2", "cda": "cda-mwo", "rcaf": "rcaf-mwo"},
+    {"rcn": "rcn-cpo1", "cda": "cda-cwo", "rcaf": "rcaf-cwo"},
+    {"rcn": "rcn-ncdt", "cda": "cda-ocdt", "rcaf": "rcaf-ocdt"},
+    {"rcn": "rcn-aslt", "cda": "cda-2lt", "rcaf": "rcaf-2lt"},
+    {"rcn": "rcn-slt", "cda": "cda-lt", "rcaf": "rcaf-lt"},
+    {"rcn": "rcn-lt", "cda": "cda-capt", "rcaf": "rcaf-capt"},
+    {"rcn": "rcn-lcdr", "cda": "cda-maj", "rcaf": "rcaf-maj"},
+    {"rcn": "rcn-cdr", "cda": "cda-lcol", "rcaf": "rcaf-lcol"},
+    {"rcn": "rcn-capt", "cda": "cda-col", "rcaf": "rcaf-col"},
+    {"rcn": "rcn-cmdre", "cda": "cda-bgen", "rcaf": "rcaf-bgen"},
+    {"rcn": "rcn-radm", "cda": "cda-mgen", "rcaf": "rcaf-mgen"},
+    {"rcn": "rcn-vadm", "cda": "cda-lgen", "rcaf": "rcaf-lgen"},
+    {"rcn": "rcn-adm", "cda": "cda-gen", "rcaf": "rcaf-gen"}
+  ],
+  "words": {
+    "pile": "service pile",
+    "suit": "service",
+    "suits": "services",
+    "unit": "rank",
+    "top": "four-star officer",
+    "topReason": "nobody outranks them, so they need",
+    "bottom": "most junior rank in the deck",
+    "promote": "Promote"
+  }
+}
