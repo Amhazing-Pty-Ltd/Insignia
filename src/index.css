@@ -930,3 +930,192 @@ body {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+/* Who salutes? (guides: form-factor-adaptation, motion) */
+
+.salute {
+  /* The pair sizes to the window, not the screen. */
+  container: salute / inline-size;
+}
+
+.salute-pair {
+  /* Two cards and Neither in a row; never so tall that a landscape phone loses the answer. */
+  --cw: max(64px, min(150px, calc((100cqi - 2 * 16px - 104px) / 2), calc((100dvh - 250px) / 1.4)));
+  display: grid;
+  grid-template-columns: var(--cw) auto var(--cw);
+  grid-template-areas: 'left neither right';
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding-block-start: 20px;
+}
+
+@container salute (inline-size < 400px) {
+  .salute-pair {
+    --cw: max(64px, min(150px, calc((100cqi - 16px) / 2), calc((100dvh - 300px) / 1.4)));
+    grid-template-columns: var(--cw) var(--cw);
+    grid-template-areas:
+      'left right'
+      'neither neither';
+  }
+}
+
+.salute-seat {
+  position: relative;
+}
+
+.salute-seat[data-side='left'] {
+  grid-area: left;
+}
+
+.salute-seat[data-side='right'] {
+  grid-area: right;
+}
+
+.salute-card {
+  display: block;
+  inline-size: var(--cw);
+  block-size: calc(var(--cw) * 1.4);
+  padding: 0;
+  border: 0;
+  border-radius: calc(var(--cw) * 0.07);
+  background: none;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.salute-card[aria-disabled] {
+  cursor: default;
+}
+
+.salute-card:focus-visible {
+  outline: 3px solid var(--select);
+  outline-offset: 3px;
+}
+
+.salute-card[data-state='right'] .face {
+  box-shadow:
+    0 0 0 4px var(--mantine-color-green-6),
+    0 4px 10px rgb(0 0 0 / 30%);
+}
+
+.salute-card[data-state='wrong'] .face {
+  box-shadow:
+    0 0 0 4px var(--mantine-color-red-6),
+    0 4px 10px rgb(0 0 0 / 30%);
+}
+
+.salute-neither {
+  grid-area: neither;
+  justify-self: center;
+  min-block-size: 44px;
+  min-inline-size: 104px;
+}
+
+.salute-neither[aria-disabled] {
+  cursor: default;
+}
+
+/* The wrongly saluted rank's answer, in a speech bubble over its card. */
+.salute-bubble {
+  position: absolute;
+  z-index: 2;
+  /* Above the card, so its abbreviation and badge stay in sight. */
+  inset-block-end: calc(100% + 10px);
+  inline-size: max-content;
+  max-inline-size: max(150px, calc(var(--cw) * 1.5));
+  padding: 6px 10px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
+  box-shadow: 0 3px 8px rgb(0 0 0 / 25%);
+  pointer-events: none;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: salute-pop 200ms ease-out;
+  }
+}
+
+.salute-seat[data-side='left'] .salute-bubble {
+  inset-inline-start: -4px;
+}
+
+.salute-seat[data-side='right'] .salute-bubble {
+  inset-inline-end: -4px;
+}
+
+.salute-bubble::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-start: calc(var(--cw) * 0.4);
+  border: 8px solid transparent;
+  border-block-start-color: var(--ink);
+}
+
+.salute-seat[data-side='right'] .salute-bubble::after {
+  inset-inline-start: auto;
+  inset-inline-end: calc(var(--cw) * 0.4);
+}
+
+@keyframes salute-pop {
+  from {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+
+.salute-verdict {
+  align-items: flex-start;
+}
+
+.salute-feedback {
+  flex: 1;
+  min-block-size: 1.5em;
+}
+
+.salute-next {
+  flex: none;
+}
+
+/* A landscape phone: the window's title already asks the question, and a
+   wider bubble that dips onto the card's top edge stays inside the window. */
+@media (max-height: 500px) {
+  .salute-ask {
+    display: none;
+  }
+
+  .salute-bubble {
+    inset-block-end: calc(100% - 8px);
+    max-inline-size: 260px;
+  }
+}
+
+/* Arrow keys mean nothing on a touch screen. */
+@media (pointer: coarse) {
+  .salute-keys {
+    display: none;
+  }
+}
+
+.salute-review {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-inline-start: 1.4em;
+}
+
+.salute-quote {
+  font-weight: 700;
+}
+
+.salute-bests td {
+  padding-block: 4px;
+}

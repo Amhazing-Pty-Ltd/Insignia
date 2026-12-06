@@ -262,3 +262,30 @@ Technician's chevrons). The naval WO2's crown sits in a laurel wreath. The
 Royal Marines and the Army share the Army's board shapes; the Marines' board
 is drawn in dark blue to tell the suits apart.
 
+## Saluting (the Who salutes? game)
+
+Who salutes? deals two cards and asks who salutes first. Its rules are config
+(`salute` in `module.json`), read by `src/salute/salute.ts`, and follow
+Australia's (see `modules/au/research.md` → Saluting), which inherited them.
+
+| Source | Used for | How it was read |
+|---|---|---|
+| [Wikipedia, "Warrant officer (United Kingdom)"](https://en.wikipedia.org/wiki/Warrant_officer_(United_Kingdom)) | Warrant officers are not saluted: they hold no King's commission | Search-result extract, 6 Dec 2026 |
+| [Wikipedia, "Officer cadet (British Armed Forces)"](https://en.wikipedia.org/wiki/Officer_cadet_(British_Armed_Forces)) | Officer cadets in all three services are not saluted, holding no commission (the RAF line cites an archived 2010 RAF FAQ) | Fetched, 6 Dec 2026 |
+
+What the game takes from them:
+
+1. **Only commissioned officers are saluted**; a wrong salute to a rating, a
+   marine, a soldier, an airman or a warrant officer gets **"Don't salute me!
+   I work for a living!"** (Harry, 20261206).
+2. **The junior salutes first**, by the deck's rows; equals do not.
+3. **The Midshipman is left out of any pair its answer turns on.** S1 codes
+   it OF(D), as an officer cadet, and no source found says whether a
+   midshipman holds a commission or is saluted. A Midshipman meeting a
+   Lieutenant Commander or above (who is saluted either way) is dealt.
+4. **Two junior officers are never dealt** (OF-1 and OF-2 on different rows),
+   as for Australia: no UK source was found on junior officers saluting each
+   other.
+
+Still to confirm from BR 2 (Queen's/King's Regulations for the Royal Navy)
+or the Army's drill manual: the Midshipman, and junior officers.

@@ -32,6 +32,25 @@ export interface SuitConfig {
   boardText?: string
 }
 
+/**
+ * Whether a rank is saluted, for Who salutes? (src/salute): a commissioned
+ * officer is; an officer in training and every other rank are not. A rank the
+ * sources do not settle is never dealt where its answer turns on it.
+ */
+export type SaluteStatus = 'officer' | 'training' | 'other' | 'unsettled'
+
+/** A nation's saluting rules (module.json `salute`), sourced in its research.md. */
+export interface SaluteConfig {
+  /** Codes whose ranks are saluted (commissioned officers). Every other code is 'other'. */
+  officers: string[]
+  /** Ranks whose status differs from their code's, by rank id. */
+  ranks?: Record<string, SaluteStatus>
+  /** Junior officers' codes: two of them on different rows are never dealt (the sources do not agree they salute each other). */
+  juniorOfficers: string[]
+  /** What a wrongly saluted rank says: one of the ranks ('other') or an officer in training ('training'). */
+  lines: { other: string; training: string }
+}
+
 export interface ModuleConfig {
   id: Nation
   name: string
@@ -42,6 +61,8 @@ export interface ModuleConfig {
   codeOrder: string[]
   rows: Record<string, string>[]
   words: { pile: string; suit: string; suits: string; unit: string; top: string; topReason: string; bottom: string; promote: string }
+  /** Who salutes? rules; a nation without them does not offer the game. */
+  salute?: SaluteConfig
 }
 
 /** Australia's boards predate the board field: its services map to the three styles. */

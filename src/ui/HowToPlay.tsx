@@ -87,6 +87,20 @@ export function HowToPlay(): ReactElement {
         Each level sets these when you deal, and Settings changes them mid-game. The Rank guide shows every rank side by side, including the ones not in the deck.
       </Text>
       <Title order={4} mt="md" mb="xs">
+        Who salutes?
+      </Title>
+      <List spacing={6} mb="sm">
+        <List.Item>
+          A game in the menu: two people meet, and you tap the one who salutes first, or <strong>Neither</strong>. Only commissioned officers are
+          saluted, so salute a sergeant and you will hear about it. The junior salutes first, and equal ranks do not salute each other
+          first, whatever their service.
+        </List.Item>
+        <List.Item>
+          Practice explains every answer. A drill is 20 pairs against the clock, with five seconds added for each wrong one; your best drill at each card
+          label setting is kept on this device. Keys: the left and right arrows pick the left and right card; the up and down arrows and Space are Neither.
+        </List.Item>
+      </List>
+      <Title order={4} mt="md" mb="xs">
         Ranked play
       </Title>
       <List spacing={6} mb="sm">

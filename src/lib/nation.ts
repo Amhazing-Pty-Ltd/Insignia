@@ -30,7 +30,11 @@ export function currentNation(): Nation {
   return current
 }
 
-/** Open another nation's deck: a full page load at its address, so every per-page constant starts again. */
-export function goToNation(nation: Nation): void {
-  if (nation !== current) window.location.assign(`/${nation}`)
+/**
+ * Open another nation's deck: a full page load at its address, so every
+ * per-page constant starts again. A hash (`#who-salutes`) reopens a window
+ * there.
+ */
+export function goToNation(nation: Nation, hash = ''): void {
+  if (nation !== current) window.location.assign(`/${nation}${hash}`)
 }

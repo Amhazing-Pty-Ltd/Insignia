@@ -43,6 +43,34 @@ async function menuItem(page, name) {
   await drawer.waitFor({ state: 'detached' })
 }
 
+/**
+ * Who salutes?: answer pairs until one wrong salute draws the speech bubble.
+ * Answers "left" each time (the test cannot know the answer), and moves on
+ * with Next. Returns the bubble's text, or null if no pair drew one.
+ */
+async function findBubble(dlg) {
+  for (let i = 0; i < 20; i++) {
+    await dlg.locator('.salute-card[data-side="left"]').click()
+    await dlg.locator('.salute-feedback').getByText(/^(Correct|Not quite)\./).waitFor()
+    if (await dlg.locator('.salute-bubble').count()) return dlg.locator('.salute-bubble').innerText()
+    const next = dlg.getByRole('button', { name: /^(Next pair|See how you went)$/ })
+    if (/See how/.test(await next.innerText())) return null
+    await next.click()
+  }
+  return null
+}
+
+/** Whether every element matched lies inside the dialog's body, left to right. */
+async function insideDialog(dlg, selector) {
+  return dlg.locator(selector).evaluateAll((els) =>
+    els.every((el) => {
+      const body = el.closest('.mantine-Modal-body').getBoundingClientRect()
+      const r = el.getBoundingClientRect()
+      return r.left >= body.left - 1 && r.right <= body.right + 1 && r.width > 0
+    }),
+  )
+}
+
 const VIEWS = [
   { name: 'desktop', viewport: { width: 1280, height: 800 } },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -390,6 +418,78 @@ try {
       await dlg.waitFor({ state: 'detached' })
     }
 
+    // Who salutes?: practice until a wrong salute draws the speech bubble, then a whole drill by keyboard.
+    await menuItem(page, 'Who salutes?')
+    {
+      const dlg = page.getByRole('dialog', { name: 'Who salutes?' })
+      await dlg.waitFor()
+      await page.waitForTimeout(400)
+      check(await dlg.getByRole('radiogroup', { name: 'Card labels' }).isVisible(), `${view.name}: Who salutes? opens on its start screen`)
+      await shot('12-salute-intro')
+      await dlg.getByRole('button', { name: 'Practice', exact: true }).click()
+      await dlg.locator('.salute-card').first().waitFor()
+      const ids = await dlg.locator('.salute-card').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+      check(ids.length === 2 && ids.every((id) => /^(navy|army|raaf)-\d+$/.test(id)) && ids[0] !== ids[1], `${view.name}: Who salutes? deals two Australian cards (${ids.join(', ')})`)
+      check(await insideDialog(dlg, '.salute-card, .salute-neither'), `${view.name}: both cards and Neither fit inside the window`)
+      const tops = await dlg.locator('.salute-card').evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top)))
+      check(tops[0] === tops[1], `${view.name}: the two cards sit side by side`)
+      await shot('13-salute-pair')
+      // The keyboard answers: the up arrow is Neither.
+      await page.keyboard.press('ArrowUp')
+      const verdict = await dlg.locator('.salute-feedback').getByText(/^(Correct|Not quite)\./).innerText()
+      const neitherState = await dlg.locator('.salute-neither').getAttribute('data-state')
+      check((verdict === 'Correct.') === (neitherState === 'right'), `${view.name}: the up arrow answers Neither (${verdict})`)
+      check((await dlg.locator('.salute-feedback').innerText()).length > 40, `${view.name}: practice explains the answer`)
+      check(await dlg.getByRole('button', { name: /^Next pair$/ }).evaluate((b) => b === document.activeElement), `${view.name}: Next pair takes the focus`)
+      // Space on Next pair moves on (the keys rest once a pair is answered).
+      await page.keyboard.press('Space')
+      await dlg.getByText('Pair 2 of 20', { exact: true }).waitFor()
+      // Space is Neither too, even with a card holding the focus: the card is not picked.
+      await dlg.locator('.salute-card[data-side="left"]').focus()
+      await page.keyboard.press('Space')
+      await dlg.locator('.salute-feedback').getByText(/^(Correct|Not quite)\./).waitFor()
+      const spaced = await dlg.locator('.salute-card[data-side="left"], .salute-neither').evaluateAll((els) => els.map((e) => e.getAttribute('data-state')))
+      const spaceRight = (await dlg.locator('.salute-feedback').innerText()).startsWith('Correct')
+      // Neither was chosen: green when right; red when wrong, and the focused card never marked as picked.
+      check(spaceRight ? spaced[1] === 'right' : spaced[1] === 'wrong' && spaced[0] !== 'wrong', `${view.name}: Space answers Neither, not the focused card (${spaced.join(', ')})`)
+      await page.keyboard.press('ArrowDown')
+      check((await dlg.getByText('Pair 2 of 20', { exact: true }).count()) === 1, `${view.name}: the keys do nothing once a pair is answered`)
+      await dlg.getByRole('button', { name: 'Next pair' }).click()
+      const bubble = await findBubble(dlg)
+      check(bubble === "Don't salute me! I work for a living!" || bubble === "Not yet! I haven't got my commission.", `${view.name}: a wrong salute to a rank gets its answer back ("${bubble}")`)
+      if (bubble) {
+        await page.waitForTimeout(250)
+        check(await insideDialog(dlg, '.salute-bubble'), `${view.name}: the speech bubble fits inside the window`)
+        await shot('14-salute-bubble')
+      }
+      await page.keyboard.press('Escape')
+      await dlg.waitFor({ state: 'detached' })
+
+      // A drill, answered with the right arrow every time, to the end.
+      await menuItem(page, 'Who salutes?')
+      await dlg.waitFor()
+      await dlg.getByRole('button', { name: 'Drill', exact: true }).click()
+      for (let i = 1; i <= 20; i++) {
+        await dlg.getByText(`Pair ${i} of 20`, { exact: true }).waitFor()
+        await page.keyboard.press('ArrowRight')
+        await dlg.locator('.salute-feedback').getByText(/^(Correct|Not quite)/).waitFor()
+        if (i === 3) await shot('15-salute-drill')
+      }
+      const result = dlg.locator('.salute-result')
+      await result.waitFor({ timeout: 5000 })
+      const right = Number((await result.getByRole('heading').innerText()).match(/^(\d+) of 20 right$/)?.[1])
+      const missed = await dlg.locator('.salute-review li').count()
+      check(Number.isInteger(right) && missed === 20 - right, `${view.name}: the drill ends with a score (${right} of 20) and every miss to go over (${missed})`)
+      check(/ s/.test(await result.innerText()), `${view.name}: the drill is timed (${(await result.innerText()).replace(/\s+/g, ' ')})`)
+      await page.waitForTimeout(200)
+      await shot('16-salute-done')
+      await dlg.getByRole('button', { name: 'Back', exact: true }).click()
+      const bests = await dlg.locator('.salute-bests tr').count()
+      check(bests === 1, `${view.name}: the start screen keeps the best drill (${bests} row)`)
+      await page.keyboard.press('Escape')
+      await dlg.waitFor({ state: 'detached' })
+    }
+
     check(errors.length === 0, `${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
     await ctx.close()
   }
@@ -443,6 +543,29 @@ try {
     check(await guideRowsOnOneLine(page), `uk ${view.name}: every row of the rank guide's Cards view fits on one line (four suits)`)
     await page.screenshot({ path: `${OUT}/uk-${view.name}-3-guide-cards.png` })
     await page.keyboard.press('Escape')
+    await page.getByRole('dialog', { name: 'Rank guide' }).waitFor({ state: 'detached' })
+    await menuItem(page, 'Who salutes?')
+    {
+      const sdlg = page.getByRole('dialog', { name: 'Who salutes?' })
+      await sdlg.waitFor()
+      await sdlg.getByRole('button', { name: 'Practice', exact: true }).click()
+      await sdlg.locator('.salute-card').first().waitFor()
+      const ids = await sdlg.locator('.salute-card').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
+      check(ids.every((id) => /^(rn|rm|ba|raf)-\d+$/.test(id)), `uk ${view.name}: Who salutes? deals UK cards (${ids.join(', ')})`)
+      await page.waitForTimeout(300)
+      await page.screenshot({ path: `${OUT}/uk-${view.name}-4-salute.png` })
+      await page.keyboard.press('Escape')
+      await sdlg.waitFor({ state: 'detached' })
+      // Choosing another country reloads at its address and opens Who salutes? again there.
+      await menuItem(page, 'Who salutes?')
+      await sdlg.waitFor()
+      await sdlg.getByRole('radiogroup', { name: 'Country' }).getByText('Australia').click()
+      await page.waitForURL(/\/au$/)
+      await page.getByRole('dialog', { name: 'Who salutes?' }).waitFor()
+      check(new URL(page.url()).pathname === '/au' && new URL(page.url()).hash === '', `uk ${view.name}: Who salutes?'s Country goes to /au and opens it there`)
+      await page.goto(`${BASE}/uk`)
+      await page.waitForSelector('[data-card]')
+    }
     check(errors.length === 0, `uk ${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
     await ctx.close()
   }

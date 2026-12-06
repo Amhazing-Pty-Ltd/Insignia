@@ -24,6 +24,20 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+### Added
+
+- **Who salutes?** (Harry, 20261206), a game in the menu. Two people from
+  the deck meet: tap the one who salutes first, or Neither. Only commissioned
+  officers are saluted, the junior salutes first, and equals across the
+  services do not salute each other first. Salute a rank that is not
+  saluted and it answers back: "Don't salute me! I work for a living!" (an
+  Army Officer Cadet: "Not yet! I haven't got my commission."). Practice
+  explains every answer; a drill is 20 pairs against the clock with five
+  seconds added for each wrong one, and the best drill at each card label
+  setting is kept on the device. Keys: the left and right arrows pick a card,
+  the up and down arrows and Space are Neither. Australia and the United
+  Kingdom, with the rules and their sources in each nation's module.
+
 ### Changed
 
 - **Playing cards look like playing cards** (Harry, 20261206). Ace to 10

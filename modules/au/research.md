@@ -105,3 +105,41 @@ so the drawing is never the only cue.
 3. RAAF lace colours: the drawings use black bands with a light blue line on a
    dark blue slide, from the reference images. Confirm against the RAAF's own
    page.
+
+## Saluting (the Who salutes? game)
+
+Who salutes? deals two cards and asks who salutes first. Its rules are config
+(`salute` in `module.json`), read by `src/salute/salute.ts`.
+
+| Source | Used for | How it was read |
+|---|---|---|
+| [Air Force Drill and Ceremonial Manual (AFDCMAN), 25 Aug 2017](https://www.pdf-archive.com/2017/11/04/afdcman/afdcman.pdf), paras 2.4, 2.5, 2.11, 2.13, 2.36 | Airmen salute "all commissioned officers (this includes the rank of OFFCDT) of the ADF" (2.11); "the junior member is to salute first and the senior member is to return the compliment" (2.13); officers of the other services are saluted "where the equivalent Air Force rank would entitle that officer to a salute" (2.5); "Junior Officers, Officer Cadet to Flight Lieutenant, are not required to salute officers below the rank of Squadron Leader (SQNLDR). Officers of the rank of SQNLDR and above are to salute their seniors in rank" (2.4) | Full text, 6 Dec 2026, from a copy on pdf-archive.com (Defence does not publish it openly). An RAAF manual: it binds the Air Force. |
+| [Cadetshop, "Saluting: history and origins"](https://www.cadetshop.com.au/blogs/reading/saluting-history-and-origins), quoting DI(AF) AAP 5135.002 *Manual of Ceremonial* | Non-commissioned personnel salute ADF officers "including Naval Midshipmen" and "(excluding Officer Cadets)" | Fetched, 6 Dec 2026. A retailer's blog quoting an older RAAF manual (undated). |
+| [Wikipedia, "Warrant officer"](https://en.wikipedia.org/wiki/Warrant_officer) and ["Officer cadet"](https://en.wikipedia.org/wiki/Officer_cadet) | Warrant officers in the Australian Army are not saluted; officer cadets hold no commission and are not saluted | Search-result extracts, 6 Dec 2026 |
+| [Wikipedia, "Midshipman"](https://en.wikipedia.org/wiki/Midshipman) (Royal Australian Navy) | An RAN midshipman "holds a commission, which is effective from the date of their appointment" | Fetched, 6 Dec 2026 (the sentence has no citation) |
+
+What the game takes from them:
+
+1. **Only commissioned officers are saluted.** Warrant officers (appointed by
+   warrant, AFDCMAN 1.46) and every rank below are not. A wrong salute to one
+   of them gets the line Harry chose (20261206): **"Don't salute me! I work
+   for a living!"**
+2. **The junior salutes first**, across the services by equivalent rank. The
+   deck's rows are the equivalence: two cards of one value are equal, and
+   equals do not salute each other first.
+3. **The O-0 row is split.** The Midshipman holds a commission and is saluted
+   (both sources). The Air Force's Officer Cadet is saluted (AFDCMAN 2017,
+   newer than the *Manual of Ceremonial* quote, which excludes officer
+   cadets). The Army's Officer Cadet holds no commission (Duntroon
+   commissions its graduates as Lieutenants) and is not saluted; a wrong
+   salute to one gets **"Not yet! I haven't got my commission."** The Army's
+   Officer Cadet is never dealt beside the other two O-0 cards: equal rank,
+   but only one holds a commission, and no source settles it.
+4. **Two junior officers are never dealt** (O-0 to O-3 on different rows).
+   AFDCMAN 2.4 says the Air Force's junior officers need not salute each
+   other, and no Navy or Army source was found. From O-4 (Lieutenant
+   Commander, Major, Squadron Leader) up, the junior salutes.
+
+Still to confirm (Harry): the Air Force Officer Cadet as saluted by sailors
+and soldiers too (AFDCMAN speaks for airmen); a current tri-service source for
+rule 1 (Defence's ceremonial manual is not public).

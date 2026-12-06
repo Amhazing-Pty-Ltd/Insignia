@@ -180,6 +180,23 @@ export interface Settings {
 }
 
 /** A row in the `games` table. */
+/** A finished round of Who salutes? (src/salute), kept on this device. */
+export interface SaluteRecord {
+  nation: Nation
+  /** A timed drill; false for practice. */
+  drill: boolean
+  /** The card labels the round was played with. */
+  labelMode: LabelMode
+  correct: number
+  total: number
+  /** Time spent answering, in milliseconds (the pauses after each answer are not counted). */
+  ms: number
+  /** A drill's score: ms plus five seconds for each wrong answer. Lower is better. */
+  score: number
+  /** ISO timestamp. */
+  endedAt: string
+}
+
 export interface GameRecord {
   seed: number
   columns: number

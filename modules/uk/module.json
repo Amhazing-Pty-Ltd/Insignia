@@ -40,5 +40,11 @@
     "topReason": "nobody outranks them, so they need",
     "bottom": "most junior rank in the deck",
     "promote": "Promote"
+  },
+  "salute": {
+    "officers": ["OF-1", "OF-2", "OF-3", "OF-4", "OF-5", "OF-6", "OF-7", "OF-8", "OF-9", "OF-10"],
+    "ranks": {"rn-mid": "unsettled"},
+    "juniorOfficers": ["OF-1", "OF-2"],
+    "lines": {"other": "Don't salute me! I work for a living!", "training": "Not yet! I haven't got my commission."}
   }
 }

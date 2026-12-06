@@ -90,6 +90,20 @@ for (const n of NATIONS) {
       expect(checkDeck(nationDeck(n.value).deck)).toEqual([])
     })
 
+    it('has whole saluting rules, if any (Who salutes?)', () => {
+      const s = mod.salute
+      if (!s) return
+      for (const code of [...s.officers, ...s.juniorOfficers]) expect(mod.codeOrder, code).toContain(code)
+      for (const code of s.juniorOfficers) expect(s.officers, code).toContain(code)
+      const ids = new Set(ranksOf(n.value).map((r) => r.id))
+      for (const [id, status] of Object.entries(s.ranks ?? {})) {
+        expect(ids.has(id), id).toBe(true)
+        expect(['officer', 'training', 'other', 'unsettled']).toContain(status)
+      }
+      expect(s.lines.other).toBeTruthy()
+      expect(s.lines.training).toBeTruthy()
+    })
+
     it('no two cards of one service wear the same board', () => {
       for (const service of nationDeck(n.value).services) {
         const boards = nationDeck(n.value).rows.map((row) => JSON.stringify(row[service].insignia))

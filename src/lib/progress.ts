@@ -3,7 +3,7 @@
 
 import { useTable, useValue } from 'tinybase/ui-react'
 import type { RunSubmit } from '../../shared/api'
-import { DEFAULT_SETTINGS, isNation, isPlayOf, LEVELS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type Settings } from '../../shared/schema'
+import { DEFAULT_SETTINGS, isNation, isPlayOf, LEVELS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type SaluteRecord, type Settings } from '../../shared/schema'
 import { nationDeck } from '../data/deck'
 import type { GameState } from '../game/engine'
 import type { Difficulty } from '../../engine/solver'
@@ -200,4 +200,27 @@ export function loadPendingWin(): PendingWin | null {
 export function savePendingWin(p: PendingWin | null): void {
   if (p) store.setValue(pendingKey(), JSON.stringify(p))
   else store.delValue(pendingKey())
+}
+
+// ── Who salutes? ─────────────────────────────────────────────────────────
+
+/** Keep a finished round of Who salutes? (the 'salute' table). */
+export function recordSalute(record: SaluteRecord): void {
+  store.addRow('salute', { ...record })
+}
+
+/** The best drill in a nation at each card label mode: the lowest score, then the fastest time. */
+export function saluteBests(all: SaluteRecord[], nation: Nation): Partial<Record<LabelMode, SaluteRecord>> {
+  const out: Partial<Record<LabelMode, SaluteRecord>> = {}
+  for (const r of all) {
+    if (r.nation !== nation || !r.drill) continue
+    const best = out[r.labelMode]
+    if (!best || r.score < best.score || (r.score === best.score && r.ms < best.ms)) out[r.labelMode] = r
+  }
+  return out
+}
+
+/** This device's best drills in the nation being played. */
+export function useSaluteBests(): Partial<Record<LabelMode, SaluteRecord>> {
+  return saluteBests(Object.values(useTable('salute', store)) as unknown as SaluteRecord[], currentNation())
 }

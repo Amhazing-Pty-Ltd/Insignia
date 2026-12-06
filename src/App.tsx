@@ -1,6 +1,6 @@
 import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, Stack, Text, Tooltip } from '@mantine/core'
 import { useDisclosure } from '@mantine/hooks'
-import { IconArrowBackUp, IconBulb, IconCards, IconPlayCard, IconCertificate, IconChartBar, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
+import { IconArrowBackUp, IconBulb, IconCards, IconPlayCard, IconCertificate, IconChartBar, IconHelp, IconMilitaryAward, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
 import { CARDS_SETUP, isBoardLevel, levelLabelOf, levelName, playName, type Play } from '../shared/schema'
 import { APP_VERSION } from '../shared/version'
@@ -20,6 +20,8 @@ import { HistoryPanel } from './ui/HistoryPanel'
 import { SettingsPanel } from './ui/SettingsPanel'
 import { Table } from './ui/Table'
 import { GameToast } from './ui/Toast'
+import { SALUTE_HASH, WhoSalutes } from './ui/WhoSalutes'
+import { offersSalute } from './salute/salute'
 
 function clock(seconds: number): string {
   const m = Math.floor(seconds / 60)
@@ -107,6 +109,7 @@ export default function App(): ReactElement {
   const [settingsOpen, settingsModal] = useDisclosure(false)
   const [historyOpen, history] = useDisclosure(false)
   const [newOpen, newGame] = useDisclosure(false)
+  const [saluteOpen, salute] = useDisclosure(false)
   const [menuOpen, menu] = useDisclosure(false)
   const menuButton = useRef<HTMLButtonElement>(null)
   const [panel, setPanel] = useState<Panel | null>(null)
@@ -124,6 +127,13 @@ export default function App(): ReactElement {
     url.searchParams.delete('signed-in')
     url.searchParams.delete('error')
     window.history.replaceState(null, '', url.pathname + url.search + url.hash)
+  }, [])
+
+  // Who salutes? asked for another country's deck: that address opens it again.
+  useEffect(() => {
+    if (window.location.hash !== SALUTE_HASH) return
+    window.history.replaceState(null, '', window.location.pathname + window.location.search)
+    if (offersSalute(currentNation())) salute.open()
   }, [])
 
   // Escape puts a picked-up card down, unless a dialog is open (Escape closes that instead).
@@ -154,6 +164,7 @@ export default function App(): ReactElement {
   const menuItems = [
     { label: 'New game', hint: `Now: ${levelLabelOf(game.setup, currentNation())}${game.difficulty ? `, ${game.difficulty} deal` : ''}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
     { label: 'Playing cards', hint: 'Classic patience with an ordinary deck', icon: <IconPlayCard size={20} />, run: () => game.startNew(CARDS_SETUP), disabled: game.dealing },
+    ...(offersSalute(currentNation()) ? [{ label: 'Who salutes?', hint: 'Two ranks meet: who salutes first?', icon: <IconMilitaryAward size={20} />, run: salute.open, disabled: false }] : []),
     ...(offerFinish ? [{ label: 'Finish', hint: `Send every ${unit} home`, icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
     { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
@@ -264,7 +275,7 @@ export default function App(): ReactElement {
 
       <GameToast
         message={toastMessage}
-        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || newOpen || panel !== null || !!game.wonAt}
+        hidden={menuOpen || guideOpen || helpOpen || settingsOpen || newOpen || saluteOpen || panel !== null || !!game.wonAt}
         persist={offerFinish}
         action={
           offerFinish ? (
@@ -335,6 +346,14 @@ export default function App(): ReactElement {
           />
         )}
         {panel === 'account' && <AccountPanel signInFailed={signInFailed} />}
+      </Modal>
+      <Modal opened={saluteOpen} onClose={salute.close} title="Who salutes?" size="lg">
+        <WhoSalutes
+          onGuide={() => {
+            salute.close()
+            guide.open()
+          }}
+        />
       </Modal>
       <Modal opened={helpOpen} onClose={help.close} title="How to play" size="lg">
         <HowToPlay />

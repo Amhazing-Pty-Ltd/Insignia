@@ -84,6 +84,7 @@ MergeableStore so it can be added without a data migration).
 | `src/ui/` | table, card, rank guide, settings, how to play, the new game screen (`NewGamePanel.tsx`) |
 | `src/game/replay.ts` | action log replay: the server's check of a ranked win |
 | `src/quiz/quiz.ts` | rank test questions, levels, answer key (server-held) |
+| `src/salute/salute.ts`, `src/ui/WhoSalutes.tsx` | Who salutes? (a drawer game): the rule from each module's `salute` block (sources in its `research.md` → Saluting), the round dealer, lessons and the "I work for a living!" answer; plan and phase 2 in `docs/plan-who-salutes.md` |
 | `src/lib/api.ts`, `account.tsx` | API client and the signed-in context |
 | `src/ui/Leaderboard.tsx`, `RankTest.tsx`, `AccountPanel.tsx` | the Ranked play modal |
 | `shared/api.ts`, `shared/people.ts` | API types; names and countries |
