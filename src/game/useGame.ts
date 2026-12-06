@@ -10,6 +10,8 @@ import { loadPendingWin, loadSavedGame, recordGame, saveGame, savePendingWin, se
 import { gameEngine, type GameState, type Hint, type Source, type Target } from './engine'
 import type { Action } from './replay'
 import { dealWinnable, firstDeal, solveFrom } from './dealer'
+import { joinWords, rankExamples } from '../data/deck'
+import { MODULES } from '../../shared/nations'
 import type { Difficulty, DealPick } from '../../engine/solver'
 
 export type Tone = 'info' | 'good' | 'warn'
@@ -317,10 +319,10 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
               ? setup.rules.emptyColumn === 'any'
                 ? 'An empty column takes any card, or a run of cards.'
                 : setup.play === 'tri'
-                  ? 'An empty column takes a four-star officer: Admiral, General or Air Chief Marshal.'
+                  ? `An empty column takes a ${MODULES[currentNation()].words.top}: ${joinWords(rankExamples(currentNation()).kings, 'or')}.`
                   : setup.play === 'cards'
                     ? 'An empty column takes a King.'
-                    : 'An empty column takes a four-star officer, the King.'
+                    : `An empty column takes a ${MODULES[currentNation()].words.top}, the King.`
               : setup.play === 'tri'
                 ? 'Each service pile is built up from that service’s most junior rank in the deck.'
                 : setup.play === 'cards'

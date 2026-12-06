@@ -3,13 +3,15 @@ import { Fragment, type ReactElement } from 'react'
 import { MODULES } from '../../shared/nations'
 import { playsFor } from '../../shared/schema'
 import { currentNation } from '../lib/nation'
+import { joinWords, rankExamples } from '../data/deck'
 
-/** "a, b and c" (or "or"). */
-const join = (xs: string[], last: string): string => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${last} ${xs[xs.length - 1]}`)
+const join = joinWords
 
 export function HowToPlay(): ReactElement {
   const nation = currentNation()
   const plays = playsFor(nation)
+  const examples = rankExamples(nation)
+  const top = MODULES[nation].words.top
   const singles = plays.slice(1).map((p) => p.label)
   const count = ['one', 'two', 'three', 'four', 'five', 'six'][singles.length - 1] ?? String(singles.length)
   return (
@@ -33,11 +35,12 @@ export function HowToPlay(): ReactElement {
       <List spacing={6} mb="sm">
         <List.Item>Tap a card to pick it up, then tap where it goes. Tap a card twice to send it to its best spot (not in Insignia only, where finding the spot is the point). Changed your mind? Tap the table (or press Escape) to put it down.</List.Item>
         <List.Item>
-          In the columns, a card goes on the next rank <em>up</em>, from a <em>different</em> service. A Navy Lieutenant can sit on an
-          Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander.
+          In the columns, a card goes on the next rank <em>up</em>, from a <em>different</em> service. {examples.build}
         </List.Item>
         <List.Item>You can move a run of face-up cards together, as long as its top card fits where it goes.</List.Item>
-        <List.Item>Only a four-star officer (Admiral, General, Air Chief Marshal) can go into an empty column, unless the level says any card can.</List.Item>
+        <List.Item>
+          Only {top.startsWith('a') ? 'an' : 'a'} {top} ({examples.kings.join(', ')}) can go into an empty column, unless the level says any card can.
+        </List.Item>
         <List.Item>Tap the stock to turn a card over (three at a time under that house rule, when only the top one plays). When it runs out, tap again to turn the waste back over.</List.Item>
       </List>
       <Title order={4} mt="md" mb="xs">

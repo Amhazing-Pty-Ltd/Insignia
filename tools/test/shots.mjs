@@ -28,7 +28,7 @@ function check(ok, what) {
 /** Every card value's row in the rank guide's Cards view sits on one line: no card wraps under the others. */
 async function guideRowsOnOneLine(page) {
   return page.locator('.guide-sheet-row').evaluateAll((rows) =>
-    rows.every((r) => {
+    rows.length > 0 && rows.every((r) => {
       const tops = [...r.children].map((c) => Math.round(c.getBoundingClientRect().top))
       return tops.length > 0 && tops.every((t) => t === tops[0])
     }),
@@ -517,6 +517,45 @@ try {
     await page.screenshot({ path: `${OUT}/cl-${view.name}-3-guide-cards.png` })
     await page.keyboard.press('Escape')
     check(errors.length === 0, `cl ${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
+    await ctx.close()
+  }
+
+  // Small phones (360 px, a common Android width): every New game choice shows
+  // in full for every nation, and How to play names the nation's own ranks.
+  for (const nation of ['au', 'uk', 'cl']) {
+    const ctx = await browser.newContext({ viewport: { width: 360, height: 780 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 })
+    await ctx.route('**/api/**', (route) =>
+      route.request().url().endsWith('/api/health')
+        ? route.fulfill({ json: { ok: true, app: 'insignia', version: '0.3.0', env: 'shots', accounts: false, google: false, passwordLogin: false } })
+        : route.fulfill({ status: 404, json: { error: 'Not found' } }),
+    )
+    const page = await ctx.newPage()
+    await page.goto(`${BASE}/${nation}`)
+    await page.waitForSelector('[data-card]')
+    await menuItem(page, 'New game')
+    const dlg = page.getByRole('dialog', { name: 'New game' })
+    await dlg.waitFor()
+    await page.waitForTimeout(350)
+    for (const name of ['Services', 'Country']) {
+      const fits = await dlg.getByRole('radiogroup', { name }).evaluate((el) => {
+        const panel = el.closest('.mantine-Modal-body')?.getBoundingClientRect() ?? el.getBoundingClientRect()
+        const box = el.getBoundingClientRect()
+        return el.scrollWidth <= el.clientWidth + 1 && [...el.querySelectorAll('label')].every((l) => {
+          const r = l.getBoundingClientRect()
+          return r.left >= Math.max(panel.left, box.left) - 1 && r.right <= Math.min(panel.right, box.right) + 1 && l.scrollWidth <= l.clientWidth + 1
+        })
+      })
+      check(fits, `${nation} small phone: every ${name} choice shows in full at 360 px`)
+    }
+    await page.screenshot({ path: `${OUT}/${nation}-small-new-game.png` })
+    await page.keyboard.press('Escape')
+    await menuItem(page, 'How to play')
+    const howto = page.getByRole('dialog', { name: 'How to play' })
+    await howto.waitFor()
+    const text = await howto.innerText()
+    const own = { au: /A Navy Lieutenant can sit on an Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander\./, uk: /Royal Marines|Marines Major/, cl: /Armada Teniente 1° can sit on an Ejército Mayor/ }[nation]
+    const kings = { au: /\(Admiral, General, Air Chief Marshal\)/, uk: /\(Admiral, General, Air Chief Marshal\)/, cl: /\(Almirante, General de Ejército, General del Aire\)/ }[nation]
+    check(own.test(text) && kings.test(text) && (nation !== 'cl' || !/Squadron Leader|Air Chief Marshal/.test(text)), `${nation}: How to play names the nation's own ranks`)
     await ctx.close()
   }
 

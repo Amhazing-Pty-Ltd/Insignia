@@ -43,6 +43,8 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
   const [setup, setSetup] = useState<GameSetup>(initial.play === 'cards' ? defaultSetup(nation) : initial)
   const plays = playsFor(nation)
   const narrow = useMediaQuery('(max-width: 30em)') ?? false
+  // Four choices fit across a 390 px phone but not a 360 px one.
+  const small = useMediaQuery('(max-width: 24em)') ?? false
 
   const choosePlay = (play: Play) => setSetup((s) => (s.level === 0 ? { ...s, play } : setupFor(play, s.level, nation)))
   const chooseLevel = (level: Level) =>
@@ -99,8 +101,8 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
         </Title>
         <SegmentedControl
           fullWidth
-          // Five choices (a four-service nation) do not fit across a phone: stack them.
-          orientation={plays.length > 4 && narrow ? 'vertical' : 'horizontal'}
+          // Five choices (a four-service nation) do not fit across a phone, nor four across a small one: stack them.
+          orientation={(plays.length > 4 && narrow) || (plays.length > 3 && small) ? 'vertical' : 'horizontal'}
           aria-label="Services"
           value={setup.play}
           onChange={(v) => choosePlay(v as Play)}

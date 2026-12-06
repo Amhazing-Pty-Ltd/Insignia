@@ -236,3 +236,34 @@ export function cardsAtValue(value: number, nation: Nation = 'au'): CardDef[] {
  * (src/game/golden.test.ts) fail if it changes.
  */
 export const AU_DECK: Deck = AU_NATION.deck
+
+/** "a, b and c" (or "or"). */
+export const joinWords = (xs: string[], last: string): string => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${last} ${xs[xs.length - 1]}`)
+
+/** "a" or "an" before a word. */
+const article = (word: string): string => (/^[AEIOUÁÉÍÓÚ]/i.test(word) ? 'an' : 'a')
+
+/** A service's rank by name, as How to play writes it: "a Navy Lieutenant". */
+const named = (s: Service, rank: Rank, withArticle: boolean): string => {
+  const text = `${SERVICE_INFO[s].short} ${rank.name}`
+  return withArticle ? `${article(text)} ${text}` : text
+}
+
+/**
+ * The real ranks a nation's help text names: its Kings, and an example of the
+ * building rule (a captain-level rank on the next rank up from another service),
+ * so no nation's How to play talks about another nation's ranks.
+ */
+export function rankExamples(n: Nation): { kings: string[]; build: string } {
+  const { services, rows } = nationDeck(n)
+  const top = rows[rows.length - 1]
+  const [first, ...others] = services
+  const at = rows.findIndex((r) => r[first].code === 'O-3' || r[first].code === 'OF-2')
+  const i = at >= 0 && at < rows.length - 1 ? at : Math.floor(rows.length / 2)
+  const up = rows[i + 1]
+  const fits = others.map((s) => named(s, up[s], true))
+  return {
+    kings: [...new Set(services.map((s) => top[s].name))],
+    build: `${named(first, rows[i][first], true).replace(/^a/, 'A')} can sit on ${joinWords(fits, 'or')}, but not on ${named(first, up[first], true)}.`,
+  }
+}
