@@ -1,4 +1,5 @@
 import { ActionIcon, Alert, Avatar, Burger, Button, Divider, Drawer, Group, Loader, Modal, NavLink, Stack, Text, Tooltip } from '@mantine/core'
+import { MODULES } from '../shared/nations'
 import { useDisclosure } from '@mantine/hooks'
 import { IconArrowBackUp, IconBulb, IconCards, IconPlayCard, IconCertificate, IconChartBar, IconHelp, IconMilitaryRank, IconPlayerTrackNext, IconSettings, IconTrophy, IconUserCircle } from '@tabler/icons-react'
 import { useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
@@ -210,7 +211,7 @@ export default function App(): ReactElement {
             <img src="/amhazing-bulb.svg" alt="" width={40} height={40} />
             <div>
               <div className="brand-name">Insignia</div>
-              <div className="menu-sub">{currentNation() === 'uk' ? 'British forces rank solitaire' : 'ADF rank solitaire'}</div>
+              <div className="menu-sub">{MODULES[currentNation()].about.tagline}</div>
             </div>
           </div>
           <Divider />

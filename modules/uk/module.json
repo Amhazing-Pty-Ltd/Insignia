@@ -6,6 +6,7 @@
   "deckVersion": 1,
   "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
   "author": "Amhazing Pty Ltd",
+  "about": {"tagline": "British forces rank solitaire", "lang": "en-GB", "zone": "Europe/London", "authority": "the Ministry of Defence", "authorityFull": "the Ministry of Defence or the British Armed Forces", "intro": "Insignia is patience (solitaire) played with British Armed Forces rank insignia. There are four suits, one for each service: the Royal Navy, the Royal Marines, the British Army and the Royal Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star."},
   "suits": [
     {"id": "rn", "name": "Royal Navy", "short": "Navy", "colour": "#1b2f6b", "board": "navy", "boardText": "ROYAL NAVY"},
     {"id": "rm", "name": "Royal Marines", "short": "Marines", "colour": "#2e6b3a", "board": "army", "boardFill": "#1f2a44", "boardEdge": "#111a2e", "boardText": "ROYAL MARINES"},
