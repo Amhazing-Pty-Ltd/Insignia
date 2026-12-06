@@ -3,6 +3,7 @@
 // per code, with every rank a service has at that code.
 // Deck ranks carry their card value.
 
+import { MODULES } from '../../shared/nations'
 import { SegmentedControl, Text } from '@mantine/core'
 import { useState, type CSSProperties, type ReactElement } from 'react'
 import { cardsAtValue, deckValue, nationDeck } from '../data/deck'
@@ -42,8 +43,8 @@ function OneRank({ rank }: { rank: Rank }): ReactElement {
 interface GuideRow {
   key: string
   heading: string
-  /** Card value (1 = Ace), or 0 when no rank on the row is in the deck. */
-  value: number
+  /** Card values (1 = Ace) of the row's ranks in the deck, lowest first; none when no rank on the row is in the deck. A code can span several values (Chile's three OF-1 rows). */
+  values: number[]
   ranks: Partial<Record<Service, Rank[]>>
 }
 
@@ -59,7 +60,7 @@ function deckRows(): GuideRow[] {
     const base = deckNow().services.map((s) => row[s].code).sort((a, b) => counts.get(b)! - counts.get(a)!)[0]
     const odd = deckNow().services.filter((s) => row[s].code !== base).map((s) => `${SERVICE_INFO[s].short} ${row[s].code}`)
     const ranks = Object.fromEntries(deckNow().services.map((s) => [s, [row[s]]]))
-    return { key: `v${i + 1}`, heading: odd.length ? `${codeLabel(base)} (${odd.join(', ')})` : codeLabel(base), value: i + 1, ranks }
+    return { key: `v${i + 1}`, heading: odd.length ? `${codeLabel(base)} (${odd.join(', ')})` : codeLabel(base), values: [i + 1], ranks }
   })
 }
 
@@ -70,7 +71,7 @@ function allRows(): GuideRow[] {
     .map((code) => {
       const at = Object.fromEntries(deckNow().services.map((s) => [s, ranks.filter((r) => r.service === s && r.code === code)])) as Record<Service, Rank[]>
       const values = new Set(deckNow().services.flatMap((s) => at[s].map((r) => deckValue(r.id, currentNation()))).filter((v) => v > 0))
-      return { key: code, heading: codeLabel(code), value: values.size === 1 ? [...values][0] : 0, ranks: at }
+      return { key: code, heading: codeLabel(code), values: [...values].sort((a, b) => a - b), ranks: at }
     })
     .filter((row) => deckNow().services.some((s) => row.ranks[s]!.length))
 }
@@ -88,9 +89,13 @@ function RankTable({ rows }: { rows: GuideRow[] }): ReactElement {
       {[...rows].reverse().map((row) => (
         <section key={row.key} className="guide-row" aria-label={row.heading}>
           <h3 className="guide-code">
-            {row.value > 0 && <span className="guide-card">{deckNow().faces[row.value - 1]}</span>}
+            {row.values.map((v) => (
+              <span key={v} className="guide-card">
+                {deckNow().faces[v - 1]}
+              </span>
+            ))}
             {row.heading}
-            {row.value === 0 && <span className="guide-out">not in the deck</span>}
+            {row.values.length === 0 && <span className="guide-out">not in the deck</span>}
           </h3>
           <div className="guide-cells">
             {deckNow().services.map((s) => (
@@ -147,7 +152,7 @@ export function RankGuide(): ReactElement {
       {which === 'cards' ? <CardSheet /> : <RankTable rows={which === 'all' ? allRows() : deckRows()} />}
       <Text size="xs" c="dimmed" mt="md">
         Insignia are simplified drawings for learning{currentNation() === 'au' ? ', with the Tudor Crown introduced from August 2025' : ''}. Some ranks have more than one
-        form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by {currentNation() === 'uk' ? 'the Ministry of Defence' : 'the Department of Defence'}.
+        form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by {MODULES[currentNation()].about.authority}.
       </Text>
     </div>
   )

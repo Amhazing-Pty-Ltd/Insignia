@@ -10,7 +10,7 @@
 
 import { SERVICE_INFO } from '../src/data/ranks'
 import { levelInfo, type Level } from '../src/quiz/quiz'
-import { isNation, servicesOf, type Nation } from '../shared/nations'
+import { isNation, MODULES, servicesOf, type Nation } from '../shared/nations'
 
 export interface CertificateRow {
   token: string
@@ -23,17 +23,8 @@ export interface CertificateRow {
   nation?: string
 }
 
-/** How each nation's certificate writes its date: its own language tag and time zone. */
-const LOCALE: Record<Nation, { lang: string; zone: string }> = {
-  au: { lang: 'en-AU', zone: 'Australia/Sydney' },
-  uk: { lang: 'en-GB', zone: 'Europe/London' },
-}
-
-/** Who the certificate says has not produced or endorsed it. */
-const AUTHORITIES: Record<Nation, string> = {
-  au: 'the Department of Defence or the Australian Defence Force',
-  uk: 'the Ministry of Defence or the British Armed Forces',
-}
+/** How each nation's certificate writes its date (its own language tag and time zone), and who has not produced or endorsed it: the module's about block. */
+const LOCALE = (n: Nation) => MODULES[n].about
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!)
 
@@ -90,7 +81,7 @@ function page(title: string, body: string, lang = 'en-AU'): string {
 export function renderCertificate(row: CertificateRow, appUrl: string): string {
   const nation: Nation = isNation(row.nation) ? row.nation : 'au'
   const info = levelInfo(row.level, nation)
-  const date = new Intl.DateTimeFormat(LOCALE[nation].lang, { dateStyle: 'long', timeZone: LOCALE[nation].zone }).format(new Date(row.issued_at))
+  const date = new Intl.DateTimeFormat(LOCALE(nation).lang, { dateStyle: 'long', timeZone: LOCALE(nation).zone }).format(new Date(row.issued_at))
   const host = (() => {
     try {
       return new URL(appUrl).host
@@ -116,10 +107,10 @@ export function renderCertificate(row: CertificateRow, appUrl: string): string {
     <span>Check it at ${esc(host)}/certificate/${esc(row.token)}</span>
     <span>Issued by Amhazing Pty Ltd</span>
   </div>
-  <p class="note">${esc(info.summary)} The pass mark is ${info.pass} of ${info.questions}, with ${info.seconds} seconds a question, timed by the server. Insignia is an independent training aid. This certificate records a test score; it is not a qualification of ${AUTHORITIES[nation]}, which have not produced or endorsed it.</p>
+  <p class="note">${esc(info.summary)} The pass mark is ${info.pass} of ${info.questions}, with ${info.seconds} seconds a question, timed by the server. Insignia is an independent training aid. This certificate records a test score; it is not a qualification of ${MODULES[nation].about.authorityFull}, which have not produced or endorsed it.</p>
 </article>
 <div class="actions"><button type="button" onclick="window.print()">Print</button><a href="/${nation}">Play Insignia</a></div>`,
-    LOCALE[nation].lang,
+    LOCALE(nation).lang,
   )
 }
 

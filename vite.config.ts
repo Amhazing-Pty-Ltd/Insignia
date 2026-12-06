@@ -25,9 +25,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Insignia: ADF rank solitaire',
+        name: 'Insignia: military rank solitaire',
         short_name: 'Insignia',
-        description: 'Learn Australian Defence Force ranks by playing solitaire with rank insignia.',
+        description: 'Learn military ranks, and which are equivalent across services and nations, by playing solitaire with rank insignia.',
         lang: 'en-AU',
         theme_color: '#1d2b22',
         background_color: '#1d2b22',

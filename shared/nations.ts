@@ -4,18 +4,21 @@
 // src/data/deck.ts.
 //
 // Service ids are unique across nations (Australia's navy, army and raaf; the
-// UK's rn, rm, ba and raf), so a service names its nation, and a card id
+// UK's rn, rm, ba and raf; Chile's ach, ech and fach), so a service names its nation, and a card id
 // ("rn-5") is never ambiguous.
 
 import AU from '../modules/au/module.json'
 import UK from '../modules/uk/module.json'
+import CL from '../modules/cl/module.json'
 
-export type Nation = 'au' | 'uk'
+export type Nation = 'au' | 'uk' | 'cl'
 
 export type AuService = 'navy' | 'army' | 'raaf'
 export type UkService = 'rn' | 'rm' | 'ba' | 'raf'
+/** Chile: the Armada, the Ejército and the FACh (Fuerza Aérea de Chile). */
+export type ClService = 'ach' | 'ech' | 'fach'
 /** A suit of a nation's own deck: one of its services. */
-export type Service = AuService | UkService
+export type Service = AuService | UkService | ClService
 
 /** How a service's rank boards are drawn (src/insignia): the board's cloth and lace. */
 export type BoardStyle = 'navy' | 'army' | 'air'
@@ -60,6 +63,8 @@ export interface ModuleConfig {
   suits: SuitConfig[]
   codeOrder: string[]
   rows: Record<string, string>[]
+  /** What the app says about the nation: language and time zone (certificates), who has not endorsed it, How to play's opening. */
+  about: { lang: string; zone: string; authority: string; authorityFull: string; intro: string }
   words: { pile: string; suit: string; suits: string; unit: string; top: string; topReason: string; bottom: string; promote: string }
   /** Who salutes? rules; a nation without them does not offer the game. */
   salute?: SaluteConfig
@@ -71,12 +76,14 @@ const AU_BOARDS: Record<AuService, BoardStyle> = { navy: 'navy', army: 'army', r
 export const MODULES: Record<Nation, ModuleConfig> = {
   au: { ...(AU as unknown as ModuleConfig), suits: (AU.suits as SuitConfig[]).map((s) => ({ ...s, board: AU_BOARDS[s.id as AuService] })) },
   uk: UK as unknown as ModuleConfig,
+  cl: CL as unknown as ModuleConfig,
 }
 
 /** Nations in menu order. Australia first: the default for a new player. */
 export const NATIONS: { value: Nation; label: string; flag: string }[] = [
   { value: 'au', label: 'Australia', flag: 'AU' },
   { value: 'uk', label: 'United Kingdom', flag: 'GB' },
+  { value: 'cl', label: 'Chile', flag: 'CL' },
 ]
 
 export const isNation = (v: unknown): v is Nation => NATIONS.some((n) => n.value === v)

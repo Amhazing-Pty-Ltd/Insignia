@@ -7,15 +7,16 @@ import { replay } from '../../engine/replay'
 import { STANDARD_RULES } from '../../engine/types'
 import { DEFAULT_SETUP, setupFor } from '../../shared/schema'
 import { FIRST_DEALS, firstDeal, firstDealKey } from './dealer'
-import { servicesOf } from '../../shared/nations'
+import { isNation, servicesOf } from '../../shared/nations'
 import { gameEngine } from './engine'
 
 describe('FIRST_DEALS', () => {
   for (const [key, list] of Object.entries(FIRST_DEALS)) {
     it(`${key}: every deal is proved winnable and rated as listed`, () => {
       const columns = Number(key.slice(-1))
-      const nation = key.startsWith('uk-') ? 'uk' : 'au'
-      const kind = key.replace(/^uk-/, '')
+      const prefix = key.match(/^([a-z]+)-/)?.[1]
+      const nation = prefix && isNation(prefix) ? prefix : 'au'
+      const kind = key.replace(/^[a-z]+-/, '')
       const [first, ...others] = servicesOf(nation)
       const engine = gameEngine(kind.startsWith('tri') ? 'tri' : first, STANDARD_RULES, nation)
       expect(firstDealKey({ play: kind.startsWith('tri') ? 'tri' : first, columns }, nation)).toBe(key)

@@ -221,7 +221,7 @@ export default function App(): ReactElement {
             <img src="/amhazing-bulb.svg" alt="" width={40} height={40} />
             <div>
               <div className="brand-name">Insignia</div>
-              <div className="menu-sub">{currentNation() === 'uk' ? 'British forces rank solitaire' : 'ADF rank solitaire'}</div>
+              <div className="menu-sub">military rank solitaire</div>
             </div>
           </div>
           <Divider />

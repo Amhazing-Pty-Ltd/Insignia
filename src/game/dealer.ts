@@ -84,6 +84,13 @@ export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
   'uk-one6': [[157342182, 'easy'], [295877086, 'hard'], [739454360, 'easy'], [900047753, 'medium'], [985568072, 'medium'], [1578813844, 'hard']],
   'uk-one7': [[1254445170, 'medium'], [1286194936, 'hard'], [1298733448, 'easy'], [1358721949, 'medium'], [1751562265, 'easy'], [2100229211, 'hard']],
   'uk-one8': [[282437345, 'medium'], [613004674, 'easy'], [950509226, 'hard'], [1377499838, 'easy'], [1707586545, 'hard'], [1793275403, 'medium']],
+  // Chile's, taken from its ranked pool (worker/deal-pool.cl.json): two of each rating.
+  'cl-tri5': [[55172175, 'hard'], [516419026, 'easy'], [602368163, 'easy'], [1117913892, 'medium'], [1610291568, 'medium'], [1664092847, 'hard']],
+  'cl-tri6': [[358164959, 'medium'], [468293383, 'easy'], [496936550, 'hard'], [549743998, 'easy'], [1157777973, 'hard'], [1684109709, 'medium']],
+  'cl-tri7': [[23954152, 'medium'], [75340946, 'easy'], [123481950, 'hard'], [291626251, 'medium'], [465767295, 'easy'], [989719487, 'hard']],
+  'cl-one6': [[192277618, 'easy'], [683989887, 'hard'], [698439179, 'hard'], [754818787, 'medium'], [1552843949, 'easy'], [1743065595, 'medium']],
+  'cl-one7': [[179783224, 'hard'], [947134557, 'hard'], [1022706685, 'easy'], [1341582415, 'medium'], [1403234829, 'medium'], [1781132225, 'easy']],
+  'cl-one8': [[880750573, 'medium'], [958535889, 'hard'], [990776819, 'hard'], [1251627913, 'medium'], [1638376105, 'easy'], [2106812544, 'easy']],
 }
 
 /**

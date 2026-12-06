@@ -83,9 +83,12 @@ describe('Who salutes? rules, United Kingdom (modules/uk/research.md → Salutin
 })
 
 describe('the round', () => {
-  for (const { value: nation } of NATIONS) {
-    it(`${nation}: is offered, and every settled pair has an answer and a lesson`, () => {
-      expect(offersSalute(nation)).toBe(true)
+  it('is offered in Australia and the United Kingdom, and nowhere without saluting rules', () => {
+    expect(NATIONS.filter((n) => offersSalute(n.value)).map((n) => n.value)).toEqual(['au', 'uk'])
+  })
+
+  for (const { value: nation } of NATIONS.filter((n) => offersSalute(n.value))) {
+    it(`${nation}: every settled pair has an answer and a lesson`, () => {
       const cards = nationDeck(nation).cards
       let settled = 0
       for (const a of cards) {

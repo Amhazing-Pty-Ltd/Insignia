@@ -1,0 +1,175 @@
+{
+  "id": "cl",
+  "name": "Chile",
+  "title": "Fuerzas Armadas de Chile",
+  "path": "/cl",
+  "deckVersion": 1,
+  "licence": {
+    "code": "GPL-3.0",
+    "research": "CC BY-SA 4.0"
+  },
+  "author": "Amhazing Pty Ltd",
+  "about": {
+    "lang": "en-GB",
+    "zone": "America/Santiago",
+    "authority": "the Ministerio de Defensa Nacional",
+    "authorityFull": "the Ministerio de Defensa Nacional or the Fuerzas Armadas de Chile",
+    "intro": "Insignia is patience (solitaire) played with the rank insignia of Chile's armed forces. There are three suits, one for each service: the Armada de Chile (Navy), the Ejército de Chile (Army) and the Fuerza Aérea de Chile (Air Force). Each suit runs from Ace to King, most junior rank in the deck to four-star."
+  },
+  "suits": [
+    {
+      "id": "ach",
+      "name": "Armada de Chile",
+      "short": "Armada",
+      "colour": "#14306b",
+      "board": "navy",
+      "boardFill": "#15171f",
+      "boardEdge": "#07080c",
+      "boardText": "ARMADA"
+    },
+    {
+      "id": "ech",
+      "name": "Ejército de Chile",
+      "short": "Ejército",
+      "colour": "#c8102e",
+      "board": "army",
+      "boardFill": "#80868f",
+      "boardEdge": "#565b62",
+      "boardText": "EJÉRCITO"
+    },
+    {
+      "id": "fach",
+      "name": "Fuerza Aérea de Chile",
+      "short": "FACh",
+      "colour": "#4f7fc4",
+      "board": "air",
+      "boardFill": "#2c3354",
+      "boardEdge": "#1a1f36",
+      "boardText": "FACh"
+    }
+  ],
+  "codeOrder": [
+    "OR-1",
+    "OR-2",
+    "OR-3",
+    "OR-4",
+    "OR-5",
+    "OR-6",
+    "OR-7",
+    "OR-8",
+    "OR-9",
+    "OF(D)",
+    "OF-1",
+    "OF-2",
+    "OF-3",
+    "OF-4",
+    "OF-5",
+    "OF-6",
+    "OF-7",
+    "OF-8",
+    "OF-9",
+    "OF-10"
+  ],
+  "rows": [
+    {
+      "ach": "ach-mn1",
+      "ech": "ech-cbo",
+      "fach": "fach-cbo"
+    },
+    {
+      "ach": "ach-cb2",
+      "ech": "ech-cb2",
+      "fach": "fach-cb2"
+    },
+    {
+      "ach": "ach-cb1",
+      "ech": "ech-cb1",
+      "fach": "fach-cb1"
+    },
+    {
+      "ach": "ach-sg2",
+      "ech": "ech-sg2",
+      "fach": "fach-sg2"
+    },
+    {
+      "ach": "ach-sg1",
+      "ech": "ech-sg1",
+      "fach": "fach-sg1"
+    },
+    {
+      "ach": "ach-sof",
+      "ech": "ech-sof",
+      "fach": "fach-sof"
+    },
+    {
+      "ach": "ach-som",
+      "ech": "ech-som",
+      "fach": "fach-som"
+    },
+    {
+      "ach": "ach-gm",
+      "ech": "ech-alf",
+      "fach": "fach-alf"
+    },
+    {
+      "ach": "ach-st",
+      "ech": "ech-ste",
+      "fach": "fach-ste"
+    },
+    {
+      "ach": "ach-t2",
+      "ech": "ech-tte",
+      "fach": "fach-tte"
+    },
+    {
+      "ach": "ach-t1",
+      "ech": "ech-cap",
+      "fach": "fach-cdb"
+    },
+    {
+      "ach": "ach-cc",
+      "ech": "ech-may",
+      "fach": "fach-cde"
+    },
+    {
+      "ach": "ach-cf",
+      "ech": "ech-tcl",
+      "fach": "fach-cdg"
+    },
+    {
+      "ach": "ach-cn",
+      "ech": "ech-crl",
+      "fach": "fach-cda"
+    },
+    {
+      "ach": "ach-cm",
+      "ech": "ech-bgr",
+      "fach": "fach-cdo"
+    },
+    {
+      "ach": "ach-ca",
+      "ech": "ech-gdb",
+      "fach": "fach-gba"
+    },
+    {
+      "ach": "ach-va",
+      "ech": "ech-gdd",
+      "fach": "fach-gav"
+    },
+    {
+      "ach": "ach-a",
+      "ech": "ech-gde",
+      "fach": "fach-gda"
+    }
+  ],
+  "words": {
+    "pile": "service pile",
+    "suit": "service",
+    "suits": "services",
+    "unit": "rank",
+    "top": "four-star officer",
+    "topReason": "nobody outranks them, so they need",
+    "bottom": "most junior rank in the deck",
+    "promote": "Promote"
+  }
+}

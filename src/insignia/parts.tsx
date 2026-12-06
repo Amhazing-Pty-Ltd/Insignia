@@ -233,3 +233,47 @@ export function Propeller({ cx, cy, r, blades, ring, colour }: { cx: number; cy:
     </g>
   )
 }
+
+/** Chile's colours: the Ejército's red boards and generals' crimson, the braid's gold and cord, the flag's blue and red, the FACh's silver. */
+export const CL_RED = '#d71f26'
+export const CL_CRIMSON = '#b30f2a'
+export const CL_BRAID = '#e9bd1d'
+export const CL_CORD = '#d9782a'
+export const CL_FLAG_BLUE = '#25286e'
+export const CL_FLAG_RED = '#d7262b'
+export const FACH_SILVER = '#c6cbdd'
+
+/**
+ * A five-pointed star, point up: Chile's stars. Faceted (a line from the
+ * centre to each point and notch) for the silver stars of the Ejército and
+ * the FACh; plain for the Armada's gold one.
+ */
+export function Star5({ cx, cy, r, fill, stroke, facets }: { cx: number; cy: number; r: number; fill: string; stroke?: string; facets?: string }): ReactElement {
+  const pts: [number, number][] = []
+  for (let i = 0; i < 10; i++) {
+    const a = (Math.PI / 5) * i - Math.PI / 2
+    const rad = i % 2 === 0 ? r : r * 0.4
+    pts.push([cx + rad * Math.cos(a), cy + rad * Math.sin(a)])
+  }
+  const poly = pts.map(([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`).join(' ')
+  return (
+    <g>
+      <polygon points={poly} fill={fill} stroke={stroke ?? 'none'} strokeWidth={r * 0.09} strokeLinejoin="round" />
+      {facets && (
+        <path
+          d={[0, 2, 4, 6, 8].map((i) => `M${cx.toFixed(2)},${cy.toFixed(2)} L${pts[i][0].toFixed(2)},${pts[i][1].toFixed(2)} L${pts[i + 1][0].toFixed(2)},${pts[i + 1][1].toFixed(2)} Z`).join(' ')}
+          fill={facets}
+          opacity={0.3}
+        />
+      )}
+      {facets && (
+        <path
+          d={pts.map(([x, y]) => `M${cx.toFixed(2)},${cy.toFixed(2)} L${x.toFixed(2)},${y.toFixed(2)}`).join(' ')}
+          stroke={facets}
+          strokeWidth={r * 0.06}
+          fill="none"
+        />
+      )}
+    </g>
+  )
+}
