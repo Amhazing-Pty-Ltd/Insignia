@@ -4,7 +4,7 @@
 import { useTable, useValue } from 'tinybase/ui-react'
 import type { RunSubmit } from '../../shared/api'
 import { DEFAULT_SETTINGS, isNation, isPlayOf, LEVELS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type Settings } from '../../shared/schema'
-import { DECK_VERSION } from '../data/deck'
+import { nationDeck } from '../data/deck'
 import type { GameState } from '../game/engine'
 import type { Difficulty } from '../../engine/solver'
 import type { Action } from '../game/replay'
@@ -110,7 +110,7 @@ export interface SavedGame {
   mistakes?: number
   /** The most assisted card mode used during the game. */
   assist?: LabelMode
-  /** The deck the game was dealt from (DECK_VERSION); absent means the first deck. */
+  /** The version of the nation's deck the game was dealt from; absent means the first deck. */
   deck?: number
   /** What the game was dealt with; absent on games from before the new game screen (tri-service, standard rules). */
   setup?: GameSetup
@@ -126,7 +126,7 @@ export function loadSavedGame(): SavedGame | null {
     if (!saved?.state?.tableau) return null
     // Card ids are service and value, so a game from another deck would reload
     // with the wrong ranks in it. Drop it rather than show a scrambled table.
-    if ((saved.deck ?? 1) !== DECK_VERSION) return null
+    if ((saved.deck ?? 1) !== nationDeck(currentNation()).version) return null
     return saved
   } catch {
     return null
@@ -134,7 +134,7 @@ export function loadSavedGame(): SavedGame | null {
 }
 
 export function saveGame(saved: SavedGame | null): void {
-  if (saved) store.setValue(gameKey(), JSON.stringify({ ...saved, deck: DECK_VERSION }))
+  if (saved) store.setValue(gameKey(), JSON.stringify({ ...saved, deck: nationDeck(currentNation()).version }))
   else store.delValue(gameKey())
 }
 
@@ -181,8 +181,14 @@ export interface PendingWin {
   submit: RunSubmit
 }
 
+/** Per nation, as the saved game is: 'pendingWin' for Australia, 'pendingWin.<nation>' for the rest. */
+function pendingKey(): string {
+  const n = currentNation()
+  return n === 'au' ? 'pendingWin' : `pendingWin.${n}`
+}
+
 export function loadPendingWin(): PendingWin | null {
-  const raw = store.getValue('pendingWin')
+  const raw = store.getValue(pendingKey())
   if (typeof raw !== 'string') return null
   try {
     return JSON.parse(raw) as PendingWin
@@ -192,6 +198,6 @@ export function loadPendingWin(): PendingWin | null {
 }
 
 export function savePendingWin(p: PendingWin | null): void {
-  if (p) store.setValue('pendingWin', JSON.stringify(p))
-  else store.delValue('pendingWin')
+  if (p) store.setValue(pendingKey(), JSON.stringify(p))
+  else store.delValue(pendingKey())
 }

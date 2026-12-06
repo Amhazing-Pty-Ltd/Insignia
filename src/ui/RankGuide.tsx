@@ -108,11 +108,10 @@ type View = 'deck' | 'all' | 'cards'
 /** Every card as it looks in play, King row first. */
 function CardSheet(): ReactElement {
   const { orientation } = useSettings()
-  const style = { '--cw': '108px' } as CSSProperties
   return (
     // data-peek lets the browser harness check every board stays inside the
     // part of a covered card that shows.
-    <div className="guide-sheet" style={style} data-peek={peekFraction('full')}>
+    <div className="guide-sheet" data-peek={peekFraction('full')}>
       {deckNow().faces.map((_, i) => deckNow().faces.length - i).map((value) => (
         <div key={value} className="guide-sheet-row">
           {cardsAtValue(value, currentNation()).map((card) => (

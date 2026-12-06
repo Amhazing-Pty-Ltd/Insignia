@@ -34,6 +34,23 @@ describe('solve', () => {
     expect(wins).toBeGreaterThan(5)
   })
 
+  it('does not force home a card a group-mate still needs (red/black decks)', () => {
+    // v0.4.0 sweep: blue-3 has to come back down onto red-4 so green-2 can
+    // move and free green-1. The old safe-home rule forced red-4 home first
+    // and called a winnable position lost.
+    const e = createEngine(toyDeck(4, 4))
+    const s: GameState = {
+      seed: 0, stock: [], waste: [], passes: 0, moves: 0,
+      foundations: { red: ['red-1', 'red-2', 'red-3'], blue: ['blue-1', 'blue-2', 'blue-3'], gold: ['gold-1', 'gold-2', 'gold-3'], green: [] },
+      tableau: [
+        [{ id: 'green-1', up: false }, { id: 'green-2', up: true }],
+        [{ id: 'red-4', up: true }],
+        [{ id: 'gold-4', up: false }, { id: 'blue-4', up: false }, { id: 'green-4', up: false }, { id: 'green-3', up: true }],
+      ],
+    } as GameState
+    expect(solve(e, s, 100000).outcome).toBe('won')
+  })
+
   it('says lost when every line has been tried', () => {
     const e = createEngine(toyDeck(1, 2))
     // The top card sits on the only column with the 1 under it, and there is

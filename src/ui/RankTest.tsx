@@ -9,7 +9,8 @@ import { SERVICE_INFO } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
 import { useAccount } from '../lib/account'
 import { api, ApiError } from '../lib/api'
-import { LEVELS } from '../quiz/quiz'
+import { levelInfo } from '../quiz/quiz'
+import { currentNation } from '../lib/nation'
 
 type Phase =
   | { kind: 'intro' }
@@ -183,7 +184,7 @@ export function RankTestPanel({ onAccount, onGuide }: { onAccount: () => void; o
     return (
       <Stack>
         <Text>
-          Two tests, 20 questions each, timed and marked by the server. Score {LEVELS.deck.pass} or more to earn a certificate of rank
+          Two tests, 20 questions each, timed and marked by the server. Score {levelInfo('deck', currentNation()).pass} or more to earn a certificate of rank
           equivalency you can print and share.
         </Text>
         <Button onClick={onAccount} disabled={account.health?.accounts === false}>
@@ -202,8 +203,8 @@ export function RankTestPanel({ onAccount, onGuide }: { onAccount: () => void; o
     return (
       <Stack>
         <Text size="sm">
-          Each question allows {LEVELS.deck.seconds} seconds, timed by the server. You see the right answer and why after each one. Score{' '}
-          {LEVELS.deck.pass} of {LEVELS.deck.questions} for a certificate. Study first in the{' '}
+          Each question allows {levelInfo('deck', currentNation()).seconds} seconds, timed by the server. You see the right answer and why after each one. Score{' '}
+          {levelInfo('deck', currentNation()).pass} of {levelInfo('deck', currentNation()).questions} for a certificate. Study first in the{' '}
           <Anchor component="button" type="button" onClick={onGuide}>
             rank guide
           </Anchor>
@@ -211,11 +212,11 @@ export function RankTestPanel({ onAccount, onGuide }: { onAccount: () => void; o
         </Text>
         {(['deck', 'all'] as const).map((level) => (
           <div key={level} className="test-level">
-            <Title order={4}>{LEVELS[level].title}</Title>
+            <Title order={4}>{levelInfo(level, currentNation()).title}</Title>
             <Text size="sm" mb="xs">
-              {LEVELS[level].summary}
+              {levelInfo(level, currentNation()).summary}
             </Text>
-            <Button onClick={() => start(level)} loading={busy} aria-label={`Start: ${LEVELS[level].title}`}>
+            <Button onClick={() => start(level)} loading={busy} aria-label={`Start: ${levelInfo(level, currentNation()).title}`}>
               Start
             </Button>
           </div>

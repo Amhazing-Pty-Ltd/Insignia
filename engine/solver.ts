@@ -97,12 +97,20 @@ function search(engine: Engine, start: GameState, budget: number, complete: bool
 
   /**
    * A card that can go home without ever being needed on the table: nothing
-   * that could sit on it (the next rank down, in another group) is still out.
+   * that could sit on it (the next rank down, in another group) is still out,
+   * and nothing of its own group that might need such a card brought back down
+   * (two ranks down, in a group-mate suit) is still out either. The second
+   * half is the classic Klondike rule; without it a grouped deck (red/black)
+   * loses winning lines and "lost" is no proof.
    */
   function safeHome(s: GameState, id: string): boolean {
     const c = INFO.get(id)!
     const g = c.group
-    return deck.suits.every((x) => (x.group ?? x.id) === g || s.foundations[x.id].length >= c.value - 1)
+    return deck.suits.every((x) => {
+      if (x.id === c.suit) return true
+      const need = (x.group ?? x.id) === g ? c.value - 2 : c.value - 1
+      return s.foundations[x.id].length >= need
+    })
   }
 
   function moves(s: GameState): Move[] {

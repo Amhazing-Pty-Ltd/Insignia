@@ -687,11 +687,14 @@ body {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  /* The cards size to the sheet, so each value's row stays on one line,
+     three cards or four, down to a phone (guide: fluid-scaling). */
+  container-type: inline-size;
 }
 
 .guide-sheet-row {
+  --cw: min(108px, calc((100cqi - (var(--guide-cols, 3) - 1) * 12px) / var(--guide-cols, 3)));
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
 }

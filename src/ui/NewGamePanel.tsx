@@ -3,6 +3,7 @@
 // starts from the last game's choices and remembers the new ones on Deal.
 
 import { Button, Divider, Group, Radio, SegmentedControl, Stack, Text, Title } from '@mantine/core'
+import { useMediaQuery } from '@mantine/hooks'
 import { useState, type ReactElement } from 'react'
 import { flag } from '../../shared/people'
 import {
@@ -41,6 +42,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
   const nation = currentNation()
   const [setup, setSetup] = useState<GameSetup>(initial.play === 'cards' ? defaultSetup(nation) : initial)
   const plays = playsFor(nation)
+  const narrow = useMediaQuery('(max-width: 30em)') ?? false
 
   const choosePlay = (play: Play) => setSetup((s) => (s.level === 0 ? { ...s, play } : setupFor(play, s.level, nation)))
   const chooseLevel = (level: Level) =>
@@ -95,6 +97,8 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
         </Title>
         <SegmentedControl
           fullWidth
+          // Five choices (a four-service nation) do not fit across a phone: stack them.
+          orientation={plays.length > 4 && narrow ? 'vertical' : 'horizontal'}
           aria-label="Services"
           value={setup.play}
           onChange={(v) => choosePlay(v as Play)}

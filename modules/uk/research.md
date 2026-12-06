@@ -52,7 +52,7 @@ Nobody in the UK has an OR-5: Sergeant and Petty Officer are OR-6.
 | Lieutenant Commander | Lt Cdr | OF-3 | Two rings with a thin ring between, curl |
 | Commander | Cdr | OF-4 | Three rings, curl |
 | Captain | Capt | OF-5 | Four rings, curl |
-| Commodore | Cdre | OF-6 | One broad band, a ring with the curl above it |
+| Commodore | Cdre | OF-6 | One broad band carrying the curl |
 | Rear Admiral | RAdm | OF-7 | Broad band and one ring, curl |
 | Vice Admiral | VAdm | OF-8 | Broad band and two rings, curl |
 | Admiral | Adm | OF-9 | Broad band and three rings, curl |

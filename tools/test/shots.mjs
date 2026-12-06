@@ -25,6 +25,16 @@ function check(ok, what) {
 }
 
 /** Open the hamburger menu and choose an item (the drawer closes as the item opens). */
+/** Every card value's row in the rank guide's Cards view sits on one line: no card wraps under the others. */
+async function guideRowsOnOneLine(page) {
+  return page.locator('.guide-sheet-row').evaluateAll((rows) =>
+    rows.every((r) => {
+      const tops = [...r.children].map((c) => Math.round(c.getBoundingClientRect().top))
+      return tops.length > 0 && tops.every((t) => t === tops[0])
+    }),
+  )
+}
+
 async function menuItem(page, name) {
   await page.getByRole('button', { name: 'Menu', exact: true }).click()
   const drawer = page.getByRole('dialog', { name: 'Menu' })
@@ -202,6 +212,7 @@ try {
     await shot('4-guide')
     await page.getByText('Cards', { exact: true }).click()
     await page.waitForTimeout(150)
+    check(await guideRowsOnOneLine(page), `${view.name}: every row of the rank guide's Cards view fits on one line`)
     await shot('5-guide-cards')
     await close('Rank guide')
 
@@ -401,9 +412,26 @@ try {
     await page.waitForTimeout(350)
     const services = await dlg.getByRole('radiogroup', { name: 'Services' }).innerText()
     check(/All four services/.test(services) && /Royal Marines|Marines/.test(services), `uk ${view.name}: the new game screen offers all four services and each alone (${services.replace(/\s+/g, ' ')})`)
+    const fits = await dlg.getByRole('radiogroup', { name: 'Services' }).evaluate((el) => {
+      const box = el.getBoundingClientRect()
+      const panel = el.closest('.mantine-Modal-body')?.getBoundingClientRect() ?? box
+      return [...el.querySelectorAll('label')].every((l) => {
+        const r = l.getBoundingClientRect()
+        return r.left >= panel.left - 1 && r.right <= panel.right + 1 && l.scrollWidth <= l.clientWidth + 1
+      })
+    })
+    check(fits, `uk ${view.name}: every Services choice shows in full inside the dialog`)
     await page.screenshot({ path: `${OUT}/uk-${view.name}-2-new-game.png` })
     await page.keyboard.press('Escape')
     await dlg.waitFor({ state: 'detached' })
+    await menuItem(page, 'Rank guide')
+    await page.getByRole('dialog', { name: 'Rank guide' }).waitFor()
+    await page.waitForTimeout(350)
+    await page.getByText('Cards', { exact: true }).click()
+    await page.waitForTimeout(150)
+    check(await guideRowsOnOneLine(page), `uk ${view.name}: every row of the rank guide's Cards view fits on one line (four suits)`)
+    await page.screenshot({ path: `${OUT}/uk-${view.name}-3-guide-cards.png` })
+    await page.keyboard.press('Escape')
     check(errors.length === 0, `uk ${view.name}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`)
     await ctx.close()
   }

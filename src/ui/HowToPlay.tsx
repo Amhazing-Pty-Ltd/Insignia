@@ -1,9 +1,16 @@
 import { List, Text, Title } from '@mantine/core'
-import type { ReactElement } from 'react'
+import { Fragment, type ReactElement } from 'react'
+import { playsFor } from '../../shared/schema'
 import { currentNation } from '../lib/nation'
 
+/** "a, b and c" (or "or"). */
+const join = (xs: string[], last: string): string => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${last} ${xs[xs.length - 1]}`)
+
 export function HowToPlay(): ReactElement {
-  const uk = currentNation() === 'uk'
+  const nation = currentNation()
+  const uk = nation === 'uk'
+  const plays = playsFor(nation)
+  const singles = plays.slice(1).map((p) => p.label)
   return (
     <div className="howto">
       {uk ? (
@@ -44,7 +51,13 @@ export function HowToPlay(): ReactElement {
           equivalence.
         </List.Item>
         <List.Item>
-          <strong>Navy</strong>, <strong>Army</strong> or <strong>Air Force</strong> plays one service&rsquo;s ranks in the four playing-card suits.
+          {singles.map((name, i) => (
+            <Fragment key={name}>
+              {i === 0 ? '' : i === singles.length - 1 ? ' or ' : ', '}
+              <strong>{name}</strong>
+            </Fragment>
+          ))}{' '}
+          plays one service&rsquo;s ranks in the four playing-card suits.
           Stack red on black, as in ordinary patience. It teaches one service&rsquo;s ladder, and deals one more column because four suits play easier.
         </List.Item>
         <List.Item>
@@ -79,8 +92,8 @@ export function HowToPlay(): ReactElement {
       <List spacing={6} mb="sm">
         <List.Item>
           Sign in (the person icon at the top right) and every new deal at Trained, Standard, Veteran or Elite is ranked: the server deals it,
-          times it from the deal, and checks your moves before your time goes on the international leaderboard. Tri-service, Navy, Army and Air
-          Force each have their own boards. Recruit and Custom house rules are practice.
+          times it from the deal, and checks your moves before your time goes on the international leaderboard. {join([plays[0].label, ...singles], 'and')} each
+          have their own boards. Recruit and Custom house rules are practice.
         </List.Item>
         <List.Item>
           The leaderboards split by level, Trained to Elite. A win goes on the hardest level its deal and card labels reach, so switching Training labels on in a Veteran game puts the win on Trained. You can filter by country and by clean wins.

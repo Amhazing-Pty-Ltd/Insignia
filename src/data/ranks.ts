@@ -74,10 +74,6 @@ export const ranksOf = (n: Nation): Rank[] => BY_NATION[n]
 /** Every nation's ranks. Rank ids are unique only within a nation. */
 export const ALL_RANKS: Rank[] = NATIONS.flatMap((n) => BY_NATION[n.value])
 
-export function rankFor(service: Service, code: RankCode): Rank | undefined {
-  return ALL_RANKS.find((r) => r.service === service && r.code === code)
-}
-
 export function codeLabel(code: RankCode): string {
   if (code === 'E-10') return 'E-10 (senior appointment)'
   if (code === 'O-0') return 'O-0 (officer in training)'

@@ -127,7 +127,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
   const [runId, setRunId] = useState<string | null>(saved.current?.runId ?? null)
   const [hints, setHints] = useState(saved.current?.hints ?? 0)
   const [mistakes, setMistakes] = useState(saved.current?.mistakes ?? 0)
-  const [assist, setAssist] = useState<LabelMode>(saved.current?.assist ?? labelMode)
+  const [assist, setAssist] = useState<LabelMode>(() => moreAssisted(saved.current?.assist ?? labelMode, labelMode))
   const [history, setHistory] = useState<Past[]>([])
   const [selected, setSelected] = useState<Source | null>(null)
   const [highlight, setHighlight] = useState<Highlight>({})
