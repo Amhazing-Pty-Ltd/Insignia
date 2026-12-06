@@ -26,6 +26,9 @@ All notable changes to Insignia. Format:
 
 ### Changed
 
+- **The byline is "military rank solitaire"** (Harry, 20261206), for every
+  nation, in the menu and the installed app's name; the app and search
+  descriptions no longer say Australian Defence Force only.
 - **Playing cards look like playing cards** (Harry, 20261206). Ace to 10
   carry the traditional pip layout for their value, the lower pips turned
   as on a real card, and the Jack, Queen and King are double-ended court
