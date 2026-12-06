@@ -6,9 +6,9 @@ their text CC BY-SA 4.0; the linked pages carry their history and authors.
 Insignia images on Wikimedia Commons (S10) were looked at to check our
 descriptions and are referenced by name, never copied.
 
-Status: **recommendations proposed, awaiting Harry's rulings.** Harry's
-"Go with your recommendations" (6 December 2026) was given for Chile; this
-nation's questions go to him before its build. The deck in `module.draft.json` and `ranks.draft2.json` is drawn from the table
+Status: **reviewed by Harry, 6 December 2026.** He accepted every
+recommendation in the questions below ("Agree with your recommendations and
+proceed"); rulings recorded at the end. The deck in `module.draft.json` and `ranks.draft2.json` is drawn from the table
 under "The deck". Everything was read on 6 December 2026. Items marked
 **[unconfirmed]** rest on a drawing or on memory, not on a source read, and
 must be checked before the deck ships.
@@ -283,7 +283,7 @@ follow in 2026 and 2027 (S7). No date for rank insignia was found.
   National Defence. Ask the Canadian Heraldic Authority (armorial@gg.ca,
   S8) and DND before the Canada deck is ever sold.
 
-## Questions for Harry (open: see Rulings)
+## Questions for Harry (all answered: see Rulings)
 
 1. **Rows.** One rank per service per row, 18 rows, as tabled above.
    Recommended: yes; Canada needs no gap or double fix, unlike the UK's RAF
@@ -325,10 +325,10 @@ follow in 2026 and 2027 (S7). No date for rank insignia was found.
 12. **Deal sizes.** Recommended: Australia's three-suit sizes, then
     measure the win rate as `docs/design.md` does.
 
-## Rulings (proposed, pending Harry)
+## Rulings (Harry, 6 December 2026)
 
-The recommendations above, as the deck drafts assume them. None is a
-ruling until Harry confirms it:
+Harry accepted every recommendation above ("Agree with your
+recommendations and proceed"):
 
 1. **Rows**: the 18 rows in the table under "The deck".
 2. **Ace**: the trained rank, S2, Pte (T) and Avr (T); OR-1 is out.

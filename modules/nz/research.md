@@ -6,9 +6,9 @@ Parts of it are adapted from English Wikipedia (its contributors, CC BY-SA
 Insignia images on Wikimedia Commons and in NZDF documents were looked at
 for checking by eye only. None is copied.
 
-Status: **recommendations proposed, awaiting Harry's rulings.** Harry's
-"Go with your recommendations" (6 December 2026) was given for Chile; this
-nation's questions go to him before its build. The deck in `module.draft.json` and `ranks.draft2.json` is drawn from the
+Status: **reviewed by Harry, 6 December 2026.** He accepted every
+recommendation in the questions below ("Agree with your recommendations and
+proceed"); rulings recorded at the end. The deck in `module.draft.json` and `ranks.draft2.json` is drawn from the
 table under "The deck". Everything was read on 6 December 2026. Items marked
 **[unconfirmed]** have no source read yet and must be checked before the
 deck ships.
@@ -251,7 +251,7 @@ ZEALAND" on all three, as S1 and S12 show.
   produced or endorsed by" line naming the New Zealand Defence Force. Ask
   the NZDF and read the 1981 Act before the deck is ever sold.
 
-## Questions for Harry (open: see Rulings)
+## Questions for Harry (all answered: see Rulings)
 
 1. **Card 2.** The Army's Lance Corporal is OR-3; Able Rating and Leading
    Aviator Classification are OR-2, and nobody else has an OR-3.
@@ -296,10 +296,10 @@ ZEALAND" on all three, as S1 and S12 show.
 11. **Deal sizes.** Three suits, so recommended: play like Australia, with
     Australia's deal sizes.
 
-## Rulings (proposed, pending Harry)
+## Rulings (Harry, 6 December 2026)
 
-The recommendations above, as the deck drafts assume them. None is a
-ruling until Harry confirms it:
+Harry accepted every recommendation above ("Agree with your
+recommendations and proceed"):
 
 1. **Card 2**: Lance Corporal beside Able Rating and Leading Aviator
    Classification, with a note.

@@ -5,9 +5,9 @@ The rank tables below draw on English Wikipedia's rank templates by their
 contributors (CC BY-SA 4.0); each template is linked in the sources. The
 Commons insignia images were viewed for checking only and are not copied.
 
-Status: **recommendations proposed, awaiting Harry's rulings.** Harry's
-"Go with your recommendations" (6 December 2026) was given for Chile; the
-US services question (Question 1) goes to him before the US build. The
+Status: **reviewed by Harry, 6 December 2026.** He accepted every
+recommendation in the questions below ("Agree with your recommendations and
+proceed"); rulings recorded at the end. The
 deck in `module.draft.json` and `ranks.draft2.json` is drawn from the table
 under "The deck". Everything was read on 6 December 2026. Items marked
 **[unconfirmed]** have no source read yet and must be checked before the
@@ -436,7 +436,7 @@ buttons; neither is drawn. No service seal or logo is drawn.
   that is not a legal conclusion: **ask the services' trademark and
   licensing offices (and TIOH) before the US deck is ever sold.**
 
-## Questions for Harry (Question 1 open: see Rulings)
+## Questions for Harry (all answered: see Rulings)
 
 1. **Which services are suits?** All six are armed forces (S3).
    (a) **Four: Army, Marine Corps, Navy, Air Force**, the four that have
@@ -502,11 +502,10 @@ buttons; neither is drawn. No service seal or logo is drawn.
    columns) and measure the bot's win rate** as for the UK
    (`docs/design.md`) before the deck ships.
 
-## Rulings (proposed, pending Harry)
+## Rulings (Harry, 6 December 2026)
 
-The recommendations above, as the deck drafts assume them. None is a
-ruling until Harry confirms it; Question 1 (which services) must be
-asked before the build:
+Harry accepted every recommendation above ("Agree with your
+recommendations and proceed"):
 
 1. **Four suits**: Army, Marine Corps, Navy, Air Force, in that order. The
    Space Force and Coast Guard are researched but not in the deck.
