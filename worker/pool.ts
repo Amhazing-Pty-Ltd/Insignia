@@ -1,4 +1,5 @@
-// Ranked deals from the pre-proved pool (worker/deal-pool.json, built by
+// Ranked deals from the pre-proved pools (worker/deal-pool.json for
+// Australia, worker/deal-pool.<nation>.json for the rest, built by
 // tools/deal-pool/build.ts), so issuing one runs no solver.
 
 import type { Difficulty } from '../engine/solver'
@@ -19,9 +20,9 @@ const RATING: Difficulty[] = ['easy', 'medium', 'hard']
 
 export const poolKey = (play: Play, columns: number): string => `${play === 'tri' ? 'tri' : 'one'}${columns}`
 
-/** A random proved deal for the setup, or null when the pool has none for it (or is for another deck). */
-export function dealFromPool(pool: DealPool, deck: number, play: Play, columns: number, random: () => number): { seed: number; difficulty: Difficulty } | null {
-  if (pool.deck !== deck) return null
+/** A random proved deal for the setup, or null when there is no pool, it has none for the setup, or it is for another deck. */
+export function dealFromPool(pool: DealPool | undefined, deck: number, play: Play, columns: number, random: () => number): { seed: number; difficulty: Difficulty } | null {
+  if (!pool || pool.deck !== deck) return null
   const list = pool.pools[poolKey(play, columns)]
   if (!list?.length) return null
   const [seed, d] = list[Math.floor(random() * list.length)]

@@ -1,0 +1,83 @@
+// The nations Insignia plays, read from each module's config
+// (modules/<id>/module.json): what the app and the Worker both need to know
+// about a nation without loading its ranks. The decks themselves are built in
+// src/data/deck.ts.
+//
+// Service ids are unique across nations (Australia's navy, army and raaf; the
+// UK's rn, rm, ba and raf), so a service names its nation, and a card id
+// ("rn-5") is never ambiguous.
+
+import AU from '../modules/au/module.json'
+import UK from '../modules/uk/module.json'
+
+export type Nation = 'au' | 'uk'
+
+export type AuService = 'navy' | 'army' | 'raaf'
+export type UkService = 'rn' | 'rm' | 'ba' | 'raf'
+/** A suit of a nation's own deck: one of its services. */
+export type Service = AuService | UkService
+
+/** How a service's rank boards are drawn (src/insignia): the board's cloth and lace. */
+export type BoardStyle = 'navy' | 'army' | 'air'
+
+export interface SuitConfig {
+  id: Service
+  name: string
+  short: string
+  colour: string
+  board?: BoardStyle
+  boardFill?: string
+  boardEdge?: string
+  /** Printed at the foot of the full board in the rank guide; the nation's name in capitals when absent. */
+  boardText?: string
+}
+
+export interface ModuleConfig {
+  id: Nation
+  name: string
+  title: string
+  path: string
+  deckVersion: number
+  suits: SuitConfig[]
+  codeOrder: string[]
+  rows: Record<string, string>[]
+  words: { pile: string; suit: string; suits: string; unit: string; top: string; topReason: string; bottom: string; promote: string }
+}
+
+/** Australia's boards predate the board field: its services map to the three styles. */
+const AU_BOARDS: Record<AuService, BoardStyle> = { navy: 'navy', army: 'army', raaf: 'air' }
+
+export const MODULES: Record<Nation, ModuleConfig> = {
+  au: { ...(AU as unknown as ModuleConfig), suits: (AU.suits as SuitConfig[]).map((s) => ({ ...s, board: AU_BOARDS[s.id as AuService] })) },
+  uk: UK as unknown as ModuleConfig,
+}
+
+/** Nations in menu order. Australia first: the default for a new player. */
+export const NATIONS: { value: Nation; label: string; flag: string }[] = [
+  { value: 'au', label: 'Australia', flag: 'AU' },
+  { value: 'uk', label: 'United Kingdom', flag: 'GB' },
+]
+
+export const isNation = (v: unknown): v is Nation => NATIONS.some((n) => n.value === v)
+
+export const servicesOf = (n: Nation): Service[] => MODULES[n].suits.map((s) => s.id)
+
+const SUITS = new Map<Service, SuitConfig & { nation: Nation }>(
+  (Object.keys(MODULES) as Nation[]).flatMap((n) => MODULES[n].suits.map((s) => [s.id, { ...s, nation: n }] as const)),
+)
+
+export const isService = (v: unknown): v is Service => SUITS.has(v as Service)
+
+export function suitConfig(s: Service): SuitConfig & { nation: Nation } {
+  const c = SUITS.get(s)
+  if (!c) throw new Error(`Unknown service ${s}`)
+  return c
+}
+
+export const nationOfService = (s: Service): Nation => suitConfig(s).nation
+
+/** "Tri-service" for three services, "All four services" for four. */
+export function allServicesLabel(n: Nation): { label: string; name: string } {
+  const count = MODULES[n].suits.length
+  return count === 3 ? { label: 'Tri-service', name: 'tri-service' } : { label: `All ${count === 4 ? 'four' : count} services`, name: `${count === 4 ? 'four' : count}-service` }
+}

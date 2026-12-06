@@ -3,7 +3,7 @@
 
 import { useTable, useValue } from 'tinybase/ui-react'
 import type { RunSubmit } from '../../shared/api'
-import { DEFAULT_SETTINGS, isNation, LEVELS, PLAYS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type Settings } from '../../shared/schema'
+import { DEFAULT_SETTINGS, isNation, isPlayOf, LEVELS, setupFor, type GameRecord, type GameSetup, type LabelMode, type Level, type Nation, type Orientation, type Settings } from '../../shared/schema'
 import { DECK_VERSION } from '../data/deck'
 import type { GameState } from '../game/engine'
 import type { Difficulty } from '../../engine/solver'
@@ -13,26 +13,32 @@ import { currentNation } from './nation'
 
 export function useSettings(): Settings {
   const labelMode = (useValue('labelMode', store) as LabelMode | undefined) ?? DEFAULT_SETTINGS.labelMode
-  const setupRaw = useValue('setup', store)
+  const setupRaw = useValue(setupKey(), store)
   const oldColumns = useValue('columns', store)
   const orientation = (useValue('orientation', store) as Orientation | undefined) ?? DEFAULT_SETTINGS.orientation
   const stored = useValue('nation', store)
   const nation = isNation(stored) ? stored : DEFAULT_SETTINGS.nation
-  const setup = parseSetup(setupRaw, oldColumns, labelMode)
+  const setup = parseSetup(setupRaw, oldColumns, labelMode, currentNation())
   return { labelMode, orientation, nation, setup }
 }
 
 const LABELS: LabelMode[] = ['full', 'abbr', 'insignia']
 
+/** Where a nation's last setup is kept: each nation remembers its own (a UK service means nothing in Australia). */
+function setupKey(): string {
+  const nation = currentNation()
+  return nation === 'au' ? 'setup' : `setup.${nation}`
+}
+
 /** A setup read back from the store, checked field by field; anything odd falls back to a level's. */
-export function parseSetup(raw: unknown, oldColumns?: unknown, labelMode?: LabelMode): GameSetup {
+export function parseSetup(raw: unknown, oldColumns: unknown, labelMode: LabelMode | undefined, nation: Nation): GameSetup {
   if (typeof raw === 'string') {
     try {
       const v = JSON.parse(raw) as Partial<GameSetup>
-      const play = PLAYS.some((p) => p.value === v.play) || v.play === 'cards' ? v.play! : 'tri'
+      const play = isPlayOf(nation, v.play) || v.play === 'cards' ? v.play! : 'tri'
       // Playing cards has no levels: it is always dealt as Custom.
       const level = play === 'cards' ? 0 : ([0, 1, 2, 3, 4, 5] as Level[]).includes(v.level as Level) ? (v.level as Level) : 3
-      if (level !== 0) return setupFor(play, level)
+      if (level !== 0) return setupFor(play, level, nation)
       const r = v.rules
       return {
         play,
@@ -51,15 +57,15 @@ export function parseSetup(raw: unknown, oldColumns?: unknown, labelMode?: Label
   }
   // Before the new game screen, Settings kept a deal size and a label mode: the
   // nearest level is the one with that many columns, at the labels in use.
-  if (oldColumns === undefined) return setupFor('tri', 2)
+  if (oldColumns === undefined || nation !== 'au') return setupFor('tri', 2, nation)
   const level = oldColumns === 5 ? 2 : oldColumns === 7 ? 4 : 3
-  const base = setupFor('tri', level)
+  const base = setupFor('tri', level, nation)
   return labelMode && labelMode !== base.labelMode ? { ...base, level: 0, labelMode } : base
 }
 
 /** Remember the setup for the next new game. A level's setup is rebuilt from the level when read, so retuning a level reaches everyone. */
 export function setSetup(setup: GameSetup): void {
-  store.setValue('setup', JSON.stringify(setup))
+  store.setValue(setupKey(), JSON.stringify(setup))
 }
 
 export const levelName = (level: Level): string => (level === 0 ? 'Custom' : LEVELS.find((l) => l.value === level)!.name)

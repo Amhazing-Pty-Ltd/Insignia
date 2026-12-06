@@ -538,8 +538,16 @@ body {
 .guide-head,
 .guide-cells {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--guide-cols, 3), minmax(0, 1fr));
   gap: 10px;
+}
+
+/* A service with two ranks at one code (the UK's OF-1) shows both, junior first. */
+.guide-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
 }
 
 .guide-head {

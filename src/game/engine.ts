@@ -6,6 +6,7 @@
 import { createEngine, withArticle } from '../../engine/engine'
 import type { GameState as EngineState, Rules, TabCard, Verdict } from '../../engine/types'
 import { AU_DECK, deckFor, type CardDef, type Play } from '../data/deck'
+import type { Nation } from '../../shared/nations'
 
 export type { TabCard, Verdict }
 export { withArticle }
@@ -37,11 +38,12 @@ export type Engine = ReturnType<typeof createEngine>
 const ENGINES = new Map<string, Engine>()
 
 /** The engine for a kind of game under a set of house rules (made once, then reused). */
-export function gameEngine(play: Play, rules: Rules): Engine {
-  const key = `${play}|${rules.draw}|${rules.redeals}|${rules.emptyColumn}`
+export function gameEngine(play: Play, rules: Rules, nation: Nation): Engine {
+  const key = `${play === 'tri' ? `tri-${nation}` : play}|${rules.draw}|${rules.redeals}|${rules.emptyColumn}`
   let e = ENGINES.get(key)
   if (!e) {
-    e = play === 'tri' && rules.draw === 1 && rules.redeals === null && rules.emptyColumn === 'top' ? AU_ENGINE : createEngine(deckFor(play), rules)
+    const standard = rules.draw === 1 && rules.redeals === null && rules.emptyColumn === 'top'
+    e = play === 'tri' && nation === 'au' && standard ? AU_ENGINE : createEngine(deckFor(play, nation), rules)
     ENGINES.set(key, e)
   }
   return e

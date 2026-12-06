@@ -1,8 +1,8 @@
 import type { Deck } from '../../engine/types'
 import type { Service } from '../insignia/spec'
-import AU from '../../modules/au/module.json'
+import { MODULES, NATIONS, nationOfService, servicesOf, type Nation } from '../../shared/nations'
 import type { Play } from '../../shared/schema'
-import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks'
+import { ranksOf, SERVICE_INFO, type Rank, type RankCode } from './ranks'
 
 // The playing deck (modules/au/module.json): three suits (the services) of eighteen cards each, Ace to
 // King, lowest rank to highest. Each card value is one row of equivalent
@@ -23,66 +23,101 @@ import { RANKS, SERVICE_INFO, SERVICES, type Rank, type RankCode } from './ranks
 //   Insignia only those two Navy cards can only be told apart by their value.
 // - E-7 (Army only, no longer promoted to) is left out. It stays in the rank guide.
 
-/** The rank ids of each row, Ace first (modules/au/module.json "rows"). */
-const ROW_IDS = AU.rows as Record<Service, string>[]
-
-function rankOf(id: string): Rank {
-  const rank = RANKS.find((r) => r.id === id)
-  if (!rank) throw new Error(`Unknown rank ${id}`)
-  return rank
-}
-
-/** Each card value's equivalent ranks, Ace first. */
-export const DECK_ROWS: Record<Service, Rank>[] = ROW_IDS.map((row) => ({
-  navy: rankOf(row.navy),
-  army: rankOf(row.army),
-  raaf: rankOf(row.raaf),
-}))
-
-/** Every ADF code a card in the deck carries, lowest first. */
-export const DECK_CODES: RankCode[] = [...new Set(DECK_ROWS.flatMap((row) => SERVICES.map((s) => row[s].code)))]
-
-export const TOP_VALUE = DECK_ROWS.length
-
-/** Card faces, Ace to King: A, 2 … 15, J, Q, K for eighteen values. */
-export const CARD_FACES: string[] = ['A', ...Array.from({ length: TOP_VALUE - 4 }, (_, i) => String(i + 2)), 'J', 'Q', 'K']
-
 /**
- * Bumped whenever the deck changes. A card id is service and value, so a game
- * saved under another deck would reload with the wrong ranks; it is dropped.
+ * One row of equivalent ranks, by service. Typed over every service so callers
+ * can index it with any Service; a row holds only its own nation's services.
  */
-export const DECK_VERSION: number = AU.deckVersion
-
-/** A rank's card value (1 = Ace), or 0 if it is not in the deck. */
-export function deckValue(rankId: string): number {
-  return DECK_ROWS.findIndex((row) => SERVICES.some((s) => row[s].id === rankId)) + 1
-}
+export type DeckRow = Record<Service, Rank>
 
 export interface CardDef {
-  /** Stable id, e.g. "army-7", or "army-7-h" in a single-service deck. */
+  /** Stable id, e.g. "army-7", or "army-7-h" in a single-service deck. Service ids never repeat across nations, so neither do card ids. */
   id: string
-  /** The engine's suit: the service in the tri-service deck, a playing-card suit in a single-service one. */
+  /** The engine's suit: the service in the all-services deck, a playing-card suit in a single-service one. */
   suit: string
   /** Whose rank board the card carries. */
   service: Service
   /** A single-service card's playing-card suit. */
   pip?: Pip
-  /** 1 (Ace, lowest) … TOP_VALUE (King, highest). */
+  /** 1 (Ace, lowest) … topValue (King, highest). */
   value: number
   rank: Rank
 }
 
-function buildDeck(): CardDef[] {
-  const cards: CardDef[] = []
-  for (const service of SERVICES) {
-    DECK_ROWS.forEach((row, i) => {
-      cards.push({ id: `${service}-${i + 1}`, suit: service, service, value: i + 1, rank: row[service] })
-    })
-  }
-  return cards
+/** Card faces, Ace to King: A, 2 … n, J, Q, K for any number of values. */
+export const facesFor = (topValue: number): string[] => ['A', ...Array.from({ length: topValue - 4 }, (_, i) => String(i + 2)), 'J', 'Q', 'K']
+
+/** A nation's deck: its rows, its cards and the engine's view of them. */
+export interface NationDeck {
+  nation: Nation
+  services: Service[]
+  rows: DeckRow[]
+  /** Every code a card in the deck carries, lowest first. */
+  codes: RankCode[]
+  topValue: number
+  faces: string[]
+  /**
+   * Bumped whenever the deck changes. A card id is service and value, so a game
+   * saved under another deck would reload with the wrong ranks; it is dropped.
+   */
+  version: number
+  /** The all-services deck, suit by suit, Ace to King: the order the shuffle starts from. */
+  cards: CardDef[]
+  /** The engine's view of the all-services deck. */
+  deck: Deck
 }
 
-export const DECK: CardDef[] = buildDeck()
+function buildNation(nation: Nation): NationDeck {
+  const mod = MODULES[nation]
+  const ranks = new Map(ranksOf(nation).map((r) => [r.id, r]))
+  const rankOf = (id: string): Rank => {
+    const rank = ranks.get(id)
+    if (!rank) throw new Error(`Unknown ${nation} rank ${id}`)
+    return rank
+  }
+  const services = servicesOf(nation)
+  const rows = (mod.rows as Record<string, string>[]).map((row) => Object.fromEntries(services.map((s) => [s, rankOf(row[s])])) as DeckRow)
+  const order = mod.codeOrder as RankCode[]
+  const codes = [...new Set(rows.flatMap((row) => services.map((s) => row[s].code)))].sort((a, b) => order.indexOf(a) - order.indexOf(b))
+  const cards: CardDef[] = services.flatMap((service) => rows.map((row, i) => ({ id: `${service}-${i + 1}`, suit: service, service, value: i + 1, rank: row[service] })))
+  const deck: Deck = {
+    id: nation,
+    version: mod.deckVersion,
+    suits: services.map((s) => ({ id: s, ...SERVICE_INFO[s] })),
+    cards: cards.map((c) => ({ id: c.id, suit: c.service, value: c.value, name: c.rank.name, code: c.rank.code })),
+    topValue: rows.length,
+    words: mod.words,
+  }
+  return { nation, services, rows, codes, topValue: rows.length, faces: facesFor(rows.length), version: mod.deckVersion, cards, deck }
+}
+
+const NATION_DECKS = Object.fromEntries(NATIONS.map((n) => [n.value, buildNation(n.value)])) as Record<Nation, NationDeck>
+
+export const nationDeck = (n: Nation): NationDeck => NATION_DECKS[n]
+
+// Australia's deck under the names the app grew up with; the golden games and
+// most tests read these.
+const AU_NATION = NATION_DECKS.au
+
+/** Each card value's equivalent ranks, Ace first (Australia). */
+export const DECK_ROWS: DeckRow[] = AU_NATION.rows
+
+/** Every ADF code a card in the deck carries, lowest first. */
+export const DECK_CODES: RankCode[] = AU_NATION.codes
+
+export const TOP_VALUE = AU_NATION.topValue
+
+/** Australia's card faces, Ace to King: A, 2 … 15, J, Q, K for eighteen values. */
+export const CARD_FACES: string[] = AU_NATION.faces
+
+export const DECK_VERSION: number = AU_NATION.version
+
+/** A rank's card value in its nation's deck (1 = Ace), or 0 if it is not in the deck. */
+export function deckValue(rankId: string, nation: Nation = 'au'): number {
+  const d = NATION_DECKS[nation]
+  return d.rows.findIndex((row) => d.services.some((s) => row[s].id === rankId)) + 1
+}
+
+export const DECK: CardDef[] = AU_NATION.cards
 
 /**
  * A single-service game: one service's ranks in the four playing-card suits,
@@ -110,12 +145,13 @@ export const PIPS: PipInfo[] = [
 export const PIP_INFO = Object.fromEntries(PIPS.map((p) => [p.id, p])) as Record<Pip, PipInfo>
 
 function buildServiceDeck(service: Service): CardDef[] {
+  const rows = NATION_DECKS[nationOfService(service)].rows
   return PIPS.flatMap((p) =>
-    DECK_ROWS.map((row, i) => ({ id: `${service}-${i + 1}-${p.id[0]}`, suit: p.id, service, pip: p.id, value: i + 1, rank: row[service] })),
+    rows.map((row, i) => ({ id: `${service}-${i + 1}-${p.id[0]}`, suit: p.id, service, pip: p.id, value: i + 1, rank: row[service] })),
   )
 }
 
-const SERVICE_DECKS = Object.fromEntries(SERVICES.map((s) => [s, buildServiceDeck(s)])) as Record<Service, CardDef[]>
+const SERVICE_DECKS = new Map<Service, CardDef[]>(NATIONS.flatMap((n) => servicesOf(n.value).map((s) => [s, buildServiceDeck(s)] as const)))
 
 /** An ordinary playing card (the menu's Playing cards): no rank board. */
 export interface PlainCard {
@@ -151,7 +187,9 @@ export const PLAIN_ENGINE_DECK: Deck = {
 
 export type AnyCard = CardDef | PlainCard
 
-const BY_ID = new Map<string, AnyCard>([...DECK, ...Object.values(SERVICE_DECKS).flat(), ...PLAIN_DECK].map((c) => [c.id, c]))
+const BY_ID = new Map<string, AnyCard>(
+  [...NATIONS.flatMap((n) => NATION_DECKS[n.value].cards), ...[...SERVICE_DECKS.values()].flat(), ...PLAIN_DECK].map((c) => [c.id, c]),
+)
 
 export function cardDef(id: string): AnyCard {
   const c = BY_ID.get(id)
@@ -161,36 +199,35 @@ export function cardDef(id: string): AnyCard {
 
 export type { Play } from '../../shared/schema'
 
-/** The cards of one kind of game, in the engine's fixed order. */
-export function cardsFor(play: Exclude<Play, 'cards'>): CardDef[] {
-  return play === 'tri' ? DECK : SERVICE_DECKS[play]
+/** The cards of one kind of game, in the engine's fixed order. A single service names its own nation. */
+export function cardsFor(play: Exclude<Play, 'cards'>, nation: Nation): CardDef[] {
+  return play === 'tri' ? NATION_DECKS[nation].cards : SERVICE_DECKS.get(play)!
 }
-
-const SINGLE_WORDS = { ...AU.words, pile: 'suit pile', suit: 'suit', suits: 'suits', groups: 'colours' }
 
 const DECKS = new Map<Play, Deck>()
 
-/** The engine's view of a kind of game. The tri-service deck is AU_DECK. */
-export function deckFor(play: Play): Deck {
-  if (play === 'tri') return AU_DECK
+/** The engine's view of a kind of game: a nation's all-services deck, one service's, or plain cards. */
+export function deckFor(play: Play, nation: Nation): Deck {
+  if (play === 'tri') return NATION_DECKS[nation].deck
   if (play === 'cards') return PLAIN_ENGINE_DECK
   let d = DECKS.get(play)
   if (!d) {
+    const n = NATION_DECKS[nationOfService(play)]
     d = {
-      id: `au-${play}`,
-      version: DECK_VERSION,
+      id: `${n.nation}-${play}`,
+      version: n.version,
       suits: PIPS.map((p) => ({ id: p.id, name: p.name, short: p.name, colour: p.colour, group: p.group })),
-      cards: SERVICE_DECKS[play].map((c) => ({ id: c.id, suit: c.suit, value: c.value, name: c.rank.name, code: c.rank.code })),
-      topValue: TOP_VALUE,
-      words: SINGLE_WORDS,
+      cards: SERVICE_DECKS.get(play)!.map((c) => ({ id: c.id, suit: c.suit, value: c.value, name: c.rank.name, code: c.rank.code })),
+      topValue: n.topValue,
+      words: { ...MODULES[n.nation].words, pile: 'suit pile', suit: 'suit', suits: 'suits', groups: 'colours' },
     }
     DECKS.set(play, d)
   }
   return d
 }
 
-export function cardsAtValue(value: number): CardDef[] {
-  return DECK.filter((c) => c.value === value)
+export function cardsAtValue(value: number, nation: Nation = 'au'): CardDef[] {
+  return NATION_DECKS[nation].cards.filter((c) => c.value === value)
 }
 
 /**
@@ -198,11 +235,4 @@ export function cardsAtValue(value: number): CardDef[] {
  * suit, Ace to King), which is what the shuffle starts from: the golden games
  * (src/game/golden.test.ts) fail if it changes.
  */
-export const AU_DECK: Deck = {
-  id: 'au',
-  version: DECK_VERSION,
-  suits: SERVICES.map((s) => ({ id: s, ...SERVICE_INFO[s] })),
-  cards: DECK.map((c) => ({ id: c.id, suit: c.service, value: c.value, name: c.rank.name, code: c.rank.code })),
-  topValue: TOP_VALUE,
-  words: AU.words,
-}
+export const AU_DECK: Deck = AU_NATION.deck

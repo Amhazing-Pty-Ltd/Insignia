@@ -9,7 +9,7 @@ import { POOL_SIZE, dealFromPool, poolKey, type DealPool } from './pool'
 
 const pool = DEAL_POOL as unknown as DealPool
 const RATING = ['easy', 'medium', 'hard'] as const
-const setups = [...rankedColumns('tri').map((c) => ['tri', c] as const), ...rankedColumns('navy').map((c) => ['navy', c] as const)]
+const setups = [...rankedColumns('tri', 'au').map((c) => ['tri', c] as const), ...rankedColumns('navy', 'au').map((c) => ['navy', c] as const)]
 
 describe('the ranked deal pool', () => {
   it('is proved on the current deck: rebuild it (npm run pool:build) after a deck change', () => {
@@ -29,9 +29,9 @@ describe('the ranked deal pool', () => {
   })
 
   it('every service shares the single-service pools (their decks shuffle alike)', () => {
-    for (const c of rankedColumns('navy')) {
+    for (const c of rankedColumns('navy', 'au')) {
       const [seed] = pool.pools[poolKey('army', c)][0]
-      const deal = (play: 'navy' | 'army' | 'raaf') => gameEngine(play, STANDARD_RULES).newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
+      const deal = (play: 'navy' | 'army' | 'raaf') => gameEngine(play, STANDARD_RULES, 'au').newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
       expect(deal('army')).toEqual(deal('navy'))
       expect(deal('raaf')).toEqual(deal('navy'))
     }
@@ -39,7 +39,7 @@ describe('the ranked deal pool', () => {
 
   it('a sample of each pool solves, with the rating it was stored with', () => {
     for (const [play, c] of setups) {
-      const engine = gameEngine(play, STANDARD_RULES)
+      const engine = gameEngine(play, STANDARD_RULES, 'au')
       for (const [seed, d] of pool.pools[poolKey(play, c)].slice(0, 3)) {
         const start = engine.newGame(seed, c)
         const r = solve(engine, start, undefined, { quickOnly: true })
@@ -65,7 +65,7 @@ describe('dealFromPool', () => {
   })
 
   it('pickWinnableDeal stays as the fallback and still proves its deal', () => {
-    const e = gameEngine('tri', STANDARD_RULES)
+    const e = gameEngine('tri', STANDARD_RULES, 'au')
     let n = 100
     expect(pickWinnableDeal(e, 6, () => n++).outcome).toBe('won')
   })

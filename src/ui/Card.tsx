@@ -1,6 +1,7 @@
 import type { CSSProperties, ReactElement } from 'react'
 import type { LabelMode, Orientation } from '../../shared/schema'
-import { CARD_FACES, PIP_INFO, PLAIN_FACES, type AnyCard, type PlainCard } from '../data/deck'
+import { nationDeck, PIP_INFO, PLAIN_FACES, type AnyCard, type PlainCard } from '../data/deck'
+import { nationOfService } from '../../shared/nations'
 import { SERVICE_INFO } from '../data/ranks'
 import { Board } from '../insignia/Insignia'
 
@@ -65,7 +66,7 @@ export function CardFace({ card, mode, compact, orientation, covered = false }: 
         <div className="face-index">
           {mode === 'full' && (
             <span className="face-value" style={{ background: colour }}>
-              {CARD_FACES[card.value - 1]}
+              {nationDeck(nationOfService(card.service)).faces[card.value - 1]}
             </span>
           )}
           {pip && (

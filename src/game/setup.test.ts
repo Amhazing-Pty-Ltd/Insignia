@@ -11,7 +11,7 @@ import { gameEngine } from './engine'
 import type { GameState } from './engine'
 import { replay, type Action } from './replay'
 
-const navy = gameEngine('navy', STANDARD_HOUSE_RULES)
+const navy = gameEngine('navy', STANDARD_HOUSE_RULES, 'au')
 
 /** A table with one card face up in column 0 and another in column 1. */
 function table(over: string, under: string): GameState {
@@ -22,11 +22,11 @@ function table(over: string, under: string): GameState {
 describe('single-service decks', () => {
   for (const play of ['navy', 'army', 'raaf'] as const)
     it(`${play}: four suits of the one service, every rank in each, a sound deck`, () => {
-      const deck = deckFor(play)
+      const deck = deckFor(play, 'au')
       expect(checkDeck(deck)).toEqual([])
       expect(deck.cards).toHaveLength(4 * TOP_VALUE)
       expect(deck.suits.map((s) => s.group)).toEqual(['black', 'red', 'red', 'black'])
-      expect(new Set(cardsFor(play).map((c) => c.service))).toEqual(new Set([play]))
+      expect(new Set(cardsFor(play, 'au').map((c) => c.service))).toEqual(new Set([play]))
     })
 
   it('stacks red on black, one rank up', () => {
@@ -49,7 +49,7 @@ describe('single-service decks', () => {
   })
 
   it('leaves the tri-service rule alone: another service, by name', () => {
-    const tri = gameEngine('tri', STANDARD_HOUSE_RULES)
+    const tri = gameEngine('tri', STANDARD_HOUSE_RULES, 'au')
     const g = tri.newGame(1, 5)
     const s: GameState = { ...g, stock: [], waste: [], tableau: [[{ id: 'navy-6', up: true }], [{ id: 'navy-5', up: true }], [], [], []] }
     const v = tri.canMove(s, { pile: 'tableau', col: 1, index: 0 }, { pile: 'tableau', col: 0 })
@@ -77,7 +77,7 @@ describe('single-service decks', () => {
 
 describe('draw three hints', () => {
   it('stop asking for the stock once nothing in it can surface and play', () => {
-    const e = gameEngine('tri', { draw: 3, redeals: null, emptyColumn: 'top' })
+    const e = gameEngine('tri', { draw: 3, redeals: null, emptyColumn: 'top' }, 'au')
     for (let seed = 1; seed <= 30; seed++) {
       let s = e.newGame(seed, 6)
       let draws = 0
@@ -107,43 +107,43 @@ describe('levels', () => {
   })
 
   it('deal a single-service game one column wider', () => {
-    expect(setupFor('tri', 3).columns).toBe(6)
-    expect(setupFor('army', 3).columns).toBe(7)
+    expect(setupFor('tri', 3, 'au').columns).toBe(6)
+    expect(setupFor('army', 3, 'au').columns).toBe(7)
   })
 
   it('rank Trained to Elite, tri-service and single-service, on the standard rules only', () => {
     for (const play of ['tri', 'navy', 'army', 'raaf'] as const)
-      expect(LEVELS.map((l) => isRankable(setupFor(play, l.value)))).toEqual([false, true, true, true, true])
-    expect(isRankable({ ...setupFor('tri', 3), columns: 8 })).toBe(false)
-    expect(isRankable({ ...setupFor('navy', 3), columns: 5 })).toBe(false)
-    expect(isRankable({ ...setupFor('tri', 3), rules: { draw: 3, redeals: null, emptyColumn: 'top' } })).toBe(false)
+      expect(LEVELS.map((l) => isRankable(setupFor(play, l.value, 'au'), 'au'))).toEqual([false, true, true, true, true])
+    expect(isRankable({ ...setupFor('tri', 3, 'au'), columns: 8 }, 'au')).toBe(false)
+    expect(isRankable({ ...setupFor('navy', 3, 'au'), columns: 5 }, 'au')).toBe(false)
+    expect(isRankable({ ...setupFor('tri', 3, 'au'), rules: { draw: 3, redeals: null, emptyColumn: 'top' } }, 'au')).toBe(false)
   })
 
   it('give every ranked level a board: its columns are a ranked size', () => {
     for (const play of ['tri', 'navy'] as const)
-      for (const l of LEVELS.slice(1)) expect(rankedColumns(play)).toContain(setupFor(play, l.value).columns)
+      for (const l of LEVELS.slice(1)) expect(rankedColumns(play, 'au')).toContain(setupFor(play, l.value, 'au').columns)
   })
 })
 
 describe('the remembered setup', () => {
   it('starts a new player at Trained, tri-service', () => {
-    expect(parseSetup(undefined)).toEqual(DEFAULT_SETUP)
+    expect(parseSetup(undefined, undefined, undefined, 'au')).toEqual(DEFAULT_SETUP)
     expect(DEFAULT_SETUP).toMatchObject({ play: 'tri', level: 2 })
   })
 
   it('turns the old deal size setting into the nearest level', () => {
-    expect(parseSetup(undefined, 5, 'full')).toMatchObject({ level: 2, columns: 5 })
-    expect(parseSetup(undefined, 7, 'abbr')).toMatchObject({ level: 4, columns: 7 })
+    expect(parseSetup(undefined, 5, 'full', 'au')).toMatchObject({ level: 2, columns: 5 })
+    expect(parseSetup(undefined, 7, 'abbr', 'au')).toMatchObject({ level: 4, columns: 7 })
     // Six columns with Training labels is no level: it comes back as Custom.
-    expect(parseSetup(undefined, 6, 'full')).toMatchObject({ level: 0, columns: 6, labelMode: 'full' })
+    expect(parseSetup(undefined, 6, 'full', 'au')).toMatchObject({ level: 0, columns: 6, labelMode: 'full' })
   })
 
   it('rebuilds a level from the level, and keeps a custom setup field by field', () => {
-    expect(parseSetup(JSON.stringify({ play: 'raaf', level: 4, columns: 99 }))).toEqual(setupFor('raaf', 4))
+    expect(parseSetup(JSON.stringify({ play: 'raaf', level: 4, columns: 99 }), undefined, undefined, 'au')).toEqual(setupFor('raaf', 4, 'au'))
     const custom = { play: 'army', level: 0, columns: 8, labelMode: 'insignia', rules: { draw: 3, redeals: 2, emptyColumn: 'any' } }
-    expect(parseSetup(JSON.stringify(custom))).toEqual(custom)
-    expect(parseSetup(JSON.stringify({ ...custom, columns: 40, rules: { draw: 9 } }))).toMatchObject({ columns: 6, rules: STANDARD_HOUSE_RULES })
-    expect(parseSetup('not json')).toEqual(DEFAULT_SETUP)
+    expect(parseSetup(JSON.stringify(custom), undefined, undefined, 'au')).toEqual(custom)
+    expect(parseSetup(JSON.stringify({ ...custom, columns: 40, rules: { draw: 9 } }), undefined, undefined, 'au')).toMatchObject({ columns: 6, rules: STANDARD_HOUSE_RULES })
+    expect(parseSetup('not json', undefined, undefined, 'au')).toEqual(DEFAULT_SETUP)
   })
 })
 
@@ -181,12 +181,12 @@ describe('playing cards', () => {
     expect(PLAIN_DECK).toHaveLength(52)
     expect(checkDeck(PLAIN_ENGINE_DECK)).toEqual([])
     expect(PLAIN_ENGINE_DECK.cards.find((c) => c.id === 'card-12-h')?.name).toBe('Queen of Hearts')
-    expect(isRankable(CARDS_SETUP)).toBe(false)
-    expect(levelLabelOf(CARDS_SETUP)).toBe('Playing cards')
+    expect(isRankable(CARDS_SETUP, 'au')).toBe(false)
+    expect(levelLabelOf(CARDS_SETUP, 'au')).toBe('Playing cards')
   })
 
   it('deals seven columns and the solver proves deals winnable', () => {
-    const e = gameEngine('cards', STANDARD_HOUSE_RULES)
+    const e = gameEngine('cards', STANDARD_HOUSE_RULES, 'au')
     const s = e.newGame(1, 7)
     expect(s.tableau.map((p) => p.length)).toEqual([1, 2, 3, 4, 5, 6, 7])
     expect(s.stock).toHaveLength(24)
@@ -198,6 +198,6 @@ describe('playing cards', () => {
   })
 
   it('a remembered playing-card setup reads back as one', () => {
-    expect(parseSetup(JSON.stringify(CARDS_SETUP))).toEqual(CARDS_SETUP)
+    expect(parseSetup(JSON.stringify(CARDS_SETUP), undefined, undefined, 'au')).toEqual(CARDS_SETUP)
   })
 })

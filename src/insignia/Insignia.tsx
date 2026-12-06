@@ -1,7 +1,8 @@
 // Draws a rank board from its InsigniaSpec.
 //
-// Board space is 100 wide × 250 tall, button end at the top, "AUSTRALIA" at
-// the bottom. Three variants:
+// Board space is 100 wide × 250 tall, button end at the top, the nation's name
+// ("AUSTRALIA", or the suit's boardText) at the bottom. A suit's board style
+// (shared/nations.ts) picks the cloth and lace: navy, army or air. Three variants:
 // - "full":    the whole board upright (rank guide).
 // - "upright": the part of the board that carries the insignia, standing up.
 //   Cards use this by default ("vertical" setting).
@@ -12,21 +13,31 @@
 // still shows the badge either way.
 
 import type { ReactElement } from 'react'
+import { NATIONS, suitConfig, type BoardStyle } from '../../shared/nations'
 import type { InsigniaSpec, Lace, Service } from './spec'
-import { Anchor, Chevron, CoatOfArms, Crown, GOLD, GOLD_DARK, Knot, NavalStar, Pip, SILVER, SILVER_DARK, SwordBaton, Wreath } from './parts'
+import { Anchor, Chevron, CoatOfArms, Crown, GOLD, GOLD_DARK, Knot, NavalStar, Pip, Propeller, RoyalArms, SILVER, SILVER_DARK, SwordBaton, Wreath } from './parts'
 
 const BOARD = {
   army: { fill: '#76643f', edge: '#4f4229', accent: GOLD, text: GOLD },
   navy: { fill: '#121316', edge: '#000000', accent: '#e4b736', text: '#e4b736' },
-  raaf: { fill: '#20244a', edge: '#121430', accent: '#ffffff', text: '#ffffff' },
+  air: { fill: '#20244a', edge: '#121430', accent: '#ffffff', text: '#ffffff' },
   navyBoard: { fill: '#e2b83a', edge: '#111111', accent: SILVER, text: '#ffffff' },
 }
 
 type Palette = (typeof BOARD)['army']
 
+const styleOf = (service: Service): BoardStyle => suitConfig(service).board ?? 'army'
+
 function palette(service: Service, spec: InsigniaSpec): Palette {
   if (spec.kind === 'navy-board') return BOARD.navyBoard
-  return BOARD[service]
+  const suit = suitConfig(service)
+  const base = BOARD[styleOf(service)]
+  return { ...base, fill: suit.boardFill ?? base.fill, edge: suit.boardEdge ?? base.edge }
+}
+
+function boardText(service: Service): string {
+  const suit = suitConfig(service)
+  return suit.boardText ?? NATIONS.find((n) => n.value === suit.nation)!.label.toUpperCase()
 }
 
 // ── Board outlines ───────────────────────────────────────────────────────
@@ -44,7 +55,7 @@ function Outline({ service, spec, p }: { service: Service; spec: InsigniaSpec; p
       </g>
     )
   }
-  if (service === 'army') {
+  if (styleOf(service) === 'army') {
     return (
       <g>
         <path d="M5,248 V50 A45,45 0 0 1 95,50 V248 Z" fill={p.fill} stroke={p.edge} strokeWidth={3} />
@@ -56,7 +67,7 @@ function Outline({ service, spec, p }: { service: Service; spec: InsigniaSpec; p
   return <rect x={3} y={3} width={94} height={245} rx={4} fill={p.fill} stroke={p.edge} strokeWidth={3} />
 }
 
-function Australia({ p, vertical }: { p: Palette; vertical: boolean }): ReactElement {
+function NationName({ p, text }: { p: Palette; text: string }): ReactElement {
   // In the strip variant the whole board is rotated, so the word reads along it.
   return (
     <text
@@ -65,13 +76,13 @@ function Australia({ p, vertical }: { p: Palette; vertical: boolean }): ReactEle
       textAnchor="middle"
       fontFamily="'Arial Narrow', Arial, sans-serif"
       fontWeight={700}
-      fontSize={vertical ? 15 : 15}
+      fontSize={text.length > 11 ? 12 : 15}
       letterSpacing={0.5}
       fill={p.text}
       stroke={p.fill === BOARD.navyBoard.fill ? '#111' : 'none'}
       strokeWidth={0.6}
     >
-      AUSTRALIA
+      {text}
     </text>
   )
 }
@@ -101,7 +112,7 @@ function armyOfficer(spec: Extract<InsigniaSpec, { kind: 'army-officer' }>): Rea
   return out
 }
 
-function lace(stripes: Lace[], service: 'navy' | 'raaf'): ReactElement[] {
+function lace(stripes: Lace[], service: 'navy' | 'air'): ReactElement[] {
   const out: ReactElement[] = []
   const heights = service === 'navy' ? { n: 9, t: 4, b: 18 } : { n: 11, t: 5, b: 22 }
   const gap = service === 'navy' ? 5 : 3.5
@@ -143,8 +154,9 @@ function navyBoard(spec: Extract<InsigniaSpec, { kind: 'navy-board' }>): ReactEl
 
 function chevrons(spec: Extract<InsigniaSpec, { kind: 'chevrons' }>, service: Service): ReactElement[] {
   const out: ReactElement[] = []
-  const fill = service === 'army' ? GOLD : '#ffffff'
-  const stroke = service === 'army' ? GOLD_DARK : undefined
+  const army = styleOf(service) === 'army'
+  const fill = army ? GOLD : '#ffffff'
+  const stroke = army ? GOLD_DARK : undefined
   const spacing = 17
   const depth = 22
   const t = 10
@@ -154,7 +166,8 @@ function chevrons(spec: Extract<InsigniaSpec, { kind: 'chevrons' }>, service: Se
   for (let i = 0; i < spec.count; i++) {
     out.push(<Chevron key={i} cx={50} top={top0 + i * spacing} w={72} depth={depth} t={t} fill={fill} stroke={stroke} />)
   }
-  if (spec.crown) out.push(<Crown key="c" cx={50} cy={top0 - 30} w={44} mono={service === 'raaf' ? '#ffffff' : undefined} />)
+  if (spec.crown) out.push(<Crown key="c" cx={50} cy={top0 - 30} w={44} mono={army ? undefined : '#ffffff'} />)
+  if (spec.propeller) out.push(<Propeller key="pr" cx={50} cy={top0 - 28} r={30} blades={4} colour={fill} />)
   return out
 }
 
@@ -168,10 +181,17 @@ function insignia(service: Service, spec: InsigniaSpec, p: Palette): ReactElemen
       return [<rect key="w" x={5} y={192} width={90} height={16} fill="#ffffff" />]
     case 'chevrons':
       return chevrons(spec, service)
-    case 'crown':
-      return [<Crown key="c" cx={50} cy={150} w={66} mono={service === 'raaf' ? '#ffffff' : undefined} />]
+    case 'crown': {
+      const mono = styleOf(service) === 'air' ? '#ffffff' : undefined
+      if (!spec.wreath) return [<Crown key="c" cx={50} cy={150} w={66} mono={mono} />]
+      return [<Wreath key="w" cx={50} cy={156} r={44} colour={p.accent} />, <Crown key="c" cx={50} cy={150} w={50} mono={mono} />]
+    }
+    case 'royal-arms':
+      return [<RoyalArms key="a" cx={50} cy={150} w={88} colour={p.accent} mono={styleOf(service) !== 'army'} />]
+    case 'propeller':
+      return [<Propeller key="p" cx={50} cy={150} r={38} blades={spec.blades} ring={spec.ring} colour={p.accent} />]
     case 'arms': {
-      const mono = service !== 'army'
+      const mono = styleOf(service) !== 'army'
       if (!spec.wreath) return [<CoatOfArms key="a" cx={50} cy={150} w={88} colour={p.accent} mono={mono} />]
       return [
         <Wreath key="w" cx={50} cy={152} r={44} colour={p.accent} />,
@@ -209,7 +229,7 @@ function insignia(service: Service, spec: InsigniaSpec, p: Palette): ReactElemen
       return out
     }
     case 'raaf-lace':
-      return lace(spec.stripes, 'raaf')
+      return lace(spec.stripes, 'air')
     case 'navy-board':
       return navyBoard(spec)
     case 'navy-midshipman':
@@ -254,7 +274,7 @@ export function Board({ service, spec, variant, className, title }: BoardProps):
     <>
       <Outline service={service} spec={spec} p={p} />
       {insignia(service, spec, p)}
-      {variant === 'full' && <Australia p={p} vertical={false} />}
+      {variant === 'full' && <NationName p={p} text={boardText(service)} />}
     </>
   )
   const a11y = title ? { role: 'img', 'aria-label': title } : { 'aria-hidden': true }

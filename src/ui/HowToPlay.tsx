@@ -1,13 +1,23 @@
 import { List, Text, Title } from '@mantine/core'
 import type { ReactElement } from 'react'
+import { currentNation } from '../lib/nation'
 
 export function HowToPlay(): ReactElement {
+  const uk = currentNation() === 'uk'
   return (
     <div className="howto">
-      <Text mb="sm">
-        Insignia is patience (solitaire) played with Australian Defence Force rank boards. There are three suits, one for each service:
-        Navy, Army and Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star.
-      </Text>
+      {uk ? (
+        <Text mb="sm">
+          Insignia is patience (solitaire) played with British Armed Forces rank insignia. There are four suits, one for each service: the
+          Royal Navy, the Royal Marines, the British Army and the Royal Air Force. Each suit runs from Ace to King, most junior rank in the deck
+          to four-star. The Australian deck, where the game began, is at <a href="/au">/au</a>.
+        </Text>
+      ) : (
+        <Text mb="sm">
+          Insignia is patience (solitaire) played with Australian Defence Force rank boards. There are three suits, one for each service:
+          Navy, Army and Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star.
+        </Text>
+      )}
       <Title order={4} mt="md" mb="xs">
         The aim
       </Title>
@@ -30,7 +40,7 @@ export function HowToPlay(): ReactElement {
       </Title>
       <List spacing={6} mb="sm">
         <List.Item>
-          <strong>Tri-service</strong> is the game above: three services, and each rank goes on the next one up from another service. It teaches
+          <strong>{uk ? 'All four services' : 'Tri-service'}</strong> is the game above: {uk ? 'four' : 'three'} services, and each rank goes on the next one up from another service. It teaches
           equivalence.
         </List.Item>
         <List.Item>

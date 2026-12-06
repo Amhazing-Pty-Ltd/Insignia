@@ -3,7 +3,7 @@
 
 import { pickWinnableDeal, solve, type DealPick, type SolveResult } from '../../engine/solver'
 import type { Difficulty } from '../../engine/solver'
-import type { GameSetup } from '../../shared/schema'
+import type { GameSetup, Nation } from '../../shared/schema'
 import { gameEngine, type GameState } from './engine'
 import { randomSeed } from './rng'
 import type { SolverRequest } from './solver.worker'
@@ -40,7 +40,7 @@ function getWorker(): Worker | null {
 }
 
 function inline(b: Body): unknown {
-  const engine = gameEngine(b.play, b.rules)
+  const engine = gameEngine(b.play, b.rules, b.nation)
   return b.kind === 'deal' ? pickWinnableDeal(engine, b.columns, randomSeed) : solve(engine, b.state)
 }
 
@@ -55,17 +55,18 @@ function ask<T>(b: Body): Promise<T> {
 }
 
 /** A deal the solver has proved winnable, with its rating. */
-export const dealWinnable = (s: GameSetup): Promise<DealPick> => ask({ kind: 'deal', play: s.play, rules: s.rules, columns: s.columns })
+export const dealWinnable = (s: GameSetup, nation: Nation): Promise<DealPick> => ask({ kind: 'deal', nation, play: s.play, rules: s.rules, columns: s.columns })
 
 /** Search for a winning line from a position in play. */
-export const solveFrom = (s: GameSetup, state: GameState): Promise<SolveResult> => ask({ kind: 'solve', play: s.play, rules: s.rules, state })
+export const solveFrom = (s: GameSetup, state: GameState, nation: Nation): Promise<SolveResult> => ask({ kind: 'solve', nation, play: s.play, rules: s.rules, state })
 
 /**
  * Deals proved winnable under the standard rules, for the first game on a
  * device, which has to be on the table before the worker could answer.
- * Keyed by tri-service or one service, and columns; solver.test.ts checks
- * every one. A single-service deck shuffles to the same places whichever
- * service it is, so one list serves all three.
+ * Keyed by nation (none for Australia, which came first), tri-service or one
+ * service, and columns; solver.test.ts checks every one. A single-service
+ * deck shuffles to the same places whichever service it is, so one list
+ * serves all of a nation's services.
  */
 export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
   tri5: [[7002, 'easy'], [7003, 'easy'], [7005, 'medium'], [7006, 'easy'], [7008, 'medium'], [7010, 'medium']],
@@ -84,11 +85,15 @@ export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
  * an empty column too (that only adds moves), so Recruit uses the list as
  * well, but its rating is only kept under the standard rules.
  */
-export function firstDeal(s: GameSetup): { seed: number; difficulty: Difficulty | null } {
+export function firstDeal(s: GameSetup, nation: Nation): { seed: number; difficulty: Difficulty | null } {
   // The lists were proved on the rank decks; an ordinary 52-card deck has none.
   if (s.play === 'cards') return { seed: randomSeed(), difficulty: null }
-  const list = FIRST_DEALS[`${s.play === 'tri' ? 'tri' : 'one'}${s.columns}`]
+  const list = FIRST_DEALS[firstDealKey(s, nation)]
   if (!list || s.rules.draw !== 1 || s.rules.redeals !== null) return { seed: randomSeed(), difficulty: null }
   const [seed, difficulty] = list[Math.floor(Math.random() * list.length)]
   return { seed, difficulty: s.rules.emptyColumn === 'top' ? difficulty : null }
 }
+
+/** FIRST_DEALS's key for a setup: "tri6", or "uk-one7" for a later nation. */
+export const firstDealKey = (s: Pick<GameSetup, 'play' | 'columns'>, nation: Nation): string =>
+  `${nation === 'au' ? '' : `${nation}-`}${s.play === 'tri' ? 'tri' : 'one'}${s.columns}`

@@ -8,8 +8,9 @@
 // No Defence crest, Coat of Arms or service badge: this is Amhazing's training
 // aid recording a test score, and says so.
 
-import { SERVICE_INFO, SERVICES } from '../src/data/ranks'
-import { LEVELS, type Level } from '../src/quiz/quiz'
+import { SERVICE_INFO } from '../src/data/ranks'
+import { levelInfo, type Level } from '../src/quiz/quiz'
+import { isNation, servicesOf, type Nation } from '../shared/nations'
 
 export interface CertificateRow {
   token: string
@@ -18,6 +19,14 @@ export interface CertificateRow {
   score: number
   total: number
   issued_at: number
+  /** Certificates from before nations have none: Australia's. */
+  nation?: string
+}
+
+/** Who the certificate says has not produced or endorsed it. */
+const AUTHORITIES: Record<Nation, string> = {
+  au: 'the Department of Defence or the Australian Defence Force',
+  uk: 'the Ministry of Defence or the British Armed Forces',
 }
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!)
@@ -30,7 +39,6 @@ export const CERTIFICATE_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
 }
 
-const STRIPE = SERVICES.map((s) => SERVICE_INFO[s].colour)
 
 function page(title: string, body: string): string {
   return `<!doctype html>
@@ -74,7 +82,8 @@ function page(title: string, body: string): string {
 }
 
 export function renderCertificate(row: CertificateRow, appUrl: string): string {
-  const info = LEVELS[row.level]
+  const nation: Nation = isNation(row.nation) ? row.nation : 'au'
+  const info = levelInfo(row.level, nation)
   const date = new Intl.DateTimeFormat('en-AU', { dateStyle: 'long', timeZone: 'Australia/Sydney' }).format(new Date(row.issued_at))
   const host = (() => {
     try {
@@ -84,7 +93,7 @@ export function renderCertificate(row: CertificateRow, appUrl: string): string {
     }
   })()
   const number = row.token.slice(0, 8).toUpperCase()
-  const stripe = STRIPE.map((c) => `<span style="background:${c}"></span>`).join('')
+  const stripe = servicesOf(nation).map((s) => SERVICE_INFO[s].colour).map((c) => `<span style="background:${c}"></span>`).join('')
   return page(
     `${row.name}: ${info.title}`,
     `<article class="cert">
@@ -101,7 +110,7 @@ export function renderCertificate(row: CertificateRow, appUrl: string): string {
     <span>Check it at ${esc(host)}/certificate/${esc(row.token)}</span>
     <span>Issued by Amhazing Pty Ltd</span>
   </div>
-  <p class="note">${esc(info.summary)} The pass mark is ${info.pass} of ${info.questions}, with ${info.seconds} seconds a question, timed by the server. Insignia is an independent training aid. This certificate records a test score; it is not a qualification of the Department of Defence or the Australian Defence Force, which have not produced or endorsed it.</p>
+  <p class="note">${esc(info.summary)} The pass mark is ${info.pass} of ${info.questions}, with ${info.seconds} seconds a question, timed by the server. Insignia is an independent training aid. This certificate records a test score; it is not a qualification of ${AUTHORITIES[nation]}, which have not produced or endorsed it.</p>
 </article>
 <div class="actions"><button type="button" onclick="window.print()">Print</button><a href="/">Play Insignia</a></div>`,
   )
