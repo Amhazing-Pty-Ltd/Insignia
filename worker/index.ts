@@ -24,7 +24,7 @@ import { replay } from '../src/game/replay'
 import { gameEngine } from '../src/game/engine'
 import { pickWinnableDeal } from '../engine/solver'
 import { STANDARD_RULES } from '../engine/types'
-import { LEVELS, explain, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
+import { LEVELS, explain, isLevel, makeTest, viewOf, type Level, type QuestionKey } from '../src/quiz/quiz'
 import { accountsReady, createAuth, googleReady } from './auth'
 import { CERTIFICATE_HEADERS, renderCertificate, renderNotFound, type CertificateRow } from './certificate'
 import type { Env } from './env'
@@ -357,8 +357,8 @@ async function loadTest(c: Ctx): Promise<TestRow | null> {
 app.post('/api/tests', async (c) => {
   const user = c.get('user')
   const b = await body(c)
-  const level = b.level as Level
-  if (!(level in LEVELS)) return c.json({ error: 'Choose a test level.' }, 400)
+  const level = b.level
+  if (!isLevel(level)) return c.json({ error: 'Choose a test level.' }, 400)
   const db = c.env.DB!
   const t = Date.now()
   const recent = (await db.prepare('SELECT COUNT(*) AS n FROM rank_test WHERE user_id = ? AND started_at > ?').bind(user.id, t - DAY).first<{ n: number }>())!.n

@@ -16,7 +16,7 @@ import type { Action, GameState, Source, Target } from './types'
 type Engine = ReturnType<typeof createEngine>
 
 export interface SolveResult {
-  /** won: a winning line was found; lost: every line was tried and none wins; unknown: the budget ran out first. */
+  /** won: a winning line was found; lost: every line the search generates was tried and none wins (not a proof: it skips foundation-to-column moves and forces safe home moves); unknown: the budget ran out first. */
   outcome: 'won' | 'lost' | 'unknown'
   /** The winning line from the position given, when won. */
   path: Action[]

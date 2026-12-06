@@ -13,15 +13,25 @@ type Body = WithoutId<SolverRequest>
 
 let worker: Worker | null | undefined
 let nextId = 1
-const waiting = new Map<number, (result: unknown) => void>()
+const waiting = new Map<number, { body: Body; resolve: (result: unknown) => void }>()
 
 function getWorker(): Worker | null {
   if (worker !== undefined) return worker
   try {
     worker = new Worker(new URL('./solver.worker.ts', import.meta.url), { type: 'module' })
     worker.onmessage = (e: MessageEvent<{ id: number; result: unknown }>) => {
-      waiting.get(e.data.id)?.(e.data.result)
+      waiting.get(e.data.id)?.resolve(e.data.result)
       waiting.delete(e.data.id)
+    }
+    // A worker that fails to load or throws would leave the game on "Dealing…"
+    // for good: answer everything waiting here instead, and stop using it.
+    worker.onerror = () => {
+      worker?.terminate()
+      worker = null
+      for (const [id, w] of waiting) {
+        waiting.delete(id)
+        w.resolve(inline(w.body))
+      }
     }
   } catch {
     worker = null
@@ -39,7 +49,7 @@ function ask<T>(b: Body): Promise<T> {
   if (!w) return Promise.resolve(inline(b) as T)
   const id = nextId++
   return new Promise<T>((resolve) => {
-    waiting.set(id, (r) => resolve(r as T))
+    waiting.set(id, { body: b, resolve: (r) => resolve(r as T) })
     w.postMessage({ ...b, id })
   })
 }

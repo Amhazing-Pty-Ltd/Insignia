@@ -6,7 +6,7 @@
 // so the answer is not sitting in the page.
 //
 // Two levels:
-//   deck  — the 15 rows of the deck, Ace to King. Each question shows a rank
+//   deck  — the 18 rows of the deck, Ace to King. Each question shows a rank
 //           (badge, name and service) and asks for its equivalent in another
 //           service: the rank on the same card row (Lance Corporal, E-4, is the
 //           Army's 2 beside Able Seaman and Leading Aircraftman, E-3).
@@ -48,6 +48,11 @@ export const LEVELS: Record<Level, LevelInfo> = {
     pass: 18,
     seconds: 30,
   },
+}
+
+/** True only for a test level itself: `in` would also accept `toString` and the like. */
+export function isLevel(x: unknown): x is Level {
+  return typeof x === 'string' && Object.hasOwn(LEVELS, x)
 }
 
 export const NONE = 'none'

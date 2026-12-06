@@ -417,7 +417,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
         if (first) return present(first)
       }
       if (r.outcome === 'lost') {
-        return present({ kind: 'none', why: 'No winning line can be found from here. Undo a few moves, or deal again.' })
+        return present({ kind: 'none', why: 'The solver could not find a winning line from here. Undo a few moves, or deal again.' })
       }
       // The search ran out of time: fall back to the plain hint.
       present(findHint(asked))

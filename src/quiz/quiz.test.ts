@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { DECK_CODES, DECK_ROWS, deckValue } from '../data/deck'
 import { RANKS } from '../data/ranks'
-import { LEVELS, NONE, explain, makeTest, rankById, viewOf, type Level } from './quiz'
+import { LEVELS, NONE, explain, isLevel, makeTest, rankById, viewOf, type Level } from './quiz'
 
 const SEEDS = Array.from({ length: 200 }, (_, i) => i * 7919 + 1)
 const badge = (id: string) => {
@@ -86,5 +86,13 @@ describe('rank test generator', () => {
 
   it('explains every answer in words', () => {
     for (const seed of SEEDS.slice(0, 20)) for (const k of makeTest('all', seed)) expect(explain(k)).toMatch(/[EO]-\d/)
+  })
+})
+
+describe('isLevel', () => {
+  it('accepts the test levels and nothing inherited', () => {
+    expect(isLevel('deck')).toBe(true)
+    expect(isLevel('all')).toBe(true)
+    for (const x of ['toString', '__proto__', 'constructor', 'hasOwnProperty', '', 3, null]) expect(isLevel(x)).toBe(false)
   })
 })
