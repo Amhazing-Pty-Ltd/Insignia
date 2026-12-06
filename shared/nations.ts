@@ -41,6 +41,8 @@ export interface ModuleConfig {
   suits: SuitConfig[]
   codeOrder: string[]
   rows: Record<string, string>[]
+  /** What the app says about the nation: language and time zone (certificates), who has not endorsed it, How to play's opening. */
+  about: { lang: string; zone: string; authority: string; authorityFull: string; intro: string }
   words: { pile: string; suit: string; suits: string; unit: string; top: string; topReason: string; bottom: string; promote: string }
 }
 

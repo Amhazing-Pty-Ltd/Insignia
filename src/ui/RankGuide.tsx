@@ -3,6 +3,7 @@
 // per code, with every rank a service has at that code.
 // Deck ranks carry their card value.
 
+import { MODULES } from '../../shared/nations'
 import { SegmentedControl, Text } from '@mantine/core'
 import { useState, type CSSProperties, type ReactElement } from 'react'
 import { cardsAtValue, deckValue, nationDeck } from '../data/deck'
@@ -147,7 +148,7 @@ export function RankGuide(): ReactElement {
       {which === 'cards' ? <CardSheet /> : <RankTable rows={which === 'all' ? allRows() : deckRows()} />}
       <Text size="xs" c="dimmed" mt="md">
         Insignia are simplified drawings for learning{currentNation() === 'au' ? ', with the Tudor Crown introduced from August 2025' : ''}. Some ranks have more than one
-        form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by {currentNation() === 'uk' ? 'the Ministry of Defence' : 'the Department of Defence'}.
+        form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by {MODULES[currentNation()].about.authority}.
       </Text>
     </div>
   )

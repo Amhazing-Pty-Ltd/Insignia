@@ -6,6 +6,7 @@
   "deckVersion": 3,
   "licence": {"code": "GPL-3.0", "research": "CC BY-SA 4.0"},
   "author": "Amhazing Pty Ltd",
+  "about": {"lang": "en-AU", "zone": "Australia/Sydney", "authority": "the Department of Defence", "authorityFull": "the Department of Defence or the Australian Defence Force", "intro": "Insignia is patience (solitaire) played with Australian Defence Force rank boards. There are three suits, one for each service: Navy, Army and Air Force. Each suit runs from Ace to King, most junior rank in the deck to four-star."},
   "suits": [
     {"id": "navy", "name": "Royal Australian Navy", "short": "Navy", "colour": "#1b2f6b"},
     {"id": "army", "name": "Australian Army", "short": "Army", "colour": "#b3262e"},
