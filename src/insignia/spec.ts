@@ -38,7 +38,8 @@ export type InsigniaSpec =
    */
   | { kind: 'navy-lace'; stripes: Lace[]; acting?: boolean }
   /** Navy flag officers' gold shoulder boards. */
-  | { kind: 'navy-board'; emblem: 'anchor' | 'sword-baton'; stars: number }
+  /** starPoints: 8 (Australia's, the default) or 5 (New Zealand's, two of them side by side). */
+  | { kind: 'navy-board'; emblem: 'anchor' | 'sword-baton'; stars: number; starPoints?: 5 | 8 }
   /** Navy Midshipman: white patch with a button. */
   | { kind: 'navy-midshipman' }
   /** RAAF officers: black lace with a light-blue centre line. */
@@ -64,6 +65,9 @@ export type InsigniaSpec =
   | { kind: 'scalloped-board'; stars: number }
   /** FACh Cabo: a small tab, a star between short bars on each side. */
   | { kind: 'star-bars'; bars: number }
+  // New Zealand (modules/nz/research.md, "Insignia parts").
+  /** The New Zealand Coat of Arms (Army Warrant Officer Class One). Drawn in low detail (NzArms). */
+  | { kind: 'nz-arms' }
 
 /** A Chilean chevron's depth: narrow or broad. */
 export type ChevronWidth = 'n' | 'b'

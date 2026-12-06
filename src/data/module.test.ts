@@ -9,7 +9,7 @@ import AU from '../../modules/au/module.json'
 import AU_RANKS from '../../modules/au/ranks.json'
 import { MODULES, NATIONS } from '../../shared/nations'
 import type { InsigniaSpec } from '../insignia/spec'
-import { DECK_ROWS, nationDeck } from './deck'
+import { DECK_ROWS, nationDeck, rankExamples } from './deck'
 import { ranksOf } from './ranks'
 
 /** Every insignia kind the renderer draws. A missing key here fails to compile. */
@@ -38,6 +38,7 @@ const KINDS: Record<InsigniaSpec['kind'], true> = {
   'plaited-board': true,
   'scalloped-board': true,
   'star-bars': true,
+  'nz-arms': true,
 }
 
 for (const n of NATIONS) {
@@ -170,6 +171,57 @@ describe('modules/cl rulings (Harry, 20261206: "Go with your recommendations")',
   })
   it('every abbreviation is short enough for the index band', () => {
     for (const r of ranksOf('cl')) expect(r.abbr.length, r.id).toBeLessThanOrEqual(4)
+  })
+})
+
+describe('modules/nz rulings (Harry, 20261206: "Agree with your recommendations and proceed")', () => {
+  const nz = nationDeck('nz')
+  const at = (value: number) => nz.rows[value - 1]
+  const abbrs = (value: number) => [at(value).rnzn.abbr, at(value).nza.abbr, at(value).rnzaf.abbr]
+  it('three suits of fifteen: 45 cards, faces A, 2 to 12, J, Q, K', () => {
+    expect(nz.services).toEqual(['rnzn', 'nza', 'rnzaf'])
+    expect(nz.topValue).toBe(15)
+    expect(nz.cards).toHaveLength(45)
+    expect(nz.faces).toEqual(['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', 'J', 'Q', 'K'])
+  })
+  it('the Aces are ORT, PTE and AC; card 2 puts Lance Corporal (OR-3) beside ABR and LAC (OR-2), with a note', () => {
+    expect(abbrs(1)).toEqual(['ORT', 'PTE', 'AC'])
+    expect(abbrs(2)).toEqual(['ABR', 'LCPL', 'LAC'])
+    expect(at(2).nza.code).toBe('OR-3')
+    expect(at(2).nza.note).toMatch(/rank poster/)
+  })
+  it('OR-8 is left out: Warrant Officer Class Two is in the guide, not the deck', () => {
+    expect(nz.codes).not.toContain('OR-8')
+    expect(ranksOf('nz').find((r) => r.id === 'nza-wo2')!.note).toMatch(/Not in the deck/)
+  })
+  it('OF-1 is two rows: Ensign, Second Lieutenant and Pilot Officer, then Sub Lieutenant, Lieutenant and Flying Officer', () => {
+    expect(abbrs(7)).toEqual(['ENS', '2LT', 'PLTOFF'])
+    expect(abbrs(8)).toEqual(['SLT', 'LT', 'FGOFF'])
+  })
+  it('the traps: a Navy Lieutenant is an Army Captain (9); a Navy Captain is a Colonel and a Group Captain (12)', () => {
+    expect(abbrs(9)).toEqual(['LT', 'CAPT', 'FLTLT'])
+    expect(abbrs(12)).toEqual(['CAPT', 'COL', 'GPCAPT'])
+  })
+  it('the Kings are three-star, and the words say so', () => {
+    expect(abbrs(15)).toEqual(['VADM', 'LTGEN', 'AM'])
+    expect(nz.codes[nz.codes.length - 1]).toBe('OF-8')
+    expect(MODULES.nz.words.top).toBe('three-star officer')
+    expect(rankExamples('nz')).toMatchObject({ topShort: 'three-star', kings: ['Vice Admiral', 'Lieutenant General', 'Air Marshal'] })
+    expect(rankExamples('au').topShort).toBe('four-star')
+  })
+  it('no cadet or Midshipman row, and none in the guide (their badges are unconfirmed)', () => {
+    expect(ranksOf('nz').some((r) => /cadet|midshipman/i.test(r.name))).toBe(false)
+  })
+  it('the St Edward\'s Crown on every New Zealand board; the Navy flag boards wear five-pointed stars and the sword and baton', () => {
+    expect(MODULES.nz.crown).toBe('st-edward')
+    for (const v of [13, 14, 15]) expect(at(v).rnzn.insignia).toMatchObject({ kind: 'navy-board', emblem: 'sword-baton', stars: v - 12, starPoints: 5 })
+  })
+  it('the Army\'s Warrant Officer Class One wears New Zealand\'s Arms; the Navy and Air Force warrant officers the Royal Arms', () => {
+    expect([at(6).rnzn.insignia.kind, at(6).nza.insignia.kind, at(6).rnzaf.insignia.kind]).toEqual(['royal-arms', 'nz-arms', 'royal-arms'])
+  })
+  it('the June 2026 Air Force names, with the old ones in the notes', () => {
+    expect([at(1).rnzaf.name, at(2).rnzaf.name]).toEqual(['Aviator Classification', 'Leading Aviator Classification'])
+    expect(at(2).rnzaf.note).toMatch(/Leading Aircraftman/)
   })
 })
 

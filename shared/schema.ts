@@ -93,13 +93,19 @@ export interface LevelDef {
  * 88%, 38%, 19%, 7% and 7%; Elite is Veteran with the labels gone, so the
  * difference is the reading, which the bot cannot measure.
  */
+/** Stands for the nation's top card in a level's help (`levelHelp`): "four-star officer", or New Zealand's "three-star officer". */
+const TOP = '{top}'
+
 export const LEVELS: LevelDef[] = [
   { value: 1, name: 'Recruit', columns: 5, labelMode: 'full', rules: { draw: 1, redeals: null, emptyColumn: 'any' }, help: 'Every card labelled, legal moves light up, and any card may fill an empty column. Practice: not ranked.' },
-  { value: 2, name: 'Trained', columns: 5, labelMode: 'full', rules: STANDARD_HOUSE_RULES, help: 'Every card labelled and legal moves light up. Only a four-star officer fills an empty column.' },
+  { value: 2, name: 'Trained', columns: 5, labelMode: 'full', rules: STANDARD_HOUSE_RULES, help: `Every card labelled and legal moves light up. Only a ${TOP} fills an empty column.` },
   { value: 3, name: 'Standard', columns: 6, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and one more column.' },
   { value: 4, name: 'Veteran', columns: 7, labelMode: 'abbr', rules: STANDARD_HOUSE_RULES, help: 'Abbreviations only, and another column: more of the deck face down.' },
   { value: 5, name: 'Elite', columns: 7, labelMode: 'insignia', rules: STANDARD_HOUSE_RULES, help: 'Veteran’s columns and the badge alone. Read every rank from its insignia, and tap where each card goes.' },
 ]
+
+/** A level's help in a nation's words. */
+export const levelHelp = (l: LevelDef, nation: Nation): string => l.help.replaceAll(TOP, MODULES[nation].words.top)
 
 /** Everything a deal is made from. Remembered, so the next new game starts where the last one did. */
 export interface GameSetup {

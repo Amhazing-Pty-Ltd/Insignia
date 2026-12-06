@@ -6,7 +6,7 @@
 import { MODULES } from '../../shared/nations'
 import { SegmentedControl, Text } from '@mantine/core'
 import { useState, type CSSProperties, type ReactElement } from 'react'
-import { cardsAtValue, deckValue, nationDeck } from '../data/deck'
+import { cardsAtValue, deckValue, nationDeck, rankExamples } from '../data/deck'
 import { codeLabel, codeOrderOf, ranksOf, SERVICE_INFO, type Rank } from '../data/ranks'
 import { currentNation } from '../lib/nation'
 import type { Service } from '../insignia/spec'
@@ -136,7 +136,7 @@ export function RankGuide(): ReactElement {
     <div className="guide" style={{ '--guide-cols': deckNow().services.length } as CSSProperties}>
       <Text size="sm" mb="sm">
         Ranks on the same row are equivalent across the services. Each row is one card value, Ace (most junior in the deck) to
-        King (four-star).
+        King ({rankExamples(currentNation()).topShort}).
       </Text>
       <SegmentedControl
         mb="md"

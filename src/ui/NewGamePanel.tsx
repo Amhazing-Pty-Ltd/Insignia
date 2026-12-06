@@ -11,6 +11,7 @@ import {
   defaultSetup,
   extraColumns,
   isRankable,
+  levelHelp,
   levelName,
   levelLabelOf,
   playName,
@@ -28,6 +29,7 @@ import {
   type Play,
 } from '../../shared/schema'
 import { currentNation, goToNation } from '../lib/nation'
+import { rankExamples } from '../data/deck'
 
 const PASSES: { value: string; label: string; redeals: number | null }[] = [
   { value: 'unlimited', label: 'Unlimited', redeals: null },
@@ -91,7 +93,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
           data={NATIONS.map((n) => ({ value: n.value, label: `${flag(n.flag)} ${n.label}` }))}
         />
         <Text size="sm" c="dimmed" mt={6}>
-          Each country is its own deck, at its own address. New Zealand, Canada and the United States are on the way.
+          Each country is its own deck, at its own address. Canada and the United States are on the way.
         </Text>
       </div>
 
@@ -126,7 +128,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
                       {l.value}. {l.name} <Text span size="sm" c="dimmed" fw={500}>· {cols} columns</Text>
                     </Text>
                     <Text size="sm" c="dimmed">
-                      {l.help}
+                      {levelHelp(l, nation)}
                     </Text>
                   </div>
                 </Group>
@@ -206,7 +208,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
               value={setup.rules.emptyColumn}
               onChange={(v) => rule({ emptyColumn: v === 'any' ? 'any' : 'top' })}
               data={[
-                { value: 'top', label: 'A four-star only' },
+                { value: 'top', label: `A ${rankExamples(nation).topShort} only` },
                 { value: 'any', label: 'Any card' },
               ]}
             />

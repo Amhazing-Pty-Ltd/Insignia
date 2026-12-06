@@ -2,7 +2,8 @@
 // part uses plain fill/stroke attributes, no <style>, no ids, so many boards can
 // share one page without clashing.
 
-import type { ReactElement } from 'react'
+import { createContext, useContext, type ReactElement } from 'react'
+import type { CrownStyle } from '../../shared/nations'
 
 export const GOLD = '#e6bd3a'
 export const GOLD_DARK = '#9a7414'
@@ -37,27 +38,79 @@ export function NavalStar({ cx, cy, r }: { cx: number; cy: number; r: number }):
   return <polygon points={pts.join(' ')} fill={SILVER} stroke={SILVER_DARK} strokeWidth={r * 0.08} strokeLinejoin="round" />
 }
 
-/** Tudor Crown (the King's Crown, in use across Defence from 2025). Drawn in a 100 × 96 box. */
-export function Crown({ cx, cy, w, mono }: { cx: number; cy: number; w: number; mono?: string }): ReactElement {
+/**
+ * Which crown a board's crowns are drawn as. Board (Insignia.tsx) provides the
+ * nation's (module.json `crown`), so every crown on a New Zealand board, the
+ * Royal Arms' included, switches together.
+ */
+export const CrownStyleContext = createContext<CrownStyle>('tudor')
+
+/** A point on a quadratic Bézier curve. */
+function quad(p0: [number, number], c: [number, number], p1: [number, number], t: number): [number, number] {
+  const u = 1 - t
+  return [u * u * p0[0] + 2 * u * t * c[0] + t * t * p1[0], u * u * p0[1] + 2 * u * t * c[1] + t * t * p1[1]]
+}
+
+/** The St Edward's Crown's arches, left to right: they dip in the middle, where the orb sits. */
+const ST_EDWARD_ARCHES: [[number, number], [number, number], [number, number]][] = [
+  [[12, 68], [12, 28], [31, 27]],
+  [[31, 27], [46, 27], [50, 44]],
+  [[50, 44], [54, 27], [69, 27]],
+  [[69, 27], [88, 28], [88, 68]],
+]
+
+/**
+ * A crown, drawn in a 100 × 96 box: the Tudor Crown (the King's Crown, in use
+ * across Australia's and the UK's services from 2025), or the St Edward's
+ * Crown New Zealand's insignia keep (modules/nz/research.md, "Crown"). Both
+ * share the band, jewels and cap; the St Edward's arches dip in the middle to
+ * the orb, where the Tudor's rise to a point. `style` overrides the board's.
+ */
+export function Crown({ cx, cy, w, mono, style }: { cx: number; cy: number; w: number; mono?: string; style?: CrownStyle }): ReactElement {
+  const fromBoard = useContext(CrownStyleContext)
+  const edward = (style ?? fromBoard) === 'st-edward'
   const s = w / 100
   const metal = mono ?? GOLD
   const dark = mono ? 'none' : GOLD_DARK
   const cap = mono ? 'none' : RED
   const pearl = mono ?? '#ffffff'
   const pearls: ReactElement[] = []
-  for (let i = 0; i <= 8; i++) {
-    const t = (Math.PI * i) / 8
-    pearls.push(<circle key={i} cx={50 - 38 * Math.cos(t)} cy={66 - 42 * Math.sin(t)} r={3.2} fill={pearl} />)
+  if (edward) {
+    ST_EDWARD_ARCHES.forEach(([p0, c, p1], k) => {
+      for (const t of k % 2 === 0 ? [0.2, 0.55, 0.9] : [0.35, 0.75]) {
+        const [x, y] = quad(p0, c, p1, t)
+        pearls.push(<circle key={`${k}-${t}`} cx={x.toFixed(2)} cy={y.toFixed(2)} r={3.2} fill={pearl} />)
+      }
+    })
+  } else {
+    for (let i = 0; i <= 8; i++) {
+      const t = (Math.PI * i) / 8
+      pearls.push(<circle key={i} cx={50 - 38 * Math.cos(t)} cy={66 - 42 * Math.sin(t)} r={3.2} fill={pearl} />)
+    }
   }
   return (
     <g transform={`translate(${cx - 50 * s} ${cy - 48 * s}) scale(${s})`}>
-      <path d="M14,68 Q14,28 50,26 Q86,28 86,68 Z" fill={cap} />
-      <path d="M12,68 Q12,24 50,24 Q88,24 88,68" fill="none" stroke={metal} strokeWidth={7} />
-      <path d="M50,24 V68" stroke={metal} strokeWidth={6} />
-      {pearls}
-      <circle cx={50} cy={15} r={7} fill={metal} stroke={dark} strokeWidth={1.5} />
-      <rect x={48} y={0} width={4} height={10} fill={metal} />
-      <rect x={44.5} y={3} width={11} height={4} fill={metal} />
+      {edward ? (
+        <>
+          <path d="M14,68 Q14,30 31,29 Q46,29 50,46 Q54,29 69,29 Q86,30 86,68 Z" fill={cap} />
+          <path d="M12,68 Q12,28 31,27 Q46,27 50,44 Q54,27 69,27 Q88,28 88,68" fill="none" stroke={metal} strokeWidth={7} strokeLinejoin="round" />
+          <path d="M50,44 V68" stroke={metal} strokeWidth={6} />
+          {pearls}
+          <circle cx={50} cy={36} r={7} fill={metal} stroke={dark} strokeWidth={1.5} />
+          <rect x={48} y={18} width={4} height={12} fill={metal} />
+          <rect x={44.5} y={20} width={11} height={4} fill={metal} />
+        </>
+      ) : (
+        <>
+          <path d="M14,68 Q14,28 50,26 Q86,28 86,68 Z" fill={cap} />
+          <path d="M12,68 Q12,24 50,24 Q88,24 88,68" fill="none" stroke={metal} strokeWidth={7} />
+          <path d="M50,24 V68" stroke={metal} strokeWidth={6} />
+          {pearls}
+          <circle cx={50} cy={15} r={7} fill={metal} stroke={dark} strokeWidth={1.5} />
+          <rect x={48} y={0} width={4} height={10} fill={metal} />
+          <rect x={44.5} y={3} width={11} height={4} fill={metal} />
+        </>
+      )}
       <rect x={8} y={66} width={84} height={16} rx={2} fill={metal} stroke={dark} strokeWidth={1.5} />
       {!mono && (
         <g>
@@ -274,6 +327,43 @@ export function Star5({ cx, cy, r, fill, stroke, facets }: { cx: number; cy: num
           fill="none"
         />
       )}
+    </g>
+  )
+}
+
+/**
+ * The New Zealand Coat of Arms, the Army Warrant Officer Class One's badge, in
+ * low detail (modules/nz/research.md, "Insignia parts"): a small St Edward's
+ * Crown, the shield quartered with a pale and no charges, Zealandia with her
+ * flag and the Māori warrior with his taiaha as plain silhouettes, and a plain
+ * scroll with no lettering and no fern. A national emblem: our own simplified
+ * drawing, not the official artwork. Drawn in a 100 × 92 box.
+ */
+export function NzArms({ cx, cy, w, colour, mono }: { cx: number; cy: number; w: number; colour: string; mono: boolean }): ReactElement {
+  const s = w / 100
+  const zealandia = mono ? colour : '#f4f1ea'
+  const warrior = mono ? colour : '#9a6a3a'
+  const staff = mono ? colour : GOLD_DARK
+  const scroll = mono ? colour : GOLD
+  return (
+    <g transform={`translate(${cx - 50 * s} ${cy - 46 * s}) scale(${s})`}>
+      <Crown cx={50} cy={12} w={26} mono={mono ? colour : undefined} style="st-edward" />
+      {/* Zealandia: a standing figure holding the flagstaff */}
+      <line x1={14} y1={80} x2={14} y2={12} stroke={staff} strokeWidth={1.8} />
+      <rect x={14} y={12} width={10} height={8} fill={mono ? colour : '#1f3f8f'} />
+      <circle cx={25} cy={22} r={4} fill={zealandia} />
+      <path d="M21,28 H29 L33,80 H15 Z" fill={zealandia} />
+      {/* the Māori warrior, holding a taiaha */}
+      <line x1={86} y1={80} x2={86} y2={12} stroke={staff} strokeWidth={1.8} />
+      <circle cx={75} cy={22} r={4} fill={warrior} />
+      <rect x={70} y={28} width={10} height={22} fill={warrior} />
+      <path d="M70,46 H80 L82,66 H68 Z" fill={warrior} />
+      <path d="M71,66 H74 V80 H71 Z M76,66 H79 V80 H76 Z" fill={warrior} />
+      {/* shield: quarters with a pale, no charges */}
+      <path d="M34,26 H66 V56 Q66,72 50,79 Q34,72 34,56 Z" fill={mono ? 'none' : '#ffffff'} stroke={colour} strokeWidth={3} />
+      <path d="M46,26 V77 M54,26 V77 M34,50 H66" stroke={colour} strokeWidth={1.8} fill="none" />
+      {/* the scroll, ends notched */}
+      <path d="M22,82 H78 L75,85.5 L78,89 H22 L25,85.5 Z" fill={scroll} stroke={mono ? 'none' : GOLD_DARK} strokeWidth={1} />
     </g>
   )
 }

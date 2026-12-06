@@ -35,7 +35,7 @@ export function SettingsPanel(): ReactElement {
         />
         <Text size="sm" c="dimmed" mt={6}>
           Each nation's ranks are their own deck at their own address (this page is /{currentNation()}). Your choice here is the deck the
-          plain address opens. New Zealand, Canada and the United States are coming.
+          plain address opens. Canada and the United States are coming.
         </Text>
       </div>
       <div>

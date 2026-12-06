@@ -13,7 +13,7 @@
 // still shows the badge either way.
 
 import type { ReactElement } from 'react'
-import { NATIONS, suitConfig, type BoardStyle } from '../../shared/nations'
+import { NATIONS, crownOf, suitConfig, type BoardStyle } from '../../shared/nations'
 import type { ChevronFill, ChevronWidth, InsigniaSpec, Lace, Service } from './spec'
 import {
   Anchor,
@@ -26,11 +26,13 @@ import {
   CL_RED,
   CoatOfArms,
   Crown,
+  CrownStyleContext,
   FACH_SILVER,
   GOLD,
   GOLD_DARK,
   Knot,
   NavalStar,
+  NzArms,
   Pip,
   Propeller,
   RED,
@@ -172,9 +174,10 @@ function lace(stripes: Lace[], service: 'navy' | 'air'): ReactElement[] {
     bottom = top - gap
   })
   if (service === 'navy') {
-    // The executive curl sits on the top stripe.
+    // The executive curl sits on the top stripe, in the same lace: thin when the top stripe is (New Zealand's Ensign).
     const topY = bottom + gap
-    out.push(<circle key="curl" cx={50} cy={topY - 8} r={9} fill="none" stroke={BOARD.navy.accent} strokeWidth={4.5} />)
+    const thin = stripes[stripes.length - 1] === 't'
+    out.push(<circle key="curl" cx={50} cy={topY - (thin ? 7 : 8)} r={thin ? 8 : 9} fill="none" stroke={BOARD.navy.accent} strokeWidth={thin ? 2.5 : 4.5} />)
   }
   return out
 }
@@ -188,6 +191,12 @@ function navyBoard(spec: Extract<InsigniaSpec, { kind: 'navy-board' }>): ReactEl
     2: [[50, 172], [50, 206]],
     3: [[50, 168], [33, 202], [67, 202]],
     4: [[50, 162], [31, 186], [69, 186], [50, 210]],
+  }
+  if (spec.starPoints === 5) {
+    // New Zealand's five-pointed silver stars; the Rear Admiral's two sit side by side (S1).
+    const five: Record<number, [number, number][]> = { ...layouts, 2: [[31, 196], [69, 196]] }
+    five[spec.stars].forEach(([x, y], i) => out.push(<Star5 key={`s${i}`} cx={x} cy={y} r={spec.stars >= 2 ? 16 : 18} fill={SILVER} stroke={SILVER_DARK} facets={SILVER_DARK} />))
+    return out
   }
   layouts[spec.stars].forEach(([x, y], i) => out.push(<NavalStar key={`s${i}`} cx={x} cy={y} r={spec.stars >= 3 ? 14 : 15} />))
   return out
@@ -453,6 +462,8 @@ function insignia(service: Service, spec: InsigniaSpec, p: Palette): ReactElemen
         <Star5 key="star" cx={50} cy={146} r={13} fill={FACH_SILVER} stroke="#0b0c12" facets="#3a4058" />,
       ]
     }
+    case 'nz-arms':
+      return [<NzArms key="a" cx={50} cy={150} w={88} colour={p.accent} mono={styleOf(service) !== 'army'} />]
     case 'raaf-cadet':
       return [
         <path key="t" d="M24,206 V72 L50,46 L76,72 V206 Z" fill="#dfe3e8" />,
@@ -485,12 +496,13 @@ export interface BoardProps {
 
 export function Board({ service, spec, variant, className, title }: BoardProps): ReactElement {
   const p = palette(service, spec)
+  // Every crown on the board is the nation's (New Zealand's are St Edward's).
   const body = (
-    <>
+    <CrownStyleContext.Provider value={crownOf(suitConfig(service).nation)}>
       <Outline service={service} spec={spec} p={p} />
       {insignia(service, spec, p)}
       {variant === 'full' && <NationName p={p} text={boardText(service)} />}
-    </>
+    </CrownStyleContext.Provider>
   )
   const a11y = title ? { role: 'img', 'aria-label': title } : { 'aria-hidden': true }
   if (variant === 'full') {

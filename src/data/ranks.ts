@@ -2,6 +2,7 @@ import AU from '../../modules/au/module.json'
 import AU_RANKS from '../../modules/au/ranks.json'
 import UK_RANKS from '../../modules/uk/ranks.json'
 import CL_RANKS from '../../modules/cl/ranks.json'
+import NZ_RANKS from '../../modules/nz/ranks.json'
 import { MODULES, NATIONS, type Nation } from '../../shared/nations'
 import type { InsigniaSpec, Service } from '../insignia/spec'
 
@@ -39,7 +40,7 @@ export type AuRankCode =
   | 'E-2' | 'E-3' | 'E-4' | 'E-5' | 'E-6' | 'E-7' | 'E-8' | 'E-9' | 'E-10'
   | 'O-0' | 'O-1' | 'O-2' | 'O-3' | 'O-4' | 'O-5' | 'O-6' | 'O-7' | 'O-8' | 'O-9' | 'O-10'
 
-/** NATO STANAG 2116 codes (the United Kingdom and later nations; for Chile, not in NATO, Wikipedia's placements). */
+/** NATO STANAG 2116 codes (the United Kingdom and later nations; for Chile and New Zealand, not in NATO, Wikipedia's placements). */
 export type NatoRankCode =
   | 'OR-1' | 'OR-2' | 'OR-3' | 'OR-4' | 'OR-5' | 'OR-6' | 'OR-7' | 'OR-8' | 'OR-9'
   | 'OF(D)' | 'OF-1' | 'OF-2' | 'OF-3' | 'OF-4' | 'OF-5' | 'OF-6' | 'OF-7' | 'OF-8' | 'OF-9' | 'OF-10'
@@ -65,6 +66,7 @@ const BY_NATION: Record<Nation, Rank[]> = {
   au: AU_RANKS as unknown as Rank[],
   uk: UK_RANKS as unknown as Rank[],
   cl: CL_RANKS as unknown as Rank[],
+  nz: NZ_RANKS as unknown as Rank[],
 }
 
 /** Australia's ranks, the deck's and the rest. JSON widens its literals, so the shape is checked by module.test.ts. */

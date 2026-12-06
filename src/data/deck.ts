@@ -254,7 +254,7 @@ const named = (s: Service, rank: Rank, withArticle: boolean): string => {
  * building rule (a captain-level rank on the next rank up from another service),
  * so no nation's How to play talks about another nation's ranks.
  */
-export function rankExamples(n: Nation): { kings: string[]; build: string } {
+export function rankExamples(n: Nation): { kings: string[]; build: string; topShort: string } {
   const { services, rows } = nationDeck(n)
   const top = rows[rows.length - 1]
   const [first, ...others] = services
@@ -264,6 +264,8 @@ export function rankExamples(n: Nation): { kings: string[]; build: string } {
   const fits = others.map((s) => named(s, up[s], true))
   return {
     kings: [...new Set(services.map((s) => top[s].name))],
+    /** The module's `top` without "officer": "four-star", New Zealand's "three-star". */
+    topShort: MODULES[n].words.top.replace(/ officer$/, ''),
     build: `${named(first, rows[i][first], true).replace(/^a/, 'A')} can sit on ${joinWords(fits, 'or')}, but not on ${named(first, up[first], true)}.`,
   }
 }

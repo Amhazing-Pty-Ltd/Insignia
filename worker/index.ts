@@ -42,7 +42,7 @@ const LABEL_MODES: LabelMode[] = ['full', 'abbr', 'insignia']
 const BOARD_SORTS: BoardSort[] = ['time', 'moves', 'mistakes']
 const BOARD_SIZE = 50
 /** The deck each nation deals now. A ranked win counts only on its own deck's boards. */
-const DECKS: Record<Nation, number> = { au: nationDeck('au').version, uk: nationDeck('uk').version, cl: nationDeck('cl').version }
+const DECKS: Record<Nation, number> = { au: nationDeck('au').version, uk: nationDeck('uk').version, cl: nationDeck('cl').version, nz: nationDeck('nz').version }
 /** Each nation's pool of proved ranked deals (worker/pool.ts). */
 const POOLS: Partial<Record<Nation, DealPool>> = { au: DEAL_POOL as unknown as DealPool, uk: DEAL_POOL_UK as unknown as DealPool, cl: DEAL_POOL_CL as unknown as DealPool }
 /** The only rules a ranked game is played under (engine STANDARD_RULES). */

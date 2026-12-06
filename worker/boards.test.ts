@@ -43,4 +43,12 @@ describe('boards by level', () => {
     expect(boardLevel('ech', 8, 'insignia', 'cl')).toBe(5)
     expect(BOARD_LEVEL_SQL).not.toMatch(/'cl'/)
   })
+
+  it('New Zealand has three services, so it deals like Australia (research.md ruling 11)', () => {
+    expect(rankedColumns('tri', 'nz')).toEqual([5, 6, 7])
+    expect(rankedColumns('rnzaf', 'nz')).toEqual([6, 7, 8])
+    expect(boardLevel('tri', 7, 'insignia', 'nz')).toBe(5)
+    expect(boardLevel('nza', 8, 'insignia', 'nz')).toBe(5)
+    expect(BOARD_LEVEL_SQL).not.toMatch(/'nz'/)
+  })
 })

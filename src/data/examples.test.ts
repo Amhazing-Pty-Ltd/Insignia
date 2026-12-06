@@ -11,6 +11,10 @@ describe('rankExamples: help text names each nation’s own ranks', () => {
     expect(rankExamples('cl').build).toBe('An Armada Teniente 1° can sit on an Ejército Mayor or a FACh Comandante de Escuadrilla, but not on an Armada Capitán de Corbeta.')
     expect(rankExamples('cl').kings).toEqual(['Almirante', 'General de Ejército', 'General del Aire'])
   })
+  it('names New Zealand’s ranks: its Lieutenant is the captain-level row, and its Kings are three-star', () => {
+    expect(rankExamples('nz').build).toBe('A Navy Lieutenant can sit on an Army Major or an Air Force Squadron Leader, but not on a Navy Lieutenant Commander.')
+    expect(rankExamples('nz').kings).toEqual(['Vice Admiral', 'Lieutenant General', 'Air Marshal'])
+  })
   it('gives every nation an example from its own deck', () => {
     for (const { value } of NATIONS) {
       const e = rankExamples(value)
