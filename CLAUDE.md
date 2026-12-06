@@ -29,13 +29,13 @@ Address the user as "mate" at least once in every reply (the context canary).
   Last cut: **v0.3.0** (20261206), the Australia-only release; multi-nation
   play is v0.4.0.
 
-## Current state (20261204)
+## Current state (20261206)
 
 - **Both environments are live**, deployed by hand from the session (bare
   commands with the environment's Cloudflare token): dev at
   `insignia-dev.amhazing.com` (`npm run deploy:dev`) and production at
   `insignia.amhazing.com` (`npm run deploy:production`; first ff 20261204
-  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, 9c6eda2 with nation addresses, e19b3f4 with the AU module as config, e81e883 with nation/deck columns and per-nation stats, e5f815c with the four-suit table layout, 4fac836 on 20261206 with deck 3 and the new game screen, and 3edcfed the same day with service and level boards, the solver, Deal again, the acting A and Playing cards). Workers Builds is **not** connected, so a push deploys
+  at e4a2972, then c31befc with accounts, 3efa552, a46a5eb on 20261205 with the 45-card deck, 5ec87fc the same day with the drawer menu, toasts and the generic engine, b9dc668 with mistakes and leaderboard sorting, 9c6eda2 with nation addresses, e19b3f4 with the AU module as config, e81e883 with nation/deck columns and per-nation stats, e5f815c with the four-suit table layout, 4fac836 on 20261206 with deck 3 and the new game screen, 3edcfed the same day with service and level boards, the solver, Deal again, the acting A and Playing cards, and 152601f the same day as the **v0.3.0 cut**, with History; the tag push is blocked, so `v0.3.0` is a release branch). Workers Builds is **not** connected, so a push deploys
   nothing: redeploy dev by hand after landing, and production by hand after
   each ff, both behind the ancestry gate. The steps are in
   `docs/changelog.md` → Deploy steps.
