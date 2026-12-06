@@ -23,6 +23,12 @@ export interface CertificateRow {
   nation?: string
 }
 
+/** How each nation's certificate writes its date: its own language tag and time zone. */
+const LOCALE: Record<Nation, { lang: string; zone: string }> = {
+  au: { lang: 'en-AU', zone: 'Australia/Sydney' },
+  uk: { lang: 'en-GB', zone: 'Europe/London' },
+}
+
 /** Who the certificate says has not produced or endorsed it. */
 const AUTHORITIES: Record<Nation, string> = {
   au: 'the Department of Defence or the Australian Defence Force',
@@ -40,9 +46,9 @@ export const CERTIFICATE_HEADERS = {
 }
 
 
-function page(title: string, body: string): string {
+function page(title: string, body: string, lang = 'en-AU'): string {
   return `<!doctype html>
-<html lang="en-AU">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -84,7 +90,7 @@ function page(title: string, body: string): string {
 export function renderCertificate(row: CertificateRow, appUrl: string): string {
   const nation: Nation = isNation(row.nation) ? row.nation : 'au'
   const info = levelInfo(row.level, nation)
-  const date = new Intl.DateTimeFormat('en-AU', { dateStyle: 'long', timeZone: 'Australia/Sydney' }).format(new Date(row.issued_at))
+  const date = new Intl.DateTimeFormat(LOCALE[nation].lang, { dateStyle: 'long', timeZone: LOCALE[nation].zone }).format(new Date(row.issued_at))
   const host = (() => {
     try {
       return new URL(appUrl).host
@@ -112,7 +118,8 @@ export function renderCertificate(row: CertificateRow, appUrl: string): string {
   </div>
   <p class="note">${esc(info.summary)} The pass mark is ${info.pass} of ${info.questions}, with ${info.seconds} seconds a question, timed by the server. Insignia is an independent training aid. This certificate records a test score; it is not a qualification of ${AUTHORITIES[nation]}, which have not produced or endorsed it.</p>
 </article>
-<div class="actions"><button type="button" onclick="window.print()">Print</button><a href="/">Play Insignia</a></div>`,
+<div class="actions"><button type="button" onclick="window.print()">Print</button><a href="/${nation}">Play Insignia</a></div>`,
+    LOCALE[nation].lang,
   )
 }
 

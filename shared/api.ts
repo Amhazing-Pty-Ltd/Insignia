@@ -47,6 +47,8 @@ export interface CertificateSummary {
   score: number
   total: number
   issuedAt: number
+  /** Whose ranks the test was on. Certificates from before nations are Australia's. */
+  nation: Nation
 }
 
 /** GET /api/me (401 when signed out). */

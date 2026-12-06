@@ -1,11 +1,11 @@
 // Ranked play's check of a win: the engine's replay (engine/replay.ts) bound
-// to the Australian deck and the standard rules. The Worker calls replay();
+// to a nation's deck (Australia's by default) and the standard rules. The Worker calls replay();
 // the app keeps the log as Action[].
 
 import { apply as applyWith, MAX_ACTIONS, parseAction as parseWith, replay as replayWith, type ReplayResult } from '../../engine/replay'
 import { STANDARD_RULES } from '../../engine/types'
 import type { Nation, Play } from '../../shared/schema'
-import { AU_ENGINE, gameEngine, type GameState, type Source, type Target } from './engine'
+import { gameEngine, type GameState, type Source, type Target } from './engine'
 
 export { MAX_ACTIONS }
 export type { ReplayResult }
@@ -15,8 +15,8 @@ export type Action = { t: 'd' } | { t: 'm'; from: Source; to: Target } | { t: 'x
 
 const suitsOf = (play: Play, nation: Nation) => new Set(gameEngine(play, STANDARD_RULES, nation).deck.suits.map((s) => s.id))
 
-export function apply(state: GameState, action: Action): GameState | null {
-  return applyWith(AU_ENGINE, state as never, action) as GameState | null
+export function apply(state: GameState, action: Action, play: Play = 'tri', nation: Nation = 'au'): GameState | null {
+  return applyWith(gameEngine(play, STANDARD_RULES, nation), state as never, action) as GameState | null
 }
 
 /**

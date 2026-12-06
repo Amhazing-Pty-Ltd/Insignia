@@ -17,7 +17,7 @@ import { APP_VERSION } from '../shared/version'
 import { createMiddleware } from 'hono/factory'
 import type { AnswerResult, BestTime, BoardSort, CertificateIssued, CertificateSummary, Health, LeaderRow, Leaderboard, Me, RunIssued, RunResult, TestStarted } from '../shared/api'
 import { cleanCertificateName, cleanDisplayName, isCountry } from '../shared/people'
-import { boardLevel, isBoardLevel, isNation, isPlayOf, levelName, playName, rankedColumns, type BoardLevel, type LabelMode, type Nation, type Play } from '../shared/schema'
+import { boardLevel, isBoardLevel, isNation, isPlayOf, levelName, playsFor, playName, rankedColumns, type BoardLevel, type LabelMode, type Nation, type Play } from '../shared/schema'
 import { BOARD_LEVEL_SQL } from './boards'
 import { nationDeck } from '../src/data/deck'
 import { replay } from '../src/game/replay'
@@ -48,8 +48,13 @@ const POOLS: Partial<Record<Nation, DealPool>> = { au: DEAL_POOL as unknown as D
 const RANKED_RULES = 'standard'
 /** The nation a request names, or Australia (the v0.1 app names none). */
 const nationOf = (v: unknown): Nation => (isNation(v) ? v : 'au')
-/** What a request plays with in a nation, or all its services (the app before single-service boards names none). */
-const playOf = (v: unknown, nation: Nation): Play => (isPlayOf(nation, v) ? v : 'tri')
+/**
+ * What a request plays with in a nation: all its services when it names none
+ * (the app before single-service boards), null when it names a play the
+ * nation does not have (another nation's service, or nonsense).
+ */
+const playOf = (v: unknown, nation: Nation): Play | null => (v === undefined || v === null || v === '' ? 'tri' : isPlayOf(nation, v) ? v : null)
+const noSuchPlay = (nation: Nation): string => `Choose one of ${playsFor(nation).map((p) => p.label).join(', ')}.`
 const sizesText = (play: Play, nation: Nation): string =>
   `Deal ${rankedColumns(play, nation).join(', ').replace(/, (\d+)$/, ' or $1')} columns for a ${playName(play, nation)} ranked game.`
 /** Seconds of network allowance on top of each question's visible time. */
@@ -122,7 +127,8 @@ app.get('/api/me', async (c) => {
   const db = c.env.DB!
   const [profile, wins, best, certs] = await db.batch([
     db.prepare('SELECT display_name, country, on_leaderboard FROM profile WHERE user_id = ?').bind(user.id),
-    db.prepare("SELECT COUNT(*) AS won FROM run WHERE user_id = ? AND status = 'won' AND too_fast = 0").bind(user.id),
+    // The record is this nation's: a UK win says nothing about ADF rank (as on the device).
+    db.prepare("SELECT COUNT(*) AS won FROM run WHERE user_id = ? AND nation = ? AND status = 'won' AND too_fast = 0").bind(user.id, nation),
     db
       .prepare(
         `SELECT r.play AS play, ${BOARD_LEVEL_SQL} AS level, r.columns AS columns, MIN(r.duration_ms) AS ms, r.moves AS moves FROM run r
@@ -130,7 +136,7 @@ app.get('/api/me', async (c) => {
          GROUP BY r.play, level ORDER BY r.play = 'tri' DESC, r.play, level`,
       )
       .bind(user.id, nation, DECKS[nation]),
-    db.prepare('SELECT token, level, name, score, total, issued_at FROM certificate WHERE user_id = ? ORDER BY issued_at DESC').bind(user.id),
+    db.prepare('SELECT token, level, name, score, total, issued_at, nation FROM certificate WHERE user_id = ? ORDER BY issued_at DESC').bind(user.id),
   ])
   const p = profile.results[0] as { display_name: string; country: string | null; on_leaderboard: number } | undefined
   const cf = (c.req.raw as { cf?: { country?: unknown } }).cf
@@ -140,7 +146,7 @@ app.get('/api/me', async (c) => {
     suggestedCountry: isCountry(cf?.country) ? (cf!.country as string) : null,
     record: { won: Number((wins.results[0] as { won: number }).won), best: best.results as unknown as BestTime[] },
     certificates: (certs.results as unknown as CertificateRow[]).map(
-      (r): CertificateSummary => ({ token: r.token, level: r.level, title: LEVELS[r.level].title, name: r.name, score: r.score, total: r.total, issuedAt: r.issued_at }),
+      (r): CertificateSummary => ({ token: r.token, level: r.level, title: LEVELS[r.level].title, name: r.name, score: r.score, total: r.total, issuedAt: r.issued_at, nation: nationOf(r.nation) }),
     ),
   })
 })
@@ -173,6 +179,7 @@ app.post('/api/runs', async (c) => {
   const columns = Number(b.columns)
   const nation = nationOf(b.nation)
   const play = playOf(b.play, nation)
+  if (!play) return c.json({ error: noSuchPlay(nation) }, 400)
   if (!rankedColumns(play, nation).includes(columns)) return c.json({ error: sizesText(play, nation) }, 400)
   const db = c.env.DB!
   const t = Date.now()
@@ -284,7 +291,8 @@ app.post('/api/runs/:id', async (c) => {
   // A deal issued before a deck change cannot be replayed on the new deck.
   if (!isNation(run.nation) || run.deck !== DECKS[run.nation]) return c.json({ error: 'That deal was from an older deck. Start a new ranked game.' }, 409)
   const nation: Nation = run.nation
-  const play = playOf(run.play, nation)
+  // Stored by POST /api/runs, so always the nation's own play.
+  const play = playOf(run.play, nation) ?? 'tri'
   const b = await body(c)
   const labelMode = LABEL_MODES.includes(b.labelMode as LabelMode) ? (b.labelMode as LabelMode) : 'full'
   const hints = Number.isInteger(b.hints) && (b.hints as number) >= 0 ? Math.min(b.hints as number, 100000) : 0
@@ -328,6 +336,7 @@ app.get('/api/leaderboard', async (c) => {
   if (!c.env.DB) return notReady(c)
   const nation = nationOf(c.req.query('nation'))
   const play = playOf(c.req.query('play'), nation)
+  if (!play) return c.json({ error: noSuchPlay(nation) }, 400)
   // ?level=2..5. An app from before level boards asks by columns instead:
   // its three sizes were Trained's, Standard's and Veteran's deals.
   const byColumns = rankedColumns(play, nation).indexOf(Number(c.req.query('columns'))) + 2

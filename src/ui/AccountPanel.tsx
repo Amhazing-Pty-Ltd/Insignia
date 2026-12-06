@@ -5,7 +5,7 @@ import { Alert, Anchor, Button, Checkbox, CopyButton, Divider, Group, PasswordIn
 import { IconBrandGoogleFilled } from '@tabler/icons-react'
 import { useEffect, useState, type ReactElement } from 'react'
 import { cleanDisplayName, NAME_RULE } from '../../shared/people'
-import { levelName, playName } from '../../shared/schema'
+import { levelName, NATIONS, playName } from '../../shared/schema'
 import { useAccount } from '../lib/account'
 import { api, ApiError, clock } from '../lib/api'
 import { COUNTRY_OPTIONS } from '../lib/countries'
@@ -232,7 +232,8 @@ function SignedIn(): ReactElement {
                   <Text size="sm">
                     <Anchor href={url} target="_blank" rel="noopener">
                       {c.title}
-                    </Anchor>{' '}
+                    </Anchor>
+                    {c.nation !== currentNation() ? ` (${NATIONS.find((n) => n.value === c.nation)?.label ?? c.nation})` : ''}{' '}
                     · {c.score}/{c.total} · {new Date(c.issuedAt).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })}
                   </Text>
                   <CopyButton value={url}>

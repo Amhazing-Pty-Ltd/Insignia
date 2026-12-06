@@ -60,6 +60,14 @@ describe('the UK ranked deal pool', () => {
     expect(uk.deck).toBe(nationDeck('uk').version)
   })
 
+  it('the Royal Marines, Army and RAF share the Royal Navy\'s single-service pools (their decks shuffle alike)', () => {
+    for (const c of rankedColumns('rn', 'uk')) {
+      const [seed] = uk.pools[poolKey('rn', c)][0]
+      const deal = (play: 'rn' | 'rm' | 'ba' | 'raf') => gameEngine(play, STANDARD_RULES, 'uk').newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
+      for (const play of ['rm', 'ba', 'raf'] as const) expect(deal(play), play).toEqual(deal('rn'))
+    }
+  })
+
   it('holds a full pool for every UK ranked setup, and a sample solves at its rating', () => {
     for (const [play, c] of ukSetups) {
       const list = uk.pools[poolKey(play, c)]
