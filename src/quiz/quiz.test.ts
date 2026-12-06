@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { DECK_CODES, DECK_ROWS, deckValue } from '../data/deck'
+import { DECK_CODES, DECK_ROWS, deckValue, nationDeck } from '../data/deck'
+import { NATIONS } from '../../shared/nations'
 import { RANKS } from '../data/ranks'
 import { LEVELS, NONE, explain, isLevel, makeTest, rankById, viewOf, type Level } from './quiz'
 
@@ -95,4 +96,33 @@ describe('isLevel', () => {
     expect(isLevel('all')).toBe(true)
     for (const x of ['toString', '__proto__', 'constructor', 'hasOwnProperty', '', 3, null]) expect(isLevel(x)).toBe(false)
   })
+})
+
+describe('every nation\'s rank test', () => {
+  for (const n of NATIONS.filter((x) => x.value !== 'au')) {
+    for (const level of ['deck', 'all'] as Level[]) {
+      it(`${n.value} ${level}: a full set of answerable questions, one answer each, explained in words`, () => {
+        const nation = n.value
+        const rows = nationDeck(nation).rows
+        const nb = (id: string) => {
+          const r = rankById(id, nation)!
+          return `${r.service}:${JSON.stringify(r.insignia)}`
+        }
+        for (const seed of SEEDS.slice(0, 60)) {
+          const keys = makeTest(level, seed, nation)
+          expect(keys).toHaveLength(LEVELS[level].questions)
+          for (const k of keys) {
+            expect(k.options).toContain(k.answer)
+            const subject = rankById(k.rankId, nation)!
+            if (k.kind === 'identify') {
+              for (const o of k.options) if (o !== k.answer) expect(nb(o)).not.toBe(nb(k.answer))
+            } else if (level === 'deck') {
+              expect(k.answer).toBe(rows[deckValue(subject.id, nation) - 1][k.target!].id)
+            }
+            expect(explain(k, nation)).toMatch(/\w/)
+          }
+        }
+      })
+    }
+  }
 })

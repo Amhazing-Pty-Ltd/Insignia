@@ -35,4 +35,12 @@ describe('boards by level', () => {
     expect(boardLevel('tri', 8, 'insignia', 'uk')).toBe(5)
     expect(boardLevel('tri', 7, 'insignia', 'au')).toBe(5)
   })
+
+  it('Chile has three services, so it deals like Australia: tri at 5, 6 and 7, one service at 6, 7 and 8', () => {
+    expect(rankedColumns('tri', 'cl')).toEqual([5, 6, 7])
+    expect(rankedColumns('fach', 'cl')).toEqual([6, 7, 8])
+    expect(boardLevel('tri', 7, 'insignia', 'cl')).toBe(5)
+    expect(boardLevel('ech', 8, 'insignia', 'cl')).toBe(5)
+    expect(BOARD_LEVEL_SQL).not.toMatch(/'cl'/)
+  })
 })

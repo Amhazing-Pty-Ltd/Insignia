@@ -31,6 +31,13 @@ const KINDS: Record<InsigniaSpec['kind'], true> = {
   'raaf-cadet': true,
   'royal-arms': true,
   propeller: true,
+  'star-lace': true,
+  'star-buttons': true,
+  'chevron-stack': true,
+  'braid-board': true,
+  'plaited-board': true,
+  'scalloped-board': true,
+  'star-bars': true,
 }
 
 for (const n of NATIONS) {
@@ -124,6 +131,45 @@ describe('modules/uk rulings', () => {
   })
   it('deals six to eight columns: four suits', () => {
     expect(uk.services).toHaveLength(4)
+  })
+})
+
+describe('modules/cl rulings (Harry, 20261206: "Go with your recommendations")', () => {
+  const cl = nationDeck('cl')
+  const at = (value: number) => cl.rows[value - 1]
+  const names = (value: number) => [at(value).ach.name, at(value).ech.name, at(value).fach.name]
+  it('three suits of eighteen, so Chile deals at Australia\'s sizes', () => {
+    expect(cl.services).toEqual(['ach', 'ech', 'fach'])
+    expect(cl.topValue).toBe(18)
+  })
+  it('the Ace is Marinero 1°, Cabo and Cabo, coded OR-2', () => {
+    expect(names(1)).toEqual(['Marinero 1°', 'Cabo', 'Cabo'])
+    expect(cl.services.map((s) => at(1)[s].code)).toEqual(['OR-2', 'OR-2', 'OR-2'])
+  })
+  it('three OF-1 rows, junior to senior: Guardiamarina, Subteniente, Teniente 2°', () => {
+    expect([8, 9, 10].map((v) => at(v).ach.name)).toEqual(['Guardiamarina', 'Subteniente', 'Teniente 2°'])
+    for (const v of [8, 9, 10]) expect(cl.services.map((s) => at(v)[s].code)).toEqual(['OF-1', 'OF-1', 'OF-1'])
+  })
+  it('the Armada\'s Teniente 1° is an Army Capitán (card 11)', () => {
+    expect(names(11)).toEqual(['Teniente 1°', 'Capitán', 'Capitán de Bandada'])
+  })
+  it('Brigadier and Comodoro keep their row and are noted as titles; the Brigadier wears four stars, the General de Brigada two', () => {
+    expect(names(15)).toEqual(['Comodoro', 'Brigadier', 'Comodoro'])
+    for (const s of cl.services) expect(at(15)[s].note, s).toMatch(/title, not a grade/)
+    expect(at(15).ech.insignia).toEqual({ kind: 'plaited-board', stars: 4 })
+    expect(at(16).ech.insignia).toEqual({ kind: 'scalloped-board', stars: 2 })
+  })
+  it('the Kings are the four-stars, each its service\'s Commander-in-Chief', () => {
+    expect(names(18)).toEqual(['Almirante', 'General de Ejército', 'General del Aire'])
+  })
+  it('no cadets in the guide', () => {
+    expect(ranksOf('cl').some((r) => /cadet/i.test(r.name))).toBe(false)
+  })
+  it('the Army Mayor\'s star is marked unconfirmed', () => {
+    expect(at(12).ech.note).toMatch(/inferred/)
+  })
+  it('every abbreviation is short enough for the index band', () => {
+    for (const r of ranksOf('cl')) expect(r.abbr.length, r.id).toBeLessThanOrEqual(4)
   })
 })
 

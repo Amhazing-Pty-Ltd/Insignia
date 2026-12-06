@@ -45,3 +45,28 @@ export type InsigniaSpec =
   | { kind: 'raaf-lace'; stripes: Lace[] }
   /** RAAF Officer Cadet: white tab with a button. */
   | { kind: 'raaf-cadet' }
+  // Chile (modules/cl/research.md, "Insignia drawn"). Five-pointed stars throughout.
+  /** Armada and FACh officers: a star above lace stripes (bottom to top; t junior, n normal, b the broad band). No stripes: the star alone. */
+  | { kind: 'star-lace'; stripes: Lace[] }
+  /** Armada Guardiamarina: a star above a row of gilt buttons. */
+  | { kind: 'star-buttons'; buttons: number }
+  /**
+   * Chilean NCOs: chevrons listed top to bottom (n narrow, b broad), pointing
+   * down, up or lying flat as bars; edged in a second colour; a fouled anchor
+   * or a star above.
+   */
+  | { kind: 'chevron-stack'; chevrons: ChevronWidth[]; point: 'down' | 'up' | 'flat'; fill: ChevronFill; edge?: 'red' | 'blue' | 'black'; above?: 'anchor' | 'star' }
+  /** Ejército Alférez to Capitán: gold braid edged red, tricolour chevrons across it, silver stars up the middle. */
+  | { kind: 'braid-board'; stars: number }
+  /** Ejército Mayor to Brigadier: gold-and-white plaited cord on red, a plain gilt button, silver stars. */
+  | { kind: 'plaited-board'; stars: number }
+  /** Ejército generals: crimson inside a double gold line and gold scallops, large silver stars. */
+  | { kind: 'scalloped-board'; stars: number }
+  /** FACh Cabo: a small tab, a star between short bars on each side. */
+  | { kind: 'star-bars'; bars: number }
+
+/** A Chilean chevron's depth: narrow or broad. */
+export type ChevronWidth = 'n' | 'b'
+
+/** A Chilean chevron's metal or cloth. */
+export type ChevronFill = 'gold' | 'silver' | 'red' | 'blue'

@@ -87,7 +87,7 @@ export function NewGamePanel({ initial, signedIn, onDeal }: { initial: GameSetup
           data={NATIONS.map((n) => ({ value: n.value, label: `${flag(n.flag)} ${n.label}` }))}
         />
         <Text size="sm" c="dimmed" mt={6}>
-          Each country is its own deck, at its own address. Chile, New Zealand, Canada and the United States are on the way.
+          Each country is its own deck, at its own address. New Zealand, Canada and the United States are on the way.
         </Text>
       </div>
 

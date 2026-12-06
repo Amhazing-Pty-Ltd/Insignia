@@ -7,12 +7,12 @@ Insignia images are on Wikimedia Commons and armada.cl under their own terms.
 They were looked at, never copied, and are named here only so a reviewer can
 check our drawings against them.
 
-Status: **researched 6 December 2026, not yet reviewed by Harry.** The
-proposed deck is in `module.draft.json` and `ranks.draft2.json`; the open
-questions are at the end. `ranks.draft.json` is the machine extract this
-work started from (`tools/research/rank-templates.mjs`). Items marked
-**[unconfirmed]** have no source read yet and must be checked before the
-deck ships.
+Status: **researched 6 December 2026; Harry accepted every recommendation
+the same day** (see Rulings). The deck is `module.json` and `ranks.json`;
+`ranks.draft.json` is the machine extract this work started from
+(`tools/research/rank-templates.mjs`), kept as it was. Items marked
+**[unconfirmed]** have no source read yet; they ship as the best available
+and stay on the list in "Still to check".
 
 ## Sources
 
@@ -319,10 +319,40 @@ The Army's NCO badges are sleeve patches on grey cloth; drawn on the
 - No service crest, condor, wings or cap badge appears anywhere. As for
   the other nations: original simplified drawings, no traced artwork, and
   a "not produced or endorsed by" line naming the Ministerio de Defensa
-  Nacional and the Fuerzas Armadas (the `about.authority` fields in the
-  draft module).
+  Nacional and the Fuerzas Armadas (the `about.authority` fields in
+  `module.json`).
 
-## Questions for Harry
+## Rulings (Harry, 6 December 2026)
+
+Harry accepted every recommendation below ("Go with your recommendations"):
+
+1. **The Ace** is Marinero 1°, Cabo and Cabo (the law's pay grade 18).
+   Tropa profesional, Grumete and the Air Force's Alumno stay in the rank
+   guide, not the deck.
+2. **Spanish names on the cards**, as the services write them, with the
+   English gloss in each rank's note. The UI words stay English, and the
+   module's `about.lang` is `en-GB` on purpose: the certificate is in English.
+3. **The Ace's code is OR-2** for the whole row, with a note on each Cabo
+   that Wikipedia codes it OR-3.
+4. **Brigadier and Comodoro keep their row** (card 15, OF-6), each noted as
+   a title, not a grade (S1 art. 60).
+5. **Three OF-1 rows**, junior to senior: Guardiamarina / Alférez,
+   Subteniente, Teniente 2° / Teniente.
+6. **The Kings are the four-stars**: Almirante, General de Ejército and
+   General del Aire, each held only by the Commander-in-Chief.
+7. **No cadets.**
+8. **Abbreviations**: Spanish Wikipedia's for officers (S5), including the
+   Navy's **A** and **GAMA**; SOM, SOF, SG1, SG2, CB1, CB2, CBO and MN1 for the
+   NCOs as the best available (still unconfirmed for the Army and Navy); the
+   Air Force's Comodoro is **CDO**.
+9. **Suit ids** `ach`, `ech` and `fach`.
+10. **The Army's NCO badges** are drawn as the grey field-dress sleeve
+    patches, on a grey board.
+
+The Army Mayor's single star stays inferred and **[unconfirmed]**; its note
+says so.
+
+## Questions for Harry (answered: see Rulings)
 
 1. **The Ace.** The law's lowest career grade pairs Marinero 1° with the
    Army's and Air Force's Cabo (S1 art. 171, pay grade 18). Below them is
