@@ -77,6 +77,13 @@ export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
   one6: [[7076, 'easy'], [7077, 'easy'], [7082, 'easy'], [7083, 'easy'], [7084, 'hard'], [7086, 'medium']],
   one7: [[7088, 'easy'], [7089, 'easy'], [7090, 'hard'], [7092, 'medium'], [7093, 'easy'], [7096, 'medium']],
   one8: [[7097, 'medium'], [7100, 'medium'], [7101, 'easy'], [7102, 'hard'], [7104, 'medium'], [7120, 'medium']],
+  // The United Kingdom's, taken from its ranked pool (worker/deal-pool.uk.json): two of each rating.
+  'uk-tri6': [[384869470, 'hard'], [653882237, 'easy'], [674141202, 'medium'], [819986744, 'medium'], [1000896008, 'easy'], [1902682014, 'hard']],
+  'uk-tri7': [[274722991, 'easy'], [305499464, 'easy'], [579974320, 'medium'], [657381375, 'medium'], [1152863048, 'hard'], [1246045145, 'hard']],
+  'uk-tri8': [[413429864, 'hard'], [647493839, 'medium'], [683141231, 'hard'], [1120158852, 'medium'], [1596271853, 'easy'], [1712816485, 'easy']],
+  'uk-one6': [[157342182, 'easy'], [295877086, 'hard'], [739454360, 'easy'], [900047753, 'medium'], [985568072, 'medium'], [1578813844, 'hard']],
+  'uk-one7': [[1254445170, 'medium'], [1286194936, 'hard'], [1298733448, 'easy'], [1358721949, 'medium'], [1751562265, 'easy'], [2100229211, 'hard']],
+  'uk-one8': [[282437345, 'medium'], [613004674, 'easy'], [950509226, 'hard'], [1377499838, 'easy'], [1707586545, 'hard'], [1793275403, 'medium']],
 }
 
 /**

@@ -118,9 +118,9 @@ the same row-by-row rulings as a national one.
    stub research file. Recommended: yes, as drafts (clearly marked
    unreviewed). It shows contributors where to start. The alternative is one
    `modules/_drafts/` folder until a nation is being worked on.
-2. **Which nations after the UK and Canada?** Suggested: the US (largest
-   audience, Commons images are public domain for checking), New Zealand
-   (closest to Australia's structure), then by player demand from the
-   leaderboard's country field.
+2. ~~Which nations after the UK and Canada?~~ **Decided (Harry,
+   20261206):** after the UK, Chile, then New Zealand, Canada and the United
+   States. After those, by player demand from the leaderboard's country
+   field.
 3. **Allies mode**: worth a prototype after the UK, using the AU and UK
    decks?

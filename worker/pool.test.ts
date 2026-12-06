@@ -2,9 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { pickWinnableDeal, solve, greedyWins, rateDeal } from '../engine/solver'
 import { STANDARD_RULES } from '../engine/types'
 import { rankedColumns } from '../shared/schema'
-import { DECK_VERSION } from '../src/data/deck'
+import { DECK_VERSION, nationDeck } from '../src/data/deck'
 import { gameEngine } from '../src/game/engine'
 import DEAL_POOL from './deal-pool.json'
+import DEAL_POOL_UK from './deal-pool.uk.json'
 import { POOL_SIZE, dealFromPool, poolKey, type DealPool } from './pool'
 
 const pool = DEAL_POOL as unknown as DealPool
@@ -44,6 +45,31 @@ describe('the ranked deal pool', () => {
         const start = engine.newGame(seed, c)
         const r = solve(engine, start, undefined, { quickOnly: true })
         expect(r.outcome, `${poolKey(play, c)} seed ${seed}`).toBe('won')
+        expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
+      }
+    }
+  })
+})
+
+describe('the UK ranked deal pool', () => {
+  const uk = DEAL_POOL_UK as unknown as DealPool
+  const ukSetups = [...rankedColumns('tri', 'uk').map((c) => ['tri', c] as const), ...rankedColumns('rn', 'uk').map((c) => ['rn', c] as const)]
+
+  it('is the UK\'s, proved on its current deck: rebuild with POOL_NATION=uk npm run pool:build', () => {
+    expect(uk.nation).toBe('uk')
+    expect(uk.deck).toBe(nationDeck('uk').version)
+  })
+
+  it('holds a full pool for every UK ranked setup, and a sample solves at its rating', () => {
+    for (const [play, c] of ukSetups) {
+      const list = uk.pools[poolKey(play, c)]
+      expect(list, poolKey(play, c)).toHaveLength(POOL_SIZE)
+      expect(new Set(list.map(([s]) => s)).size).toBe(POOL_SIZE)
+      const engine = gameEngine(play, STANDARD_RULES, 'uk')
+      for (const [seed, d] of list.slice(0, 2)) {
+        const start = engine.newGame(seed, c)
+        const r = solve(engine, start, undefined, { quickOnly: true })
+        expect(r.outcome, `uk ${poolKey(play, c)} seed ${seed}`).toBe('won')
         expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
       }
     }

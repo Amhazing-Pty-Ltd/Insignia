@@ -47,41 +47,39 @@ interface GuideRow {
   ranks: Partial<Record<Service, Rank[]>>
 }
 
-const NATION = currentNation()
-const DECK = nationDeck(NATION)
-const SERVICES = DECK.services
-const FACES = DECK.faces
+// Read at render, never at import: the address is routed to a nation after the modules load.
+const deckNow = () => nationDeck(currentNation())
 
 /** One row per card value. A row whose ranks carry different codes says so. */
 function deckRows(): GuideRow[] {
-  return DECK.rows.map((row, i) => {
+  return deckNow().rows.map((row, i) => {
     // The commonest code on the row heads it; any service that differs is named.
     const counts = new Map<string, number>()
-    for (const s of SERVICES) counts.set(row[s].code, (counts.get(row[s].code) ?? 0) + 1)
-    const base = SERVICES.map((s) => row[s].code).sort((a, b) => counts.get(b)! - counts.get(a)!)[0]
-    const odd = SERVICES.filter((s) => row[s].code !== base).map((s) => `${SERVICE_INFO[s].short} ${row[s].code}`)
-    const ranks = Object.fromEntries(SERVICES.map((s) => [s, [row[s]]]))
+    for (const s of deckNow().services) counts.set(row[s].code, (counts.get(row[s].code) ?? 0) + 1)
+    const base = deckNow().services.map((s) => row[s].code).sort((a, b) => counts.get(b)! - counts.get(a)!)[0]
+    const odd = deckNow().services.filter((s) => row[s].code !== base).map((s) => `${SERVICE_INFO[s].short} ${row[s].code}`)
+    const ranks = Object.fromEntries(deckNow().services.map((s) => [s, [row[s]]]))
     return { key: `v${i + 1}`, heading: odd.length ? `${codeLabel(base)} (${odd.join(', ')})` : codeLabel(base), value: i + 1, ranks }
   })
 }
 
 /** One row per code, every rank included, junior first where a service has two at one code. */
 function allRows(): GuideRow[] {
-  const ranks = ranksOf(NATION)
-  return codeOrderOf(NATION)
+  const ranks = ranksOf(currentNation())
+  return codeOrderOf(currentNation())
     .map((code) => {
-      const at = Object.fromEntries(SERVICES.map((s) => [s, ranks.filter((r) => r.service === s && r.code === code)])) as Record<Service, Rank[]>
-      const values = new Set(SERVICES.flatMap((s) => at[s].map((r) => deckValue(r.id, NATION))).filter((v) => v > 0))
+      const at = Object.fromEntries(deckNow().services.map((s) => [s, ranks.filter((r) => r.service === s && r.code === code)])) as Record<Service, Rank[]>
+      const values = new Set(deckNow().services.flatMap((s) => at[s].map((r) => deckValue(r.id, currentNation()))).filter((v) => v > 0))
       return { key: code, heading: codeLabel(code), value: values.size === 1 ? [...values][0] : 0, ranks: at }
     })
-    .filter((row) => SERVICES.some((s) => row.ranks[s]!.length))
+    .filter((row) => deckNow().services.some((s) => row.ranks[s]!.length))
 }
 
 function RankTable({ rows }: { rows: GuideRow[] }): ReactElement {
   return (
     <>
       <div className="guide-head" aria-hidden>
-        {SERVICES.map((s) => (
+        {deckNow().services.map((s) => (
           <span key={s} style={{ borderColor: SERVICE_INFO[s].colour }}>
             {SERVICE_INFO[s].short}
           </span>
@@ -90,12 +88,12 @@ function RankTable({ rows }: { rows: GuideRow[] }): ReactElement {
       {[...rows].reverse().map((row) => (
         <section key={row.key} className="guide-row" aria-label={row.heading}>
           <h3 className="guide-code">
-            {row.value > 0 && <span className="guide-card">{FACES[row.value - 1]}</span>}
+            {row.value > 0 && <span className="guide-card">{deckNow().faces[row.value - 1]}</span>}
             {row.heading}
             {row.value === 0 && <span className="guide-out">not in the deck</span>}
           </h3>
           <div className="guide-cells">
-            {SERVICES.map((s) => (
+            {deckNow().services.map((s) => (
               <RankCell key={s} ranks={row.ranks[s] ?? []} />
             ))}
           </div>
@@ -115,9 +113,9 @@ function CardSheet(): ReactElement {
     // data-peek lets the browser harness check every board stays inside the
     // part of a covered card that shows.
     <div className="guide-sheet" style={style} data-peek={peekFraction('full')}>
-      {FACES.map((_, i) => FACES.length - i).map((value) => (
+      {deckNow().faces.map((_, i) => deckNow().faces.length - i).map((value) => (
         <div key={value} className="guide-sheet-row">
-          {cardsAtValue(value, NATION).map((card) => (
+          {cardsAtValue(value, currentNation()).map((card) => (
             <div key={card.id} className="guide-sheet-card" role="img" aria-label={`${card.rank.name}, ${card.rank.abbr}`}>
               <CardFace card={card} mode="full" compact={false} orientation={orientation} />
             </div>
@@ -131,7 +129,7 @@ function CardSheet(): ReactElement {
 export function RankGuide(): ReactElement {
   const [which, setWhich] = useState<View>('deck')
   return (
-    <div className="guide" style={{ '--guide-cols': SERVICES.length } as CSSProperties}>
+    <div className="guide" style={{ '--guide-cols': deckNow().services.length } as CSSProperties}>
       <Text size="sm" mb="sm">
         Ranks on the same row are equivalent across the services. Each row is one card value, Ace (most junior in the deck) to
         King (four-star).
@@ -149,8 +147,8 @@ export function RankGuide(): ReactElement {
       />
       {which === 'cards' ? <CardSheet /> : <RankTable rows={which === 'all' ? allRows() : deckRows()} />}
       <Text size="xs" c="dimmed" mt="md">
-        Insignia are simplified drawings for learning{NATION === 'au' ? ', with the Tudor Crown introduced from August 2025' : ''}.. Some ranks have more than one
-        form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by {NATION === 'uk' ? 'the Ministry of Defence' : 'the Department of Defence'}.
+        Insignia are simplified drawings for learning{currentNation() === 'au' ? ', with the Tudor Crown introduced from August 2025' : ''}. Some ranks have more than one
+        form on different uniforms. An independent training aid by Amhazing Pty Ltd, not produced or endorsed by {currentNation() === 'uk' ? 'the Ministry of Defence' : 'the Department of Defence'}.
       </Text>
     </div>
   )

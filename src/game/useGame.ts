@@ -32,9 +32,6 @@ export type Submission =
   | { status: 'waiting'; error: string }
   | { status: 'failed'; error: string }
 
-/** The nation this page plays: fixed for the page's life (a nation is its own address). */
-const NATION = currentNation()
-
 /** Time between cards when Finish plays them home: each slide takes 0.18 s (index.css), so one lands before the next leaves. */
 const FINISH_STEP_MS = 220
 
@@ -90,7 +87,7 @@ function practiceWhy(s: GameSetup): string {
   if (s.play === 'cards') return 'an ordinary deck has no leaderboard'
   if (s.level === 1) return 'Recruit lets any card into an empty column'
   if (!isStandardRules(s.rules)) return 'house rules are on'
-  return `${playName(s.play, NATION)} boards are ${rankedColumns(s.play, NATION).join(', ')} columns`
+  return `${playName(s.play, currentNation())} boards are ${rankedColumns(s.play, currentNation()).join(', ')} columns`
 }
 
 interface Past {
@@ -113,12 +110,12 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
     if (!s) return nextSetup
     return s.setup ?? { play: 'tri', level: 0, columns: s.state.tableau.length, labelMode, rules: STANDARD_HOUSE_RULES }
   })
-  const engine = gameEngine(setup.play, setup.rules, NATION)
+  const engine = gameEngine(setup.play, setup.rules, currentNation())
   const { autoFinishMove, autoTarget, canAutoFinish, canMove, draw, explainNoMove, isMistake, isWon, legalTargets, move, pickedUp, productiveMoves } = engine
   const findHint = engine.hint
   // The first deal on a device comes from a list of proved deals, as the
   // solver worker could not answer before the table is drawn.
-  const first = useRef(saved.current ? null : firstDeal(setup, NATION))
+  const first = useRef(saved.current ? null : firstDeal(setup, currentNation()))
   const [state, setState] = useState<GameState>(() => saved.current?.state ?? engine.newGame(first.current!.seed, setup.columns))
   const [difficulty, setDifficulty] = useState<Difficulty | null>(saved.current ? (saved.current.difficulty ?? null) : first.current!.difficulty)
   /** The solver's winning line, position by position, while the player follows it. */
@@ -406,7 +403,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
     setHighlight({})
     setMessage({ text: 'Looking for a winning line…', tone: 'info' })
     const asked = state
-    solveFrom(setup, state, NATION).then((r) => {
+    solveFrom(setup, state, currentNation()).then((r) => {
       if (stateRef.current !== asked) return
       if (r.outcome === 'won' && r.path.length) {
         const keys: string[] = []
@@ -435,7 +432,7 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
       firstMode.current = s.labelMode
       if (s.labelMode !== labelMode) setLabelMode(s.labelMode)
       setGameSetup(s)
-      setState(gameEngine(s.play, s.rules, NATION).newGame(seed, cols))
+      setState(gameEngine(s.play, s.rules, currentNation()).newGame(seed, cols))
       setDifficulty(rated)
       plan.current = null
       setSeconds(0)
@@ -470,11 +467,11 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
       setDealing(true)
       // Practice deals are picked on the device: one the solver proves winnable.
       const practice = (lead: string, tone: Tone = 'info') =>
-        dealWinnable(s, NATION).then((pick) => deal(s, pick.seed, cols, null, { text: `${lead} ${dealNote(pick)} ${WELCOME.text}`, tone }, pick.difficulty))
+        dealWinnable(s, currentNation()).then((pick) => deal(s, pick.seed, cols, null, { text: `${lead} ${dealNote(pick)} ${WELCOME.text}`, tone }, pick.difficulty))
       let dealt: Promise<void>
-      if (!rankedRef.current || !isRankable(s, NATION)) {
+      if (!rankedRef.current || !isRankable(s, currentNation())) {
         setMessage({ text: 'Dealing…', tone: 'info' })
-        dealt = practice(rankedRef.current ? `${levelLabelOf(s, NATION)}: practice, not ranked (${practiceWhy(s)}).` : `${levelLabelOf(s, NATION)}.`)
+        dealt = practice(rankedRef.current ? `${levelLabelOf(s, currentNation())}: practice, not ranked (${practiceWhy(s)}).` : `${levelLabelOf(s, currentNation())}.`)
       } else {
         setMessage({ text: 'Dealing a ranked game…', tone: 'info' })
         dealt = api
