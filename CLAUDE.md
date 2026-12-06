@@ -71,6 +71,7 @@ MergeableStore so it can be added without a data migration).
 | `modules/au/` | the Australian module: `ranks.json`, `module.json` (suits, rows, words), `research.md` |
 | `modules/uk/` | the United Kingdom module (`/uk`): four suits, 16 rows, Harry's rulings in `research.md` |
 | `modules/cl/` | the Chile module (`/cl`): three suits (`ach`, `ech`, `fach`), 18 rows, Spanish names with English glosses in the notes, Harry's rulings in `research.md`; `ranks.draft.json` is the machine extract, kept as it was |
+| `modules/nz/` | the New Zealand module (`/nz`): three suits (`rnzn`, `nza`, `rnzaf`), 15 rows (45 cards), Kings three-star, `"crown": "st-edward"`, Harry's rulings in `research.md`; `ranks.draft.json` is the machine extract |
 | `shared/nations.ts` | every nation's config from its module: services, board styles, `servicesOf`, `nationOfService` |
 | `src/data/ranks.ts` | reads `modules/au/ranks.json`: the `Rank` type, codes, services |
 | `src/data/deck.ts` (`nationDeck(n)` for any nation) | the 18 deck rows (from `module.json`), the 54 cards, `AU_DECK` (the engine's view of them), and the single-service decks (`deckFor(play)`, `PIPS`) |
@@ -78,7 +79,7 @@ MergeableStore so it can be added without a data migration).
 | `engine/` | the generic engine: `createEngine(deck, rules)`, replay, `checkDeck`, rule variants; imports nothing from the app (a test pins it) |
 | `src/game/engine.ts` | the engine bound to the Australian deck (`AU_ENGINE`, ranked play) and `gameEngine(play, rules)` for any setup |
 | `engine/solver.ts` | the solver: proves a deal winnable, rates it easy/medium/hard, finds the winning line hints follow; a quick pass, then a complete one, so "lost" is a proof |
-| `worker/pool.ts`, `worker/deal-pool.json` (`.uk.json`, `.cl.json`) | ranked deals proved ahead of time (1,000 a setup); `npm run pool:build` (`tools/deal-pool/build.ts`) after any deck or solver change, or `worker/pool.test.ts` fails |
+| `worker/pool.ts`, `worker/deal-pool.json` (`.uk.json`, `.cl.json`, `.nz.json`) | ranked deals proved ahead of time (1,000 a setup); `npm run pool:build` (`tools/deal-pool/build.ts`) after any deck or solver change, or `worker/pool.test.ts` fails |
 | `src/game/dealer.ts`, `solver.worker.ts` | winnable deals and solver hints in a Web Worker; `FIRST_DEALS`, the proved first deals |
 | `src/game/golden.test.ts` | the determinism gate: 20 recorded AU games must play out byte-identically |
 | `src/game/useGame.ts` | game controller hook: undo, selection, timer, saving |
@@ -149,6 +150,15 @@ restarts its runtime when the port's holder dies, so stop it by PID
   fitting on small cards. Its badges use seven kinds of their own
   (`star-lace`, `star-buttons`, `chevron-stack`, `braid-board`,
   `plaited-board`, `scalloped-board`, `star-bars`), all five-pointed stars.
+- **New Zealand is config, in `modules/nz/`**: 15 rows, so its faces run A,
+  2 to 12, J, Q, K, and its Kings are three-star. Nothing may assume 18 rows
+  or a four-star King: words about the top card come from the module's
+  `words.top` (and `rankExamples(n).topShort`, "three-star"). Its module's
+  `crown: "st-edward"` makes `Board` draw every crown as the St Edward's
+  (`CrownStyleContext` in `src/insignia/parts.tsx`); others default to the
+  Tudor. Build a nation's pool in parallel: one `POOL_NATION=<n>
+  POOL_OUT=<file> node node_modules/.cache/deal-pool.mjs <setup>` per setup
+  (bundle once with `npm run pool:build` or esbuild), then merge the six.
 - A rank's insignia, name or equivalence changes only with a source. Record it
   in the nation's `modules/<id>/research.md`.
 - Codes are the ADF's own (E-2 … O-10). Same code means equivalent rank. The

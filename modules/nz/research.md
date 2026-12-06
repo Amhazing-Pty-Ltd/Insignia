@@ -8,8 +8,11 @@ for checking by eye only. None is copied.
 
 Status: **reviewed by Harry, 6 December 2026.** He accepted every
 recommendation in the questions below ("Agree with your recommendations and
-proceed"); rulings recorded at the end. The deck in `module.draft.json` and `ranks.draft2.json` is drawn from the
-table under "The deck". Everything was read on 6 December 2026. Items marked
+proceed"); rulings recorded at the end. The deck is built (7 December
+2026): `module.json` and `ranks.json` (the accepted drafts,
+`module.draft.json` and `ranks.draft2.json`, renamed) follow the table
+under "The deck"; `ranks.draft.json` is the machine extract, kept as it
+was. Everything was read on 6 December 2026. Items marked
 **[unconfirmed]** have no source read yet and must be checked before the
 deck ships.
 
@@ -323,7 +326,54 @@ recommendations and proceed"):
 
 ## Insignia drawn
 
-To be drawn from the "Insignia parts" section: the St Edward's Crown, the
-New Zealand Coat of Arms, the five-pointed naval star and the thin curl are
-new; everything else reuses Australia's and the UK's parts. Check the rank
-sheet screenshots against S1 by eye once drawn.
+Built as "Insignia parts" proposes: `module.json` carries `"crown":
+"st-edward"` and the board passes it to every crown it draws (the Royal
+Arms' small crown included), so no rank needs a crown field of its own;
+`nz-arms` (`NzArms` in `src/insignia/parts.tsx`) for the Army's Warrant
+Officer Class One; `navy-board` `starPoints: 5` (the silver five-pointed
+`Star5`, the Rear Admiral's two side by side, the Vice Admiral's one over
+two); and the curl drawn in thin lace over a thin top stripe (Ensign).
+Everything else reuses Australia's and the UK's parts.
+
+One choice the rulings left open: **Midshipman and the two Officer Cadets
+are not in `ranks.json`.** Ruling 5 keeps them as notes, and their badges
+are [unconfirmed], so drawing them in the rank guide and the rank test
+would teach a badge no source shows (Chile's cadets were left out the same
+way). They stay in `ranks.draft.json` (the extract) and the tables above.
+Warrant Officer Class Two is in the guide (S1 shows its badge), marked
+"not in the deck".
+
+### As drawn: differences from the references
+
+Checked by eye against S1 (both pages) and the S12 drawings, in the rank
+sheets `shots/nz-sheet-all-ranks.png`, `nz-sheet-cards.png` and
+`nz-sheet-cards-horizontal.png`:
+
+- **St Edward's Crown**: the dipped arches, orb and cross as proposed, in
+  the Tudor Crown's box, band and jewels. A flat, simplified crown where S1
+  photographs one with ermine and full arches. At card size the dip is what
+  tells it from the Tudor Crown; on the gold flag boards the orb and cross
+  are gold on gold and nearly vanish, as the Tudor Crown's do on
+  Australia's.
+- **Coat of Arms (WO1)**: far simpler than S12. No charges in the shield
+  (stars, fleece, wheat, hammers, ships), no fern fronds, no lettering on
+  the scroll; Zealandia and the warrior are plain silhouettes (Zealandia
+  cream with a blue flag, the warrior light brown) where S12 is all gold on
+  khaki. At card size it reads as a shield with two standing supporters
+  under a crown, which is what tells it from the Royal Arms.
+- **Navy officers' curl**: our usual small round curl. S1 draws New
+  Zealand's as a large oval loop; we kept the shared drawing.
+- **Navy flag boards**: five-pointed silver stars, the sword and baton and
+  the crown, as S1 and S12; our stars are a little smaller and the sword
+  and baton plainer. The Rear Admiral's two stars sit side by side, as S1.
+- **Army**: the service-dress look (gold on khaki, Bath-star pips with red
+  centres), as S12 and Australia's; S1's field slides are pale, with black
+  lozenge pips. The Major General is a pip over the sword and baton, as S1.
+- **Air Force**: black lace with the light-blue line on a blue slide, as
+  S1. The ratings' chevrons and crown are white, as on Australia's air
+  boards; S1 shows them pale blue-grey.
+- **Ratings**: the knot, anchor, crossed anchors and anchor in a wreath are
+  Australia's drawings, gold on black, the same shapes as S1.
+- **Board name**: "NEW ZEALAND" on all three, sized to fit. Checking that it
+  fits found the UK's ROYAL NAVY, ROYAL MARINES and BRITISH ARMY already
+  cut off at the board's edges; every board name now sizes to its length.

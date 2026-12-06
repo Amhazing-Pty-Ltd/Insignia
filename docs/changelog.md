@@ -24,6 +24,37 @@ All notable changes to Insignia. Format:
   with the right `version`, and the bundle carries the `main` sha.
 - Uptime: dash watches production (since its ff of 20261204).
 
+### Added
+
+- **The New Zealand deck, at `/nz`** (Harry, 20261206: "Agree with your
+  recommendations and proceed"). Three suits: the Royal New Zealand Navy,
+  the New Zealand Army and the Royal New Zealand Air Force, fifteen ranks
+  each (45 cards, faces A, 2 to 12, J, Q, K), from Ordinary Rating, Private
+  and Aviator Classification to Vice Admiral, Lieutenant General and Air
+  Marshal. The first deck whose Kings are three-star: the words follow the
+  module ("Only a three-star officer", "A three-star only", "King
+  (three-star)"). Harry's rulings: Lance Corporal on card 2 beside Able
+  Rating and Leading Aviator Classification; OR-8 (Warrant Officer Class
+  Two) left out of the deck; OF-1 in two rows (Ensign, then Sub
+  Lieutenant); no cadet, Midshipman or senior-appointment row; the June 2026
+  Air Force names. Research and sources in `modules/nz/research.md`. New
+  drawings: the St Edward's Crown, which New Zealand's insignia keep, on
+  every New Zealand board (`module.json` `crown`); the New Zealand Coat of
+  Arms, in low detail, for the Army's Warrant Officer Class One; five-pointed
+  stars and the sword and baton on the Navy's flag boards; the Ensign's thin
+  curl. Three suits, so New Zealand deals at Australia's sizes (5, 6 and 7
+  columns; 6, 7 and 8 for one service; the greedy bot wins 43%, 22% and 7%
+  tri-service against Australia's 38%, 19% and 7%), with its own
+  leaderboards, ranked deal pool (`worker/deal-pool.nz.json`), first deals,
+  rank test and certificate.
+
+### Fixed
+
+- **Board names fit their boards.** The rank guide's full boards cut off
+  ROYAL NAVY, ROYAL MARINES and BRITISH ARMY at the edges (and would have
+  cut NEW ZEALAND); the name now sizes to its length, and `npm run shots`
+  checks every nation's.
+
 ## [0.5.0] — 2026-12-06
 
 Chile joins Australia and the United Kingdom: the first deck in another
