@@ -6,6 +6,7 @@ import { DECK_VERSION, nationDeck } from '../src/data/deck'
 import { gameEngine } from '../src/game/engine'
 import DEAL_POOL from './deal-pool.json'
 import DEAL_POOL_UK from './deal-pool.uk.json'
+import DEAL_POOL_CL from './deal-pool.cl.json'
 import { POOL_SIZE, dealFromPool, poolKey, type DealPool } from './pool'
 
 const pool = DEAL_POOL as unknown as DealPool
@@ -78,6 +79,43 @@ describe('the UK ranked deal pool', () => {
         const start = engine.newGame(seed, c)
         const r = solve(engine, start, undefined, { quickOnly: true })
         expect(r.outcome, `uk ${poolKey(play, c)} seed ${seed}`).toBe('won')
+        expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
+      }
+    }
+  })
+})
+
+describe('Chile\'s ranked deal pool', () => {
+  const cl = DEAL_POOL_CL as unknown as DealPool
+  const clSetups = [...rankedColumns('tri', 'cl').map((c) => ['tri', c] as const), ...rankedColumns('ach', 'cl').map((c) => ['ach', c] as const)]
+
+  it('is Chile\'s, proved on its current deck: rebuild with POOL_NATION=cl npm run pool:build', () => {
+    expect(cl.nation).toBe('cl')
+    expect(cl.deck).toBe(nationDeck('cl').version)
+  })
+
+  it('deals at Australia\'s sizes: three suits', () => {
+    expect(clSetups.map(([play, c]) => poolKey(play, c))).toEqual(['tri5', 'tri6', 'tri7', 'one6', 'one7', 'one8'])
+  })
+
+  it('the Ejército and the FACh share the Armada\'s single-service pools (their decks shuffle alike)', () => {
+    for (const c of rankedColumns('ach', 'cl')) {
+      const [seed] = cl.pools[poolKey('ach', c)][0]
+      const deal = (play: 'ach' | 'ech' | 'fach') => gameEngine(play, STANDARD_RULES, 'cl').newGame(seed, c).tableau.map((p) => p.map((x) => x.id.split('-').pop()))
+      for (const play of ['ech', 'fach'] as const) expect(deal(play), play).toEqual(deal('ach'))
+    }
+  })
+
+  it('holds a full pool for every Chilean ranked setup, and a sample solves at its rating', () => {
+    for (const [play, c] of clSetups) {
+      const list = cl.pools[poolKey(play, c)]
+      expect(list, poolKey(play, c)).toHaveLength(POOL_SIZE)
+      expect(new Set(list.map(([s]) => s)).size).toBe(POOL_SIZE)
+      const engine = gameEngine(play, STANDARD_RULES, 'cl')
+      for (const [seed, d] of list.slice(0, 2)) {
+        const start = engine.newGame(seed, c)
+        const r = solve(engine, start, undefined, { quickOnly: true })
+        expect(r.outcome, `cl ${poolKey(play, c)} seed ${seed}`).toBe('won')
         expect(rateDeal(greedyWins(engine, start), r.nodes)).toBe(RATING[d])
       }
     }
