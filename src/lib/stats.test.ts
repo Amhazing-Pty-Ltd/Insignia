@@ -29,4 +29,10 @@ describe('statsFor', () => {
     expect(s.bestSeconds).toBe(500)
     expect(s.bestMoves).toBe(100)
   })
+
+  it('leaves Playing cards games out of the rank record', () => {
+    const s = statsFor([game({ seconds: 500 }), game({ play: 'cards', seconds: 30, moves: 40 })], 'au')
+    expect(s.played).toBe(1)
+    expect(s.bestSeconds).toBe(500)
+  })
 })

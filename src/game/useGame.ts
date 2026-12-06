@@ -99,7 +99,9 @@ interface Past {
  *   from the server and wins are sent to it.
  */
 export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: boolean) {
-  const saved = useRef(loadSavedGame())
+  // Read once: a ref's initial argument would re-parse the saved game on every render.
+  const [savedOnce] = useState(loadSavedGame)
+  const saved = useRef(savedOnce)
   // The setup the game on the table was dealt with. A game saved before setups
   // existed was tri-service under the standard rules.
   const [setup, setGameSetup] = useState<GameSetup>(() => {
@@ -452,8 +454,10 @@ export function useGame(nextSetup: GameSetup, labelMode: LabelMode, ranked: bool
   const startNew = useCallback(
     (chosen?: GameSetup) => {
       if (dealingRef.current) return
-      const s = chosen ?? nextSetup
-      if (chosen) setSetup(chosen)
+      // Playing cards repeats itself but is never remembered as the setup: the
+      // new game screen and the leaderboard keep the player's last rank game.
+      const s = chosen ?? (setup.play === 'cards' ? setup : nextSetup)
+      if (chosen && chosen.play !== 'cards') setSetup(chosen)
       if (!won && state.moves > 0) {
         recordGame({ ...recordSetup(setup), ...(difficulty ? { difficulty } : {}), seed: state.seed, columns: state.tableau.length, labelMode, won: false, moves: state.moves, seconds, mistakes, hints, endedAt: new Date().toISOString() })
       }

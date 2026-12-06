@@ -153,7 +153,7 @@ export default function App(): ReactElement {
   const menuItems = [
     { label: 'New game', hint: `Now: ${levelLabelOf(game.setup)}${game.difficulty ? `, ${game.difficulty} deal` : ''}`, icon: <IconCards size={20} />, run: newGame.open, disabled: game.dealing },
     { label: 'Playing cards', hint: 'Classic patience with an ordinary deck', icon: <IconPlayCard size={20} />, run: () => game.startNew(CARDS_SETUP), disabled: game.dealing },
-    ...(offerFinish ? [{ label: 'Finish', hint: 'Send every rank home', icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
+    ...(offerFinish ? [{ label: 'Finish', hint: `Send every ${unit} home`, icon: <IconPlayerTrackNext size={20} />, run: game.finish, disabled: false }] : []),
     { label: 'Rank guide', hint: 'Every rank and its equivalents', icon: <IconMilitaryRank size={20} />, run: guide.open, disabled: false },
     { label: 'Leaderboard', hint: 'Ranked wins from around the world', icon: <IconTrophy size={20} />, run: () => openCompete('board'), disabled: false },
     { label: 'Rank test', hint: 'Test your rank knowledge for a certificate', icon: <IconCertificate size={20} />, run: () => openCompete('test'), disabled: false },
@@ -299,9 +299,11 @@ export default function App(): ReactElement {
           </Text>
         )}
         <Group justify="flex-end">
-          <Button variant="default" onClick={guide.open}>
-            Rank guide
-          </Button>
+          {game.setup.play !== 'cards' && (
+            <Button variant="default" onClick={guide.open}>
+              Rank guide
+            </Button>
+          )}
           {game.submission.status === 'done' && (
             <Button
               variant="default"
@@ -321,7 +323,7 @@ export default function App(): ReactElement {
         <RankGuide />
       </Modal>
       <Modal opened={panel !== null} onClose={() => setPanel(null)} title={panel ? PANEL_TITLE[panel] : ''} size="lg">
-        {panel === 'board' && <LeaderboardPanel defaultPlay={settings.setup.play} defaultLevel={isBoardLevel(settings.setup.level) ? settings.setup.level : 3} onAccount={() => setPanel('account')} />}
+        {panel === 'board' && <LeaderboardPanel defaultPlay={settings.setup.play === 'cards' ? 'tri' : settings.setup.play} defaultLevel={isBoardLevel(settings.setup.level) ? settings.setup.level : 3} onAccount={() => setPanel('account')} />}
         {panel === 'test' && (
           <RankTestPanel
             onAccount={() => setPanel('account')}

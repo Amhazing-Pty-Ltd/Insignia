@@ -75,6 +75,8 @@ export const FIRST_DEALS: Record<string, [number, Difficulty][]> = {
  * well, but its rating is only kept under the standard rules.
  */
 export function firstDeal(s: GameSetup): { seed: number; difficulty: Difficulty | null } {
+  // The lists were proved on the rank decks; an ordinary 52-card deck has none.
+  if (s.play === 'cards') return { seed: randomSeed(), difficulty: null }
   const list = FIRST_DEALS[`${s.play === 'tri' ? 'tri' : 'one'}${s.columns}`]
   if (!list || s.rules.draw !== 1 || s.rules.redeals !== null) return { seed: randomSeed(), difficulty: null }
   const [seed, difficulty] = list[Math.floor(Math.random() * list.length)]

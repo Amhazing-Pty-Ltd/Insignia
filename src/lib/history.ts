@@ -95,7 +95,8 @@ export function progressLine(rows: GameRecord[]): string | null {
   const parts: string[] = []
   const r1 = Math.round(rate(recent) * 100)
   const r0 = Math.round(rate(before) * 100)
-  parts.push(r1 === r0 ? `You win ${r1}% of games, as before` : `You won ${r1}% of your last ten games, against ${r0}% of the ten before`)
+  const tenBefore = before.length === 10 ? 'the ten before' : `the ${before.length} before`
+  parts.push(r1 === r0 ? `You win ${r1}% of games, as before` : `You won ${r1}% of your last ten games, against ${r0}% of ${tenBefore}`)
   const m1 = m(recent)
   const m0 = m(before)
   if (m1 !== null && m0 !== null && Math.abs(m1 - m0) >= 0.5) {

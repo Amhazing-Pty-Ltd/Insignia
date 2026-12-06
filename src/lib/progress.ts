@@ -153,7 +153,8 @@ export function useStats(): Stats {
 }
 
 export function statsFor(all: GameRecord[], nation: Nation): Stats {
-  const rows = all.filter((r) => (r.nation ?? 'au') === nation)
+  // Playing cards is not this nation's ranks: its games are in History, not the record.
+  const rows = all.filter((r) => (r.nation ?? 'au') === nation && r.play !== 'cards')
   const wins = rows.filter((r) => r.won)
   return {
     played: rows.length,
