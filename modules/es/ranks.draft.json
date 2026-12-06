@@ -1,0 +1,1732 @@
+{
+ "nation": "ES",
+ "id": "es",
+ "name": "Spain",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Spain",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Spain",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Captain general (Spain)",
+     "link": "Captain general (Spain)",
+     "images": [
+      "Spain-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General of the Army (Spain)",
+     "link": "General of the Army (Spain)",
+     "images": [
+      "Spain-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Spain-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Spain-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Spain-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Spain-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Spain-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "Spain-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Spain-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Spain-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Spain-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Spain",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Spain",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    },
+    {
+     "url": "https://ejercito.defensa.gob.es/personal/divisas-empleos.html?__locale=es",
+     "title": "Empleos y Divisas en el Ejército de Tierra"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sub-Officer",
+     "link": "Sub-Officer",
+     "images": [
+      "Spain-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Spain-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Brigadier#Spain 2",
+     "link": "Brigadier",
+     "images": [
+      "Spain-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Spain-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Spain-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Corporal major",
+     "link": "Corporal major",
+     "images": [
+      "Spain-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Corporal first class",
+     "link": "Corporal first class",
+     "images": [
+      "Spain-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Spain-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Spain-Army-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Spain-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Civil Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Spain (Civil Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Spain_(Civil_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.cud.upct.es/wp-content/uploads/2019/01/divisas-en-la-guardia-civil.pdf",
+     "title": "Divisas en la Guardia Civil"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant-General",
+     "link": "Lieutenant-General",
+     "images": [
+      "Spain-Civil Guard-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional General",
+     "link": "Divisional General",
+     "images": [
+      "Spain-Civil Guard-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigade General",
+     "link": "Brigade General",
+     "images": [
+      "Spain-Civil Guard-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Spain-Civil_Guard-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant-Colonel",
+     "link": "Lieutenant-Colonel",
+     "images": [
+      "Spain-Civil_Guard-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant",
+     "link": "Commandant",
+     "images": [
+      "Spain-Civil_Guard-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Spain-Civil_Guard-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Spain-Civil_Guard-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)",
+     "link": "Ensign (rank)",
+     "images": [
+      "Spain-Civil_Guard-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Civil Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Spain (Civil Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Spain_(Civil_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.cud.upct.es/wp-content/uploads/2019/01/divisas-en-la-guardia-civil.pdf",
+     "title": "Divisas en la Guardia Civil"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Senior Warrant Officer",
+     "link": "Senior Warrant Officer",
+     "images": [
+      "Spain-Civil Guard-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Warrant Officer",
+     "link": "Warrant Officer",
+     "images": [
+      "Spain-Civil Guard-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant Officer",
+     "link": "Warrant Officer",
+     "images": [
+      "Spain-Civil Guard-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First Sergeant",
+     "link": "First Sergeant",
+     "images": [
+      "Spain-Civil Guard-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Spain-Civil Guard-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Master Corporal",
+     "link": "Master Corporal",
+     "images": [
+      "Spain-Civil Guard-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Spain-Civil Guard-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Lance Corporal",
+     "link": "Lance Corporal",
+     "images": [
+      "Spain-Civil Guard-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Senior Constable",
+     "link": "Senior Constable",
+     "images": [
+      "Spain-Civil Guard-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Constable",
+     "link": "Constable",
+     "images": [
+      "Spain-Civil Guard-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Legal Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Spain (Legal Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Spain_(Legal_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional General",
+     "link": "Divisional General",
+     "images": [
+      "Juri1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigade General",
+     "link": "Brigade General",
+     "images": [
+      "Juri2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Juri3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant-Colonel",
+     "link": "Lieutenant-Colonel",
+     "images": [
+      "Juri4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant",
+     "link": "Commandant",
+     "images": [
+      "Juri5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Juri6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Juri7.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Medical Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Spain (Medical Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Spain_(Medical_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional General",
+     "link": "Divisional General",
+     "images": [
+      "Sani1a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigade General",
+     "link": "Brigade General",
+     "images": [
+      "Sani2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Sani3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant-Colonel",
+     "link": "Lieutenant-Colonel",
+     "images": [
+      "Sani4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant",
+     "link": "Commandant",
+     "images": [
+      "Sani5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Sani6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Sani7.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Royal Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Spain (Royal Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Spain_(Royal_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Greal1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Greal2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "Greal3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Greal4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Greal5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Greal6.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Royal Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Spain (Royal Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Spain_(Royal_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Greal7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subteniente",
+     "link": null,
+     "images": [
+      "Greal8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Brigada",
+     "link": null,
+     "images": [
+      "Greal9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Greal10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "Greal11.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo mayor",
+     "link": null,
+     "images": [
+      "Greal12.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Greal13.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "Greal14.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldado de primera",
+     "link": null,
+     "images": [
+      "Greal15.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": [
+      "Greal16.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(UME)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Spain (UME)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Spain_(UME)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional General",
+     "link": "Divisional General",
+     "images": [
+      "Ume2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigade General",
+     "link": "Brigade General",
+     "images": [
+      "Ume3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Ume4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant-Colonel",
+     "link": "Lieutenant-Colonel",
+     "images": [
+      "Ume5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant",
+     "link": "Commandant",
+     "images": [
+      "Ume6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Ume7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Ume8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Ume9.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(UME)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Spain (UME)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Spain_(UME)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Ume10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subteniente",
+     "link": null,
+     "images": [
+      "Ume11.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Brigada",
+     "link": null,
+     "images": [
+      "Ume12.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Ume13.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "Ume14.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo mayor",
+     "link": null,
+     "images": [
+      "Ume15.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Ume16.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "Ume17.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldado de primera",
+     "link": null,
+     "images": [
+      "Ume18.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": [
+      "Ume19.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Spain",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Spain",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Captain general of the Navy",
+     "link": "Captain general of the Navy",
+     "images": [
+      "SP-10 Capitan General (Armada).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral General (Spain)",
+     "link": "Admiral General (Spain)",
+     "images": [
+      "SP-09 Almirante General.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "SP-08 Almirante.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "SP-07 Vice Almirante.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "SP-06 Contra Almirante.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Spain",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Spain",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sub-Officer",
+     "link": "Sub-Officer",
+     "images": [
+      "Spain-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Spain-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Brigadier#Spain 2",
+     "link": "Brigadier",
+     "images": [
+      "Spain-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Spain-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Spain-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Corporal major",
+     "link": "Corporal major",
+     "images": [
+      "Spain-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "Spain-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal#Spain",
+     "link": "Corporal",
+     "images": [
+      "Spain-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "Spain-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Spain-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(IM)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Spain (IM)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Spain_(IM)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Spain-Marines-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Spain-Marines-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Spain-Marines-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Spain-Marines-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Spain-Marines-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "Spain-Marines-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Spain-Marines-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Spain-Marines-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Spain-Marines-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(IM)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Spain (IM)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Spain_(IM)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "13in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subteniente",
+     "link": null,
+     "images": [
+      "14in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Brigada",
+     "link": null,
+     "images": [
+      "15in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "16in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "17in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo mayor",
+     "link": null,
+     "images": [
+      "18in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "19in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "20in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldado de primera",
+     "link": null,
+     "images": [
+      "21in.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": [
+      "22in.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Spain",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Spain",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Captain general of the Air Force",
+     "link": "Captain general of the Air Force",
+     "images": [
+      "Spain-AirForce-OF-10 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General of the Air (Spain)",
+     "link": "General of the Air (Spain)",
+     "images": [
+      "Spain-AirForce-OF-9 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Spain-AirForce-OF-8 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Spain-AirForce-OF-7 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Spain-AirForce-OF-6 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Spain-AirForce-OF-5 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Spain-AirForce-OF-4 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "Spain-AirForce-OF-3 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Spain-AirForce-OF-2 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Spain-AirForce-OF-1b (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Spain-AirForce-OF-1a (Sleeve).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Spain",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Spain",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://ejercito.defensa.gob.es/en/personal/divisas-empleos.html",
+     "title": "Army Ranks & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-9b (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Subteniente",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-9a (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Brigada",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-8 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-7 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-6 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo mayor",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-5 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-4 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-3 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Soldado de primera",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-2 (Sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": [
+      "Spain-AirForce-OR-1 (Sleeve).svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "nation": "TM",
+ "id": "tm",
+ "name": "Turkmenistan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Turkmenistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://milligosun.gov.tm/storage/file/04-harby-borclulyk-we-harby-gulluk-hakynda-ky9J0pKxTQ.pdf",
+     "title": "TÜRKMENISTANYŇ KANUNY Harby borçlulyk we harby gulluk hakynda (Türkmenistanyň Mejlisiniň Maglumatlary 2010 ý., № 3, 58-nji madda) (Türkmenistanyň 01.10.2011 ý. № 234-IV Kanuny esasynda girizilen üýtgetmeler we goşmaçalar bilen)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Turkmenistan-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Post-Soviet-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Post-Soviet-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Post-Soviet-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Post-Soviet-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Post-Soviet-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Post-Soviet-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Post-Soviet-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Post-Soviet-Army-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Post-Soviet-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Post-Soviet-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Turkmenistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://milligosun.gov.tm/storage/file/04-harby-borclulyk-we-harby-gulluk-hakynda-ky9J0pKxTQ.pdf",
+     "title": "TÜRKMENISTANYŇ KANUNY Harby borçlulyk we harby gulluk hakynda (Türkmenistanyň Mejlisiniň Maglumatlary 2010 ý., № 3, 58-nji madda) (Türkmenistanyň 01.10.2011 ý. № 234-IV Kanuny esasynda girizilen üýtgetmeler we goşmaçalar bilen)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Turkmenistan army OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Turkmenistan army OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Turkmenistan army OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "Turkmenistan army OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Hatarçy",
+     "link": null,
+     "images": [
+      "Turkmenistan army OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Turkmenistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://milligosun.gov.tm/storage/file/04-harby-borclulyk-we-harby-gulluk-hakynda-ky9J0pKxTQ.pdf",
+     "title": "TÜRKMENISTANYŇ KANUNY Harby borçlulyk we harby gulluk hakynda (Türkmenistanyň Mejlisiniň Maglumatlary 2010 ý., № 3, 58-nji madda) (Türkmenistanyň 01.10.2011 ý. № 234-IV Kanuny esasynda girizilen üýtgetmeler we goşmaçalar bilen)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral of the fleet",
+     "link": "Admiral of the fleet",
+     "images": [
+      "Russia-Navy-OF-9-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "Russia-Navy-OF-8-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Russia-Navy-OF-7-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Russia-Navy-OF-6-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "Russia-Navy-OF-5-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "Russia-Navy-OF-4-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "Russia-Navy-OF-3-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Russia-Navy-OF-2-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-Navy-OF-1c-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-Navy-OF-1b-1994-everyday.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Russia-Navy-OF-1a-1994-everyday.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Turkmenistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://milligosun.gov.tm/storage/file/04-harby-borclulyk-we-harby-gulluk-hakynda-ky9J0pKxTQ.pdf",
+     "title": "TÜRKMENISTANYŇ KANUNY Harby borçlulyk we harby gulluk hakynda (Türkmenistanyň Mejlisiniň Maglumatlary 2010 ý., № 3, 58-nji madda) (Türkmenistanyň 01.10.2011 ý. № 234-IV Kanuny esasynda girizilen üýtgetmeler we goşmaçalar bilen)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Baş gämi starşinasy",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Baş starşina",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Birinji basgançakly starşina",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Ikinji basgançakly starşina",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Matros",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Turkmenistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "18.Turkmenistan Air Force-CG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "17.Turkmenistan Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "16.Turkmenistan Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "15.Turkmenistan Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "14.Turkmenistan Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "13.Turkmenistan Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "12.Turkmenistan Air Force-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "11.Turkmenistan Air Force-SLT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "10.Turkmenistan Air Force-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "09.Turkmenistan Air Force-JLT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Turkmenistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://milligosun.gov.tm/storage/file/04-harby-borclulyk-we-harby-gulluk-hakynda-ky9J0pKxTQ.pdf",
+     "title": "TÜRKMENISTANYŇ KANUNY Harby borçlulyk we harby gulluk hakynda (Türkmenistanyň Mejlisiniň Maglumatlary 2010 ý., № 3, 58-nji madda) (Türkmenistanyň 01.10.2011 ý. № 234-IV Kanuny esasynda girizilen üýtgetmeler we goşmaçalar bilen)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Starşina",
+     "link": null,
+     "images": [
+      "06.Turkmenistan Air Force-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Uly seržant",
+     "link": null,
+     "images": [
+      "05.Turkmenistan Air Force-SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Seržant",
+     "link": null,
+     "images": [
+      "04.Turkmenistan Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Kiçi seržant",
+     "link": null,
+     "images": [
+      "03.Turkmenistan Air Force-JSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Hatarçy",
+     "link": null,
+     "images": [
+      "01.Turkmenistan Air Force-PV.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

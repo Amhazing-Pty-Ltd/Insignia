@@ -1,0 +1,1114 @@
+{
+ "nation": "LT",
+ "id": "lt",
+ "name": "Lithuania",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Lithuania",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Lithuania",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.e-tar.lt/rs/lasupplement/f2a16ba0646e11efafbb8694c098bac5/0b0a9720650511efafbb8694c098bac5/format/ISO_PDF/",
+     "title": "Krašto apsaugos sistemos karių uniformų skiriamųjų ženklų etalonų ir jų dėvėjimo tvarkos aprašo 2 priedas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Full general",
+     "link": "Full general",
+     "images": [
+      "Lithuania-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Lithuania-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Lithuania-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Lithuania-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Lithuania-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Lithuania-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Lithuania-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Lithuania-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Lithuania-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Lithuania-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Lithuania",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Lithuania",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.e-tar.lt/rs/lasupplement/f2a16ba0646e11efafbb8694c098bac5/0b0a9720650511efafbb8694c098bac5/format/ISO_PDF/",
+     "title": "Krašto apsaugos sistemos karių uniformų skiriamųjų ženklų etalonų ir jų dėvėjimo tvarkos aprašo 2 priedas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Lithuania-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Viršila",
+     "link": null,
+     "images": [
+      "Lithuania-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Lithuania-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Lithuania-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Lithuania-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Grandinis",
+     "link": null,
+     "images": [
+      "Lithuania-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vyresnysis eilinis",
+     "link": null,
+     "images": [
+      "Lithuania-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Lithuania-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Jaunesnysis eilinis",
+     "link": null,
+     "images": [
+      "Lithuania-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Border Guards)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Lithuania (Border Guards)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Lithuania_(Border_Guards)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.210318/asr",
+     "title": "Lietuvos Respublikos Vidaus Tarnybos Statuto Patvirtinimo Įstatymas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Lithuania-BorderGuard-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Lithuania-BorderGuard-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Lithuania-BorderGuard-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Lithuania-BorderGuard-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Lithuania-BorderGuard-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Lithuania-BorderGuard-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Lithuania-BorderGuard-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Border Guards)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Lithuania (Border Guards)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Lithuania_(Border_Guards)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.210318/asr",
+     "title": "Lietuvos Respublikos Vidaus Tarnybos Statuto Patvirtinimo Įstatymas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Vyresnysis puskarininkis",
+     "link": null,
+     "images": [
+      "Lithuania-BorderGuard-SeniorNCO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Puskarininkis",
+     "link": null,
+     "images": [
+      "Lithuania-BorderGuard-NCO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Jaunesnysis puskarininkis",
+     "link": null,
+     "images": [
+      "Lithuania-BorderGuard-JuniorNCO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Grandinis",
+     "link": null,
+     "images": [
+      "Lithuania-BorderGuard-Corporal.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Riflemen's Union)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Lithuania (Riflemen's Union)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Lithuania_(Riflemen's_Union)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Lietuvos Šaulių Sąjungos vadas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-CO.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Lietuvos Šaulių Sąjungos vado pavaduotojas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-UDC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Rinktinės vadas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-TUC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Rinktinės vado pavaduotojas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-TUCD.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Kuopos vadas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-CC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Kuopos vado pavaduotojas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-СDC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Būrio vadas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-PC.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Riflemen's Union)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Lithuania (Riflemen's Union)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Lithuania_(Riflemen's_Union)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Jaunųjų šaulių vadas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-JRCo.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Vyresnysis specialistas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-CSPC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Būrio vado pavaduotojas (Būrininkas)",
+     "link": null,
+     "images": [
+      "Lithuania LRU-PlDC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Skyriaus vadas (Skyrininkas)",
+     "link": null,
+     "images": [
+      "Lithuania LRU-SQL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Vyriausias šaulys / Skyriaus vado pavaduotojas",
+     "link": null,
+     "images": [
+      "Lithuania LRU-SR.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Eilinis Šaulys",
+     "link": null,
+     "images": [
+      "Lithuania LRU-PVT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VST)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Lithuania (VST)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Lithuania_(VST)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://vilniustech.lt/files/1624/81/4/15_0/vidaus-tarnybos-pareigunu-laipsniai.pdf",
+     "title": "Vidaus Tarnybos Pareigūnų Nekariniai Specialūs Laipsniai"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VST)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Lithuania (VST)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Lithuania_(VST)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://vilniustech.lt/files/1624/81/4/15_0/vidaus-tarnybos-pareigunu-laipsniai.pdf",
+     "title": "Vidaus Tarnybos Pareigūnų Nekariniai Specialūs Laipsniai"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Vyresnysis puskarininkis",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Puskarininkis",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Jaunesnysis puskarininkis",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Grandinis",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Lithuania",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Lithuania",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.e-tar.lt/rs/lasupplement/f2a16ba0646e11efafbb8694c098bac5/0b0a9720650511efafbb8694c098bac5/format/ISO_PDF/",
+     "title": "Krašto apsaugos sistemos karių uniformų skiriamųjų ženklų etalonų ir jų dėvėjimo tvarkos aprašo 2 priedas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Generic-Navy-13.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Flotilla admiral",
+     "link": "Flotilla admiral",
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain at sea",
+     "link": "Captain at sea",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Commander",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Lithuania",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Lithuania",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.e-tar.lt/rs/lasupplement/f2a16ba0646e11efafbb8694c098bac5/0b0a9720650511efafbb8694c098bac5/format/ISO_PDF/",
+     "title": "Krašto apsaugos sistemos karių uniformų skiriamųjų ženklų etalonų ir jų dėvėjimo tvarkos aprašo 2 priedas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Vyresnysis laivūnas",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Laivūnas",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Štabo laivūnas",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Lithuania-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Lithuania-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Grandinis",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vyresnysis jūreivis",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Jūreivis",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Jaunesnysis jūreivis",
+     "link": null,
+     "images": [
+      "Lithuania-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Lithuania",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Lithuania",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.e-tar.lt/rs/lasupplement/f2a16ba0646e11efafbb8694c098bac5/0b0a9720650511efafbb8694c098bac5/format/ISO_PDF/",
+     "title": "Krašto apsaugos sistemos karių uniformų skiriamųjų ženklų etalonų ir jų dėvėjimo tvarkos aprašo 2 priedas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Full general",
+     "link": "Full general",
+     "images": [
+      "Lithuanian Air Force OF-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Lithuanian Air Force OF-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Lithuanian Air Force OF-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Lithuanian Air Force OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Lithuanian Air Force OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Lithuanian Air Force OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Lithuanian Air Force OF-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Lithuanian Air Force OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Lithuanian Air Force OF-1b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Lithuanian Air Force OF-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Lithuania",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Lithuania",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.e-tar.lt/rs/lasupplement/f2a16ba0646e11efafbb8694c098bac5/0b0a9720650511efafbb8694c098bac5/format/ISO_PDF/",
+     "title": "Krašto apsaugos sistemos karių uniformų skiriamųjų ženklų etalonų ir jų dėvėjimo tvarkos aprašo 2 priedas"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Seržantas majoras",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Viršila",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Štabo seržantas",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Vyresnysis seržantas",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Seržantas",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Grandinis",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Vyresnysis eilinis",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Eilinis",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Jaunesnysis eilinis",
+     "link": null,
+     "images": [
+      "Lithuanian Air Force OR-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

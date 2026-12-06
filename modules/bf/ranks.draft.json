@@ -1,0 +1,745 @@
+{
+ "nation": "BF",
+ "id": "bf",
+ "name": "Burkina Faso",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Burkina Faso",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Burkina_Faso",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://lavoixdujuristebf.files.wordpress.com/2018/02/loi_037_avancement_personnel_fan.pdf",
+     "title": "Loi N° 037-2016/an Portant Conditions D'Avancement Des Personnels D'Active Des Forces Armees Nationales"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "18. Burkina Faso Army - GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "17. Burkina Faso Army - LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "16. Burkina Faso Army - MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "15. Burkina Faso Army - BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "14. Burkina Faso Army - SCOL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "13. Burkina Faso Army - COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "12. Burkina Faso Army - LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "11. Burkina Faso Army - MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "10. Burkina Faso Army - CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "09. Burkina Faso Army - 1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "08. Burkina Faso Army - 2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Burkina Faso",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Burkina_Faso",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://lavoixdujuristebf.files.wordpress.com/2018/02/loi_037_avancement_personnel_fan.pdf",
+     "title": "Loi N° 037-2016/an Portant Conditions D'Avancement Des Personnels D'Active Des Forces Armees Nationales"
+    },
+    {
+     "url": "https://archives.assembleenationale.bf/IMG/pdf/loi_019_portant_statut_militaire_fan-2.pdf",
+     "title": "Loi N° 019-2015/Cnt Portant Statut General Des Personnels Des Forces Armees Nationales"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "07. Burkina Faso Army - SCWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "06. Burkina Faso Army - CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "05. Burkina Faso Army - WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "04. Burkina Faso Army - MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "03. Burkina Faso Army - SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "02. Burkina Faso Army - CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "01. Burkina Faso Army - PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Burkina Faso (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Burkina_Faso_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commandant",
+     "link": "Commandant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Burkina Faso (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Burkina_Faso_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "Burkinabe Gendarmerie OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "Burkinabe Gendarmerie OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "Burkinabe Gendarmerie OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Maréchal des logis",
+     "link": "Maréchal des logis",
+     "images": [
+      "Burkinabe Gendarmerie OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Maréchal des logis",
+     "link": "Maréchal des logis",
+     "images": [
+      "Burkinabe Gendarmerie OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gendarme",
+     "link": "Gendarme",
+     "images": [
+      "Burkinabe Gendarmerie OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Burkina Faso",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Burkina_Faso",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Burkina Faso",
+     "link": "Military of Burkina Faso",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Burkina Faso",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Burkina_Faso",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Burkina Faso",
+     "link": "Military of Burkina Faso",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Burkina Faso",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Burkina_Faso",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://lavoixdujuristebf.files.wordpress.com/2018/02/loi_037_avancement_personnel_fan.pdf",
+     "title": "Loi N° 037-2016/an Portant Conditions D'Avancement Des Personnels D'Active Des Forces Armees Nationales"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "18.Burkina Faso Air Force-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "17.Burkina Faso Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "16.Burkina Faso Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "15.Burkina Faso Air Force-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "14.Burkina Faso Air Force-CM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "13.Burkina Faso Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "12.Burkina Faso Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commandant",
+     "link": "Commandant",
+     "images": [
+      "11.Burkina Faso Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "10.Burkina Faso Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "09.Burkina Faso Air Force-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "08.Burkina Faso Air Force-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Burkina Faso",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Burkina_Faso",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://lavoixdujuristebf.files.wordpress.com/2018/02/loi_037_avancement_personnel_fan.pdf",
+     "title": "Loi N° 037-2016/an Portant Conditions D'Avancement Des Personnels D'Active Des Forces Armees Nationales"
+    },
+    {
+     "url": "https://archives.assembleenationale.bf/IMG/pdf/loi_019_portant_statut_militaire_fan-2.pdf",
+     "title": "Loi N° 019-2015/Cnt Portant Statut General Des Personnels Des Forces Armees Nationales"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "07.Burkina Faso Air Force-MCWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "06.Burkina Faso Air Force-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "05.Burkina Faso Air Force-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "04.Burkina Faso Air Force-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "03.Burkina Faso Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "02.Burkina Faso Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "01.Burkina Faso Air Force-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

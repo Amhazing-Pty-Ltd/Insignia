@@ -1,0 +1,776 @@
+{
+ "nation": "KW",
+ "id": "kw",
+ "name": "Kuwait",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Kuwait",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Kuwait",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "16. KLF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "15. KLF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "14. KLF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "13. KLF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "12. KLF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "11. KLF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "10. KLF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "09. KLF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "08. KLF-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "07. KLF-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Kuwait",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Kuwait",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "06. KLF-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "05. KLF-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "04. KLF-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03. KLF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "02. KLF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun awwal",
+     "link": null,
+     "images": [
+      "01. KLF-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Kuwait (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Kuwait_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "KNG OF-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "KNG OF-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "KNG OF-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "KNG OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "KNG OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "KNG OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "KNG OF-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "KNG OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "KNG OF-1b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "KNG OF-1a.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Kuwait (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Kuwait_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "KNG OR-9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "KNG OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "KNG OR-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "KNG OR-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "KNG OR-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun awwal",
+     "link": null,
+     "images": [
+      "KNG OR-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Kuwait",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Kuwait",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "16. KNF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "15. KNF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "14. KNF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "13. KNF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "12. KNF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "11. KNF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "10. KNF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "09. KNF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "08. KNF-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "07. KNF-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Kuwait",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Kuwait",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "06. KNF-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "05. KNF-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "04. KNF-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03. KNF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "02. KNF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun awwal",
+     "link": null,
+     "images": [
+      "01. KNF-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Kuwait",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Kuwait",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "16. KAF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "15. KAF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "14. KAF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "13. KAF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "12. KAF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "11. KAF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "10. KAF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "09. KAF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "08. KAF-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "07. KAF-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Kuwait",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Kuwait",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "06. KAF-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "05. KAF-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "04. KAF-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03. KAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "02. KAF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun awwal",
+     "link": null,
+     "images": [
+      "01. KAF-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

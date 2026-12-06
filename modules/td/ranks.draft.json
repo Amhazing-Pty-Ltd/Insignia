@@ -1,0 +1,595 @@
+{
+ "nation": "TD",
+ "id": "td",
+ "name": "Chad",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Chad",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Chad",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Marshal",
+     "link": "Marshal",
+     "images": [
+      "Chad-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Chad-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Corps general",
+     "link": "Corps general",
+     "images": [
+      "Chad-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Chad-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Chad-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Chad-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Chad-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (France)",
+     "link": "Commandant (France)",
+     "images": [
+      "Chad-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Chad-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Chad-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Chad-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Chad",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Chad",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Chad-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Chad-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Chad-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Chad-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private First Class",
+     "link": "Private First Class",
+     "images": [
+      "Chad-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Chad (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Chad_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Chad-Gendarmerie-OF-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Chad-Gendarmerie-OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Chad-Gendarmerie-OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Chad-Gendarmerie-OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (France)",
+     "link": "Commandant (France)",
+     "images": [
+      "Chad-Gendarmerie-OF-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Chad-Gendarmerie-OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Chad-Gendarmerie-OF-1B.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Chad-Gendarmerie-OF-1A.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Chad (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Chad_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Chad-Gendarmerie-OR-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Chad-Gendarmerie-OR-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Chad-Gendarmerie-OR-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Chad-Gendarmerie-OR-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private First Class",
+     "link": "Private First Class",
+     "images": [
+      "Chad-Gendarmerie-OR-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Chad-Gendarmerie-OR-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Chad",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Chad",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Chad",
+     "link": "Chad National Army",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Chad",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Chad",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Chad",
+     "link": "Military of Chad",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Chad",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Chad",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional_general#France",
+     "link": "Divisional_general",
+     "images": [
+      "13.Chadian Air Force-GDA.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier_general#France",
+     "link": "Brigadier_general",
+     "images": [
+      "12.Chadian Air Force-GBA.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "11.Chadian Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "10.Chadian Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (France)",
+     "link": "Commandant (France)",
+     "images": [
+      "09.Chadian Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "08.Chadian Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "07.Chadian Air Force-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "06.Chadian Air Force-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Chad",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Chad",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "05.Chadian Air Force-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "04.Chadian Air Force-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "03.Chadian Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "02.Chadian Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private First Class",
+     "link": "Private First Class",
+     "images": [
+      "01.Chadian Air Force-AFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1046 @@
+{
+ "nation": "PT",
+ "id": "pt",
+ "name": "Portugal",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Portugal",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Portugal",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://antigo.mdn.gov.pt/defesa/Simbolos/exercito.htm",
+     "title": "POSTOS E DISTINTIVOS   EXÉRCITO"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[List of Marshals of Portugal",
+     "link": "List of Marshals of Portugal",
+     "images": [
+      "Portugal-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General officer",
+     "link": "General officer",
+     "images": [
+      "Portugal-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Portugal-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Portugal-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Portugal-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Coronel-tirocinado",
+     "link": null,
+     "images": [
+      "Portugal-Army-OF-5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Portugal-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Portugal-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Portugal-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Portugal-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Portugal-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Portugal-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Portugal",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Portugal",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://antigo.mdn.gov.pt/defesa/Simbolos/exercito.htm",
+     "title": "POSTOS E DISTINTIVOS   EXÉRCITO"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Portugal-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Portugal-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento-ajudante",
+     "link": null,
+     "images": [
+      "Portugal-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Portugal-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Portugal-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Furir",
+     "link": "Furir",
+     "images": [
+      "Portugal-Army-OR-5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Segundo-furriel",
+     "link": null,
+     "images": [
+      "Portugal-Army-OR-5a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo de secção",
+     "link": null,
+     "images": [
+      "Army-POR-OR-04a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo-adjunto",
+     "link": null,
+     "images": [
+      "Army-POR-OR-04b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "Army-POR-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Second corporal",
+     "link": "Second corporal",
+     "images": [
+      "Army-POR-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": [
+      "Army-POR-OR-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "NRG",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Portugal NRG",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Portugal_NRG",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.gnr.pt/distintivos.aspx",
+     "title": "Distintivos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Tenente-general / Comandante-general",
+     "link": null,
+     "images": [
+      "Portugal NRG OF8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Tenente-general",
+     "link": null,
+     "images": [
+      "Portugal NRG OF8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Major-general",
+     "link": null,
+     "images": [
+      "Portugal NRG OF7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Coronel",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Tenente-coronel",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitão",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Tenente",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Alferes",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "NRG",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Portugal NRG",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Portugal_NRG",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.gnr.pt/distintivos.aspx",
+     "title": "Distintivos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento-mor",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento-chefe",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento-ajudante",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Primeiro-sargento",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Segundo-sargento",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Furriel",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-5a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo-mor",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo-chefe",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo-de-curso",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Guarda principal",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-2b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Guarda",
+     "link": null,
+     "images": [
+      "Portugal_NRG_OR-2a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Portugal",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Portugal",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.marinha.pt/pt/a-marinha/Paginas/postos.aspx",
+     "title": "Os Postos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Admiral of the fleet",
+     "link": "Admiral of the fleet",
+     "images": [
+      "POR-Navy-Admiral-of-the-Fleet-shoulder.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "POR-Navy-Admiral-shoulderg.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "POR-Navy-Vice-Admiral-shoulder.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "POR-Navy-Rear-Admiral-shoulder.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "POR-Navy-Commodore-shoulder.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain of sea and war",
+     "link": "Captain of sea and war",
+     "images": [
+      "Romania-Navy-OF-5-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Romania-Navy-OF-4-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Romania-Navy-OF-3-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Gardes de la Marine",
+     "link": "Gardes de la Marine",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Portugal",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Portugal",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.marinha.pt/pt/a-marinha/Paginas/postos.aspx",
+     "title": "Os Postos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "POR-Navy-OR9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "POR-Navy-OR8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento-ajudante",
+     "link": null,
+     "images": [
+      "POR-Navy-OR7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Portugal-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Portugal-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Subsargento",
+     "link": null,
+     "images": [
+      "Portugal-Army-OR-5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal major",
+     "link": "Corporal major",
+     "images": [
+      "Portugal-Navy-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Portugal-Navy-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "Portugal-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Segundo-marinheiro",
+     "link": null,
+     "images": [
+      "Portugal-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Primeiro-grumete",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Segundo-grumete",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Portugal",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Portugal",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.emfa.pt/p-201-postos-e-distintivos",
+     "title": "Postos e Distintivos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[List of Marshals of Portugal",
+     "link": "List of Marshals of Portugal",
+     "images": [
+      "Portugal-AirForce-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General officer",
+     "link": "General officer",
+     "images": [
+      "Portugal-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Portugal-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Portugal-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Portugal-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Portugal-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Portugal-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Portugal-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Portugal-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Portugal-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Portugal-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Portugal",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Portugal",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.emfa.pt/p-201-postos-e-distintivos",
+     "title": "Postos e Distintivos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento-mor",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento-chefe",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento-ajudante",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Primeiro-sargento",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Segundo-sargento",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Furir",
+     "link": "Furir",
+     "images": [
+      "Portugal-AirForce-OR-5b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Segundo-furriel",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-5a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo-de-secção",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo-adjunto",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Primeiro-cabo",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Segundo-cabo",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": [
+      "Portugal-AirForce-OR-2.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "nation": "UZ",
+ "id": "uz",
+ "name": "Uzbekistan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Uzbekistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Uzbekistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://lex.uz/docs/-4513434",
+     "title": "O‘zbekiston Respublikasi fuqarolarining harbiy xizmatni o‘tash tartibi to‘g‘risida"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Uzbekistan-army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Uzbekistan-army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Uzbekistan-army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Uzbekistan-army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Uzbekistan-army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Uzbekistan-army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Uzbekistan-army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Uzbekistan-army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Uzbekistan-army-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Uzbekistan-army-OF-1b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Uzbekistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Uzbekistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://lex.uz/docs/-4513434",
+     "title": "O‘zbekiston Respublikasi fuqarolarining harbiy xizmatni o‘tash tartibi to‘g‘risida"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Katta serjant",
+     "link": null,
+     "images": [
+      "Uzbek Army Rank-05.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "I darajali serjant",
+     "link": null,
+     "images": [
+      "Uzbek Army Rank-04.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "II darajali serjant",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "III darajali serjant",
+     "link": null,
+     "images": [
+      "Uzbek Army Rank-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Kichik serjant",
+     "link": null,
+     "images": [
+      "Uzbek Army Rank-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Oddiy askar",
+     "link": null,
+     "images": [
+      "Uzbek Army Rank-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Uzbekistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Uzbekistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://lex.uz/docs/-4513434",
+     "title": "O‘zbekiston Respublikasi fuqarolarining harbiy xizmatni o‘tash tartibi to‘g‘risida"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "10.UZN-CPT1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "10.UZN-CPT2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "09.UZN-CPT3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "08.UZN-CPLT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "07.UZN-SLT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "06.UZN-LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Uzbekistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Uzbekistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://lex.uz/docs/-4513434",
+     "title": "O‘zbekiston Respublikasi fuqarolarining harbiy xizmatni o‘tash tartibi to‘g‘risida"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Bosh starshina",
+     "link": null,
+     "images": [
+      "Uzbekistan-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "I darajali starshina",
+     "link": null,
+     "images": [
+      "04.UZN-CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "II darajali starshina",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "III darajali starshina",
+     "link": null,
+     "images": [
+      "03.UZN-PO1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Starshina",
+     "link": null,
+     "images": [
+      "02.UZN-PO2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Matros",
+     "link": null,
+     "images": [
+      "01.UZN-SN.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Uzbekistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Uzbekistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://lex.uz/docs/-4513434",
+     "title": "O‘zbekiston Respublikasi fuqarolarining harbiy xizmatni o‘tash tartibi to‘g‘risida"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "15.UZAF-CG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "14.UZAF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "13.UZAF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "12.UZAF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "11.UZAF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "10.UZAF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "09.UZAF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "08.UZAF-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "07.UZAF-LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Uzbekistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Uzbekistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://lex.uz/docs/-4513434",
+     "title": "O‘zbekiston Respublikasi fuqarolarining harbiy xizmatni o‘tash tartibi to‘g‘risida"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Katta serjant",
+     "link": null,
+     "images": [
+      "05.UZAF-SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "I darajali serjant",
+     "link": null,
+     "images": [
+      "04.UZAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "II darajali serjant",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "III darajali serjant",
+     "link": null,
+     "images": [
+      "03.UZAF-JSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Kichik serjant",
+     "link": null,
+     "images": [
+      "02.UZAF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Oddiy askar",
+     "link": null,
+     "images": [
+      "01.UZAF-PV.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

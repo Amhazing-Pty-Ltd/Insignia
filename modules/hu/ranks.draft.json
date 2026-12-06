@@ -1,0 +1,658 @@
+{
+ "nation": "HU",
+ "id": "hu",
+ "name": "Hungary",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Hungary",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Hungary",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://honvedelem.hu/hirek/honvedelmi-miniszter/a-galler-es-az-otagu-csillag.html",
+     "title": "A gallér és az ötágú csillag"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Vezérezredes",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF-09-Colonel General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Altábornagy",
+     "link": "Altábornagy",
+     "images": [
+      "Rank Army Hungary OF-08-Lieutenant General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Vezérőrnagy",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF-07-Major General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Dandártábornok",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF-06-Brigadier General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Ezredes",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF 06 Infantry.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Alezredes",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF 05 Infantry.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Őrnagy",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF 04 Infantry.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Százados",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF 03 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Főhadnagy",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF 02 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Hadnagy",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF 01 Infantry.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Hungary",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Hungary",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://honvedelem.hu/hirek/honvedelmi-miniszter/a-galler-es-az-otagu-csillag.html",
+     "title": "A gallér és az ötágú csillag"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Főtörzszászlós",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-08c Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Törzszászlós",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-08b Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Zászlós",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-08 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Főtörzsőrmester",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-07 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Törzsőrmester",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-06 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Őrmester",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-05 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Szakaszvezető",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-04 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Tizedes",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-03 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Őrvezető",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-02 Infantry.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Közkatona",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OR-01 Infantry.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Hungary",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Hungary",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Ezredes",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Alezredes",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Őrnagy",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Százados",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Főhadnagy",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Hadnagy",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Hungary",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Hungary",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Főtörzszászlós",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Törzszászlós",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-8b-v2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Zászlós",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-8a-v2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Főtörzsőrmester",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Törzsőrmester",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Őrmester",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Szakaszvezető",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Tizedes",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Őrvezető",
+     "link": null,
+     "images": [
+      "Hungary-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Közkatona",
+     "link": null,
+     "images": [
+      "Generic-Navy sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Hungary",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Hungary",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://honvedelem.hu/hirek/honvedelmi-miniszter/a-galler-es-az-otagu-csillag.html",
+     "title": "A gallér és az ötágú csillag"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Vezérezredes",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF-09-Colonel General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Altábornagy",
+     "link": "Altábornagy",
+     "images": [
+      "Rank Army Hungary OF-08-Lieutenant General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Vezérőrnagy",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF-07-Major General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Dandártábornok",
+     "link": null,
+     "images": [
+      "Rank Army Hungary OF-06-Brigadier General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Ezredes",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Alezredes",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Őrnagy",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Százados",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Főhadnagy",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Hadnagy",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Hungary",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Hungary",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://honvedelem.hu/hirek/honvedelmi-miniszter/a-galler-es-az-otagu-csillag.html",
+     "title": "A gallér és az ötágú csillag"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Főtörzszászlós",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Törzszászlós",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Zászlós",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Főtörzsőrmester",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Törzsőrmester",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Őrmester",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Szakaszvezető",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Tizedes",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Őrvezető",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Közkatona",
+     "link": null,
+     "images": [
+      "Hungary-AirForce-OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

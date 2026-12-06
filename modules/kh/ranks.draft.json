@@ -1,0 +1,870 @@
+{
+ "nation": "KH",
+ "id": "kh",
+ "name": "Cambodia",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Cambodia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "នាយឧត្ដមសេនីយ៍ផុតលេខ / Neay utdamsenei phot lek",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "នាយឧត្ដមសេនីយ៍ / Neay utdamsenei",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ឧត្ដមសេនីយ៍ឯក / Utdamsenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ឧត្តមសេនីយ៍ទោ / Utdamsenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ឧត្តមសេនីយ៍ត្រី / Utdamsenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "វរសេនីយ៍ឯក / Veareasenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "វរសេនីយ៍ទោ / Veareasenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "វរសេនីយ៍ត្រី / Veareasenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "អនុសេនីយ៍ឯក / Anusenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុសេនីយ៍ទោ / Anusenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុសេនីយ៍ត្រី / Anusenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Army OF-01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Cambodia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ព្រឹន្ទបាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ព្រឹន្ទបាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ពលបាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ពលបាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ពលបាលត្រី",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "នាយឯក",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "នាយទោ",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ពលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ពលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Army OR-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Cambodia (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Cambodia_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "នាយឧត្ដមសេនីយ៍ / Neay utdamsenei",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ឧត្ដមសេនីយ៍ឯក / Utdamsenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ឧត្តមសេនីយ៍ទោ / Utdamsenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ឧត្តមសេនីយ៍ត្រី / Utdamsenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "វរសេនីយ៍ឯក / Veareasenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "វរសេនីយ៍ទោ / Veareasenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "វរសេនីយ៍ត្រី / Veareasenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "អនុសេនីយ៍ឯក / Anusenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុសេនីយ៍ទោ / Anusenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុសេនីយ៍ត្រី / Anusenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OF-01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Cambodia (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Cambodia_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ព្រឹន្ទបាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ព្រឹន្ទបាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ពលបាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ពលបាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ពលបាលត្រី",
+     "link": null,
+     "images": [
+      "Cambodian Gendarmerie OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "នាយឯក",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "នាយទោ",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ពលឯក",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ពលទោ",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Cambodia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "នាយឧត្ដមនាវី / Neay Utdamneavi",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ឧត្ដមនាវីឯក / Utdamneavi ek",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ឧត្តមនាវីទោ / Utdamneavi tou",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ឧត្តមនាវីត្រី / Utdamneavi trei",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "វរនាវីឯក / Veareaneavi ek",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "វរនាវីទោ / Veareaneavi tou",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "វរនាវីត្រី / Veareaneavi trei",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "អនុនាវីឯក / Anuneavi ek",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុនាវីទោ / Anuneavi tou",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុនាវីត្រី / Anuneavi trei",
+     "link": null,
+     "images": [
+      "Cambodian Navy OF-01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Cambodia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "នាយចក្របាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "នាយចក្របាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ចក្របាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ចក្របាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ចក្របាលត្រី",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ចក្របាលរងឯក",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ចក្របាលរងទោ",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "នាវិកឯក",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "នាវិកទោ",
+     "link": null,
+     "images": [
+      "Cambodian Navy OR-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Cambodia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "នាយឧត្ដមសេនីយ៍ / Neay utdamsenei",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ឧត្ដមសេនីយ៍ឯក / Utdamsenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ឧត្តមសេនីយ៍ទោ / Utdamsenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ឧត្តមសេនីយ៍ត្រី / Utdamsenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "វរសេនីយ៍ឯក / Veareasenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "វរសេនីយ៍ទោ / Veareasenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "វរសេនីយ៍ត្រី / Veareasenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "អនុសេនីយ៍ឯក / Anusenei ek",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុសេនីយ៍ទោ / Anusenei tou",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "អនុសេនីយ៍ត្រី / Anusenei trei",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OF-01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Cambodia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ព្រឹន្ទបាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ព្រឹន្ទបាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ពលបាលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ពលបាលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ពលបាលត្រី",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "នាយឯក",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "នាយទោ",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ពលឯក",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ពលទោ",
+     "link": null,
+     "images": [
+      "Cambodian Air Force OR-01.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

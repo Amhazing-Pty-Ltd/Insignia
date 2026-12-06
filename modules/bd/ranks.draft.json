@@ -1,0 +1,1004 @@
+{
+ "nation": "BD",
+ "id": "bd",
+ "name": "Bangladesh",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Bangladesh",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Bangladesh",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://joinbangladesharmy.army.mil.bd/home/page/ranks-insignia",
+     "title": "Ranks & insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "জেনারেল / [[General (Bangladesh)",
+     "link": "General (Bangladesh)",
+     "images": [
+      "Bangladesh-army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "লেফটেন্যান্ট জেনারেল / [[Lieutenant general (Bangladesh)",
+     "link": "Lieutenant general (Bangladesh)",
+     "images": [
+      "Bangladesh-army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "মেজর জেনারেল / [[Major general (Bangladesh)",
+     "link": "Major general (Bangladesh)",
+     "images": [
+      "Bangladesh-army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ব্রিগেডিয়ার জেনারেল / [[Brigadier general (Bangladesh)",
+     "link": "Brigadier general (Bangladesh)",
+     "images": [
+      "Bangladesh-army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "কর্নেল / [[Colonel (Bangladesh)",
+     "link": "Colonel (Bangladesh)",
+     "images": [
+      "Bangladesh-army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "লেফটেন্যান্ট কর্নেল / [[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Bangladesh-army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "মেজর / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Bangladesh-army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ক্যাপ্টেন / [[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Bangladesh-army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "লেফটেন্যান্ট / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Bangladesh-army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "সেকেন্ড লেফটেন্যান্ট / [[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Bangladesh-army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Bangladesh",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Bangladesh",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://joinbangladesharmy.army.mil.bd/home/page/ranks-insignia",
+     "title": "Ranks & insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "মাস্টার ওয়ারেন্ট অফিসার / [[Master warrant officer",
+     "link": "Master warrant officer",
+     "images": [
+      "Bangladesh-army-WO-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "সিনিয়র ওয়ারেন্ট অফিসার / [[Senior warrant officer",
+     "link": "Senior warrant officer",
+     "images": [
+      "Bangladesh-army-WO-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ওয়ারেন্ট অফিসার / [[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Bangladesh-army-WO-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "সার্জেন্ট / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Bangladesh-army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "কর্পোর‍্যাল / [[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Bangladesh-army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "ল্যান্স কর্পোর‍্যাল / [[Lance_corporal#Bangladesh",
+     "link": "Lance_corporal",
+     "images": [
+      "Bangladesh-army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "সৈনিক / [[Private_(rank)#Bangladesh",
+     "link": "Private_(rank)",
+     "images": [
+      "Bangladesh-army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Bangladesh (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Bangladesh_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.police.gov.bd/en/rank",
+     "title": "Rank"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Inspector general of police",
+     "link": "Inspector general of police",
+     "images": [
+      "Bangladesh Police IGP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Additional inspector / general of police",
+     "link": "Additional Inspector General of Police (Bangladesh)",
+     "images": [
+      "Bangladesh Police Additional IGP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Deputy inspector / general of police",
+     "link": "Deputy Inspector General of Police",
+     "images": [
+      "Bangladesh Police DIGP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Additional deputy / inspector general of police",
+     "link": null,
+     "images": [
+      "Bangladesh Police Additional DIGP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Superintendent of police",
+     "link": "Superintendent of police",
+     "images": [
+      "Bangladesh Police SP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Additional superintendent / of police",
+     "link": "Additional Superintendent of Police",
+     "images": [
+      "Bangladesh Police Additional SP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Senior assistant / superintendent of police",
+     "link": null,
+     "images": [
+      "Bangladesh Police Senior ASP Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Assistant / superintendent of police",
+     "link": "Assistant Superintendent of Police",
+     "images": [
+      "Bangladesh Police ASP Rank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Bangladesh (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Bangladesh_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.police.gov.bd/en/rank",
+     "title": "Rank"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Inspector of police",
+     "link": "Inspector of Police",
+     "images": [
+      "Bangladesh Police Inspector Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sub-inspector of police",
+     "link": "Sub-inspector",
+     "images": [
+      "Bangladesh Police Sub Inspector Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Police sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Bangladesh Police Sergeant Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Assistant sub-inspector of police",
+     "link": "Assistant sub-inspector of police",
+     "images": [
+      "Bangladesh Police Assistant Sub Ins Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Police nayek",
+     "link": "Naik (military rank)",
+     "images": [
+      "Bangladesh Police Nayak Rank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Constable",
+     "link": "Constable",
+     "images": [
+      "Bangladesh Police Constable Rank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Bangladesh",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Bangladesh",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://joinnavy.navy.mil.bd/Rankandinsignia/",
+     "title": "Rank & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "এ্যাডমিরাল / [[Admiral (Bangladesh)",
+     "link": "Admiral (Bangladesh)",
+     "images": [
+      "14.BNF-ADMF.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ভাইস এ্যাডমিরাল / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "13.BNF-ADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "রিয়ার এ্যাডমিরাল / [[Rear admiral",
+     "link": "Rear admiral",
+     "images": [
+      "12.BNF-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "কমোডোর / [[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Generic-Navy-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ক্যাপ্টেন / [[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "কমান্ডার / [[Commander",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "লেফটেন্যান্ট কমান্ডার / [[Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "লেফটেন্যান্ট / [[Lieutenant (navy)",
+     "link": "Lieutenant (navy)",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "সাব-লেফটেন্যান্ট / [[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "এ্যাক্টিং সাব-লেফটেন্যান্ট / [[Sub-lieutenant#Acting sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "মিডশিপম্যান / [[Midshipman",
+     "link": "Midshipman",
+     "images": [
+      "07.RNO-MIDN.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Bangladesh",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Bangladesh",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://joinnavy.navy.mil.bd/Rankandinsignia/",
+     "title": "Rank & Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "মাস্টার চীফ পেটি অফিসার / [[Master chief petty officer",
+     "link": "Master chief petty officer",
+     "images": [
+      "Bangladesh-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "সিনিয়র চীফ পেটি অফিসার / [[Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "04.BNF-MCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "চীফ পেটি অফিসার / [[Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "03.BNF-CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "পেটি অফিসার / [[Petty officer",
+     "link": "Petty officer",
+     "images": [
+      "02.BNF-PO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "লিডিং সীম্যান / [[Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "01.BNF-LSM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "এ্যাবল সীম্যান / [[Able seaman",
+     "link": "Able seaman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "অর্ডিনারী সিম্যান / [[Ordinary seaman",
+     "link": "Ordinary seaman",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Bangladesh (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Bangladesh_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://coastguard.gov.bd/site/page/29af9f22-cf61-4ba0-a74c-6b4a9607441b/Rank-Disgnation",
+     "title": ""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "রিয়ার এডমিরাল / [[Rear Admiral",
+     "link": "Rear Admiral",
+     "images": [
+      "12.BNF-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "কমডোর / [[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "10.BNF-CDRE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ক্যাপ্টেন / [[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "09.BNF-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "কমান্ডার / [[Commander",
+     "link": "Commander",
+     "images": [
+      "08.BNF-CDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "লেফটেন্যান্ট কমান্ডার / [[Lieutenant Commander",
+     "link": "Lieutenant Commander",
+     "images": [
+      "07.BNF-LTCDR.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "লেফটেন্যান্ট / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "06.BNF-LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "সাব লেফটেন্যান্ট / [[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Sub Lieutenant rank of Bangladesh Navy.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Acting Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "05.BNF-SLT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Midshipman",
+     "link": "Midshipman",
+     "images": [
+      "07.RNO-MIDN.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Officer Cadet",
+     "link": "Officer Cadet",
+     "images": [
+      "British Royal Navy OF-Student.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Bangladesh (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Bangladesh_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://coastguard.gov.bd/site/page/29af9f22-cf61-4ba0-a74c-6b4a9607441b/Rank-Disgnation",
+     "title": ""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "মাস্টার চীফ পেটি অফিসার / [[Master chief petty officer",
+     "link": "Master chief petty officer",
+     "images": [
+      "Bangladesh-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "সিনিয়র চীফ পেটি অফিসার / [[Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "04.BNF-MCPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "চীফ পেটি অফিসার / [[Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "03.BNF-CPO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "পেটি অফিসার / [[Petty officer",
+     "link": "Petty officer",
+     "images": [
+      "02.BNF-PO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "লিডিং সীম্যান / [[Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "01.BNF-LSM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "এ্যাবল সীম্যান / [[Able seaman",
+     "link": "Able seaman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "অরডিনারী সীম্যান / [[Ordinary seaman",
+     "link": "Ordinary seaman",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Bangladesh",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Bangladesh",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.joinbangladeshairforce.mil.bd/index.php/main_controll/ranks_structure_baf?1=1&pagemenu=ranks_structure_baf&submenu=1&leafsub=0",
+     "title": "Officer's Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "এয়ার চিফ মার্শাল / [[Air Chief Marshal (Bangladesh)",
+     "link": "Air Chief Marshal (Bangladesh)",
+     "images": [
+      "British RAF OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "এয়ার মার্শাল / [[Air marshal",
+     "link": "Air marshal",
+     "images": [
+      "British RAF OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "এয়ার ভাইস মার্শাল / [[Air vice-marshal",
+     "link": "Air vice-marshal",
+     "images": [
+      "British RAF OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "এয়ার কমোডোর / [[Air commodore",
+     "link": "Air commodore",
+     "images": [
+      "British RAF OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "গ্রুপ ক্যাপ্টেন / [[Group captain",
+     "link": "Group captain",
+     "images": [
+      "British RAF OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "উইং কমান্ডার / [[Wing commander (rank)",
+     "link": "Wing commander (rank)",
+     "images": [
+      "British RAF OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "স্কোয়াড্রন লীডার / [[Squadron leader",
+     "link": "Squadron leader",
+     "images": [
+      "British RAF OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ফ্লাইট লেফটেন্যান্ট / [[Flight lieutenant",
+     "link": "Flight lieutenant",
+     "images": [
+      "British RAF OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ফ্লাইং অফিসার / [[Flying officer",
+     "link": "Flying officer",
+     "images": [
+      "British RAF OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "পাইলট অফিসার / [[Pilot Officer",
+     "link": "Pilot Officer",
+     "images": [
+      "British RAF OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Bangladesh",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Bangladesh",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.joinbangladeshairforce.mil.bd/index.php/main_controll/ranks_structure_baf?1=1&pagemenu=ranks_structure_baf&submenu=2",
+     "title": "Airmen Ranks"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "মাস্টার ওয়ারেন্ট অফিসার / [[Master warrant officer",
+     "link": "Master warrant officer",
+     "images": [
+      "08.BAF-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "সিনিয়র ওয়ারেন্ট অফিসার / [[Senior warrant officer",
+     "link": "Senior warrant officer",
+     "images": [
+      "07.BAF-SWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ওয়ারেন্ট অফিসার / [[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "06.BAF-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "সার্জেন্ট / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "04.BAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "কর্পোর‍্যাল / [[Corporal",
+     "link": "Corporal",
+     "images": [
+      "03.BAF-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "লীডিং এয়ারক্র্যাফটম্যান / [[Leading aircraftman",
+     "link": "Leading aircraftman",
+     "images": [
+      "02.BAF-LACM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "এয়ারক্র্যাফটম্যান-১ / [[Aircraftsman",
+     "link": "Aircraftsman",
+     "images": [
+      "01.BAF-ACM1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "এয়ারক্র্যাফটম্যান-২ / [[Aircraftsman",
+     "link": "Aircraftsman",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "nation": "TJ",
+ "id": "tj",
+ "name": "Tajikistan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Tajikistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Tajikistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://majmilli.tj/%D2%9B%D0%BE%D0%BD%D1%83%D0%BD%D0%B8-%D2%B7%D1%83%D0%BC%D2%B3%D1%83%D1%80%D0%B8%D0%B8-%D1%82%D0%BE%D2%B7%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD-%D0%B4%D0%B0%D1%80-%D0%B1%D0%BE%D1%80%D0%B0%D0%B8-35/",
+     "title": "ҚОНУНИ ҶУМҲУРИИ ТОҶИКИСТОН ДАР БОРАИ ЎҲДАДОРИИ УМУМИИ ҲАРБӢ ВА ХИЗМАТИ ҲАРБӢ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерали артиш / [[Army general",
+     "link": "Army general",
+     "images": [
+      "Tajikistan-Army-OF-9e.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-полковник / [[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Tajikistan-Army-OF-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Tajikistan-Army-OF-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Tajikistan-Army-OF-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Tajikistan-Army-OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Tajikistan-Army-OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Tajikistan-Army-OF-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Tajikistan-Army-OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенанти калон / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Tajikistan-Army-OF-1c.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Tajikistan-Army-OF-1b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенанти хурд / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Tajikistan-Army-OF-1a.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Tajikistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Tajikistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://majmilli.tj/%D2%9B%D0%BE%D0%BD%D1%83%D0%BD%D0%B8-%D2%B7%D1%83%D0%BC%D2%B3%D1%83%D1%80%D0%B8%D0%B8-%D1%82%D0%BE%D2%B7%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD-%D0%B4%D0%B0%D1%80-%D0%B1%D0%BE%D1%80%D0%B0%D0%B8-35/",
+     "title": "ҚОНУНИ ҶУМҲУРИИ ТОҶИКИСТОН ДАР БОРАИ ЎҲДАДОРИИ УМУМИИ ҲАРБӢ ВА ХИЗМАТИ ҲАРБӢ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Прапоршики калон / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Tajikistan-Army-OR-9b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Прапоршик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Tajikistan-Army-OR-9a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Tajikistan-Army-OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Сержанти калон / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Tajikistan-Army-OR-7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Tajikistan-Army-OR-6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Сержанти хурд / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "Tajikistan-Army-OR-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефрейтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Tajikistan-Army-OR-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Қаторӣ / Qatorī",
+     "link": null,
+     "images": [
+      "Tajikistan-Army-OR-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Tajikistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Tajikistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Tajikistan",
+     "link": "Military of Tajikistan",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Tajikistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Tajikistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Tajikistan",
+     "link": "Military of Tajikistan",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Tajikistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Tajikistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://majmilli.tj/%D2%9B%D0%BE%D0%BD%D1%83%D0%BD%D0%B8-%D2%B7%D1%83%D0%BC%D2%B3%D1%83%D1%80%D0%B8%D0%B8-%D1%82%D0%BE%D2%B7%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD-%D0%B4%D0%B0%D1%80-%D0%B1%D0%BE%D1%80%D0%B0%D0%B8-35/",
+     "title": "ҚОНУНИ ҶУМҲУРИИ ТОҶИКИСТОН ДАР БОРАИ ЎҲДАДОРИИ УМУМИИ ҲАРБӢ ВА ХИЗМАТИ ҲАРБӢ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-полковник / [[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Russia-AirForce-OF-8-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Russia-AirForce-OF-7-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Russia-AirForce-OF-6-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Russia-AirForce-OF-5-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Russia-AirForce-OF-4-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Russia-AirForce-OF-3-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Russia-AirForce-OF-2-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенанти калон / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Russia-AirForce-OF-1c-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Russia-AirForce-OF-1b-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенанти хурд / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Russia-AirForce-OF-1a-1994-field.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Tajikistan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Tajikistan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://majmilli.tj/%D2%9B%D0%BE%D0%BD%D1%83%D0%BD%D0%B8-%D2%B7%D1%83%D0%BC%D2%B3%D1%83%D1%80%D0%B8%D0%B8-%D1%82%D0%BE%D2%B7%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD-%D0%B4%D0%B0%D1%80-%D0%B1%D0%BE%D1%80%D0%B0%D0%B8-35/",
+     "title": "ҚОНУНИ ҶУМҲУРИИ ТОҶИКИСТОН ДАР БОРАИ ЎҲДАДОРИИ УМУМИИ ҲАРБӢ ВА ХИЗМАТИ ҲАРБӢ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Прапоршики калон / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Прапоршик / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Сержанти калон / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Сержанти хурд / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефрейтор / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Қаторӣ / Qatorī",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

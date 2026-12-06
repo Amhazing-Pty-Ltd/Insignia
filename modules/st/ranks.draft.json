@@ -1,0 +1,485 @@
+{
+ "nation": "ST",
+ "id": "st",
+ "name": "São Tomé and Príncipe",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "STeP OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "STeP OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "STeP OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "STeP OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "STeP OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "STeP OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento-ajudante",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Army-Timor L'Este-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Army-Timor L'Este-OR-05c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Furir",
+     "link": "Furir",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Segundo-furriel",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo de Secção",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo-adjunto",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "Army-POR-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Second corporal",
+     "link": "Second corporal",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain of sea and war",
+     "link": "Captain of sea and war",
+     "images": [
+      "STeP Navy OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "STeP Navy OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "STeP Navy OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "STeP Navy OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "STeP Navy OF-1b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Gardes de la Marine",
+     "link": "Gardes de la Marine",
+     "images": [
+      "STeP Navy OF-1a.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento-ajudante",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Army-Timor L'Este-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Army-Timor L'Este-OR-05c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Primerio-subsargento",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Subsargento",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Navy-Timor L'Este-OR-02b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Segundo-marinheiro",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Grumete",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "São Tomé and Príncipe",
+     "link": "Military of São Tomé and Príncipe",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No air force",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "São Tomé and Príncipe",
+     "link": "Military of São Tomé and Príncipe",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No air force",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,961 @@
+{
+ "nation": "TH",
+ "id": "th",
+ "name": "Thailand",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Thailand",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Thailand",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.navedu.navy.mi.th/nco/main/mri.htm",
+     "title": "เครื่องหมายยศทหาร"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "จอมพล / [[Field marshal (Thailand)",
+     "link": "Field marshal (Thailand)",
+     "images": [
+      "RTA OF-10 (Field Marshal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "พลเอก / Phon ek",
+     "link": null,
+     "images": [
+      "RTA OF-9 (General).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "พลโท / Phon tho",
+     "link": null,
+     "images": [
+      "RTA OF-8 (Lieutenant General).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "พลตรี / Phon tri",
+     "link": null,
+     "images": [
+      "RTA OF-7 (Major General).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "พันเอก / Phan ek",
+     "link": null,
+     "images": [
+      "RTA OF-5 (Colonel).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "พันโท / Phan tho",
+     "link": null,
+     "images": [
+      "RTA OF-4 (Lieutenant Colonel).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "พันตรี / Phan tri",
+     "link": null,
+     "images": [
+      "RTA OF-3 (Major).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ร้อยเอก / Roi ek",
+     "link": null,
+     "images": [
+      "RTA OF-2 (Captain).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ร้อยโท / Roi tho",
+     "link": null,
+     "images": [
+      "RTA OF-1b (Lieutenant).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ร้อยตรี / Roi tri",
+     "link": null,
+     "images": [
+      "RTA OF-1a (Sub Lieutenant).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Thailand",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Thailand",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.navedu.navy.mi.th/nco/main/mri.htm",
+     "title": "เครื่องหมายยศทหาร"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "จ่าสิบเอก / Cha sip ek",
+     "link": null,
+     "images": [
+      "RTA OR-9 (Master Sergeant 1st Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "จ่าสิบโท / Cha sip tho",
+     "link": null,
+     "images": [
+      "RTA OR-8 (Master Sergeant 2nd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "จ่าสิบตรี / Cha sip tri",
+     "link": null,
+     "images": [
+      "RTA OR-7 (Master Sergeant 3rd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "สิบเอก / Sip ek",
+     "link": null,
+     "images": [
+      "RTA OR-5 (Sergeant).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "สิบโท / Sip tho",
+     "link": null,
+     "images": [
+      "RTA OR-4 (Corporal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "สิบตรี / Sip tri",
+     "link": null,
+     "images": [
+      "RTA OR-3 (Lance Corporal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "พลทหาร / Phon thahan",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Thailand (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Thailand_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "พลตำรวจเอก / Phon Tam Ruad Ek",
+     "link": null,
+     "images": [
+      "RTP OF-9 (Police General).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "พลตำรวจโท / Phon Tam Ruad Tho",
+     "link": null,
+     "images": [
+      "RTP OF-8 (Police Lieutenant General).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "พลตำรวจตรี / Phon Tam Ruad Tri",
+     "link": null,
+     "images": [
+      "RTP OF-7 (Police Major General).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "พันตำรวจเอก / Phan Tam Ruad Ek",
+     "link": null,
+     "images": [
+      "RTP OF-5 (Police Colonel).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "พันตำรวจโท / Phan Tam Ruad Tho",
+     "link": null,
+     "images": [
+      "RTP OF-4 (Police Lieutenant Colonel).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "พันตำรวจตรี / Phan Tam Ruad Tri",
+     "link": null,
+     "images": [
+      "RTP OF-3 (Police Major).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ร้อยตำรวจเอก / Roi Tam Ruad Ek",
+     "link": null,
+     "images": [
+      "RTP OF-2 (Police Captain).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ร้อยตำรวจโท / Roi Tam Ruad Tho",
+     "link": null,
+     "images": [
+      "RTP OF-1b (Police Lieutenant).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ร้อยตำรวจตรี / Roi Tam Ruad Tri",
+     "link": null,
+     "images": [
+      "RTP OF-1a (Police Sub Lieutenant).svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "นักเรียนนายร้อยตำรวจ / Nak Rian Nai Roi Tam Ruad",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Thailand (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Thailand_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ดาบตำรวจ / Dap Tamruat",
+     "link": null,
+     "images": [
+      "RTP OR-9 (Police Senior Sergeant Major).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "จ่าสิบตำรวจ / Cha Sip Tamruat",
+     "link": null,
+     "images": [
+      "RTP OR-8 (Police Sergeant Major).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "สิบตำรวจเอก / Sip Tamruat Ek",
+     "link": null,
+     "images": [
+      "RTP OR-5 (Police Sergeant).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "สิบตำรวจโท / Sip Tamruat Tho",
+     "link": null,
+     "images": [
+      "RTP OR-4 (Police Corporal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "สิบตำรวจตรี / Sip Tamruat Tri",
+     "link": null,
+     "images": [
+      "RTP OR-3 (Police Lance Corporal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "พลตำรวจ / Phon Tamruat",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VDC)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Thailand (VDC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Thailand_(VDC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "นายกองใหญ่ / Nāyk xng h̄ıỵ̀",
+     "link": null,
+     "images": [
+      "Thailand Volunteer Defense Corps General.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "นายกองเอก / Nāyk xng xek",
+     "link": null,
+     "images": [
+      "Thailand Volunteer Defense Corps Colonel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "นายกองโท / Nāyk xng tho",
+     "link": null,
+     "images": [
+      "Thailand Volunteer Defense Corps Lieutenant Colonel.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "นายกองตรี / Nāyk xng trī",
+     "link": null,
+     "images": [
+      "Thailand Volunteer Defense Corps Major.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "นายหมวดเอก / Nāy h̄mwd xek",
+     "link": null,
+     "images": [
+      "Thailand_VDC_Capt.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "นายหมวดโท / Nāy h̄mwd tho",
+     "link": null,
+     "images": [
+      "Thailand Volunteer Defense Corps First Lieutenant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "นายหมวดตรี / Nāy h̄mwd trī",
+     "link": null,
+     "images": [
+      "Thailand Volunteer Defense Corps Second Lieutenant.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(VDC)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Thailand (VDC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Thailand_(VDC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9",
+      "OR-8"
+     ],
+     "name": "นายหมู่ใหญ่ / Nāy h̄mū̀ h̄ıỵ̀",
+     "link": null,
+     "images": [
+      "Thailand VDC - Sergeant Major.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "นายหมู่เอก / Nāy h̄mū̀ xek",
+     "link": null,
+     "images": [
+      "Thailand VDC - Sergeant.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "นายหมู่โท / Nāy h̄mū̀ tho",
+     "link": null,
+     "images": [
+      "Thailand VDC - Corporal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "นายหมู่ตรี / Nāy h̄mū̀ trī",
+     "link": null,
+     "images": [
+      "Thailand VDC - Lance Corporal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "สมาชิกเอก / S̄māchik xek",
+     "link": null,
+     "images": [
+      "Thailand VDC - Member-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "สมาชิกโท / S̄māchik tho",
+     "link": null,
+     "images": [
+      "Thailand VDC - Member-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "สมาชิกตรี / S̄māchik trī",
+     "link": null,
+     "images": [
+      "Thailand VDC - Member-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "สมาชิก / S̄māchik",
+     "link": null,
+     "images": [
+      "Thailand VDC - Member-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Thailand",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Thailand",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.navedu.navy.mi.th/nco/main/mri.htm",
+     "title": "เครื่องหมายยศทหาร"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "จอมพลเรือ / [[List of admirals of the fleet (Thailand)",
+     "link": "List of admirals of the fleet (Thailand)",
+     "images": [
+      "RTN OF-10 (Admiral of the Fleet).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "พลเรือเอก / Phon ruea ek",
+     "link": null,
+     "images": [
+      "RTN OF-9 (Admiral).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "พลเรือโท / Phon ruea tho",
+     "link": null,
+     "images": [
+      "RTN OF-8 (Vice Admiral).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "พลเรือตรี / Phon ruea tri",
+     "link": null,
+     "images": [
+      "RTN OF-7 (Rear Admiral).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "นาวาเอก / Nawa ek",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "นาวาโท / Nawa tho",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "นาวาตรี / Nawa tri",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "เรือเอก / Ruea ek",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "เรือโท / Ruea tho",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "เรือตรี / Ruea tri",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Thailand",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Thailand",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.navedu.navy.mi.th/nco/main/mri.htm",
+     "title": "เครื่องหมายยศทหาร"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "พันจ่าเอก / Phan cha ek",
+     "link": null,
+     "images": [
+      "RTN OR-9 (Chief Petty Officer 1st Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "พันจ่าโท / Phan cha tho",
+     "link": null,
+     "images": [
+      "RTN OR-8 (Chief Petty Officer 2nd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "พันจ่าตรี / Phan cha tri",
+     "link": null,
+     "images": [
+      "RTN OR-7 (Chief Petty Officer 3rd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "จ่าเอก / Cha ek",
+     "link": null,
+     "images": [
+      "RTN OR-5 (Petty Officer 1st Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "จ่าโท / Cha tho",
+     "link": null,
+     "images": [
+      "RTN OR-4 (Petty Officer 2nd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "จ่าตรี / Cha tri",
+     "link": null,
+     "images": [
+      "RTN OR-3 (Petty Officer 3rd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "พลทหาร / Phon thahan",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Thailand",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Thailand",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.navedu.navy.mi.th/nco/main/mri.htm",
+     "title": "เครื่องหมายยศทหาร"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "จอมพลอากาศ / [[Marshal of the Royal Thai Air Force",
+     "link": "Marshal of the Royal Thai Air Force",
+     "images": [
+      "RTAF OF-10 (Marshal of the Royal Thai Air Force).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "พลอากาศเอก / Phon akat ek",
+     "link": null,
+     "images": [
+      "RTAF OF-9 (Air Chief Marshal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "พลอากาศโท / Phon akat tho",
+     "link": null,
+     "images": [
+      "RTAF OF-8 (Air Marshal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "พลอากาศตรี / Phon akat tri",
+     "link": null,
+     "images": [
+      "RTAF OF-7 (Air Vice Marshal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "นาวาอากาศเอก / Nawa akat ek",
+     "link": null,
+     "images": [
+      "RTAF OF-5 (Group Captain).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "นาวาอากาศโท / Nawa akat tho",
+     "link": null,
+     "images": [
+      "RTAF OF-4 (Wing Commander).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "นาวาอากาศตรี / Nawa akat tri",
+     "link": null,
+     "images": [
+      "RTAF OF-3 (Squadron Leader).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "เรืออากาศเอก / Ruea akat ek",
+     "link": null,
+     "images": [
+      "RTAF OF-2 (Flight Lieutenant).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "เรืออากาศโท / Ruea akat tho",
+     "link": null,
+     "images": [
+      "RTAF OF-1b (Flying Officer).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "เรืออากาศตรี / Ruea akat tri",
+     "link": null,
+     "images": [
+      "RTAF OF-1a (Pilot Officer).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Thailand",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Thailand",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.navedu.navy.mi.th/nco/main/mri.htm",
+     "title": "เครื่องหมายยศทหาร"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "พันจ่าอากาศเอก / Phan cha akat ek",
+     "link": null,
+     "images": [
+      "RTAF OR-9 (Flight Sergeant 1st Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "พันจ่าอากาศโท / Phan cha akat tho",
+     "link": null,
+     "images": [
+      "RTAF OR-8 (Flight Sergeant 2nd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "พันจ่าอากาศตรี / Phan cha akat tri",
+     "link": null,
+     "images": [
+      "RTAF OR-7 (Flight Sergeant 3rd Class).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "จ่าอากาศเอก / Cha akat ek",
+     "link": null,
+     "images": [
+      "RTAF OR-5.(Sergeant).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "จ่าอากาศโท / Cha akat tho",
+     "link": null,
+     "images": [
+      "RTAF OR-4 (Corporal).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "จ่าอากาศตรี / Cha akat tri",
+     "link": null,
+     "images": [
+      "RTAF OR-3 (Leading Aircraftman).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "พลทหาร / Phon thahan",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

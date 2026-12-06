@@ -1,0 +1,556 @@
+{
+ "nation": "AE",
+ "id": "ae",
+ "name": "United Arab Emirates",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/United_Arab_Emirates",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "15-UAEA-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "14-UAEA-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "13-UAEA-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "12-UAEA-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "11-UAEA-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "10-UAEA-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "09-UAEA-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "08-UAEA-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "07-UAEA-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "06-UAEA-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/United_Arab_Emirates",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد أول / Musa'id 'awal",
+     "link": null,
+     "images": [
+      "05-UAEA-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "مساعد / Musa'id",
+     "link": null,
+     "images": [
+      "04-UAEA-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03-UAEA-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "02-UAEA-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundi awwal",
+     "link": null,
+     "images": [
+      "01-UAEA-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundi‎‎‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/United_Arab_Emirates",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "15-UAEN-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "14-UAEN-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "13-UAEN-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "12-UAEN-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "11-UAEN-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "10-UAEN-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "09-UAEN-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "08-UAEN-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "07-UAEN-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "06-UAEN-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/United_Arab_Emirates",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد أول / Musa'id 'awal",
+     "link": null,
+     "images": [
+      "05-UAEN-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "مساعد / Musa'id",
+     "link": null,
+     "images": [
+      "04-UAEN-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "03-UAEN-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "02-UAEN-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundi awwal",
+     "link": null,
+     "images": [
+      "01-UAEN-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundi",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/United_Arab_Emirates",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "15-UAEAF-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "14-UAEAF-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "13-UAEAF-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "12-UAEAF-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "11-UAEAF-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "10-UAEAF-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "09-UAEAF-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "08-UAEAF-CAPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "07-UAEAF-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "06-UAEAF-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/United_Arab_Emirates",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد أول / Musa'id 'awal",
+     "link": null,
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-8",
+      "OR-7"
+     ],
+     "name": "مساعد / Musa'id",
+     "link": null,
+     "images": [
+      "05-UAEAF-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7",
+      "OR-6"
+     ],
+     "name": "رقیب / Raqib",
+     "link": null,
+     "images": [
+      "04-UAEAF-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "03-UAEAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5",
+      "OR-4",
+      "OR-3"
+     ],
+     "name": "جندي أول / Jundi awwal",
+     "link": null,
+     "images": [
+      "03-UAEAF-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي / Jundi‎‎‎‎",
+     "link": null,
+     "images": [
+      "01-UAEAF-PFC.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

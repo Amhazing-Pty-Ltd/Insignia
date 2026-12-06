@@ -1,0 +1,738 @@
+{
+ "nation": "NO",
+ "id": "no",
+ "name": "Norway",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Norway",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Norway",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.no/om-forsvaret/uniformer-grader-medaljer/grader",
+     "title": "Militære grader"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Full general",
+     "link": "Full general",
+     "images": [
+      "Norway-Army-OF-9 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Norway-Army-OF-8 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor#Norway",
+     "link": "Generalmajor",
+     "images": [
+      "Norway-Army-OF-7 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Norway-Army-OF-6 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Oberst#Norway",
+     "link": "Oberst",
+     "images": [
+      "Norway-Army-OF-5 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Oberstleutnant#Norway",
+     "link": "Oberstleutnant",
+     "images": [
+      "Norway-Army-OF-4 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Norway-Army-OF-3 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Norway-Army-OF-2 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Norway-Army-OF-1b service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Fähnrich#Norway",
+     "link": "Fähnrich",
+     "images": [
+      "Norway-Army-OF-1a service.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Norway",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Norway",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.no/om-forsvaret/uniformer-grader-medaljer/grader",
+     "title": "Militære grader"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Norway-Army-OR-9 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Kommandérsersjant",
+     "link": null,
+     "images": [
+      "Norway-Army-OR-8 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Norway-Army-OR-7 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Norway-Army-OR-6 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Norway-Army-OR-5b service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Norway-Army-OR-5a service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Korporal#Norway",
+     "link": "Korporal",
+     "images": [
+      "Norway-Army-OR-4a service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Korporal#Norway",
+     "link": "Korporal",
+     "images": [
+      "Norway-Army-OR-3 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Korporal#Norway",
+     "link": "Korporal",
+     "images": [
+      "Norway-Army-OR-2 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Ledende menig",
+     "link": null,
+     "images": [
+      "Norway-army-OR-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Norway-army-OR-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Norway",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Norway",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.no/om-forsvaret/uniformer-grader-medaljer/grader",
+     "title": "Militære grader"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "Of9 sjø.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Of8 sjø.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Of7 sjø.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Of6 sjø.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Commander",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Commander-captain",
+     "link": "Commander-captain",
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Fähnrich",
+     "link": "Fähnrich",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Norway",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Norway",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.no/om-forsvaret/uniformer-grader-medaljer/grader",
+     "title": "Militære grader"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Flagg&shy;mester",
+     "link": null,
+     "images": [
+      "OR9 sjø stor.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Orlogs&shy;mester",
+     "link": null,
+     "images": [
+      "OR8 sjø stor.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Flotilje&shy;mester",
+     "link": null,
+     "images": [
+      "OR7 sjø stor.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Skvadron&shy;mester",
+     "link": null,
+     "images": [
+      "OR6 sjø stor.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Quartermaster",
+     "link": "Quartermaster",
+     "images": [
+      "OR5+ sjø stor (1).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Quartermaster",
+     "link": "Quartermaster",
+     "images": [
+      "OR5 sjø stor (1).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Constable#Norway",
+     "link": "Constable",
+     "images": [
+      "OR4 sjø stor (1).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Constable#Norway",
+     "link": "Constable",
+     "images": [
+      "OR3 sjø stor (1).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Constable#Norway",
+     "link": "Constable",
+     "images": [
+      "OR2 sjø stor (1).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Ledende menig",
+     "link": null,
+     "images": [
+      "Norway-Navy-OR-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Menig",
+     "link": null,
+     "images": [
+      "Norway-Navy-OR-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Norway",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Norway",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.no/om-forsvaret/uniformer-grader-medaljer/grader",
+     "title": "Militære grader"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Full general",
+     "link": "Full general",
+     "images": [
+      "Norway-Army-OF-9 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Norway-Army-OF-8 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor#Norway",
+     "link": "Generalmajor",
+     "images": [
+      "Norway-Army-OF-7 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Norway-Army-OF-6 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Oberst#Norway",
+     "link": "Oberst",
+     "images": [
+      "Norway-AirForce-OF-5 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Oberstleutnant#Norway",
+     "link": "Oberstleutnant",
+     "images": [
+      "Norway-AirForce-OF-4 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Norway-AirForce-OF-3 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Norway-AirForce-OF-2 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Norway-AirForce-OF-1b service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Fähnrich#Norway",
+     "link": "Fähnrich",
+     "images": [
+      "Norway-AirForce-OF-1a service.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Norway",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Norway",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.no/om-forsvaret/uniformer-grader-medaljer/grader",
+     "title": "Militære grader"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Norway-Army-OR-9 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Kommandérsersjant",
+     "link": null,
+     "images": [
+      "Norway-Army-OR-8 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Norway-Army-OR-7 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Norway-Army-OR-6 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Flight sergeant",
+     "link": "Flight sergeant",
+     "images": [
+      "Norway-Army-OR-5b service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Norway-Army-OR-5a service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Specialist (rank)",
+     "link": "Specialist (rank)",
+     "images": [
+      "Norway-Army-OR-4a service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Specialist (rank)",
+     "link": "Specialist (rank)",
+     "images": [
+      "Norway-Army-OR-3 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Specialist (rank)",
+     "link": "Specialist (rank)",
+     "images": [
+      "Norway-Army-OR-2 service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Leading aircraftman",
+     "link": "Leading aircraftman",
+     "images": [
+      "Norway-airforce-OR-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Aircraftman",
+     "link": "Aircraftman",
+     "images": [
+      "Norway-airforce-OR-1a.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

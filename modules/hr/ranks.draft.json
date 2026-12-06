@@ -1,0 +1,702 @@
+{
+ "nation": "HR",
+ "id": "hr",
+ "name": "Croatia",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Croatia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Croatia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.osrh.hr/#rubData/HTML/HR/RAZNO/OZNAKE/20190401_Galerija_oznaka/Galerija_oznaka_HR.htm",
+     "title": "Oznake činova"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Stožerni general",
+     "link": "Stožerni general",
+     "images": [
+      "Army-HRV-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Corps general",
+     "link": "Corps general",
+     "images": [
+      "Army-HRV-OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Army-HRV-OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Army-HRV-OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Army-HRV-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Army-HRV-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Army-HRV-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Army-HRV-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Sotnik",
+     "link": "Sotnik",
+     "images": [
+      "Army-HRV-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Army-HRV-OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Army-HRV-OF-01b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Croatia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Croatia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.osrh.hr/#rubData/HTML/HR/RAZNO/OZNAKE/20190401_Galerija_oznaka/Galerija_oznaka_HR.htm",
+     "title": "Oznake činova"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Army-HRV-OR-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Army-HRV-OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Army-HRV-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Army-HRV-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-HRV-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Army-HRV-OR-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Army-HRV-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Army-HRV-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Croatia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Croatia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.osrh.hr/#rubData/HTML/HR/RAZNO/OZNAKE/20190401_Galerija_oznaka/Galerija_oznaka_HR.htm",
+     "title": "Oznake činova"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Admiral flote",
+     "link": "Admiral flote",
+     "images": [
+      "Croatia-Navy-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "Croatia-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Croatia-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Croatia-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Croatia-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#Ship-of-the-line captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Croatia-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Croatia-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Croatia-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Croatia-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Croatia-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Croatia-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Croatia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Croatia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.osrh.hr/#rubData/HTML/HR/RAZNO/OZNAKE/20190401_Galerija_oznaka/Galerija_oznaka_HR.htm",
+     "title": "Oznake činova"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master chief petty officer",
+     "link": "Master chief petty officer",
+     "images": [
+      "Rukav zimske odore časničkog namjesnika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Senior chief petty officer",
+     "link": "Senior chief petty officer",
+     "images": [
+      "Rukav zimske odore stožernog narednika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Chief petty officer",
+     "link": "Chief petty officer",
+     "images": [
+      "Rukav zimske odore nadnarednika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Petty officer first class",
+     "link": "Petty officer first class",
+     "images": [
+      "Rukav zimske odore narednika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Petty officer second class",
+     "link": "Petty officer second class",
+     "images": [
+      "Rukav zimske odore desetnika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Petty officer third class",
+     "link": "Petty officer third class",
+     "images": [
+      "Rukav zimske odore skupnika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Rukav zimske odore razvodnika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Rukav zimske odore pozornika HRM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Croatia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Croatia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.osrh.hr/#rubData/HTML/HR/RAZNO/OZNAKE/20190401_Galerija_oznaka/Galerija_oznaka_HR.htm",
+     "title": "Oznake činova"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Stožerni general",
+     "link": "Stožerni general",
+     "images": [
+      "Naramenica službene odore stožernog generala HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Corps general",
+     "link": "Corps general",
+     "images": [
+      "Naramenica službene odore generala zbora HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Naramenica službene odore generala pukovnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Naramenica službene odore generala bojnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Naramenica službene odore brigadnog generala HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "Naramenica službene odore brigadira HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Naramenica službene odore pukovnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Naramenica službene odore bojnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Naramenica službene odore satnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Naramenica službene odore natporučnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Naramenica službene odore poručnika HRZ i PZO.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Croatia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Croatia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.osrh.hr/#rubData/HTML/HR/RAZNO/OZNAKE/20190401_Galerija_oznaka/Galerija_oznaka_HR.htm",
+     "title": "Oznake činova"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Naramenica odore časničkog namjesnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Naramenica odore stožernog narednika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Naramenica odore nadnarednika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Naramenica odore narednika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Naramenica odore desetnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Lance corporal",
+     "link": "Lance corporal",
+     "images": [
+      "Naramenica odore skupnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Naramenica odore razvodnika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Naramenica odore pozornika HRZ i PZO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

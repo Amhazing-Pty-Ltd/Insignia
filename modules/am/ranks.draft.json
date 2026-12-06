@@ -1,0 +1,511 @@
+{
+ "nation": "AM",
+ "id": "am",
+ "name": "Armenia",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Armenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Armenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.arlis.am/documentview.aspx?docid=117633",
+     "title": "ԶԻՆՎՈՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԵՎ ԶԻՆԾԱՌԱՅՈՂԻ ԿԱՐԳԱՎԻՃԱԿԻ ՄԱՍԻՆ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Բանակի գեներալ / Banaki general",
+     "link": null,
+     "images": [
+      "Armenia-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "գեներալ-գնդապետ / General-gndapet",
+     "link": null,
+     "images": [
+      "Armenia-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "գեներալ-լեյտենանտ / General-leytenant",
+     "link": null,
+     "images": [
+      "Armenia-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "գեներալ-մայոր / General-mayor",
+     "link": null,
+     "images": [
+      "Armenia-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "գնդապետ / Gndapet",
+     "link": null,
+     "images": [
+      "Post-Soviet-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "փոխգնդապետ / P’vokhgndapet",
+     "link": null,
+     "images": [
+      "Post-Soviet-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "մայոր / Mayor",
+     "link": null,
+     "images": [
+      "Post-Soviet-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "կապիտան / Kapitan",
+     "link": null,
+     "images": [
+      "Post-Soviet-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ավագ լեյտենանտ / Avag leytenant",
+     "link": null,
+     "images": [
+      "Post-Soviet-Army-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "լեյտենանտ / Leytenant",
+     "link": null,
+     "images": [
+      "Post-Soviet-Army-OF-1b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Armenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Armenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.arlis.am/documentview.aspx?docid=117633",
+     "title": "ԶԻՆՎՈՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԵՎ ԶԻՆԾԱՌԱՅՈՂԻ ԿԱՐԳԱՎԻՃԱԿԻ ՄԱՍԻՆ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ԱՎԱԳ ԵՆԹԱՍՊԱ / Avag yent’aspa",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ԵՆԹԱՍՊԱ / Yent’aspa",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ԱՎԱԳ / Avag",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ԱՎԱԳ ՍԵՐԺԱՆՏ / Avag serzhant",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ՍԵՐԺԱՆՏ / Serzhant",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ԿՐՏՍԵՐ ՍԵՐԺԱՆՏ / Krtser Serzhant",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ԵՖՐԵՅՏՈՐ / Yefreytor",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "շարքային / Shark’ayin",
+     "link": null,
+     "images": [
+      "Armenia-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Armenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Armenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Armenia",
+     "link": "Armed Forces of Armenia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Armenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Armenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Armenia",
+     "link": "Armed Forces of Armenia",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Armenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Armenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.arlis.am/documentview.aspx?docid=117633",
+     "title": "ԶԻՆՎՈՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԵՎ ԶԻՆԾԱՌԱՅՈՂԻ ԿԱՐԳԱՎԻՃԱԿԻ ՄԱՍԻՆ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Բանակի գեներալ / Banaki general",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "գեներալ-գնդապետ / General-gndapet",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "գեներալ-լեյտենանտ / General-leytenant",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "գեներալ-մայոր / General-mayor",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "գնդապետ / Gndapet",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "փոխգնդապետ / P’vokhgndapet",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "մայոր / Mayor",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "կապիտան / Kapitan",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ավագ լեյտենանտ / Avag leytenant",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "լեյտենանտ / Leytenant",
+     "link": null,
+     "images": [
+      "Post-Soviet-AirForce-OF-1b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Armenia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Armenia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.arlis.am/documentview.aspx?docid=117633",
+     "title": "ԶԻՆՎՈՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԵՎ ԶԻՆԾԱՌԱՅՈՂԻ ԿԱՐԳԱՎԻՃԱԿԻ ՄԱՍԻՆ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ԱՎԱԳ ԵՆԹԱՍՊԱ / Avag yent’aspa",
+     "link": null,
+     "images": [
+      "08.Armenian Air Force-SWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "ԵՆԹԱՍՊԱ / Yent’aspa",
+     "link": null,
+     "images": [
+      "07.Armenian Air Force-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ԱՎԱԳ / Avag",
+     "link": null,
+     "images": [
+      "06.Armenian Air Force-SGM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ԱՎԱԳ ՍԵՐԺԱՆՏ / Avag serzhant",
+     "link": null,
+     "images": [
+      "05.Armenian Air Force-SSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ՍԵՐԺԱՆՏ / Serzhant",
+     "link": null,
+     "images": [
+      "04.Armenian Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ԿՐՏՍԵՐ ՍԵՐԺԱՆՏ / Krtser Serzhant",
+     "link": null,
+     "images": [
+      "03.Armenian Air Force-JSGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ԵՖՐԵՅՏՈՐ / Yefreytor",
+     "link": null,
+     "images": [
+      "02.Armenian Air Force-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "շարքային / Shark’ayin",
+     "link": null,
+     "images": [
+      "01.Armenian Air Force-PV.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

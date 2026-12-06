@@ -1,0 +1,729 @@
+{
+ "nation": "SD",
+ "id": "sd",
+ "name": "Sudan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Sudan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Sudan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sd/index.php/section-blog/73-رتب-وأوسمة.html",
+     "title": "الرتب العسكرية"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "Sudan Army - OF10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Sudan Army - OF09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "Sudan Army - OF08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Sudan Army - OF07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "Sudan Army - OF06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "Sudan Army - OF05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Sudan Army - OF04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "Sudan Army - OF03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "Sudan Army - OF02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "Sudan Army - OF01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "Sudan Army - OF01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Sudan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Sudan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sd/index.php/section-blog/73-رتب-وأوسمة.html",
+     "title": "الرتب العسكرية"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Mosa'id",
+     "link": null,
+     "images": [
+      "Sudan Army - OR08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib awwal",
+     "link": null,
+     "images": [
+      "Sudan Army - OR06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Sudan Army - OR05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / 'arif",
+     "link": null,
+     "images": [
+      "Sudan Army - OR04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "وكيل عريف / Wakil 'arif",
+     "link": null,
+     "images": [
+      "Sudan Army - OR02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(RSF)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Sudan (RSF)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Sudan_(RSF)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Sudan Army - OF09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "Sudan Army - OF08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Sudan Army - OF07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "Sudan Army - OF06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "Sudan Army - OF05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Sudan Army - OF04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "Sudan Army - OF03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "Sudan Army - OF02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "Sudan Army - OF01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "Sudan Army - OF01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Sudan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Sudan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sd/index.php/section-blog/73-رتب-وأوسمة.html",
+     "title": "الرتب العسكرية"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "Sudan Navy - OF10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Sudan Navy - OF09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "Sudan Navy - OF08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Sudan Navy - OF07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "Sudan Navy - OF06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "Sudan Navy - OF05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Sudan Navy - OF04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "Sudan Navy - OF03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "Sudan Navy - OF02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "Sudan Navy - OF01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "Sudan Navy - OF01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Sudan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Sudan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sd/index.php/section-blog/73-رتب-وأوسمة.html",
+     "title": "الرتب العسكرية"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Mosa'id",
+     "link": null,
+     "images": [
+      "Sudan Navy - OR08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib awwal",
+     "link": null,
+     "images": [
+      "Sudan Navy - OR06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Sudan Navy - OR05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / 'arif",
+     "link": null,
+     "images": [
+      "Sudan Navy - OR04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "وكيل عريف / Wakil 'arif",
+     "link": null,
+     "images": [
+      "Sudan Navy - OR02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Sudan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Sudan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sd/index.php/section-blog/73-رتب-وأوسمة.html",
+     "title": "الرتب العسكرية"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "مشیر / Mushir",
+     "link": "Mushir",
+     "images": [
+      "Sudan Air Force - OF10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "فريق أول‎‎ / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Sudan Air Force - OF09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق / Fariq",
+     "link": "Fariq",
+     "images": [
+      "Sudan Air Force - OF08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Sudan Air Force - OF07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / [[Amid (rank)",
+     "link": "Amid (rank)",
+     "images": [
+      "Sudan Air Force - OF06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": "Aqid",
+     "images": [
+      "Sudan Air Force - OF05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Sudan Air Force - OF04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": "Ra'id",
+     "images": [
+      "Sudan Air Force - OF03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / [[Naqib (rank)",
+     "link": "Naqib (rank)",
+     "images": [
+      "Sudan Air Force - OF02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": "Mulazim awwal",
+     "images": [
+      "Sudan Air Force - OF01b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": "Mulazim",
+     "images": [
+      "Sudan Air Force - OF01a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Sudan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Sudan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sd/index.php/section-blog/73-رتب-وأوسمة.html",
+     "title": "الرتب العسكرية"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Mosa'id",
+     "link": null,
+     "images": [
+      "Sudan Air Force - OR08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib awwal",
+     "link": null,
+     "images": [
+      "Sudan Air Force - OR06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6",
+      "OR-5"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Sudan Air Force - OR05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / 'arif",
+     "link": null,
+     "images": [
+      "Sudan Air Force - OR04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "وكيل عريف / Wakil 'arif",
+     "link": null,
+     "images": [
+      "Sudan Air Force - OR02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

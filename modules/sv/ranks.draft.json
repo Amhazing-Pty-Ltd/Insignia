@@ -1,0 +1,706 @@
+{
+ "nation": "SV",
+ "id": "sv",
+ "name": "El Salvador",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/El Salvador",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/El_Salvador",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzaarmada.mil.sv/?page_id=734",
+     "title": "Grados Militares"
+    },
+    {
+     "url": "https://diario.elmundo.sv/politica/incorporaran-nuevos-grados-militares-en-ley-de-la-carrera-militar",
+     "title": "Incorporarán Nuevos Grados Militares en Ley de la Carrera Militar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Chile-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Chile-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Chile-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "El-Salvador-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "El-Salvador-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "El-Salvador-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "El-Salvador-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "El-Salvador-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "El-Salvador-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/El Salvador",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/El_Salvador",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzaarmada.mil.sv/?page_id=734",
+     "title": "Grados Militares"
+    },
+    {
+     "url": "https://diario.elmundo.sv/politica/incorporaran-nuevos-grados-militares-en-ley-de-la-carrera-militar",
+     "title": "Incorporarán Nuevos Grados Militares en Ley de la Carrera Militar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento mayor de división",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento mayor de brigada",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento mayor primero",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Subsargento",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Dragoneante",
+     "link": null,
+     "images": [
+      "El-Salvador-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/El Salvador",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/El_Salvador",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzaarmada.mil.sv/?page_id=734",
+     "title": "Grados Militares"
+    },
+    {
+     "url": "https://diario.elmundo.sv/politica/incorporaran-nuevos-grados-militares-en-ley-de-la-carrera-militar",
+     "title": "Incorporarán Nuevos Grados Militares en Ley de la Carrera Militar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "US Navy O10 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "US Navy O9 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "US Navy O8 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "US Navy O7 shoulderboard.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-(star v2)-O7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-(star v2)-O5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-(star v2)-O4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-(star v2)-O3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-(star v2)-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-(star v2)-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/El Salvador",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/El_Salvador",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzaarmada.mil.sv/?page_id=734",
+     "title": "Grados Militares"
+    },
+    {
+     "url": "https://diario.elmundo.sv/politica/incorporaran-nuevos-grados-militares-en-ley-de-la-carrera-militar",
+     "title": "Incorporarán Nuevos Grados Militares en Ley de la Carrera Militar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maestre de flota",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maestre mayor",
+     "link": null,
+     "images": [
+      "El-Salvador-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maestre primero",
+     "link": null,
+     "images": [
+      "El-Salvador-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Master (naval)",
+     "link": "Master (naval)",
+     "images": [
+      "El-Salvador-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero maestro",
+     "link": null,
+     "images": [
+      "SARGENTO MAESTRO PRIMERO NAVY OF EL SALVADOR INSIGNIA.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento maestro",
+     "link": null,
+     "images": [
+      "Sargento_of_Navy_of_El_Salvador.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Subsargento maestro",
+     "link": null,
+     "images": [
+      "Subsargento_Navy_of_El_Salvador.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo maestro",
+     "link": null,
+     "images": [
+      "Cabo_Navy_of_El_Salvador.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marinero",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/El Salvador",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/El_Salvador",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzaarmada.mil.sv/?page_id=734",
+     "title": "Grados Militares"
+    },
+    {
+     "url": "https://diario.elmundo.sv/politica/incorporaran-nuevos-grados-militares-en-ley-de-la-carrera-militar",
+     "title": "Incorporarán Nuevos Grados Militares en Ley de la Carrera Militar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General del aire",
+     "link": null,
+     "images": [
+      "Chile-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "General de avación",
+     "link": null,
+     "images": [
+      "Chile-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Chile-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadier",
+     "link": "Brigadier",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "El-Salvador-Air Force-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "El-Salvador-Air Force-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "El-Salvador-Air Force-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "El-Salvador-Air Force-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "El-Salvador-Air Force-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "El-Salvador-Air Force-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/El Salvador",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/El_Salvador",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzaarmada.mil.sv/?page_id=734",
+     "title": "Grados Militares"
+    },
+    {
+     "url": "https://diario.elmundo.sv/politica/incorporaran-nuevos-grados-militares-en-ley-de-la-carrera-militar",
+     "title": "Incorporarán Nuevos Grados Militares en Ley de la Carrera Militar"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento mayor de aviación",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento mayor de brigada",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento mayor primero",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Subsargento",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "El-Salvador-Air Force-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

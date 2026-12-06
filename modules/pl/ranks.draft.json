@@ -1,0 +1,1654 @@
+{
+ "nation": "PL",
+ "id": "pl",
+ "name": "Poland",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Poland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Poland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.wojsko-polskie.pl/iwsp/u/14/fc/14fc23f7-28a0-4a42-9ac0-287d512ffcb9/08b_oznaki_stopni_wojskowych_na_umundurowaniu_wl_i_sp_ok.pdf",
+     "title": "Sposób noszenia odznak stopni wojskowych na umundurowaniu wojsk Lądowych i sił Powietrznych"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Marshal of Poland",
+     "link": "Marshal of Poland",
+     "images": [
+      "Army-POL-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Poland)",
+     "link": "General (Poland)",
+     "images": [
+      "Army-POL-OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[General of the branch#Poland",
+     "link": "General of the branch",
+     "images": [
+      "Army-POL-OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general#Poland",
+     "link": "Divisional general",
+     "images": [
+      "Army-POL-OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general#Poland",
+     "link": "Brigadier general",
+     "images": [
+      "Army-POL-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Army-POL-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Army-POL-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik#Poland",
+     "link": "Podporuchik",
+     "images": [
+      "Army-POL-OF-01b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Poland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Poland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.wojsko-polskie.pl/iwsp/u/14/fc/14fc23f7-28a0-4a42-9ac0-287d512ffcb9/08b_oznaki_stopni_wojskowych_na_umundurowaniu_wl_i_sp_ok.pdf",
+     "title": "Sposób noszenia odznak stopni wojskowych na umundurowaniu wojsk Lądowych i sił Powietrznych"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-09b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Army-POL-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Army-POL-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Platoon-leader (Poland)",
+     "link": "Platoon-leader (Poland)",
+     "images": [
+      "Army-POL-OR-04a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-POL-OR-04b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-POL-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Army-POL-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Army-POL-OR-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(SG)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Poland (SG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Poland_(SG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general#Poland",
+     "link": "Divisional general",
+     "images": [
+      "Army-POL-OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general#Poland",
+     "link": "Brigadier general",
+     "images": [
+      "Army-POL-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Army-POL-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Army-POL-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik#Poland",
+     "link": "Podporuchik",
+     "images": [
+      "Army-POL-OF-01b.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Podchorąży",
+     "link": "Podchorąży",
+     "images": [
+      "Pagon podchorazego zawodowej Wyższej Szkoły Oficerskiej.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(SG)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Poland (SG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Poland_(SG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of chorąży sztabowy of the Army of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-09b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Rank insignia of sierżant sztabowy of the Army of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Army-POL-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Army-POL-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Platoon-leader (Poland)",
+     "link": "Platoon-leader (Poland)",
+     "images": [
+      "Army-POL-OR-04a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-POL-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Army-POL-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Army-POL-OR-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(ZW)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Poland (ZW)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Poland_(ZW)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general#Poland",
+     "link": "Brigadier general",
+     "images": [
+      "Army-POL-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Army-POL-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Army-POL-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Army-POL-OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik#Poland",
+     "link": "Podporuchik",
+     "images": [
+      "Army-POL-OF-01b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(ZW)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Poland (ZW)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Poland_(ZW)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-09b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Army-POL-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Army-POL-OR-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Army-POL-OR-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Platoon-leader (Poland)",
+     "link": "Platoon-leader (Poland)",
+     "images": [
+      "Army-POL-OR-04a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-POL-OR-04b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Army-POL-OR-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Army-POL-OR-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Army-POL-OR-01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Poland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Poland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.wojsko-polskie.pl/iwsp/u/27/96/27964313-a4b1-4c28-9ea2-08de33e7aa58/08c_oznaki_stopni_wojskowych_na_umundurowaniu_mw_ok.pdf",
+     "title": "Sposób noszenia odznak stopni wojskowych na umundurowaniu Marynarki Wojennej"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Marshal of Poland",
+     "link": "Marshal of Poland",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Poland-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Admiral of the fleet",
+     "link": "Admiral of the fleet",
+     "images": [
+      "Poland-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Poland-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Poland-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Commander",
+     "link": "Commander",
+     "images": [
+      "Romania-Navy-OF-5-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "Romania-Navy-OF-4-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "Romania-Navy-OF-3-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Poland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Poland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.wojsko-polskie.pl/iwsp/u/27/96/27964313-a4b1-4c28-9ea2-08de33e7aa58/08c_oznaki_stopni_wojskowych_na_umundurowaniu_mw_ok.pdf",
+     "title": "Sposób noszenia odznak stopni wojskowych na umundurowaniu Marynarki Wojennej"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Poland-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Poland-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Poland-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Poland-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Bootsmann#Poland",
+     "link": "Bootsmann",
+     "images": [
+      "Poland-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Bootsmann#Poland",
+     "link": "Bootsmann",
+     "images": [
+      "Poland-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Bootsmannsmaat#Poland",
+     "link": "Bootsmannsmaat",
+     "images": [
+      "Poland-Navy-OR-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Starszy mat",
+     "link": null,
+     "images": [
+      "Poland-Navy-OR-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Maat (rank)",
+     "link": "Maat (rank)",
+     "images": [
+      "Poland-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Starszy marynarz",
+     "link": null,
+     "images": [
+      "Poland-Navy-OR-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marynarz",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(SG)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Poland (SG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Poland_(SG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "POL PMW pagon1 wiceadmirał.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "POL PMW pagon1 kontradmirał.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "POL PMW pagon1 komandor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Commander",
+     "link": "Commander",
+     "images": [
+      "POL PMW pagon1 komandor porucznik.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Lieutenant commander",
+     "link": "Lieutenant commander",
+     "images": [
+      "POL PMW pagon1 komandor podporucznik.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "POL PMW pagon1 kapitan marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "POL PMW pagon1 porucznik marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "POL PMW pagon1 podporucznik marynarki.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Podchorąży",
+     "link": "Podchorąży",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(SG)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Poland (SG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Poland_(SG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "POL PMW pagon1 starszy chorąży sztabowy marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "POL PMW pagon1 chorąży sztabowy marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "POL PMW pagon1 starszy chorąży marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "POL PMW pagon1 chorąży marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "POL PMW pagon1 młodszy chorąży marynarki.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Bootsmann#Poland",
+     "link": "Bootsmann",
+     "images": [
+      "POL PMW pagon1 bosman sztabowy.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Bootsmann#Poland",
+     "link": "Bootsmann",
+     "images": [
+      "POL PMW pagon1 starszy bosman.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Bootsmann#Poland",
+     "link": "Bootsmann",
+     "images": [
+      "POL PMW pagon1 bosman.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Bootsmannsmaat#Poland",
+     "link": "Bootsmannsmaat",
+     "images": [
+      "POL PMW pagon1 bosmanmat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Maat (rank)",
+     "link": "Maat (rank)",
+     "images": [
+      "POL PMW pagon1 mat.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Starszy marynarz",
+     "link": null,
+     "images": [
+      "POL PMW pagon1 starszy marynarz.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marynarz",
+     "link": null,
+     "images": [
+      "POL PMW pagon1 marynarz.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Poland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Poland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.wojsko-polskie.pl/iwsp/u/14/fc/14fc23f7-28a0-4a42-9ac0-287d512ffcb9/08b_oznaki_stopni_wojskowych_na_umundurowaniu_wl_i_sp_ok.pdf",
+     "title": "Sposób noszenia odznak stopni wojskowych na umundurowaniu wojsk Lądowych i sił Powietrznych"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "[[Marshal of Poland",
+     "link": "Marshal of Poland",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Poland)",
+     "link": "General (Poland)",
+     "images": [
+      "Rank insignia of generał of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[General of the branch#Poland",
+     "link": "General of the branch",
+     "images": [
+      "Rank insignia of generał broni of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general#Poland",
+     "link": "Divisional general",
+     "images": [
+      "Rank insignia of generał dywizji of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general#Poland",
+     "link": "Brigadier general",
+     "images": [
+      "Rank insignia of generał brygady of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Rank insignia of pułkownik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Rank insignia of podpułkownik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Rank insignia of major of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Rank insignia of kapitan of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Rank insignia of porucznik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik#Poland",
+     "link": "Podporuchik",
+     "images": [
+      "Rank insignia of podporucznik of the Air Force of Poland.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Poland",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Poland",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.wojsko-polskie.pl/iwsp/u/14/fc/14fc23f7-28a0-4a42-9ac0-287d512ffcb9/08b_oznaki_stopni_wojskowych_na_umundurowaniu_wl_i_sp_ok.pdf",
+     "title": "Sposób noszenia odznak stopni wojskowych na umundurowaniu wojsk Lądowych i sił Powietrznych"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of starszy chorąży sztabowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of starszy chorąży of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of chorąży of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of młodszy chorąży of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Rank insignia of starszy sierżant of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Rank insignia of sierżant of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Platoon-leader (Poland)",
+     "link": "Platoon-leader (Poland)",
+     "images": [
+      "Rank insignia of plutonowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Rank insignia of starszy kapral of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Rank insignia of kapral of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Rank insignia of starszy szeregowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Rank insignia of szeregowy of the Air Force of Poland.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(SG)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Poland (SG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Poland_(SG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general#Poland",
+     "link": "Divisional general",
+     "images": [
+      "Rank insignia of generał dywizji of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general#Poland",
+     "link": "Brigadier general",
+     "images": [
+      "Rank insignia of generał brygady of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Rank insignia of pułkownik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Rank insignia of podpułkownik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Rank insignia of major of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Rank insignia of kapitan of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "Rank insignia of porucznik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik#Poland",
+     "link": "Podporuchik",
+     "images": [
+      "Rank insignia of podporucznik of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Podchorąży",
+     "link": "Podchorąży",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": "(SG)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Poland (SG)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Poland_(SG)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of starszy chorąży sztabowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of chorąży sztabowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of starszy chorąży of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of chorąży of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Standard-bearer (Eastern Europe)#Poland",
+     "link": "Standard-bearer (Eastern Europe)",
+     "images": [
+      "Rank insignia of młodszy chorąży of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "Rank insignia of sierżant sztabowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Rank insignia of starszy sierżant of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Rank insignia of sierżant of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Platoon-leader (Poland)",
+     "link": "Platoon-leader (Poland)",
+     "images": [
+      "Rank insignia of plutonowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Rank insignia of kapral of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Rank insignia of starszy szeregowy of the Air Force of Poland.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Rank insignia of szeregowy of the Air Force of Poland.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

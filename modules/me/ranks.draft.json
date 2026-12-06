@@ -1,0 +1,794 @@
+{
+ "nation": "ME",
+ "id": "me",
+ "name": "Montenegro",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "19-Montenegro Army-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "18-Montenegro Army-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "17-Montenegro Army-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "16-Montenegro Army-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "15-Montenegro Army-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "14-Montenegro Army-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "13-Montenegro Army-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "12-Montenegro Army-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "11-Montenegro Army-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "10-Montenegro Army-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "19-Montenegro Army-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "18-Montenegro Army-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "17-Montenegro Army-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "16-Montenegro Army-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "15-Montenegro Army-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "14-Montenegro Army-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "13-Montenegro Army-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "12-Montenegro Army-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "11-Montenegro Army-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "10-Montenegro Army-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Zastavnik 1 klase",
+     "link": null,
+     "images": [
+      "09-Montenegro Army-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Zastavnik",
+     "link": null,
+     "images": [
+      "08-Montenegro Army-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Stariji vodnik 1 klase",
+     "link": null,
+     "images": [
+      "07-Montenegro Army-SSFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Stariji vodnik",
+     "link": null,
+     "images": [
+      "06-Montenegro Army-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vodnik 1 klase",
+     "link": null,
+     "images": [
+      "05-Montenegro Army-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Vodnik",
+     "link": null,
+     "images": [
+      "04-Montenegro Army-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Mlađi vodnik",
+     "link": null,
+     "images": [
+      "03-Montenegro Army-JSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Desetar",
+     "link": null,
+     "images": [
+      "02-Montenegro Army-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Razvodnik",
+     "link": null,
+     "images": [
+      "01-Montenegro Army-LCP.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "19-Montenegro Navy-ADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "18-Montenegro Navy-VADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "17-Montenegro Navy-RADM.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "16-Montenegro Navy-CDRE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Montenegro-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Montenegro-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Montenegro-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Montenegro-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Montenegro-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Montenegro-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Zastavnik 1 klase",
+     "link": null,
+     "images": [
+      "09-Montenegro Navy-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Zastavnik",
+     "link": null,
+     "images": [
+      "08-Montenegro Navy-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Stariji vodnik 1 klase",
+     "link": null,
+     "images": [
+      "07-Montenegro Navy-SSFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Stariji vodnik",
+     "link": null,
+     "images": [
+      "06-Montenegro Navy-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vodnik 1 klase",
+     "link": null,
+     "images": [
+      "05-Montenegro Navy-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Vodnik",
+     "link": null,
+     "images": [
+      "04-Montenegro Navy-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Mlađi vodnik",
+     "link": null,
+     "images": [
+      "03-Montenegro Navy-JSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Desetar",
+     "link": null,
+     "images": [
+      "02-Montenegro Navy-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Razvodnik",
+     "link": null,
+     "images": [
+      "01-Montenegro Navy-LCP.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "19-Montenegro Air Force-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant colonel general",
+     "link": "Lieutenant colonel general",
+     "images": [
+      "18-Montenegro Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "17-Montenegro Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "16-Montenegro Air Force-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "15-Montenegro Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "14-Montenegro Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "13-Montenegro Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "12-Montenegro Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant (Eastern Europe)",
+     "link": "Lieutenant (Eastern Europe)",
+     "images": [
+      "11-Montenegro Air Force-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Podporuchik",
+     "link": "Podporuchik",
+     "images": [
+      "10-Montenegro Air Force-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Montenegro",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Montenegro",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://wapi.gov.me/download-preview/f21585eb-2399-4cf3-ab40-7f0e245093be?version=1.0",
+     "title": "IV. Izgled Činova u Vojsci"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Zastavnik 1 klase",
+     "link": null,
+     "images": [
+      "09-Montenegro Air Force-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Zastavnik",
+     "link": null,
+     "images": [
+      "08-Montenegro Air Force-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Stariji vodnik 1 klase",
+     "link": null,
+     "images": [
+      "07-Montenegro Air Force-SSFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Stariji vodnik",
+     "link": null,
+     "images": [
+      "06-Montenegro Air Force-SSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Vodnik 1 klase",
+     "link": null,
+     "images": [
+      "05-Montenegro Air Force-SFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Vodnik",
+     "link": null,
+     "images": [
+      "04-Montenegro Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Mlađi vodnik",
+     "link": null,
+     "images": [
+      "03-Montenegro Air Force-JSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Desetar",
+     "link": null,
+     "images": [
+      "02-Montenegro Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Razvodnik",
+     "link": null,
+     "images": [
+      "01-Montenegro Air Force-LCP.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

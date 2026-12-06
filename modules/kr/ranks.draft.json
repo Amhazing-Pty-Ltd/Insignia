@@ -1,0 +1,890 @@
+{
+ "nation": "KR",
+ "id": "kr",
+ "name": "South Korea",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/South Korea",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/South_Korea",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.army.mil.kr/webapp/user/indexSub.do?codyMenuSeq=219387&siteId=english",
+     "title": "Army Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "원수 / Wonsu",
+     "link": "Wonsu",
+     "images": [
+      "SouthKorea-Army-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "대장 / Daejang",
+     "link": "Daejang",
+     "images": [
+      "SouthKorea-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "중장 / Jungjang",
+     "link": "Jungjang",
+     "images": [
+      "SouthKorea-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "소장 / Sojang",
+     "link": "Sojang",
+     "images": [
+      "SouthKorea-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "준장 / Junjang",
+     "link": "Junjang",
+     "images": [
+      "SouthKorea-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "대령 / Daeryeong",
+     "link": "Daeryeong",
+     "images": [
+      "SouthKorea-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "중령 / [[Jungnyeong (South Korean military)",
+     "link": "Jungnyeong (South Korean military)",
+     "images": [
+      "SouthKorea-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "소령 / Soryeong",
+     "link": "Soryeong",
+     "images": [
+      "SouthKorea-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "대위 / Daewi",
+     "link": "Daewi",
+     "images": [
+      "SouthKorea-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "중위 / Jungwi",
+     "link": "Jungwi",
+     "images": [
+      "SouthKorea-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "소위 / Sowi",
+     "link": "Sowi",
+     "images": [
+      "SouthKorea-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/South Korea",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/South_Korea",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.army.mil.kr/webapp/user/indexSub.do?codyMenuSeq=219387&siteId=english",
+     "title": "Army Insignia"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "원사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "상사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "중사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "하사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "병장 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "SouthKorea-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "상등병 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "SouthKorea-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "일등병 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "SouthKorea-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "이등병 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "SouthKorea-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/South Korea",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/South_Korea",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.navy.mil.kr/mbshome/mbs/navy/subview.do?id=navy_060605000000",
+     "title": "해군계급장/해군흉.휘장"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "원수 / Wonsu",
+     "link": "Wonsu",
+     "images": [
+      "SouthKorea-Navy-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "대장 / Daejang",
+     "link": "Daejang",
+     "images": [
+      "SouthKorea-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "중장 / Jungjang",
+     "link": "Jungjang",
+     "images": [
+      "SouthKorea-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "소장 / Sojang",
+     "link": "Sojang",
+     "images": [
+      "SouthKorea-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "준장 / Junjang",
+     "link": "Junjang",
+     "images": [
+      "SouthKorea-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "대령 / [[Lyeong",
+     "link": "Lyeong",
+     "images": [
+      "SouthKorea-Navy-OF-5 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "중령 / [[Lyeong",
+     "link": "Lyeong",
+     "images": [
+      "SouthKorea-Navy-OF-4 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "소령 / [[Lyeong",
+     "link": "Lyeong",
+     "images": [
+      "SouthKorea-Navy-OF-3 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "대위 / Daewi",
+     "link": "Daewi",
+     "images": [
+      "SouthKorea-Navy-OF-2 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "중위 / Jungwi",
+     "link": "Jungwi",
+     "images": [
+      "SouthKorea-Navy-OF-1b (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "소위 / Sowi",
+     "link": "Sowi",
+     "images": [
+      "SouthKorea-Navy-OF-1a (sleeve).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/South Korea",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/South_Korea",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.navy.mil.kr/mbshome/mbs/navy/subview.do?id=navy_060605000000",
+     "title": "해군계급장/해군흉.휘장"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "원사 / Wonsa",
+     "link": "Wonsa",
+     "images": [
+      "SouthKorea-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "상사 / Sangsa",
+     "link": "Sangsa",
+     "images": [
+      "SouthKorea-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "중사 / Jungsa",
+     "link": "Jungsa",
+     "images": [
+      "SouthKorea-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "하사 / [[Hasa (Korean military)",
+     "link": "Hasa (Korean military)",
+     "images": [
+      "SouthKorea-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "병장 / Byeongjang",
+     "link": "Byeongjang",
+     "images": [
+      "SouthKorea-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "상등병 / Sangdeungbyeong",
+     "link": "Sangdeungbyeong",
+     "images": [
+      "SouthKorea-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "일등병 / Ildeungbyeong",
+     "link": "Ildeungbyeong",
+     "images": [
+      "SouthKorea-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "이등병 / Ideungbyeong",
+     "link": "Ideungbyeong",
+     "images": [
+      "SouthKorea-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Marine Corps)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/South Korea (Marine Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/South_Korea_(Marine_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.law.go.kr/lsSc.do?section=&menuId=1&subMenuId=15&tabMenuId=81&eventGubun=060101&query=%EA%B5%B0%EC%9D%B8%EB%B3%B5%EC%A0%9C%EB%A0%B9#AJAX",
+     "title": "gyegeubjang-ui jesig(je7joje2hang gwanlyeon)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "대장 / Daejang",
+     "link": "Daejang",
+     "images": [
+      "ROKMC-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "중장 / Jungjang",
+     "link": "Jungjang",
+     "images": [
+      "ROKMC-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "소장 / Sojang",
+     "link": "Sojang",
+     "images": [
+      "ROKMC-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "준장 / Junjang",
+     "link": "Junjang",
+     "images": [
+      "ROKMC-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "대령 / Daeryeong",
+     "link": "Daeryeong",
+     "images": [
+      "ROKMC-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "중령 / [[Jungnyeong (South Korean military)",
+     "link": "Jungnyeong (South Korean military)",
+     "images": [
+      "ROKMC-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "소령 / Soryeong",
+     "link": "Soryeong",
+     "images": [
+      "ROKMC-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "대위 / Daewi",
+     "link": "Daewi",
+     "images": [
+      "ROKMC-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "중위 / Jungwi",
+     "link": "Jungwi",
+     "images": [
+      "ROKMC-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "소위 / Sowi",
+     "link": "Sowi",
+     "images": [
+      "ROKMC-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Marine Corps)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/South Korea (Marine Corps)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/South_Korea_(Marine_Corps)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.law.go.kr/lsSc.do?section=&menuId=1&subMenuId=15&tabMenuId=81&eventGubun=060101&query=%EA%B5%B0%EC%9D%B8%EB%B3%B5%EC%A0%9C%EB%A0%B9#AJAX",
+     "title": "gyegeubjang-ui jesig(je7joje2hang gwanlyeon)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "원사 / Wonsa",
+     "link": "Wonsa",
+     "images": [
+      "ROKMC-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "상사 / Sangsa",
+     "link": "Sangsa",
+     "images": [
+      "ROKMC-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "중사 / Jungsa",
+     "link": "Jungsa",
+     "images": [
+      "ROKMC-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "하사 / [[Hasa (Korean military)",
+     "link": "Hasa (Korean military)",
+     "images": [
+      "ROKMC-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "병장 / Byeongjang",
+     "link": "Byeongjang",
+     "images": [
+      "ROKMC-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "상등병 / Sangdeungbyeong",
+     "link": "Sangdeungbyeong",
+     "images": [
+      "ROKMC-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "일등병 / Ildeungbyeong",
+     "link": "Ildeungbyeong",
+     "images": [
+      "ROKMC-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "이등병 / Ideungbyeong",
+     "link": "Ideungbyeong",
+     "images": [
+      "ROKMC-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/South Korea",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/South_Korea",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.law.go.kr/lsSc.do?section=&menuId=1&subMenuId=15&tabMenuId=81&eventGubun=060101&query=%EA%B5%B0%EC%9D%B8%EB%B3%B5%EC%A0%9C%EB%A0%B9#AJAX",
+     "title": "gyegeubjang-ui jesig(je7joje2hang gwanlyeon)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "원수 / Wonsu",
+     "link": "Wonsu",
+     "images": [
+      "SouthKorea-AirForce-OF-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "대장 / Daejang",
+     "link": "Daejang",
+     "images": [
+      "SouthKorea-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "중장 / Jungjang",
+     "link": "Jungjang",
+     "images": [
+      "SouthKorea-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "소장 / Sojang",
+     "link": "Sojang",
+     "images": [
+      "SouthKorea-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "준장 / Junjang",
+     "link": "Junjang",
+     "images": [
+      "SouthKorea-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "대령 / Daeryeong",
+     "link": "Daeryeong",
+     "images": [
+      "SouthKorea-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "중령 / [[Jungnyeong (South Korean military)",
+     "link": "Jungnyeong (South Korean military)",
+     "images": [
+      "SouthKorea-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "소령 / Soryeong",
+     "link": "Soryeong",
+     "images": [
+      "SouthKorea-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "대위 / Daewi",
+     "link": "Daewi",
+     "images": [
+      "SouthKorea-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "중위 / Jungwi",
+     "link": "Jungwi",
+     "images": [
+      "SouthKorea-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "소위 / Sowi",
+     "link": "Sowi",
+     "images": [
+      "SouthKorea-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/South Korea",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/South_Korea",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.law.go.kr/lsSc.do?section=&menuId=1&subMenuId=15&tabMenuId=81&eventGubun=060101&query=%EA%B5%B0%EC%9D%B8%EB%B3%B5%EC%A0%9C%EB%A0%B9#AJAX",
+     "title": "gyegeubjang-ui jesig(je7joje2hang gwanlyeon)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "원사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "상사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "중사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "하사 / [[Shi (rank)#South Korea",
+     "link": "Shi (rank)",
+     "images": [
+      "SouthKorea-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "병장 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "Rokaf4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "상등병 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "Rokaf3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "일등병 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "Rokaf2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "이등병 / [[Bing (rank)#Korean variant",
+     "link": "Bing (rank)",
+     "images": [
+      "SouthKorea-AirForce-OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

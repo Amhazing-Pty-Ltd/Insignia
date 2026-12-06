@@ -1,0 +1,686 @@
+{
+ "nation": "SY",
+ "id": "sy",
+ "name": "Syria",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Syria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Syria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "فريق / Fariq",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "عماد أول‎‎ / Eimad 'awal",
+     "link": null,
+     "images": [
+      "1st Class Lieutenant General Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "عماد / Eimad",
+     "link": null,
+     "images": [
+      "Lieutenant General Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / Alliwa'",
+     "link": null,
+     "images": [
+      "1- Major General Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / Amid",
+     "link": null,
+     "images": [
+      "2- Brigadier General Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": null,
+     "images": [
+      "3-Colonel Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": null,
+     "images": [
+      "4-Lieutenant Colonel Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": null,
+     "images": [
+      "5-Major Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / Naqib",
+     "link": null,
+     "images": [
+      "6-Captain Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": null,
+     "images": [
+      "7-First Lieutenant Syria Army Services Dress.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": null,
+     "images": [
+      "8-Second Lieutenant Syria Army Services Dress.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Syria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Syria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد أول / Musaeid 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد ثاني / Musaeid thani",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Musaeid",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "رقيب ثاني / Raqib thani",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رقيب / Raqīb",
+     "link": "Raqīb",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun‎‎ 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Syria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Syria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sy/index.php?node=556&cat=758&",
+     "title": "شعار الرأس"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "فريق / Fariq",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "عماد أول‎‎ / Eimad 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "عماد / Eimad",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / Alliwa'",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / Amid",
+     "link": null,
+     "images": [
+      "New Syrian Navy Brigadier General Full dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": null,
+     "images": [
+      "New Syrian Navy Colonel Full dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": null,
+     "images": [
+      "New Syrian Navy Lieutenant Colonel Full dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": null,
+     "images": [
+      "New Syrian Navy Major Full dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / Naqib",
+     "link": null,
+     "images": [
+      "New Syrian Navy Captain Full dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": null,
+     "images": [
+      "New Syrian Navy First Lieutenant Full dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": null,
+     "images": [
+      "New Syrian Navy Second Lieutenant Full dress uniform.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Syria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Syria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد أول / Musaeid 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد ثاني / Musaeid thani",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Musaeid",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "رقيب ثاني / Raqib thani",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رقيب / Raqīb",
+     "link": "Raqīb",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun‎‎ 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Syria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Syria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://mod.gov.sy/index.php?node=556&cat=758&",
+     "title": "شعار الرأس"
+    },
+    {
+     "url": "https://t.me/Sy_Defense/1553",
+     "title": "شارك وفد من وزارة الدفاع برئاسة قائد القوى الجوية والدفاع الجوي، العميد عاصم هواري، في \"معرض الدفاع العالمي 2026\" المقام في مدينة الرياض بالمملكة العربية السعودية، في إطار متابعة التطورات الحديثة في الصناعات الدفاعية، حيث أجرى الوفد لقاءات مع جهات عسكرية وشركات متخصصة، واطّلع على أحدث الأنظمة والتقنيات الدفاعية، وبحث سبل التعاون وتبادل الخبرات في مختلف المجالات العسكرية."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "فريق / [[Ferik (rank)",
+     "link": "Ferik (rank)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "عماد أول‎‎ / Eimad 'awal",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "عماد / Eimad",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "لواء / Alliwa'",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "عميد / Amid",
+     "link": null,
+     "images": [
+      "New Brigadier General Syria Air Forces Service dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": null,
+     "images": [
+      "New Colonel Syria Air Forces Service dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / [[Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "New Lieutenant Colonel Syria Air Forces Service dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": null,
+     "images": [
+      "New Major Syria Air Forces Service dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / Naqib",
+     "link": null,
+     "images": [
+      "New Captain Syria Air Forces Service dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / [[Mülazım",
+     "link": "Mülazım",
+     "images": [
+      "New First Lieutenant Syria Air Forces Service dress uniform.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / [[Mülazım",
+     "link": "Mülazım",
+     "images": [
+      "New Second Lieutenant Syria Air Forces Service dress uniform.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Syria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Syria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد أول / Musaeid 'awal",
+     "link": null,
+     "images": [
+      "Syrian Army 2nd class assistant (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "مساعد ثاني / Musaeid thani",
+     "link": null,
+     "images": [
+      "Syrian Army 1st class assistant (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "مساعد / Musaeid",
+     "link": null,
+     "images": [
+      "Syrian Army assistant (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "Syrian Army 2nd class sergeant (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "رقيب ثاني / Raqib thani",
+     "link": null,
+     "images": [
+      "Syrian Army 1st class sergeant (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "رقيب / Raqīb",
+     "link": "Raqīb",
+     "images": [
+      "Syrian Army sergeant (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "Syrian Army capral (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun‎‎ 'awal",
+     "link": null,
+     "images": [
+      "Syrian Army 1st class private (Air Forces).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي / Jundiun‎‎",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

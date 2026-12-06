@@ -1,0 +1,1086 @@
+{
+ "nation": "UA",
+ "id": "ua",
+ "name": "Ukraine",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Ukraine",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://ips.ligazakon.net/document/RE35513?an=1",
+     "title": "Nakaz vid 04.11.2020 № 398"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[Full general",
+     "link": "Full general",
+     "images": [
+      "Погон генерала ЗСУ (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Погон генерал-лейтенанта ЗСУ (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Погон генерал-майора ЗСУ (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригадний генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Погон бригадного генерала ЗСУ (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "UA shoulder mark 17.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Підполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "UA shoulder mark 16.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "UA shoulder mark 15.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капітан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "UA shoulder mark 14.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "UA shoulder mark 13.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "UA shoulder mark 12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Молодший лейтенант / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "UA shoulder mark 11.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Ukraine",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://ips.ligazakon.net/document/RE35513?an=1",
+     "title": "Nakaz vid 04.11.2020 № 398"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Головний майстер-сержант / [[Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "UA shoulder mark 10-0.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший майстер-сержант / [[Senior master sergeant",
+     "link": "Senior master sergeant",
+     "images": [
+      "UA shoulder mark 09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Майстер-сержант / [[Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "UA shoulder mark 08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Штаб-сержант / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "UA shoulder mark 07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Головний сержант / [[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "UA shoulder mark 06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старший сержант / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "UA shoulder mark 05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "UA shoulder mark 04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Молодший сержант / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "UA shoulder mark 03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Старший солдат / [[Private first class",
+     "link": "Private first class",
+     "images": [
+      "UA shoulder mark 02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Солдат / [[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "UA shoulder mark 01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Ukraine (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Ukraine_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://zakon.rada.gov.ua/laws/show/z0434-20#Text",
+     "title": "Pro zatverdzhennya perelikiv viys'kovo-oblikovykh spetsial'nostey i shtatnykh posad ryadovoho, serzhants'koho i starshyns'koho skladu Natsional'noyi hvardiyi Ukrayiny ta taryfnoho pereliku shtatnykh posad, yaki pidlyahayut' zamishchennyu viys'kovosluzhbovtsyamy ryadovoho, serzhants'koho i starshyns'koho skladu - spetsialistamy shtatnykh viys'kovykh orkestriv Natsional'noyi hvardiyi Ukrayiny"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Головний майстер-сержант / [[Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "UA shoulder mark 10-0.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший майстер-сержант / [[Senior master sergeant",
+     "link": "Senior master sergeant",
+     "images": [
+      "UA shoulder mark 09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Майстер-сержант / [[Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "UA shoulder mark 08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Штаб-сержант / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "UA shoulder mark 07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Головний сержант / [[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "UA shoulder mark 06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старший сержант / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "UA shoulder mark 05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "UA shoulder mark 04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Молодший сержант / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "UA shoulder mark 03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Старший солдат / [[Private first class",
+     "link": "Private first class",
+     "images": [
+      "UA shoulder mark 02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Солдат / [[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "UA shoulder mark 01.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Ukraine",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://ips.ligazakon.net/document/RE35513?an=1",
+     "title": "Nakaz vid 04.11.2020 № 398"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Адмірал / [[Admiral (Ukraine)",
+     "link": "Admiral (Ukraine)",
+     "images": [
+      "Ukraine-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Віце-адмірал / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Ukraine-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Контр-адмірал / [[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Ukraine-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Коммодор / [[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Ukraine-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Капітан I рангу / [[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "Ukraine-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Капітан II рангу / [[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "Ukraine-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Капітан III рангу / [[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "Ukraine-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капітан-лейтенант / [[Captain lieutenant#Ukrainian Navy",
+     "link": "Captain lieutenant",
+     "images": [
+      "Ukraine-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Ukraine-Navy-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Ukraine-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Молодший лейтенант / [[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Ukraine-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Ukraine",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://ips.ligazakon.net/document/RE35513?an=1",
+     "title": "Nakaz vid 04.11.2020 № 398"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Головний майстер-старшина / Holovnyy mayster-starshyna",
+     "link": null,
+     "images": [
+      "Ukraine-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший майстер-старшина / Starshyy mayster-starshyna",
+     "link": null,
+     "images": [
+      "Ukraine-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Майстер-старшина / Mayster-starshyna",
+     "link": null,
+     "images": [
+      "Ukraine-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Штаб-старшина / Shtab-starshyna",
+     "link": null,
+     "images": [
+      "Ukraine-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Головний корабельний старшина / [[Glavny starshina of the ship",
+     "link": "Glavny starshina of the ship",
+     "images": [
+      "Ukraine-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Головний старшина / [[Glavny starshina",
+     "link": "Glavny starshina",
+     "images": [
+      "Ukraine-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Старшина 1-ої статті / [[Starshina 1st class",
+     "link": "Starshina 1st class",
+     "images": [
+      "Ukraine-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Старшина 2-ої статті / [[Starshina 2nd class",
+     "link": "Starshina 2nd class",
+     "images": [
+      "Ukraine-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Старший матрос / [[Leading seaman",
+     "link": "Leading seaman",
+     "images": [
+      "Ukraine-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Матрос / [[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Ukraine-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(UMC)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Ukraine (UMC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Ukraine_(UMC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[Full general",
+     "link": "Full general",
+     "images": [
+      "UAN shoulder mark 21.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "UAN shoulder mark 20.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "UAN shoulder mark 19.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригадний генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "UAN shoulder mark 18.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "UAN shoulder mark 17.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Підполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "UAN shoulder mark 16.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "UAN shoulder mark 15.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капітан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "UAN shoulder mark 14.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "UAN shoulder mark 13.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "UAN shoulder mark 12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Молодший лейтенант / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "UAN shoulder mark 11.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(UMC)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Ukraine (UMC)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Ukraine_(UMC)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Головний майстер-сержант / Holovnyy mayster-serzhant",
+     "link": null,
+     "images": [
+      "UNER10-0.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший майстер-сержант / Starshyy mayster-serzhant",
+     "link": null,
+     "images": [
+      "UNER09.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Майстер-сержант / Mayster-serzhant",
+     "link": null,
+     "images": [
+      "UNER08.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Штаб-сержант / Shtab-serzhant",
+     "link": null,
+     "images": [
+      "UNER07.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Головний сержант / Holovnyy serzhant",
+     "link": null,
+     "images": [
+      "UNER06.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старший сержант / Starshyy serzhant",
+     "link": null,
+     "images": [
+      "UNER05.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Сержант / Serzhant",
+     "link": null,
+     "images": [
+      "UNER04.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Молодший сержант / Molodshyy serzhant",
+     "link": null,
+     "images": [
+      "UNER03.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Старший солдат / Starshyy soldat",
+     "link": null,
+     "images": [
+      "UNER02.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Солдат / Soldat",
+     "link": null,
+     "images": [
+      "UNER01.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Ukraine",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://ips.ligazakon.net/document/RE35513?an=1",
+     "title": "Nakaz vid 04.11.2020 № 398"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / [[Full general",
+     "link": "Full general",
+     "images": [
+      "Ukraine-AirForce-OF-9 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Ukraine-AirForce-OF-8 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Ukraine-AirForce-OF-7 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригадний генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Ukraine-AirForce-OF-6 (2020).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "UAAF shoulder mark 17.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Підполковник / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "UAAF shoulder mark 16.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "UAAF shoulder mark 15.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капітан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "UAAF shoulder mark 14.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старший лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "UAAF shoulder mark 13.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / [[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "UAAF shoulder mark 12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Молодший лейтенант / [[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "UAAF shoulder mark 11.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Ukraine",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://ips.ligazakon.net/document/RE35513?an=1",
+     "title": "Nakaz vid 04.11.2020 № 398"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Головний майстер-сержант / [[Chief master sergeant",
+     "link": "Chief master sergeant",
+     "images": [
+      "UAAF shoulder mark 10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старший майстер-сержант / [[Senior master sergeant",
+     "link": "Senior master sergeant",
+     "images": [
+      "UAAF shoulder mark 09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Майстер-сержант / [[Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "UAAF shoulder mark 08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Штаб-сержант / [[Staff sergeant",
+     "link": "Staff sergeant",
+     "images": [
+      "UAAF shoulder mark 07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Головний сержант / [[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "UAAF shoulder mark 06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старший сержант / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "UAAF shoulder mark 05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "UAAF shoulder mark 04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Молодший сержант / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "UAAF shoulder mark 03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Старший солдат / [[Private first class",
+     "link": "Private first class",
+     "images": [
+      "UAAF shoulder mark 02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Солдат / [[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "UAAF shoulder mark 01.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

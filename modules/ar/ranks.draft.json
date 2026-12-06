@@ -1,0 +1,1312 @@
+{
+ "nation": "AR",
+ "id": "ar",
+ "name": "Argentina",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Argentina",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Argentina",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/ejercito/grados",
+     "title": "Grados"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Argentina-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Argentina-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Argentina-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "Argentina-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Argentina-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Argentina-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Argentina-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Argentina-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Argentina-Army-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Argentina-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Argentina-Army-OF-(D).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Argentina",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Argentina",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/ejercito/grados",
+     "title": "Grados"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Suboficial Mayor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial principal",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Suboficial Principal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Sargento Ayudante.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Sargento Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Sargento.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Cabo Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "Ejercito Argentino - Cabo.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Voluntario primero",
+     "link": null,
+     "images": [
+      "VP-EA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Voluntario segundo",
+     "link": null,
+     "images": [
+      "VS-EA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado de segunda en comisión",
+     "link": null,
+     "images": [
+      "VS-ec-EA.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Argentina (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Argentina_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Argentina-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Argentina-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigade General",
+     "link": "Brigade General",
+     "images": [
+      "Argentina-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Argentina-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant Colonel",
+     "link": "Lieutenant Colonel",
+     "images": [
+      "Argentina-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Argentina-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Argentina-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First Lieutenant",
+     "link": "First Lieutenant",
+     "images": [
+      "Argentina-Army-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Argentina-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "[[Sub-Lieutenant",
+     "link": "Sub-Lieutenant",
+     "images": [
+      "Argentina-Army-OF-(D).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Argentina (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Argentina_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial Mayor",
+     "link": "Chief Warrant Officer",
+     "images": [
+      "Ejercito Argentino - Suboficial Mayor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial Principal",
+     "link": "Warrant Officer",
+     "images": [
+      "Ejercito Argentino - Suboficial Principal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento Ayudante",
+     "link": "Master Sergeant",
+     "images": [
+      "Ejercito Argentino - Sargento Ayudante.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento Primero",
+     "link": "Sergeant",
+     "images": [
+      "Ejercito Argentino - Sargento Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento",
+     "link": "Sergeant",
+     "images": [
+      "Ejercito Argentino - Sargento.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo Primero",
+     "link": "Corporal",
+     "images": [
+      "Ejercito Argentino - Cabo Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": "Corporal",
+     "images": [
+      "Ejercito Argentino - Cabo.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Gendarme",
+     "link": "Gendarm",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Argentina",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Argentina",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzas-armadas.mil.ar/GradosMilitares.aspx",
+     "title": "Grados Militares"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Argentina-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Argentina-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Argentina-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Commodore (rank)",
+     "link": "Commodore (rank)",
+     "images": [
+      "Argentina-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Guardiamarina",
+     "link": "Guardiamarina",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Argentina",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Argentina",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzas-armadas.mil.ar/GradosMilitares.aspx",
+     "title": "Grados Militares"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "Armada Argentina - Suboficial Mayor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial principal",
+     "link": null,
+     "images": [
+      "Armada Argentina - Suboficial Principal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Suboficial primero",
+     "link": null,
+     "images": [
+      "Armada Argentina - Suboficial Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Suboficial segundo",
+     "link": null,
+     "images": [
+      "Armada Argentina - Suboficial Segundo.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo principal",
+     "link": null,
+     "images": [
+      "Armada Argentina - Cabo Principal.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "Armada Argentina - Cabo Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Second corporal",
+     "link": "Second corporal",
+     "images": [
+      "Armada Argentina - Cabo Segundo.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "Armada Argentina - Marinero Primero.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marinero segundo",
+     "link": null,
+     "images": [
+      "Armada Argentina - Marinero Segundo.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(COIM)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Argentina (COIM)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Argentina_(COIM)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Argentina-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Argentina-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Argentina-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Cadet",
+     "link": "Cadet",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(COIM)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Argentina (COIM)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Argentina_(COIM)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": "Chief petty officer, 1st class",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial principal",
+     "link": "Chief petty officer, 2nd class",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Suboficial primero",
+     "link": "Petty officer, 1st class",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Suboficial segundo",
+     "link": "Petty officer",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo principal IM",
+     "link": "Master Seaman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero IM",
+     "link": "Leading Seaman",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo IM",
+     "link": "Able seaman (rank)",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Infantería de Marina primero",
+     "link": "Marines",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Infantería de Marina segundo",
+     "link": "Marines",
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Naval Prefecture)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Argentina (Naval Prefecture)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Argentina_(Naval_Prefecture)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Prefecto General / (Prefecto Nacional Naval)",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Prefecto General / (Subprefecto Nacional Naval)",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Prefecto General",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Prefecto Mayor",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-5 - Prefecto Mayor.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Prefecto Principal",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-4 - Prefecto Principal.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Prefecto",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-3 - Prefecto.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Subprefecto",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-2 - Subprefecto.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Oficial Principal",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-1b - Oficial Principal.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Oficial Auxiliar",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-1a - Oficial Auxiliar.gif"
+     ]
+    },
+    {
+     "codes": [],
+     "name": "Oficial Ayudante",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OF-D - Oficial Ayudante.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Naval Prefecture)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Argentina (Naval Prefecture)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Argentina_(Naval_Prefecture)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ayudante mayor",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OR-9 - Ayudante Mayor.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Ayudante principal",
+     "link": null,
+     "images": [
+      "Argentine Naval Prefecture OR-8 - Ayudante principal.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Ayudante de primero",
+     "link": null,
+     "images": [
+      "Argentina Naval Prefecture OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Ayudante de segundo",
+     "link": null,
+     "images": [
+      "Argentina Naval Prefecture OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Ayudante de tercera",
+     "link": null,
+     "images": [
+      "Argentina Naval Prefecture OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Argentina Naval Prefecture OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "Argentina Naval Prefecture OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Marinero",
+     "link": null,
+     "images": [
+      "Argentina Naval Prefecture OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Argentina",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Argentina",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzas-armadas.mil.ar/GradosMilitares.aspx",
+     "title": "Grados Militares"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Brigadier general#Argentina",
+     "link": "Brigadier general",
+     "images": [
+      "Fuerza Aerea Argentina - Brigadier General.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Brigadier general#Argentina",
+     "link": "Brigadier general",
+     "images": [
+      "Fuerza Aerea Argentina - Brigadier Mayor.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Brigadier#Latin America",
+     "link": "Brigadier",
+     "images": [
+      "Fuerza Aerea Argentina - Brigadier.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Comodoro mayor",
+     "link": null,
+     "images": [
+      "Argentina-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Comodoro",
+     "link": null,
+     "images": [
+      "Argentina-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Vicecomodoro",
+     "link": null,
+     "images": [
+      "Argentina-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Argentina-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Argentina-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Argentina-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Argentina-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Alférez (rank)",
+     "link": "Alférez (rank)",
+     "images": [
+      "Argentina-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Argentina",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Argentina",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.fuerzas-armadas.mil.ar/GradosMilitares.aspx",
+     "title": "Grados Militares"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Suboficial mayor",
+     "link": null,
+     "images": [
+      "SM-FAA.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Suboficial principal",
+     "link": null,
+     "images": [
+      "SP-FAA.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Suboficial ayudante",
+     "link": null,
+     "images": [
+      "SA-FAA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Suboficial auxiliar",
+     "link": null,
+     "images": [
+      "SX-FAA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Cabo principal",
+     "link": null,
+     "images": [
+      "CP-FAA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "CI-FAA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo",
+     "link": null,
+     "images": [
+      "CB-FAA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Voluntario primero",
+     "link": null,
+     "images": [
+      "VP-FAA.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Voluntario segundo",
+     "link": null,
+     "images": [
+      "VS-FAA.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,770 @@
+{
+ "nation": "LA",
+ "id": "la",
+ "name": "Laos",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Laos",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Laos",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.la/logosdetail.php",
+     "title": "ທະນບາຊນ ູ ່ ັ້ນາຍ ແລະ ພນທະຫານ ົ ກອງທບັປະຊາຊນລາວ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ພົນເອກ / Phonoek",
+     "link": null,
+     "images": [
+      "Laos People's Army General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ພົນໂທ / Phonoth",
+     "link": null,
+     "images": [
+      "13.LPAF-LG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ພົນຕີ / Phon ti",
+     "link": null,
+     "images": [
+      "12.LPAF-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ພົນຈັດຕະວາ / Phonchadtauaa",
+     "link": null,
+     "images": [
+      "11.LPAF-BG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ພັນເອກ / Phanoek",
+     "link": null,
+     "images": [
+      "10.LPAF-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ພັນໂທ / Phanoth",
+     "link": null,
+     "images": [
+      "9.LPAF-LTCOL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ພັນຕີ / Phan ti",
+     "link": null,
+     "images": [
+      "8.LPAF-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ຮ້ອຍເອກ / Honyoek",
+     "link": null,
+     "images": [
+      "7.LPAF-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍໂທ / Hony oth",
+     "link": null,
+     "images": [
+      "6.LPAF-LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍຕີ / Hony ti",
+     "link": null,
+     "images": [
+      "5.LPAF-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Laos",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Laos",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.la/logosdetail.php",
+     "title": "ທະນບາຊນ ູ ່ ັ້ນາຍ ແລະ ພນທະຫານ ົ ກອງທບັປະຊາຊນລາວ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ວາທີ / Va thi",
+     "link": null,
+     "images": [
+      "LPAF OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ສິບເອກ / Sib ek",
+     "link": null,
+     "images": [
+      "4.LPAF-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ສິບໂທ / Sib oth",
+     "link": null,
+     "images": [
+      "3.LPAF-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ສິບຕີ / Sib ti",
+     "link": null,
+     "images": [
+      "2.LPAF-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ຊັ້ນຫນຶ່ງ / Sannung",
+     "link": null,
+     "images": [
+      "LPAF OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ຊັ້ນສອງ / Sansong",
+     "link": null,
+     "images": [
+      "LPAF OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Laos (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Laos_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ພົນເອກ / Phonoek",
+     "link": null,
+     "images": [
+      "Laos People's Army General.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ພົນໂທ / Phonoth",
+     "link": null,
+     "images": [
+      "13.LPF-LG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ພົນຕີ / Phon ti",
+     "link": null,
+     "images": [
+      "12.LPF-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ພົນຈັດຕະວາ / Phonchadtauaa",
+     "link": null,
+     "images": [
+      "11.LPF-BG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ພັນເອກ / Phanoek",
+     "link": null,
+     "images": [
+      "10.LPF-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ພັນໂທ / Phanoth",
+     "link": null,
+     "images": [
+      "9.LPF-LTCOL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ພັນຕີ / Phan ti",
+     "link": null,
+     "images": [
+      "8.LPF-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ຮ້ອຍເອກ / Honyoek",
+     "link": null,
+     "images": [
+      "7.LPF-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍໂທ / Hony oth",
+     "link": null,
+     "images": [
+      "6.LPF-LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍຕີ / Hony ti",
+     "link": null,
+     "images": [
+      "5.LPF-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Police)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Laos (Police)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Laos_(Police)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ວາທີ / Va thi",
+     "link": null,
+     "images": [
+      "LPF OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ສິບເອກ / Sib ek",
+     "link": null,
+     "images": [
+      "4.LPF-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ສິບໂທ / Sib oth",
+     "link": null,
+     "images": [
+      "3.LPF-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ສິບຕີ / Sib ti",
+     "link": null,
+     "images": [
+      "2.LPF-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ຊັ້ນຫນຶ່ງ / Sannung",
+     "link": null,
+     "images": [
+      "LPF OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ຊັ້ນສອງ / Sansong",
+     "link": null,
+     "images": [
+      "LPF OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Laos",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Laos",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.la/logosdetail.php",
+     "title": "ທະນບາຊນ ູ ່ ັ້ນາຍ ແລະ ພນທະຫານ ົ ກອງທບັປະຊາຊນລາວ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ພົນເອກ / Phonoek",
+     "link": null,
+     "images": [
+      "พลเรือเอก.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ພົນໂທ / Phonoth",
+     "link": null,
+     "images": [
+      "13.LPRF-LG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ພົນຕີ / Phon ti",
+     "link": null,
+     "images": [
+      "12.LPRF-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ພົນຈັດຕະວາ / Phonchadtauaa",
+     "link": null,
+     "images": [
+      "11.LPRF-BG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ພັນເອກ / Phanoek",
+     "link": null,
+     "images": [
+      "10.LPRF-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ພັນໂທ / Phanoth",
+     "link": null,
+     "images": [
+      "9.LPRF-LTCOL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ພັນຕີ / Phan ti",
+     "link": null,
+     "images": [
+      "8.LPRF-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ຮ້ອຍເອກ / Honyoek",
+     "link": null,
+     "images": [
+      "7.LPRF-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍໂທ / Hony oth",
+     "link": null,
+     "images": [
+      "6.LPRF-LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍຕີ / Hony ti",
+     "link": null,
+     "images": [
+      "5.LPRF-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Laos",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Laos",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.la/logosdetail.php",
+     "title": "ທະນບາຊນ ູ ່ ັ້ນາຍ ແລະ ພນທະຫານ ົ ກອງທບັປະຊາຊນລາວ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ວາທີ / Va thi",
+     "link": null,
+     "images": [
+      "LPRF OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ສິບເອກ / Sib ek",
+     "link": null,
+     "images": [
+      "4.LPRF-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ສິບໂທ / Sib oth",
+     "link": null,
+     "images": [
+      "3.LPRF-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ສິບຕີ / Sib ti",
+     "link": null,
+     "images": [
+      "2.LPRF-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ຊັ້ນຫນຶ່ງ / Sannung",
+     "link": null,
+     "images": [
+      "LPRF OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ຊັ້ນສອງ / Sansong",
+     "link": null,
+     "images": [
+      "LPRF OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Laos",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Laos",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.la/logosdetail.php",
+     "title": "ທະນບາຊນ ູ ່ ັ້ນາຍ ແລະ ພນທະຫານ ົ ກອງທບັປະຊາຊນລາວ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "ພົນເອກ / Phonoek",
+     "link": null,
+     "images": [
+      "พลอากาศเอก.jpg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "ພົນໂທ / Phonoth",
+     "link": null,
+     "images": [
+      "13.LPLAAF-LG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "ພົນຕີ / Phon ti",
+     "link": null,
+     "images": [
+      "12.LPLAAF-MG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "ພົນຈັດຕະວາ / Phonchadtauaa",
+     "link": null,
+     "images": [
+      "11.LPLAAF-BG.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "ພັນເອກ / Phanoek",
+     "link": null,
+     "images": [
+      "10.LPLAAF-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "ພັນໂທ / Phanoth",
+     "link": null,
+     "images": [
+      "9.LPLAAF-LTCOL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "ພັນຕີ / Phan ti",
+     "link": null,
+     "images": [
+      "8.LPLAAF-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "ຮ້ອຍເອກ / Honyoek",
+     "link": null,
+     "images": [
+      "7.LPLAAF-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍໂທ / Hony oth",
+     "link": null,
+     "images": [
+      "6.LPLAAF-LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ຮ້ອຍຕີ / Hony ti",
+     "link": null,
+     "images": [
+      "5.LPLAAF-2LT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Laos",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Laos",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.mod.gov.la/logosdetail.php",
+     "title": "ທະນບາຊນ ູ ່ ັ້ນາຍ ແລະ ພນທະຫານ ົ ກອງທບັປະຊາຊນລາວ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ວາທີ / Va thi",
+     "link": null,
+     "images": [
+      "LPAAF OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ສິບເອກ / Sib ek",
+     "link": null,
+     "images": [
+      "4.LPLAAF-SGT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "ສິບໂທ / Sib oth",
+     "link": null,
+     "images": [
+      "3.LPLAAF-CPL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ສິບຕີ / Sib ti",
+     "link": null,
+     "images": [
+      "2.LPLAAF-PFC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "ຊັ້ນຫນຶ່ງ / Sannung",
+     "link": null,
+     "images": [
+      "LPAAF OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "ຊັ້ນສອງ / Sansong",
+     "link": null,
+     "images": [
+      "LPAAF OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

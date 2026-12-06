@@ -1,0 +1,776 @@
+{
+ "nation": "CY",
+ "id": "cy",
+ "name": "Cyprus",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Cyprus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/bfcda86de9.pdf",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Αντιστράτηγος / Antistratigos",
+     "link": "Antistratigos",
+     "images": [
+      "Antistratigos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Υποστράτηγος / Ypostratigos",
+     "link": "Ypostratigos",
+     "images": [
+      "Ypostratigos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ταξίαρχος / Taxiarchos",
+     "link": "Taxiarchos",
+     "images": [
+      "Taxiarxos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Συνταγματάρχης / Syntagmatarchis",
+     "link": "Syntagmatarchis",
+     "images": [
+      "Sintagmatarxis Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Αντισυνταγματάρχης / Antisyntagmatarchis",
+     "link": "Antisyntagmatarchis",
+     "images": [
+      "Antisintagmatarxis Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Ταγματάρχης / Tagmatarchis",
+     "link": "Tagmatarchis",
+     "images": [
+      "Tagmatarxis Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Λοχαγός / Lochagos",
+     "link": "Lochagos",
+     "images": [
+      "Loxagos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Υπολοχαγός / Ypolochagos",
+     "link": "Ypolochagos",
+     "images": [
+      "Ypoloxagos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ανθυπολοχαγός / Anthypolochagos",
+     "link": "Anthypolochagos",
+     "images": [
+      "Anthipoloxagos Kypros.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Cyprus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/2fb86f8225.pdf",
+     "title": null
+    },
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/dd13a59911.pdf",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Α΄ / Anthypaspistís A'",
+     "link": null,
+     "images": [
+      "ΑΝΘΥΠΑΣΠΙΣΤΗΣ Α΄.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Β΄ / Anthypaspistís B'",
+     "link": null,
+     "images": [
+      "ΑΝΘΥΠΑΣΠΙΣΤΗΣ Β΄.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Γ΄ / Anthypaspistís C'",
+     "link": null,
+     "images": [
+      "ΑΝΘΥΠΑΣΠΙΣΤΗΣ Γ΄.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Αρχιλοχίας / Archilochías",
+     "link": null,
+     "images": [
+      "Arxiloxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ΣΥΠ Αρχιλοχίας / Syp Archilochías",
+     "link": null,
+     "images": [
+      "Syp Arxiloxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Επιλοχίας / Epilochías",
+     "link": null,
+     "images": [
+      "Epiloxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ΣΥΠ Επιλοχίας / Syp Epilochías",
+     "link": null,
+     "images": [
+      "Syp Epiloxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Λοχίας / Lochías",
+     "link": null,
+     "images": [
+      "Loxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ΣΥΠ Λοχίας / Syp Lochías",
+     "link": null,
+     "images": [
+      "Syp Loxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ΣΥΟΠ Λοχίας / Syop Lochías",
+     "link": null,
+     "images": [
+      "Syop Loxias Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ΣΥΟΠ Δεκανέας / Syop Dekanéas",
+     "link": null,
+     "images": [
+      "Syop Dekaneas Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Υποδεκανέας / Ypodekanéas",
+     "link": null,
+     "images": [
+      "Strtis Ypodekaneas Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Στρατιώτης / Stratiótis",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Cyprus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/bfcda86de9.pdf",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Αντιναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "Antinavarchos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Υποναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "Yponavarchos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Αρχιπλοίαρχος / Archiploiarchos",
+     "link": null,
+     "images": [
+      "Arxipliarchos Kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Πλοίαρχος / Ploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Αντιπλοίαρχος / Antiploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Πλωτάρχης / Plotarchis",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Υποπλοίαρχος / Ypoploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ανθυποπλοίαρχος / Anthypoploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Σημαιοφόρος / Simaioforos",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Cyprus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/2fb86f8225.pdf",
+     "title": null
+    },
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/dd13a59911.pdf",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Α΄ / Anthypaspistís A'",
+     "link": null,
+     "images": [
+      "Anth a (nav).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Β΄ / Anthypaspistís B'",
+     "link": null,
+     "images": [
+      "Anth b (nav).png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Γ΄ / Anthypaspistís C'",
+     "link": null,
+     "images": [
+      "Ανθυπασπιστής Γ΄.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Αρχικελευστής / Archikelefstís",
+     "link": null,
+     "images": [
+      "Arxikelestis kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ΣΥΠ Αρχικελευστής / Syp Archikelefstís",
+     "link": null,
+     "images": [
+      "Syp arxikelestis kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Επικελευστής / Epikelefstís",
+     "link": null,
+     "images": [
+      "Epikelestis kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ΣΥΠ Επικελευστής / Syp Epikelefstís",
+     "link": null,
+     "images": [
+      "Syp epikelestis kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Κελευστής / Kelefstís",
+     "link": null,
+     "images": [
+      "Kelestis kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ΣΥΠ Κελευστής / Syp Kelefstís",
+     "link": null,
+     "images": [
+      "Syp kelestis.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ΣΥΟΠ Κελευστής / Syop Kelefstís",
+     "link": null,
+     "images": [
+      "Syop kelestis.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ΣΥΟΠ Δίοπος / Syop Díopos",
+     "link": null,
+     "images": [
+      "Syop diopos.png",
+      "Syop diopos female.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Υποδίοπος / Ypodíopos",
+     "link": null,
+     "images": [
+      "Ypodiopos kypros (andr).png",
+      "Ypodiopos gen.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Ναύτης / Náftis",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Cyprus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/bfcda86de9.pdf",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Αντιπτέραρχος / Antipterarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Υποπτέραρχος / Ypopterarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ταξίαρχος / Taxiarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Σμήναρχος / Sminarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Αντισμήναρχος / Antisminarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Επισμηναγός / Episminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Σμηναγός / Sminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Υποσμηναγός / Yposminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ανθυποσμηναγός / Anthyposminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-1b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Cyprus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/2fb86f8225.pdf",
+     "title": null
+    },
+    {
+     "url": "https://www.gov.cy/media/sites/39/2024/07/dd13a59911.pdf",
+     "title": null
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Α΄ / Anthypaspistís A'",
+     "link": null,
+     "images": [
+      "ANTH A.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Β΄ / Anthypaspistís B'",
+     "link": null,
+     "images": [
+      "ANTH B.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής Γ΄ / Anthypaspistís C'",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Αρχισμηνίας / Archisminías",
+     "link": null,
+     "images": [
+      "Arxisminias kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "ΣΥΠ Αρχισμηνίας / Syp Archisminías",
+     "link": null,
+     "images": [
+      "Syp arxisminias.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Επισμηνίας / Episminías",
+     "link": null,
+     "images": [
+      "Episminias kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "ΣΥΠ Επισμηνίας / Syp Episminías",
+     "link": null,
+     "images": [
+      "Syp episminias kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Σμηνίας / Sminías",
+     "link": null,
+     "images": [
+      "Sminias kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ΣΥΠ Σμηνίας / Syp Sminías",
+     "link": null,
+     "images": [
+      "Syp sminias kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "ΣΥΟΠ Σμηνίας / Syop Sminías",
+     "link": null,
+     "images": [
+      "Syop sminias.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "ΣΥΟΠ Υποσμηνίας / Syop Yposminías",
+     "link": null,
+     "images": [
+      "Syop yposminias.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Ανθυποσμηνίας / Anthyposminías",
+     "link": null,
+     "images": [
+      "Strtis Anthiposminias kypros.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Σμηνίτης / Sminítis",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

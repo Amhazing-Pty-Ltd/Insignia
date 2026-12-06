@@ -1,0 +1,521 @@
+{
+ "nation": "BY",
+ "id": "by",
+ "name": "Belarus",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Belarus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Belarus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://pravo.levonevsky.org/bazaby11/republic09/text814.htm",
+     "title": "Указ Президента Республики Беларусь от 21.07.2009 N 388 \"О военной форме одежды, знаках различия по воинским званиям и внесении дополнений в Указ Президента Республики Беларусь от 9 июня 2006 г. N 383\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-10"
+     ],
+     "name": "Вярхоўны галоўнакамандуючы / [[President of Belarus",
+     "link": "President of Belarus",
+     "images": [
+      "Rank of the Supreme Commander of the Republic of Belarus.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Ґенэрал-палкоўнік / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Post-Soviet-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Ґенэрал-лейтэнант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Post-Soviet-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ґенэрал-маёр / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Post-Soviet-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Палкоўнік / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Post-Soviet-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Падпалкоўнік / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Post-Soviet-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Маёр / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Post-Soviet-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капітан / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Post-Soviet-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старшы лейтэнант / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Post-Soviet-Army-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтэнант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Post-Soviet-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Малодшы лейтэнант / [[Junior lieutenant#Russia",
+     "link": "Junior lieutenant",
+     "images": [
+      "Post-Soviet-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Belarus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Belarus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://pravo.levonevsky.org/bazaby11/republic09/text814.htm",
+     "title": "Указ Президента Республики Беларусь от 21.07.2009 N 388 \"О военной форме одежды, знаках различия по воинским званиям и внесении дополнений в Указ Президента Республики Беларусь от 9 июня 2006 г. N 383\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старшы прапаршчык / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "Russia-Army-OR-9b-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Прапаршчык / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "Russia-Army-OR-9a-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшына / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Russia-Army-OR-8-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старшы сяржант / [[Senior sergeant#Russia",
+     "link": "Senior sergeant",
+     "images": [
+      "Russia-Army-OR-7-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сяржант / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "Russia-Army-OR-5-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Малодшы сяржант / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "Russia-Army-OR-4-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Яфрэйтар / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "Russia-Army-OR-2-1994-field.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Радавы / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Russia-Army-OR-1-1994-field.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Belarus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Belarus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Belarus",
+     "link": "Armed Forces of Belarus",
+     "images": []
+    },
+    {
+     "codes": [
+      "OF-10",
+      "OF-9",
+      "OF-8",
+      "OF-7",
+      "OF-6",
+      "OF-5",
+      "OF-4",
+      "OF-3",
+      "OF-2",
+      "OF-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Belarus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Belarus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "NATOcode"
+     ],
+     "name": "Belarus",
+     "link": "Armed Forces of Belarus",
+     "images": []
+    },
+    {
+     "codes": [
+      "OR-9",
+      "OR-8",
+      "OR-7",
+      "OR-6",
+      "OR-5",
+      "OR-4",
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "No navy",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Belarus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Belarus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://pravo.levonevsky.org/bazaby11/republic09/text814.htm",
+     "title": "Указ Президента Республики Беларусь от 21.07.2009 N 388 \"О военной форме одежды, знаках различия по воинским званиям и внесении дополнений в Указ Президента Республики Беларусь от 9 июня 2006 г. N 383\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Ґенэрал-палкоўнік / [[Colonel general#Russia",
+     "link": "Colonel general",
+     "images": [
+      "Post-Soviet-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Ґенэрал-лейтэнант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Post-Soviet-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ґенэрал-маёр / [[Major general#Russia",
+     "link": "Major general",
+     "images": [
+      "Post-Soviet-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Палкоўнік / [[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Post-Soviet-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Падпалкоўнік / [[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Post-Soviet-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Маёр / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Post-Soviet-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капітан / [[Kapitan (rank)#Russia",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Post-Soviet-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старшы лейтэнант / [[Senior lieutenant#Russia",
+     "link": "Senior lieutenant",
+     "images": [
+      "Post-Soviet-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтэнант / [[Lieutenant#Russia",
+     "link": "Lieutenant",
+     "images": [
+      "Post-Soviet-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Малодшы лейтэнант / [[Junior lieutenant#Russia",
+     "link": "Junior lieutenant",
+     "images": [
+      "Post-Soviet-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Belarus",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Belarus",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://pravo.levonevsky.org/bazaby11/republic09/text814.htm",
+     "title": "Указ Президента Республики Беларусь от 21.07.2009 N 388 \"О военной форме одежды, знаках различия по воинским званиям и внесении дополнений в Указ Президента Республики Беларусь от 9 июня 2006 г. N 383\""
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Старшы прапаршчык / [[Starshy praporshchik",
+     "link": "Starshy praporshchik",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Прапаршчык / [[Praporshchik",
+     "link": "Praporshchik",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшына / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старшы сяржант / [[Senior sergeant#Russia",
+     "link": "Senior sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сяржант / [[Sergeant#Russian Federation",
+     "link": "Sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Малодшы сяржант / [[Junior sergeant#Russia",
+     "link": "Junior sergeant",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Яфрэйтар / [[Yefreytor",
+     "link": "Yefreytor",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Радавы / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

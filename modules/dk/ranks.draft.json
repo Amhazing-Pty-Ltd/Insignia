@@ -1,0 +1,698 @@
+{
+ "nation": "DK",
+ "id": "dk",
+ "name": "Denmark",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Denmark",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Denmark",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.dk/globalassets/fko---forsvaret/dokumenter/gradstegn/-plakater_gradstegn_haren_a2_okt_2021-.pdf",
+     "title": "Hærens Gradstegn"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Denmark)",
+     "link": "General (Denmark)",
+     "images": [
+      "Denmark-Army-OF-9-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general (Denmark)",
+     "link": "Lieutenant general (Denmark)",
+     "images": [
+      "Denmark-Army-OF-8-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor#Denmark",
+     "link": "Generalmajor",
+     "images": [
+      "Denmark-Army-OF-7-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadegeneral#Denmark",
+     "link": "Brigadegeneral",
+     "images": [
+      "Denmark-Army-OF-6-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Oberst#Denmark",
+     "link": "Oberst",
+     "images": [
+      "Denmark-Army-OF-5-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Oberstleutnant#Denmark",
+     "link": "Oberstleutnant",
+     "images": [
+      "Denmark-Army-OF-4-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Denmark-Army-OF-3-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Denmark-Army-OF-2-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First Lieutenant",
+     "link": "First Lieutenant",
+     "images": [
+      "Denmark-Army-OF-1c-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Denmark-Army-OF-1b-M69-service.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Denmark-Army-OF-1a-M69-service.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Denmark",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Denmark",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.dk/globalassets/fko---forsvaret/dokumenter/gradstegn/-plakater_gradstegn_haren_a2_okt_2021-.pdf",
+     "title": "Hærens Gradstegn"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Denmark-Army-OR-9a-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Senior sergeant#Denmark",
+     "link": "Senior sergeant",
+     "images": [
+      "Denmark-Army-OR-8a-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Senior sergeant#Denmark",
+     "link": "Senior sergeant",
+     "images": [
+      "Denmark-Army-OR-7-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#Denmark",
+     "link": "Sergeant",
+     "images": [
+      "Denmark-Army-OR-5-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergent",
+     "link": null,
+     "images": [
+      "Denmark-Army-OR-5a-M69.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Korporal#Denmark",
+     "link": "Korporal",
+     "images": [
+      "Denmark-Army-OR-4-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Denmark-Army-OR-3-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Denmark-Army-OR-2-M69 (sleeve).svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Denmark-Army-OR-1-M69 (sleeve).svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Denmark",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Denmark",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.dk/globalassets/fko---forsvaret/dokumenter/gradstegn/-plakater_gradstegn_sovarnet_a2_okt_2021-.pdf",
+     "title": "Søværnets Gradstegn"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral (Denmark)",
+     "link": "Admiral (Denmark)",
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral (Denmark)",
+     "link": "Vice admiral (Denmark)",
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Counter admiral (Denmark)",
+     "link": "Counter admiral (Denmark)",
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Flotilla admiral (Denmark)",
+     "link": "Flotilla admiral (Denmark)",
+     "images": [
+      "Generic-Navy-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Commander",
+     "link": "Commander",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Commander-captain",
+     "link": "Commander-captain",
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain (naval)",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Denmark",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Denmark",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.dk/globalassets/fko---forsvaret/dokumenter/gradstegn/-plakater_gradstegn_sovarnet_a2_okt_2021-.pdf",
+     "title": "Søværnets Gradstegn"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Denmark-Navy-OR-9 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Senior sergeant#Denmark",
+     "link": "Senior sergeant",
+     "images": [
+      "Denmark-Navy-OR-8 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Senior sergeant#Denmark",
+     "link": "Senior sergeant",
+     "images": [
+      "Denmark-Navy-OR-7 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#Denmark",
+     "link": "Sergeant",
+     "images": [
+      "Denmark-Navy-OR-5b sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergent SØ",
+     "link": null,
+     "images": [
+      "Denmark-Navy-OR-5a sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Korporal#Denmark",
+     "link": "Korporal",
+     "images": [
+      "Denmark-Navy-OR-4 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Specialist (rank)#Denmark",
+     "link": "Specialist (rank)",
+     "images": [
+      "Denmark-Navy-OR-3 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Denmark-Navy-OR-2 sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Denmark-Navy-OR-1 sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Denmark",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Denmark",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.dk/globalassets/fko---forsvaret/dokumenter/gradstegn/-plakater_gradstegn_flyvevabnet_a2_okt_2021-.pdf",
+     "title": "Flyvevåbnets Gradstegn"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General (Denmark)",
+     "link": "General (Denmark)",
+     "images": [
+      "RDAF-OF-9 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general (Denmark)",
+     "link": "Lieutenant general (Denmark)",
+     "images": [
+      "RDAF-OF-8 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Generalmajor#Denmark",
+     "link": "Generalmajor",
+     "images": [
+      "RDAF-OF-7 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadegeneral#Denmark",
+     "link": "Brigadegeneral",
+     "images": [
+      "RDAF-OF-6 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Oberst#Denmark",
+     "link": "Oberst",
+     "images": [
+      "RDAF-OF-5 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "RDAF-OF-4 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "RDAF-OF-3 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "RDAF-OF-2 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First Lieutenant",
+     "link": "First Lieutenant",
+     "images": [
+      "RDAF-OF-1b Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "RDAF-OF-1a Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "RDAF-OF-(D) Sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Denmark",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Denmark",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.forsvaret.dk/globalassets/fko---forsvaret/dokumenter/gradstegn/-plakater_gradstegn_flyvevabnet_a2_okt_2021-.pdf",
+     "title": "Flyvevåbnets Gradstegn"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Danish Airforce OR-9a Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Senior sergeant#Denmark",
+     "link": "Senior sergeant",
+     "images": [
+      "Danish Airforce OR-8 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Senior sergeant#Denmark",
+     "link": "Senior sergeant",
+     "images": [
+      "Danish Airforce OR-7 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#Denmark",
+     "link": "Sergeant",
+     "images": [
+      "Danish Airforce OR-5b Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergent / (Officerselev)",
+     "link": null,
+     "images": [
+      "Danish Airforce OR-5a Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Korporal#Denmark",
+     "link": "Korporal",
+     "images": [
+      "Danish Airforce OR-4 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Specialist (rank)#Denmark",
+     "link": "Specialist (rank)",
+     "images": [
+      "Danish Airforce OR-3 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Danish Airforce OR-2 Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Constable#Denmark",
+     "link": "Constable",
+     "images": [
+      "Danish Airforce OR-1 Sleeve.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

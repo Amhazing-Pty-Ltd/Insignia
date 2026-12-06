@@ -1,0 +1,1109 @@
+{
+ "nation": "VE",
+ "id": "ve",
+ "name": "Venezuela",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Venezuela",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Venezuela",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.ejercito.mil.ve/grados-de-generales-y-almirantes/",
+     "title": "Grados de Generales y Almirantes"
+    },
+    {
+     "url": "http://www.ejercito.mil.ve/grados-de-oficiales-superiores/",
+     "title": "Grados de Oficiales Superiores"
+    },
+    {
+     "url": "http://www.ejercito.mil.ve/grados-de-oficiales-subalternos/",
+     "title": "Grados de Oficiales Subalternos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General-in-chief#Venezuela",
+     "link": "General-in-chief",
+     "images": [
+      "GJEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "MGEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "GDEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "GBEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "CNELEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "TCNELEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "MAYEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "CAPEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "PTTEEJB-GNB.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "TTEEJB-GNB.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Venezuela",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Venezuela",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.ejercito.mil.ve/jerarquias-de-la-tropa-profesional/",
+     "title": "Jerarquías de la Tropa Profesional"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento supervisor",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor de primera",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-7b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento mayor de segunda",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-7a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento mayor de tercera",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Venezuela-Army-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second sergeant",
+     "link": "Second sergeant",
+     "images": [
+      "Venezuela-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[First corporal",
+     "link": "First corporal",
+     "images": [
+      "Venezuela-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Second corporal",
+     "link": "Second corporal",
+     "images": [
+      "Venezuela-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Distinguido",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldado raso",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Venezuela (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Venezuela_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento supervisor",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor de primera",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-7b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento mayor de segunda",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-7a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento mayor de tercera",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Distinguido",
+     "link": null,
+     "images": [
+      "Venezuela-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Guardia Nacional raso",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Militia)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Venezuela (National Militia)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Venezuela_(National_Militia)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento supervisor",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-8b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-8a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor de primera",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-7b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento mayor de segunda",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-7a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento mayor de tercera",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Distinguido",
+     "link": null,
+     "images": [
+      "Venezuela-Militia-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Miliciano",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Venezuela",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Venezuela",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.ejercito.mil.ve/grados-de-generales-y-almirantes/",
+     "title": "Grados de Generales y Almirantes"
+    },
+    {
+     "url": "http://www.ejercito.mil.ve/grados-de-oficiales-superiores/",
+     "title": "Grados de Oficiales Superiores"
+    },
+    {
+     "url": "http://www.ejercito.mil.ve/grados-de-oficiales-subalternos/",
+     "title": "Grados de Oficiales Subalternos"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General-in-chief#Venezuela",
+     "link": "General-in-chief",
+     "images": [
+      "Almiranteenjefe.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Almirante - 2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Vicealmirante.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Contralmirante.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Ship-of-the-line captain",
+     "link": "Ship-of-the-line captain",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Frigate lieutenant",
+     "link": "Frigate lieutenant",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Corvette lieutenant",
+     "link": "Corvette lieutenant",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Venezuela",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Venezuela",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.ejercito.mil.ve/jerarquias-de-la-tropa-profesional/",
+     "title": "Jerarquías de la Tropa Profesional"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento supervisor",
+     "link": null,
+     "images": [
+      "Sargentosupervisor.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Sargentoayudante.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor de primera",
+     "link": null,
+     "images": [
+      "Sargentomayor1ra.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento mayor de segunda",
+     "link": null,
+     "images": [
+      "Sargentomayor2da.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento mayor de tercera",
+     "link": null,
+     "images": [
+      "Sargentomayor3ra.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Sargento1ro.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "Sargento2do.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Cabo1ro.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "Cabo2do.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Distinguido",
+     "link": null,
+     "images": [
+      "Cabo2do.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Marinero raso",
+     "link": null,
+     "images": [
+      "Marinero Raso.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(National Militia)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Venezuela (National Militia)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Venezuela_(National_Militia)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento supervisor",
+     "link": null,
+     "images": [
+      "Sargentosupervisor.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Sargentoayudante.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor de primera",
+     "link": null,
+     "images": [
+      "Sargentomayor1ra.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento mayor de segunda",
+     "link": null,
+     "images": [
+      "Sargentomayor2da.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento mayor de tercera",
+     "link": null,
+     "images": [
+      "Sargentomayor3ra.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Sargento1ro.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "Sargento2do.gif"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "Cabo1ro.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "Cabo2do.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Distinguido",
+     "link": null,
+     "images": [
+      "Cabo2do.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Miliciano Marina Popular",
+     "link": null,
+     "images": [
+      "Marinero Raso.gif"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Venezuela",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Venezuela",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.aviacion.mil.ve/wp-content/uploads/2021/02/MANUAL-DE-UNIFORMES.pdf",
+     "title": "Manual de Uniformes  de la Aviación Militar Bolivariana"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General-in-chief#Venezuela",
+     "link": "General-in-chief",
+     "images": [
+      "Venezuela-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Venezuela-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Venezuela-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Venezuela-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Venezuela-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Venezuela-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Venezuela-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Venezuela-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[First lieutenant",
+     "link": "First lieutenant",
+     "images": [
+      "Venezuela-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Venezuela-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Venezuela",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Venezuela",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "http://www.aviacion.mil.ve/wp-content/uploads/2021/02/MANUAL-DE-UNIFORMES.pdf",
+     "title": "Manual de Uniformes  de la Aviación Militar Bolivariana"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento supervisor",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Sargento ayudante",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Sargento mayor de primera",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Sargento mayor de segunda",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento mayor de tercera",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Sargento primero",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sargento segundo",
+     "link": null,
+     "images": [
+      "Venezuela-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Cabo primero",
+     "link": null,
+     "images": [
+      "AvCabo-1ro.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Cabo segundo",
+     "link": null,
+     "images": [
+      "AvCabo-2do.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Distinguido",
+     "link": null,
+     "images": [
+      "Aviador-Distinguido.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Aviador",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

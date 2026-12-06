@@ -1,0 +1,655 @@
+{
+ "nation": "AZ",
+ "id": "az",
+ "name": "Azerbaijan",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Azerbaijan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mod.gov.az//images/pdf/854d34d118da32783a511172925270d7.pdf",
+     "title": "Azərbaycan Respublikası Silahlı Qüvvələri hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general (Azerbaijan)",
+     "link": "Army general (Azerbaijan)",
+     "images": [
+      "Ordu generalı Azerbaijani Armed Forces.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "General-polkovnik AzSQ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "General-leytenant AzSQ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "General-mayor AzSQ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "15.AzAF-COL.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "14.AzAF-LTC.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "13.AzLF-MAJ.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "12.AzLF-CPT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "11.AzAF-SLT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "10.AzAF-LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "9.AzLF-JLT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Azerbaijan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mod.gov.az//images/pdf/854d34d118da32783a511172925270d7.pdf",
+     "title": "Azərbaycan Respublikası Silahlı Qüvvələri hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Baş gizir",
+     "link": null,
+     "images": [
+      "OR-9 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Gizir",
+     "link": null,
+     "images": [
+      "OR-8 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Kiçik gizir",
+     "link": null,
+     "images": [
+      "OR-7 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Baş çavuş",
+     "link": null,
+     "images": [
+      "OR-6 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Çavuş",
+     "link": null,
+     "images": [
+      "OR-5 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Kiçik çavuş",
+     "link": null,
+     "images": [
+      "OR-4 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Baş əsgər",
+     "link": null,
+     "images": [
+      "OR-2 AZE ARMY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Əsgər",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Azerbaijan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mod.gov.az//images/pdf/854d34d118da32783a511172925270d7.pdf",
+     "title": "Azərbaycan Respublikası Silahlı Qüvvələri hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Admiral",
+     "link": "Admiral",
+     "images": [
+      "Admiral AzHDQ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Vitse-admiral AzHDQ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Kontr-admiral AzHDQ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "15.AzNF-CP1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "14.AzNF-CP2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "13.AzNF-CP3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "12.AzNF-CLT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "11.AzNF-SLT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "10.AzNF-LT.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "9.AzNF-JLT.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Azerbaijan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mod.gov.az//images/pdf/854d34d118da32783a511172925270d7.pdf",
+     "title": "Azərbaycan Respublikası Silahlı Qüvvələri hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Baş miçman",
+     "link": null,
+     "images": [
+      "OR-9 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Miçman",
+     "link": null,
+     "images": [
+      "OR-8 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Kiçik miçman",
+     "link": null,
+     "images": [
+      "OR-7 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Baş çavuş",
+     "link": null,
+     "images": [
+      "OR-6 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Çavuş",
+     "link": null,
+     "images": [
+      "OR-5 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Kiçik çavuş",
+     "link": null,
+     "images": [
+      "OR-4 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Baş matros",
+     "link": null,
+     "images": [
+      "OR-2 AZE NAVY.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Matros",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Azerbaijan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mod.gov.az//images/pdf/854d34d118da32783a511172925270d7.pdf",
+     "title": "Azərbaycan Respublikası Silahlı Qüvvələri hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Colonel general",
+     "link": "Colonel general",
+     "images": [
+      "Azerbaijan-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Azerbaijan-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Azerbaijan-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel (Eastern Europe)",
+     "link": "Colonel (Eastern Europe)",
+     "images": [
+      "Azerbaijan-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel (Eastern Europe)",
+     "link": "Lieutenant colonel (Eastern Europe)",
+     "images": [
+      "Azerbaijan-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Azerbaijan-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Azerbaijan-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Azerbaijan-AirForce-OF-1c.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Azerbaijan-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Junior lieutenant",
+     "link": "Junior lieutenant",
+     "images": [
+      "Azerbaijan-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Azerbaijan",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mod.gov.az//images/pdf/854d34d118da32783a511172925270d7.pdf",
+     "title": "Azərbaycan Respublikası Silahlı Qüvvələri hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Baş gizir",
+     "link": null,
+     "images": [
+      "OR-9 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Gizir",
+     "link": null,
+     "images": [
+      "OR-8 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Kiçik gizir",
+     "link": null,
+     "images": [
+      "OR-7 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Baş çavuş",
+     "link": null,
+     "images": [
+      "OR-6 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Çavuş",
+     "link": null,
+     "images": [
+      "OR-5 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Kiçik çavuş",
+     "link": null,
+     "images": [
+      "OR-4 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Baş əsgər",
+     "link": null,
+     "images": [
+      "OR-2 AZE AIR FORCE.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Əsgər",
+     "link": null,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

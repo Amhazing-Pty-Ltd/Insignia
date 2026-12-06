@@ -1,0 +1,2900 @@
+{
+ "nation": "BE",
+ "id": "be",
+ "name": "Belgium",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Belgium",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Belgium",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=1&IDT=3",
+     "title": "IPR Landcomponent"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General",
+     "link": "General",
+     "images": [
+      "Belgium-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Belgium-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Belgium-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigade general",
+     "link": "Brigade general",
+     "images": [
+      "Belgium-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Belgium-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Belgium-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Belgium-Army-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain-commandant",
+     "link": "Captain-commandant",
+     "images": [
+      "Belgium-Army-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Belgium-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Belgium-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Unterleutnant",
+     "link": "Unterleutnant",
+     "images": [
+      "Belgium-Army-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Général",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant général",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Général-major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Général de Brigade",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Capitaine-commandant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitaine",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sous-lieutenant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "General&shy;leutnant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "General&shy;major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigade&shy;general",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Oberst",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Oberst&shy;leutnant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Stabs&shy;hauptmann",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Hauptmann",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Leutnant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Unter&shy;leutnant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Belgium",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Belgium",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=1&IDT=3",
+     "title": "IPR Landcomponent"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Belgium-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Belgium-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Belgium-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Belgium-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Belgium-Army-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[First sergeant",
+     "link": "First sergeant",
+     "images": [
+      "Belgium-Army-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Belgium-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Belgium-Army-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Belgium-Army-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Belgium-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Belgium-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Belgium-Army-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant-major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant-chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1e sergent-major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1e sergent-chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1e sergent",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergent",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "1e caporal-chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Caporal-chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Caporal",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "1 soldat",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Majoradjutant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chefadjudant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1er Sergeant major",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1er Sergeant chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1er Sergeant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "1er Korporal chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korporal chef",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Korporal",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "1er soldat",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat",
+     "link": null,
+     "images": [
+      "Belgium-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Medical Component)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Belgium (Medical Component)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Belgium_(Medical_Component)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=4&IDT=3",
+     "title": "IPR Medische component"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General",
+     "link": "General",
+     "images": [
+      "Belgium-Medical-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Belgium-Medical-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Belgium-Medical-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Belgium-Medical-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Belgium-Medical-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Belgium-Medical-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Belgium-Medical-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain-commandant",
+     "link": "Captain-commandant",
+     "images": [
+      "Belgium-Medical-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Belgium-Medical-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Belgium-Medical-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Belgium-Medical-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Général",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant général",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Général-major",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Général de Brigade",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Capitaine-commandant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitaine",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sous-lieutenant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generalleutnant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generalmajor",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadegeneral",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Oberst",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Oberstleutnant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Stabshauptmann",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Hauptmann",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Leutnant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Unterleutnant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Medical Component)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Belgium (Medical Component)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Belgium_(Medical_Component)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=4&IDT=3",
+     "title": "IPR Medische component"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Belgium-Medical-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Belgium-Medical-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Belgium-Medical-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Belgium-Medical-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "Belgium-Medical-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Belgium-Medical-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Belgium-Medical-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Belgium-Medical-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Belgium-Medical-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Belgium-Medical-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Belgium-Medical-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Belgium-Medical-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant-Major",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant-chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1e sergent-major",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1e sergent-chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1e sergent",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "sergent",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "1e caporal-chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Caporal-chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Caporal",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "1e soldat",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Majoradjutant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chefadjudant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1er Sergeant Major",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1er Sergeant Chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1er Sergeant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "1er Korporal Chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korporal Chef",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Korporal",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "1er soldat",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat",
+     "link": null,
+     "images": [
+      "Belgium-Medical-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Belgium",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Belgium",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=3&IDT=3",
+     "title": "Marinecomponent"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional admiral",
+     "link": "Divisional admiral",
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Flotilla admiral",
+     "link": "Flotilla admiral",
+     "images": [
+      "Generic-Navy-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#Captain at sea",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Leutnant zur See#Belgium",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Leutnant zur See#Belgium",
+     "link": "Leutnant zur See",
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)",
+     "link": "Ensign (rank)",
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)",
+     "link": "Ensign (rank)",
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Amiral",
+     "link": null,
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice-amiral",
+     "link": null,
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Amiral de division",
+     "link": null,
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Amiral de flottille",
+     "link": null,
+     "images": [
+      "Generic-Navy-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Capitaine de vaisseau",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Capitaine de frégate",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Capitaine de corvette",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant de vaisseau de 1",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant de vaisseau",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Enseigne de vaisseau",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Enseigne de vaisseau de 2",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral",
+     "link": null,
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vize&shy;admiral",
+     "link": null,
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Divisions&shy;admiral",
+     "link": null,
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Flotillen&shy;admiral",
+     "link": null,
+     "images": [
+      "Generic-Navy-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Kapitän zur See",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Fregatten&shy;kapitän",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Korvetten&shy;kapitän",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Linien&shy;schiffs&shy;leutnant 1. klasse",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Linien&shy;schiffs&shy;leutnant",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "See&shy;fahnrich",
+     "link": null,
+     "images": [
+      "Generic-Navy-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "See&shy;fahnrich 2. klasse",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Belgium",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Belgium",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=3&IDT=3",
+     "title": "Marinecomponent"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Belgium-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Belgium-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Belgium-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Belgium-Navy-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Belgium-Navy-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second master",
+     "link": "Second master",
+     "images": [
+      "Belgium-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Quartermaster",
+     "link": "Quartermaster",
+     "images": [
+      "Belgium-Navy-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Quartermaster",
+     "link": "Quartermaster",
+     "images": [
+      "Belgium-Navy-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Quartermaster",
+     "link": "Quartermaster",
+     "images": [
+      "Belgium-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Sailor first class",
+     "link": "Sailor first class",
+     "images": [
+      "Belgium-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Generic-Navy sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maître principal-chef",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Maître-principal",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Premier-maître chef",
+     "link": null,
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Premier maître",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Maître-chef",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Maître",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Second-maître",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Premier quartier-maître-chef",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Quartier-maître-chef",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Quartier maître",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Premier matelot",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Matelot",
+     "link": null,
+     "images": [
+      "Generic-Navy sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chefhauptmeister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Hauptmeister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Erster chefmeister",
+     "link": null,
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Erster meister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Meister-chef",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Meister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Zweiter meister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Erster oberquartiermeister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Oberquartiermeister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Quartiermeister",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Erster matrose",
+     "link": null,
+     "images": [
+      "Belgium-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Matrose",
+     "link": null,
+     "images": [
+      "Generic-Navy sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Belgium",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Belgium",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=2&IDT=3",
+     "title": "IPR Luchtcomponent"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[General",
+     "link": "General",
+     "images": [
+      "Belgium-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Belgium-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Major general",
+     "link": "Major general",
+     "images": [
+      "Belgium-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Belgium-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Colonel",
+     "link": "Colonel",
+     "images": [
+      "Belgium-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Belgium-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Belgium-AirForce-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Captain-commandant",
+     "link": "Captain-commandant",
+     "images": [
+      "Belgium-AirForce-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Belgium-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Belgium-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Second lieutenant",
+     "link": "Second lieutenant",
+     "images": [
+      "Belgium-AirForce-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Général",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Lieutenant général",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Général-major",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Général de Brigade",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Lieutenant-colonel",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Capitaine-commandant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Capitaine",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sous-lieutenant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-1a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "General",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Generalleutnant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Generalmajor",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Brigadegeneral",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Oberst",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Oberstleutnant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Major",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-3b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Stabshauptmann",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-3a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Hauptmann",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Leutnant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Unterleutnant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Belgium",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Belgium",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.mil.be/def/ranks/index.asp?LAN=nl&ID=1&IDS=2&IDT=3",
+     "title": "IPR Luchtcomponent"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Belgium-AirForce-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Belgium-AirForce-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer",
+     "link": "Warrant officer",
+     "images": [
+      "Belgium-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "[[Sergeant major",
+     "link": "Sergeant major",
+     "images": [
+      "Belgium-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Master sergeant",
+     "link": "Master sergeant",
+     "images": [
+      "Belgium-AirForce-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Sergeant first class",
+     "link": "Sergeant first class",
+     "images": [
+      "Belgium-AirForce-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Belgium-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Belgium-AirForce-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Belgium-AirForce-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Corporal",
+     "link": "Corporal",
+     "images": [
+      "Belgium-AirForce-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Private first class",
+     "link": "Private first class",
+     "images": [
+      "Belgium-AirForce-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Private (rank)",
+     "link": "Private (rank)",
+     "images": [
+      "Belgium-AirForce-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant-Major",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Adjudant-chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Premier sergent-major",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Premier sergent-chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Premier sergent",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergent",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Premier caporal-chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Caporal-chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Caporal",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Premier soldat",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Majoradjutant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-9b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Chefadjudant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-9a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Adjudant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "1er Sergeant Major",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1er Sergeant Chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-6b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "1er Sergeant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-6a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Sergeant",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "1er Korporal Chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-4b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Korporal Chef",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-4a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Korporal",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "1er soldat",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Soldat",
+     "link": null,
+     "images": [
+      "Belgium-AirForce-OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

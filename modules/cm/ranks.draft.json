@@ -1,0 +1,906 @@
+{
+ "nation": "CM",
+ "id": "cm",
+ "name": "Cameroon",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Cameroon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Cameroon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/armee-de-terre/grades-et-appellations-officier-generaux-armee-de-terre/",
+     "title": "Grades Et Appellations Officier Generaux Armee De Terre"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-terre/grades-et-appellations-officier-superieurs-armee-de-terre/",
+     "title": "Grades Et Appellations Officier Superieurs Armee De Terre"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-terre/grades-et-appellations-officiers-subalternes-armee-de-terre/",
+     "title": "Grades Et Appellations Officier Subalternes Armee De Terre"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "Cameroon-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Corps general",
+     "link": "Corps general",
+     "images": [
+      "Cameroon-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Cameroon-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Cameroon-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Cameroon-Army-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Cameroon-Army-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (France)",
+     "link": "Commandant (France)",
+     "images": [
+      "Cameroon-Army-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Cameroon-Army-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Cameroon-Army-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Cameroon-Army-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Cameroon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Cameroon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/armee-de-terre/grades-et-appellations-sous-officier-superieurs-armee-de-terre/",
+     "title": "Grades Et Appellations Sous-Officier Superieurs Armee De Terre"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-terre/grades-et-appellations-sous-officiers-subalternes-armee-de-terre/",
+     "title": "Grades Et Appellations Sous-Officier Subalternes Armee De Terre"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-terre/grades-et-appellations-militaires-du-rang-armee-de-terre/",
+     "title": "Grades Et Appellations Militaires du Rang Armee De Terre"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "Cameroon-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "Cameroon-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Cameroon-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "Cameroon-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Cameroon-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "Cameroon-Army-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Cameroon-Army-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Cameroon-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Cameroon (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Cameroon_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/gendarmerie-nationale/en/grades-designations/",
+     "title": "Grades designations"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general (France)",
+     "link": "Army general (France)",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Cameroon (Gendarmerie) OF-5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Cameroon (Gendarmerie) OF-4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (France)",
+     "link": "Commandant (France)",
+     "images": [
+      "Cameroon (Gendarmerie) OF-3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Cameroon (Gendarmerie) OF-2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Cameroon (Gendarmerie) OF-1b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Cameroon (Gendarmerie) OF-1a.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Cameroon (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Cameroon_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/gendarmerie-nationale/en/grades-designations/",
+     "title": "Grades designations"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Major (France)",
+     "link": "Major (France)",
+     "images": [
+      "Cameroon (Gendarmerie) OR-9b.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Chief warrant officer",
+     "link": "Chief warrant officer",
+     "images": [
+      "Cameroon (Gendarmerie) OR-9a.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Cameroon (Gendarmerie) OR-8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Maréchal des logis",
+     "link": "Maréchal des logis",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Maréchal des logis",
+     "link": "Maréchal des logis",
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Gendarme major",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Gendarme",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Elève Gendarme",
+     "link": null,
+     "images": [
+      "blank.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Cameroon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Cameroon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/marine-nationale/2023/08/04/grades-et-appellations-officier-generaux-marine-nationale/",
+     "title": "Grades Et Appellations Officier Generaux Marine Nationale"
+    },
+    {
+     "url": "https://mindef.gov.cm/marine-nationale/2023/08/04/grades-et-appellations-officier-superieurs-marine-nationale/",
+     "title": "Grades Et Appellations Officier Superieurs Marine Nationale"
+    },
+    {
+     "url": "https://mindef.gov.cm/marine-nationale/2023/08/04/grades-et-appellations-officiers-subalternes-marine-nationale/",
+     "title": "Grades Et Appellations Officier Subalternes Marine Nationale"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Cameroon-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Squadron vice-admiral",
+     "link": "Squadron vice-admiral",
+     "images": [
+      "Cameroon-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice_admiral#France",
+     "link": "Vice_admiral",
+     "images": [
+      "Cameroon-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral#French speaking countries",
+     "link": "Counter admiral",
+     "images": [
+      "Cameroon-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#France",
+     "link": "Captain (naval)",
+     "images": [
+      "Cameroon-Navy-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Cameroon-Navy-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Cameroon-Navy-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Cameroon-Navy-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign (rank)#France and Canada classe}}",
+     "link": "Ensign (rank)",
+     "images": [
+      "Cameroon-Navy-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign (rank)#France and Canada classe}}",
+     "link": "Ensign (rank)",
+     "images": [
+      "Cameroon-Navy-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Cameroon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Cameroon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/marine-nationale/2023/08/04/grades-et-appellations-sous-officier-superieurs-marine-nationale/",
+     "title": "Grades Et Appellations Sous-Officier Superieurs Marine Nationale"
+    },
+    {
+     "url": "https://mindef.gov.cm/marine-nationale/grades-et-appellations-sous-officiers-subalternes-marine-nationale/",
+     "title": "Grades Et Appellations Sous-Officier Subalternes Marine Nationale"
+    },
+    {
+     "url": "https://mindef.gov.cm/marine-nationale/grades-et-appellations-militaires-du-rang-marine-nationale/",
+     "title": "Grades Et Appellations Militaires du Rang Marine Nationale"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#France",
+     "link": "Master (naval)",
+     "images": [
+      "Cameroon-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Master (naval)#France",
+     "link": "Master (naval)",
+     "images": [
+      "Cameroon-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Master (naval)#France",
+     "link": "Master (naval)",
+     "images": [
+      "Cameroon-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Second master",
+     "link": "Second master",
+     "images": [
+      "Cameroon-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Quartermaster#French Navy classe}}",
+     "link": "Quartermaster",
+     "images": [
+      "Cameroon-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Quartermaster#French Navy classe}}",
+     "link": "Quartermaster",
+     "images": [
+      "Cameroon-Navy-OR-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Sailor first class classe}}",
+     "link": "Sailor first class",
+     "images": [
+      "Cameroon-Navy-OR-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Cameroon-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Cameroon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Cameroon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/armee-de-l-air/grades-et-appellations-officier-generaux-armee-de-lair/",
+     "title": "Grades Et Appellations Officier Generaux Armee De L'air"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-l-air/grades-et-appellations-officier-superieurs-armee-de-lair/",
+     "title": "Grades Et Appellations Officier Superieurs Armee De L'air"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-l-air/grades-et-appellations-officiers-subalternes-armee-de-lair/",
+     "title": "Grades Et Appellations Officier Subalternes Armee De L'air"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "[[Army general",
+     "link": "Army general",
+     "images": [
+      "17.Cameroon Air Force-GEN.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Corps general",
+     "link": "Corps general",
+     "images": [
+      "16.Cameroon Air Force-LG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "15.Cameroon Air Force-MG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "14.Cameroon Air Force-BG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "13.Cameroon Air Force-COL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "12.Cameroon Air Force-LTC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (France)",
+     "link": "Commandant (France)",
+     "images": [
+      "11.Cameroon Air Force-MAJ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "10.Cameroon Air Force-CPT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "09.Cameroon Air Force-1LT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "08.Cameroon Air Force-2LT.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Cameroon",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Cameroon",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://mindef.gov.cm/armee-de-l-air/grades-et-appellations-sous-officier-superieurs-armee-de-lair/",
+     "title": "Grades Et Appellations Sous-Officier Superieurs Armee De L'air"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-l-air/grades-et-appellations-sous-officiers-subalternes-armee-de-lair/",
+     "title": "Grades Et Appellations Sous-Officier Subalternes Armee De L'air"
+    },
+    {
+     "url": "https://mindef.gov.cm/armee-de-l-air/grades-et-appellations-militaires-du-rang-armee-de-lair/",
+     "title": "Grades Et Appellations Militaires du Rang Armee De L'air"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "07.Cameroon Air Force-CWO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Adjutant#Military rank",
+     "link": "Adjutant",
+     "images": [
+      "06.Cameroon Air Force-WO.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "05.Cameroon Air Force-MSG.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "04.Cameroon Air Force-SGT.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "03.Cameroon Air Force-MCPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "02.Cameroon Air Force-CPL.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "01.Cameroon Air Force-PFC.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": []
+    }
+   ]
+  }
+ ]
+}

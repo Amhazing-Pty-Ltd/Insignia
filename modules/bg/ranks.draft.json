@@ -1,0 +1,768 @@
+{
+ "nation": "BG",
+ "id": "bg",
+ "name": "Bulgaria",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Bulgaria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.lex.bg/bg/laws/ldoc/2135631954",
+     "title": "ЗАКОН ЗА ОТБРАНАТА И ВЪОРЪЖЕНИТЕ СИЛИ НА РЕПУБЛИКА БЪЛГАРИЯ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / General",
+     "link": "General",
+     "images": [
+      "Bulgaria-Army-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Bulgaria-Army-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Bulgaria-Army-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Bulgaria-Army-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / Polkovnik",
+     "link": "Polkovnik",
+     "images": [
+      "Rank insignia of Полковник of the Bulgarian Army.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / Podpolkovnik",
+     "link": "Podpolkovnik",
+     "images": [
+      "Rank insignia of Подполковник of the Bulgarian Army.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Rank insignia of Майор of the Bulgarian Army.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан / [[Kapitan (rank)",
+     "link": "Kapitan (rank)",
+     "images": [
+      "Rank insignia of Капитан of the Bulgarian Army.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старши лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Rank insignia of Старши лейтенант of the Bulgarian Army.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / Leytenant",
+     "link": "Leytenant",
+     "images": [
+      "Rank insignia of Лейтенант of the Bulgarian Army.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Bulgaria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.lex.bg/bg/laws/ldoc/2135631954",
+     "title": "ЗАКОН ЗА ОТБРАНАТА И ВЪОРЪЖЕНИТЕ СИЛИ НА РЕПУБЛИКА БЪЛГАРИЯ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Офицерски кандидат / [[Officer cadet",
+     "link": "Officer cadet",
+     "images": [
+      "Bulgaria-Army-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Bulgaria-Army-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старши сержант / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Bulgaria-Army-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Bulgaria-Army-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Младши сержант / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "Bulgaria-Army-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефрейтор / [[Gefreiter",
+     "link": "Gefreiter",
+     "images": [
+      "Bulgaria-Army-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Редник / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Bulgaria-Army-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Bulgaria (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Bulgaria_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "1955arm-tu03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "RAF A F7LtGen since 2010par.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Комисар / Komisar",
+     "link": null,
+     "images": [
+      "МВР жандармерия комисар пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Главен инспектор / Glaven inspektor",
+     "link": null,
+     "images": [
+      "МВР жандармерия главен инспектор пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Старши инспектор / Starshi inspektor",
+     "link": null,
+     "images": [
+      "МВР жандармерия старши инспектор пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Инспектор I степен / Inspektor I stepen",
+     "link": null,
+     "images": [
+      "МВР жандармерия инспектор I степен пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Инспектор II степен / Inspektor II stepen",
+     "link": null,
+     "images": [
+      "МВР жандармерия инспектор II степен пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Инспектор III степен / Inspektor III stepen",
+     "link": null,
+     "images": [
+      "МВР жандармерия инспектор III степен пагон.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(Gendarmerie)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Bulgaria (Gendarmerie)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Bulgaria_(Gendarmerie)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [],
+   "ranks": [
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Командир на отделение / Komandir na otdelenie",
+     "link": null,
+     "images": [
+      "МВР жандармерия главен сержант пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Полицай I степен / Politsaĭ I stepen",
+     "link": null,
+     "images": [
+      "МВР жандармерия старши сержант пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Полицай II степен / Politsaĭ II stepen",
+     "link": null,
+     "images": [
+      "МВР жандармерия сержант пагон.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Полицай III степен / Politsaĭ III stepen",
+     "link": null,
+     "images": [
+      "МВР жандармерия младши сержант пагон.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Bulgaria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.lex.bg/bg/laws/ldoc/2135631954",
+     "title": "ЗАКОН ЗА ОТБРАНАТА И ВЪОРЪЖЕНИТЕ СИЛИ НА РЕПУБЛИКА БЪЛГАРИЯ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Адмирал / Admiral",
+     "link": "Admiral",
+     "images": [
+      "Bulgaria-Navy-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Вицеадмирал / [[Vice admiral",
+     "link": "Vice admiral",
+     "images": [
+      "Bulgaria-Navy-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Контраадмирал / [[Counter admiral",
+     "link": "Counter admiral",
+     "images": [
+      "Bulgaria-Navy-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Флотилен адмирал / [[Flotilla admiral",
+     "link": "Flotilla admiral",
+     "images": [
+      "Bulgaria-Navy-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Капитан I ранг / [[Captain 1st rank",
+     "link": "Captain 1st rank",
+     "images": [
+      "Rank insignia of Капитан I ранг of the Bulgarian Navy.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Капитан II ранг / [[Captain 2nd rank",
+     "link": "Captain 2nd rank",
+     "images": [
+      "Rank insignia of Капитан II ранг of the Bulgarian Navy.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Капитан III ранг / [[Captain 3rd rank",
+     "link": "Captain 3rd rank",
+     "images": [
+      "Rank insignia of Капитан III ранг of the Bulgarian Navy.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан-лейтенант / [[Captain lieutenant",
+     "link": "Captain lieutenant",
+     "images": [
+      "Rank insignia of Капитан-лейтенант of the Bulgarian Navy.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старши лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Rank insignia of Старши лейтенант of the Bulgarian Navy.png",
+      "Generic-Navy-(star)-O2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / Leytenant",
+     "link": "Leytenant",
+     "images": [
+      "Rank insignia of Лейтенант of the Bulgarian Navy.png",
+      "Generic-Navy-(star)-O1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Bulgaria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.lex.bg/bg/laws/ldoc/2135631954",
+     "title": "ЗАКОН ЗА ОТБРАНАТА И ВЪОРЪЖЕНИТЕ СИЛИ НА РЕПУБЛИКА БЪЛГАРИЯ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Офицерски кандидат / [[Officer cadet",
+     "link": "Officer cadet",
+     "images": [
+      "Bulgaria-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Мичман / [[Michman",
+     "link": "Michman",
+     "images": [
+      "Bulgaria-Navy-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Главен старшина / [[Glavny starshina",
+     "link": "Glavny starshina",
+     "images": [
+      "Bulgaria-Navy-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Старшина 1 степен / [[Starshina 1st stage",
+     "link": "Starshina 1st stage",
+     "images": [
+      "Bulgaria-Navy-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Старшина 2 степен / [[Starshina 2nd class",
+     "link": "Starshina 2nd class",
+     "images": [
+      "Bulgaria-Navy-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Старши матрос / [[Starshy matros",
+     "link": "Starshy matros",
+     "images": [
+      "Bulgaria-Navy-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Матрос / [[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Bulgaria-Navy-OR-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Bulgaria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.lex.bg/bg/laws/ldoc/2135631954",
+     "title": "ЗАКОН ЗА ОТБРАНАТА И ВЪОРЪЖЕНИТЕ СИЛИ НА РЕПУБЛИКА БЪЛГАРИЯ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Генерал / General",
+     "link": "General",
+     "images": [
+      "Bulgaria-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Генерал-лейтенант / [[Lieutenant general",
+     "link": "Lieutenant general",
+     "images": [
+      "Bulgaria-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Генерал-майор / [[Major general",
+     "link": "Major general",
+     "images": [
+      "Bulgaria-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Бригаден генерал / [[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Bulgaria-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Полковник / Polkovnik",
+     "link": "Polkovnik",
+     "images": [
+      "Bulgaria-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Подполковник / Podpolkovnik",
+     "link": "Podpolkovnik",
+     "images": [
+      "Bulgaria-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Майор / [[Major (rank)",
+     "link": "Major (rank)",
+     "images": [
+      "Bulgaria-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Капитан / [[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Bulgaria-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Старши лейтенант / [[Senior lieutenant",
+     "link": "Senior lieutenant",
+     "images": [
+      "Bulgaria-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Лейтенант / Leytenant",
+     "link": "Leytenant",
+     "images": [
+      "Bulgaria-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Bulgaria",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Bulgaria",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.lex.bg/bg/laws/ldoc/2135631954",
+     "title": "ЗАКОН ЗА ОТБРАНАТА И ВЪОРЪЖЕНИТЕ СИЛИ НА РЕПУБЛИКА БЪЛГАРИЯ"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Офицерски кандидат / [[Officer cadet",
+     "link": "Officer cadet",
+     "images": [
+      "Bulgaria-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Старшина / [[Starshina",
+     "link": "Starshina",
+     "images": [
+      "Bulgaria-AirForce-OR-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Старши сержант / [[Senior sergeant",
+     "link": "Senior sergeant",
+     "images": [
+      "Bulgaria-AirForce-OR-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Сержант / [[Sergeant",
+     "link": "Sergeant",
+     "images": [
+      "Bulgaria-AirForce-OR-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Младши сержант / [[Junior sergeant",
+     "link": "Junior sergeant",
+     "images": [
+      "Bulgaria-AirForce-OR-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Ефрейтор / [[Gefreiter",
+     "link": "Gefreiter",
+     "images": [
+      "Bulgaria-AirForce-OR-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3",
+      "OR-2",
+      "OR-1"
+     ],
+     "name": "Редник / [[Ryadovoy",
+     "link": "Ryadovoy",
+     "images": [
+      "Bulgaria-AirForce-OR-1.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

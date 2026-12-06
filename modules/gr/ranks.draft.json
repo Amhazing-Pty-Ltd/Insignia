@@ -1,0 +1,786 @@
+{
+ "nation": "GR",
+ "id": "gr",
+ "name": "Greece",
+ "nato": true,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Armies/OF/Greece",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OF/Greece",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://www.army.gr/el/polymesa/diakritika",
+     "title": "Epomídes F/P Stolón"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Στρατηγός / [[Strategos#Modern use",
+     "link": "Strategos",
+     "images": [
+      "Army-GRE-OF-09.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Αντιστράτηγος / Antistratigos",
+     "link": "Antistratigos",
+     "images": [
+      "Army-GRE-OF-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Υποστράτηγος / Ypostratigos",
+     "link": "Ypostratigos",
+     "images": [
+      "Army-GRE-OF-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ταξίαρχος / Taxiarchos",
+     "link": "Taxiarchos",
+     "images": [
+      "Army-GRE-OF-06.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Συνταγματάρχης / Syntagmatarchis",
+     "link": "Syntagmatarchis",
+     "images": [
+      "Army-GRE-OF-05.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Αντισυνταγματάρχης / Antisyntagmatarchis",
+     "link": "Antisyntagmatarchis",
+     "images": [
+      "Army-GRE-OF-04.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Ταγματάρχης / Tagmatarchis",
+     "link": "Tagmatarchis",
+     "images": [
+      "Army-GRE-OF-03.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Λοχαγός / Lochagos",
+     "link": "Lochagos",
+     "images": [
+      "Army-GRE-OF-02.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Υπολοχαγός / Ypolochagos",
+     "link": "Ypolochagos",
+     "images": [
+      "Army-GRE-OF-01a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ανθυπολοχαγός / Anthypolochagos",
+     "link": "Anthypolochagos",
+     "images": [
+      "Army-GRE-OF-01b.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Armies/OR/Greece",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Armies/OR/Greece",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://www.army.gr/el/polymesa/diakritika",
+     "title": "Diakritiká F/P Stolón Ypaxiomatikón Apofoíton SMY"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής / Anthypaspistis",
+     "link": null,
+     "images": [
+      "Army-GRE-OR-09a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Αρχιλοχίας / Archilochias",
+     "link": null,
+     "images": [
+      "Army-GRE-OR-08.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Επιλοχίας / Epilochias",
+     "link": null,
+     "images": [
+      "Army-GRE-OR-07.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Λοχίας / Lochias",
+     "link": null,
+     "images": [
+      "Army-GRE-OR-06a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Δεκανέας / Dekaneas",
+     "link": null,
+     "images": [
+      "Army-GRE-OR-04a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Υποδεκανέας / Ypodekaneas",
+     "link": null,
+     "images": [
+      "Army-GRE-OR-03a.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Στρατιώτης / Stratiotis",
+     "link": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Greece",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Greece",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.hellenicnavy.gr/el/prosopiko/vathmoi-diakritika/vathmoi.html",
+     "title": "Diakritiká Vathmón Prosopikoú PN"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Ναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "GR-Navy-OF9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Αντιναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "GR-Navy-OF8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Υποναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "GR-Navy-OF7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Αρχιπλοίαρχος / Archiploiarchos",
+     "link": null,
+     "images": [
+      "GR-Navy-OF6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Πλοίαρχος / Ploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Αντιπλοίαρχος / Antiploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Πλωτάρχης / Plotarchis",
+     "link": null,
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Υποπλοίαρχος / Ypoploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ανθυποπλοίαρχος / Anthypoploiarchos",
+     "link": null,
+     "images": [
+      "Generic-Navy-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Σημαιοφόρος / Simaioforos",
+     "link": null,
+     "images": [
+      "Generic-Navy-2.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Greece",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Greece",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.hellenicnavy.gr/el/prosopiko/vathmoi-diakritika/vathmoi.html",
+     "title": "Diakritiká Vathmón Prosopikoú PN"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής / Anthypaspistis",
+     "link": null,
+     "images": [
+      "Greece-Navy-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Αρχικελευστής / Archikelefstis",
+     "link": null,
+     "images": [
+      "GR-Navy-Μόνιμος Αρχικελευστής.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Επικελευστής / Epikelefstis",
+     "link": null,
+     "images": [
+      "GR-Navy-Μόνιμος Επικελευστής.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Κελευστής / Kelefstis",
+     "link": null,
+     "images": [
+      "GR-Navy-Μόνιμος Κελευστής.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Δίοπος / Diopos",
+     "link": null,
+     "images": [
+      "GR-Navy-Δίοπος ΕΠΟΠ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Ναύτης / Naftis",
+     "link": null,
+     "images": [
+      "GR-Navy-Ναύτης ΕΠΟΠ.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Navies/OF/Greece (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OF/Greece_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "http://egov.yen.gr/Folder.2003-07-23.3052/Folder.2003-07-23.3919/diakritika.jpg",
+     "title": "Grade/rank insignia of the Hellenic CG (Ministry of Merchant Marine)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Admiral / Ναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "GR-Coastguard-OF9-sleeve.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Vice Admiral / Αντιναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "GR-Coastguard-OF8-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Rear Admiral / Υποναύαρχος / [[Navarch#Modern Greek Navy",
+     "link": "Navarch",
+     "images": [
+      "GR-Coastguard-OF7-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Commodore / Αρχιπλοίαρχος / Archiploiarchos",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF6-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Captain / Πλοίαρχος / Ploiarchos",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF5-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Commander / Αντιπλοίαρχος / Antiploiarchos",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF4-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Lieutenant Commander / Πλωτάρχης / Plotarchis",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF3-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Lieutenant / Υποπλοίαρχος / Ypoploiarchos",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF2-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Sub-Lieutenant / Ανθυποπλοίαρχος / Anthypoploiarchos",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF1b-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ensign / Σημαιοφόρος / Simaioforos",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OF1-sleeve.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": "(Coast Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Navies/OR/Greece (Coast Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Navies/OR/Greece_(Coast_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank",
+   "sources": [
+    {
+     "url": "http://egov.yen.gr/Folder.2003-07-23.3052/Folder.2003-07-23.3919/diakritika.jpg",
+     "title": "Grade/rank insignia of the Hellenic CG (Ministry of Merchant Marine)"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Warrant Officer / Ανθυπασπιστής / Anthypaspistis",
+     "link": null,
+     "images": [
+      "GR-Coastguard-WO1-sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Master Chief Petty Officer / Αρχικελευστής / Archikelefstis",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OR9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Chief Petty Officer / Επικελευστής / Epikelefstis",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OR8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Petty Officer / Κελευστής / Kelefstis",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OR7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Harbor-guard / Λιμενοφύλακας / Limenofylakas",
+     "link": null,
+     "images": [
+      "GR-Coastguard-OR6.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OF/Greece",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OF/Greece",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank",
+   "sources": [
+    {
+     "url": "https://www.haf.gr/staff/ranks/",
+     "title": "Diakritiká"
+    },
+    {
+     "url": "https://www.haf.gr/wp-content/uploads/2025/11/Thesmika_keimena.pdf",
+     "title": "Proedriko diatagma yp' Arith. 205: Kanonismós stolón axiomatikón, anthypaspistón kai oplitón (andrón - Gynaikón) Tis polemikís Aeroporías."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-9"
+     ],
+     "name": "Πτέραρχος / Pterarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "Αντιπτέραρχος / Antipterarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "Υποπτέραρχος / Ypopterarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-7.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "Ταξίαρχος / Taxiarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Σμήναρχος / Sminarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "Αντισμήναρχος / Antisminarchos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-4.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Επισμηναγός / Episminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-3.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "Σμηναγός / Sminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Υποσμηναγός / Yposminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-1b.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Ανθυποσμηναγός / Anthyposminagos",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OF-1a.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of NATO Air Forces/OR/Greece",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_NATO_Air_Forces/OR/Greece",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank",
+   "sources": [
+    {
+     "url": "https://www.haf.gr/staff/ranks/",
+     "title": "Diakritiká"
+    },
+    {
+     "url": "https://www.haf.gr/wp-content/uploads/2025/11/Thesmika_keimena.pdf",
+     "title": "Proedriko diatagma yp' Arith. 205: Kanonismós stolón axiomatikón, anthypaspistón kai oplitón (andrón - Gynaikón) Tis polemikís Aeroporías."
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "Ανθυπασπιστής / Anthypaspistis",
+     "link": null,
+     "images": [
+      "Greece-AirForce-OR-9.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "Αρχισμηνίας / Archisminias",
+     "link": null,
+     "images": [
+      "GR-Air Force-Μόνιμος Αρχισμηνίας.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-7"
+     ],
+     "name": "Επισμηνίας / Episminias",
+     "link": null,
+     "images": [
+      "GR-Air Force-Μόνιμος Επισμηνίας.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Σμηνίας / Sminias",
+     "link": null,
+     "images": [
+      "GR-Air Force-Μόνιμος Σμηνίας.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Υποσμηνίας / Yposminias",
+     "link": null,
+     "images": [
+      "GR-Air Force-Υποσμηνίας ΕΠΟΠ.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "Σμηνίτης / Sminitis",
+     "link": null,
+     "images": [
+      "GR-Air Force-Σμηνίτης ΕΠΟΠ.svg"
+     ]
+    }
+   ]
+  }
+ ]
+}

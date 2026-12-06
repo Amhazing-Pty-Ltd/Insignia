@@ -1,0 +1,1592 @@
+{
+ "nation": "TN",
+ "id": "tn",
+ "name": "Tunisia",
+ "nato": false,
+ "status": "draft: machine-extracted from Wikipedia, not reviewed. Names and NATO codes only; no abbreviations, insignia specs or deck rows.",
+ "licence": "CC BY-SA 4.0: adapted from English Wikipedia (its contributors), CC BY-SA 4.0; see each table's url for history and authors",
+ "extracted": "2026-12-06",
+ "tool": "tools/research/rank-templates.mjs",
+ "tables": [
+  {
+   "service": "army",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Tunisia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://legislation-securite.tn/law/40982",
+     "title": "Décret n° 72-380 du 6 décembre 1972, portant Statut particulier des militaires"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق أول / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Grade Terre tunisienne O10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "فريق / [[Ferik (rank)",
+     "link": "Ferik (rank)",
+     "images": [
+      "Grade Terre tunisienne O9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "أمير لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Grade Terre tunisienne O8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عميد / Amid",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Grade Terre tunisienne O5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / Naqib",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "Grade Terre tunisienne O10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Grade Terre tunisienne O9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Grade Terre tunisienne O8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "Grade Terre tunisienne O7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Grade Terre tunisienne O6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Grade Terre tunisienne O5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Commandant (rank)",
+     "link": "Commandant (rank)",
+     "images": [
+      "Grade Terre tunisienne O4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Grade Terre tunisienne O3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Grade Terre tunisienne O2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Grade Terre tunisienne O1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Tunisia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://legislation-securite.tn/law/40982",
+     "title": "Décret n° 72-380 du 6 décembre 1972, portant Statut particulier des militaires"
+    },
+    {
+     "url": "https://legislation-securite.tn/ar/law/40982",
+     "title": "أمر عدد 380 لسنة 1972 مؤرخ في 6 ديسمبر 1972 يتعلق بضبط النظام الأساسي الخاص بالعسكريين"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أعلى / Wakil 'aelaa",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "عريف أول / Earif 'awal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun awwal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي متطوع / Jundiun",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Major (France)",
+     "link": "Major (France)",
+     "images": [
+      "Grade Marine tunisienne E8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Grade Marine tunisienne E7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Grade Marine tunisienne E6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Grade Marine tunisienne E5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "Grade Marine tunisienne E4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Grade Marine tunisienne E3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "Grade Marine tunisienne E2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Grade Marine tunisienne E1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OF/Tunisia (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OF/Tunisia_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://www.interieur.gov.tn/fr/article/statut-particulier-garde-nationale",
+     "title": "Statut particulier des agents de la Garde nationale"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "أمير لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Grade Terre tunisienne O8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عميد / Amid",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Grade Terre tunisienne O5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / Naqib",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Grade Terre tunisienne O8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "Grade Terre tunisienne O7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Grade Terre tunisienne O6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Grade Terre tunisienne O5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commandant",
+     "link": "Commandant",
+     "images": [
+      "Grade Terre tunisienne O4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Grade Terre tunisienne O3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Grade Terre tunisienne O2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Grade Terre tunisienne O1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "army",
+   "force": "(National Guard)",
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Armies/OR/Tunisia (National Guard)",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Armies/OR/Tunisia_(National_Guard)",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Armies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://www.interieur.gov.tn/fr/article/statut-particulier-garde-nationale",
+     "title": "Statut particulier des agents de la Garde nationale"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 09.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "عريف أول / Earif 'awal",
+     "link": null,
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 11.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 12.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 13.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 14.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي متطوع / Jundiun",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 09.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 11.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 12.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 13.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "Epaulettes de la Garde Nationale - Tunisie 14.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OF/Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OF/Tunisia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "http://www.emam.defense.tn/index.php/fr/your-profile",
+     "title": "Les grades des officers de la marine"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق أول بالبحرية / [[Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "فريق بالبحرية / [[Ferik (rank)",
+     "link": "Ferik (rank)",
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "أمير لواء بالبحرية / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عميد بالبحرية / Amid bialbaḥria",
+     "link": null,
+     "images": [
+      "Romania-Navy-OF-3-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد بالبحرية / Aqid bialbaḥria",
+     "link": null,
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم بالبحرية / [[Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد بالبحرية / Ra'id bialbaḥria",
+     "link": null,
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب بالبحرية / Naqib bialbaḥria",
+     "link": null,
+     "images": [
+      "Tunisian Navy OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول بالبحرية / Mulazim 'awal bialbaḥria",
+     "link": null,
+     "images": [
+      "Uruguay Navy OF-D.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم بالبحرية / Mulazim bialbaḥria",
+     "link": null,
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Admiral",
+     "link": "Admiral",
+     "images": [
+      "Generic-Navy-12.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Vice_admiral#France",
+     "link": "Vice_admiral",
+     "images": [
+      "Generic-Navy-11.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Counter admiral#France",
+     "link": "Counter admiral",
+     "images": [
+      "Generic-Navy-10.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#Ship-of-the-line captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Romania-Navy-OF-3-Sleeve.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Captain (naval)#Ship-of-the-line captain",
+     "link": "Captain (naval)",
+     "images": [
+      "Generic-Navy-8.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Frigate captain",
+     "link": "Frigate captain",
+     "images": [
+      "Generic-Navy-6.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "[[Corvette captain",
+     "link": "Corvette captain",
+     "images": [
+      "Generic-Navy-5.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Ship-of-the-line lieutenant",
+     "link": "Ship-of-the-line lieutenant",
+     "images": [
+      "Tunisian Navy OF-2.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)#France and Canada",
+     "link": "Ensign (rank)",
+     "images": [
+      "Uruguay Navy OF-D.svg"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Ensign (rank)#France and Canada",
+     "link": "Ensign (rank)",
+     "images": [
+      "Generic-Navy-1.svg"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "navy",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Navies/OR/Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Navies/OR/Tunisia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Navies/OR/Blank (grid shared with Ranks and Insignia of Non NATO Navies/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://legislation-securite.tn/law/40982",
+     "title": "Décret n° 72-380 du 6 décembre 1972, portant Statut particulier des militaires"
+    },
+    {
+     "url": "https://legislation-securite.tn/ar/law/40982",
+     "title": "أمر عدد 380 لسنة 1972 مؤرخ في 6 ديسمبر 1972 يتعلق بضبط النظام الأساسي الخاص بالعسكريين"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أعلى بالبحرية / Wakil 'aelaa bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول بالبحرية / Wakil 'awal bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل بالبحرية / Wakil bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "عريف أول بالبحرية / Earif 'awal bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "عريف بالبحرية / Earif bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "رقيب أول بالبحرية / Raqib 'awal bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "رقيب بالبحرية / Raqib bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول بحرية / Jundiun awwal bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي متطوع بحرية / Jundiun bialbaḥria",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Grade Marine tunisienne E8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Grade Marine tunisienne E7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Master (naval)#Master as a non-commissioned officer rank",
+     "link": "Master (naval)",
+     "images": [
+      "Grade Marine tunisienne E6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "Second master classe}}",
+     "link": "Second master",
+     "images": [
+      "Grade Marine tunisienne E5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "Second master classe}}",
+     "link": "Second master",
+     "images": [
+      "Grade Marine tunisienne E4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "Quartermaster#Navy use classe}}",
+     "link": "Quartermaster",
+     "images": [
+      "Grade Marine tunisienne E3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "Quartermaster#Navy use classe}}",
+     "link": "Quartermaster",
+     "images": [
+      "Grade Marine tunisienne E2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "Matelot breveté",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Seaman (rank)",
+     "link": "Seaman (rank)",
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OF",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OF/Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OF/Tunisia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Armed Forces/OF/Blank (grid shared with Ranks and Insignia of Non NATO Armed Forces/OF/Blank)",
+   "sources": [
+    {
+     "url": "https://legislation-securite.tn/law/40982",
+     "title": "Décret n° 72-380 du 6 décembre 1972, portant Statut particulier des militaires"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "فريق أول / Fariq 'awal",
+     "link": "Fariq 'awal",
+     "images": [
+      "Grade Terre tunisienne O10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "فريق / [[Ferik (rank)",
+     "link": "Ferik (rank)",
+     "images": [
+      "Grade Terre tunisienne O9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "أمير لواء / [[Mirliva",
+     "link": "Mirliva",
+     "images": [
+      "Grade Terre tunisienne O8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عميد / Amid",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "عقيد / Aqid",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "مقدم / Muqaddam",
+     "link": "Muqaddam",
+     "images": [
+      "Grade Terre tunisienne O5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "رائد / Ra'id",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "نقيب / Naqib",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم أول / Mulazim awwal",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "ملازم / Mulazim",
+     "link": null,
+     "images": [
+      "Grade Terre tunisienne O1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-8"
+     ],
+     "name": "[[Army corps general",
+     "link": "Army corps general",
+     "images": [
+      "Grade Terre tunisienne O10.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-7"
+     ],
+     "name": "[[Divisional general",
+     "link": "Divisional general",
+     "images": [
+      "Grade Terre tunisienne O9.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-6"
+     ],
+     "name": "[[Brigadier general",
+     "link": "Brigadier general",
+     "images": [
+      "Grade Terre tunisienne O8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "[[Senior colonel",
+     "link": "Senior colonel",
+     "images": [
+      "Grade Terre tunisienne O7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-5"
+     ],
+     "name": "Colonel",
+     "link": "Colonel",
+     "images": [
+      "Grade Terre tunisienne O6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-4"
+     ],
+     "name": "[[Lieutenant colonel",
+     "link": "Lieutenant colonel",
+     "images": [
+      "Grade Terre tunisienne O5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-3"
+     ],
+     "name": "Commandant",
+     "link": "Commandant",
+     "images": [
+      "Grade Terre tunisienne O4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-2"
+     ],
+     "name": "[[Captain (armed forces)",
+     "link": "Captain (armed forces)",
+     "images": [
+      "Grade Terre tunisienne O3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "Lieutenant",
+     "link": "Lieutenant",
+     "images": [
+      "Grade Terre tunisienne O2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OF-1"
+     ],
+     "name": "[[Sub-lieutenant",
+     "link": "Sub-lieutenant",
+     "images": [
+      "Grade Terre tunisienne O1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "service": "air",
+   "force": null,
+   "band": "OR",
+   "template": "Template:Ranks and Insignia of Non NATO Air Forces/OR/Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Template:Ranks_and_Insignia_of_Non_NATO_Air_Forces/OR/Tunisia",
+   "codesFrom": "Template:Ranks and Insignia of NATO Air Forces/OR/Blank (grid shared with Ranks and Insignia of Non NATO Air Forces/OR/Blank)",
+   "sources": [
+    {
+     "url": "https://legislation-securite.tn/law/40982",
+     "title": "Décret n° 72-380 du 6 décembre 1972, portant Statut particulier des militaires"
+    },
+    {
+     "url": "https://legislation-securite.tn/ar/law/40982",
+     "title": "أمر عدد 380 لسنة 1972 مؤرخ في 6 ديسمبر 1972 يتعلق بضبط النظام الأساسي الخاص بالعسكريين"
+    }
+   ],
+   "ranks": [
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أعلى / Wakil 'aelaa",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "وكيل أول / Wakil 'awal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "وكيل / Wakil",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "عريف أول / Earif 'awal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "عريف / Earif",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "رقيب أول / Raqib 'awal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "رقيب / Raqib",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "جندي أول / Jundiun awwal",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "جندي متطوع / Jundiun",
+     "link": null,
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Major (France)",
+     "link": "Major (France)",
+     "images": [
+      "Grade Marine tunisienne E8.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-9"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Grade Marine tunisienne E7.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-8"
+     ],
+     "name": "[[Warrant officer#France",
+     "link": "Warrant officer",
+     "images": [
+      "Grade Marine tunisienne E6.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-6"
+     ],
+     "name": "[[Chief sergeant",
+     "link": "Chief sergeant",
+     "images": [
+      "Grade Marine tunisienne E5.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-5"
+     ],
+     "name": "[[Sergeant#France",
+     "link": "Sergeant",
+     "images": [
+      "Grade Marine tunisienne E4.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-4"
+     ],
+     "name": "[[Master corporal",
+     "link": "Master corporal",
+     "images": [
+      "Grade Marine tunisienne E3.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-3"
+     ],
+     "name": "[[Caporal (military rank)",
+     "link": "Caporal (military rank)",
+     "images": [
+      "Grade Marine tunisienne E2.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-2"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Grade Marine tunisienne E1.png"
+     ]
+    },
+    {
+     "codes": [
+      "OR-1"
+     ],
+     "name": "[[Soldat (rank)",
+     "link": "Soldat (rank)",
+     "images": [
+      "Grade Marine tunisienne E0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}
